@@ -1,0 +1,55 @@
+
+name: FrameLock Build and Test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Locate project
+        run: |
+          if [ -f FrameLock/build.sh ]; then
+            echo "PROJECT_DIR=FrameLock" >> "$GITHUB_ENV"
+          else
+            echo "PROJECT_DIR=." >> "$GITHUB_ENV"
+          fi
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            g++-mingw-w64-x86-64 \
+            wine64 xvfb xauth \
+            mesa-vulkan-drivers \
+            python3-pil
+
+      - name: Build FrameLock
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: bash build.sh
+
+      - name: Run test matrix
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          WINE=/usr/lib/wine/wine64 bash tests/run_matrix.sh
+
+      - name: Upload build artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrameLock-Build
+          path: |
+            **/build/FrameLockHook64.dll
+            **/build/wine_harness.exe
+            **/out/
+          if-no-files-found: warn

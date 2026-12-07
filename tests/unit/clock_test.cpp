@@ -11,9 +11,9 @@
 #include <cstdio>
 #include <limits>
 #include <random>
-#include "../src/hook/clock_math.h"
-#include "../src/hook/fps_parse.h"
-#include "../src/hook/present_gate.h"
+#include "core/clock_math.h"
+#include "common/fps_parse.h"
+#include "core/present_gate.h"
 
 namespace {
 int failures = 0;

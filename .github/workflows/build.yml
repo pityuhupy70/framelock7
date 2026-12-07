@@ -6,6 +6,19 @@ on:
   workflow_dispatch:
 
 jobs:
+  # Fast feedback: the portable unit tests (clock math, Present gate, FPS parsing, pixel conversion) on Linux/GCC.
+  portable-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+
   build:
     # Pin the runner to the GitHub-hosted Windows 2022 image with VS 2022/MSVC.
     runs-on: windows-2022
@@ -38,15 +51,6 @@ jobs:
           Write-Host "Visual Studio installation: $vsPath"
           cmake --version
 
-      - name: Locate CMake project
-        id: src
-        shell: pwsh
-        run: |
-          if (Test-Path FrameLock/CMakeLists.txt) { $src = "FrameLock" }
-          elseif (Test-Path CMakeLists.txt)       { $src = "." }
-          else { Write-Error "CMakeLists.txt not found"; exit 1 }
-          "src=$src" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-
       # Initialize the matching MSVC environment before configure/build.
       - name: Set up MSVC tools (${{ matrix.arch }})
         uses: ilammy/msvc-dev-cmd@v1
@@ -56,7 +60,7 @@ jobs:
       - name: Configure (MSVC ${{ matrix.arch }}, Vulkan ${{ matrix.vulkan }})
         shell: pwsh
         run: |
-          cmake -S "${{ steps.src.outputs.src }}" `
+          cmake -S . `
             -B "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" `
             -G "Visual Studio 17 2022" `
             -A "${{ matrix.arch }}" `
@@ -193,9 +197,8 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path FrameLock-dist | Out-Null
-          if (Test-Path FrameLock/README.md) { Copy-Item FrameLock/README.md FrameLock-dist/ }
-          if (Test-Path BUILD_AND_STATUS.md) { Copy-Item BUILD_AND_STATUS.md FrameLock-dist/ }
-          if (Test-Path FINAL_AUDIT_REPORT.md) { Copy-Item FINAL_AUDIT_REPORT.md FrameLock-dist/ }
+          Copy-Item README.md FrameLock-dist/
+          Copy-Item CHANGELOG.md FrameLock-dist/
           Get-ChildItem FrameLock-dist
           foreach ($f in 'FrameLock64.exe','FrameLock32.exe','FrameLockHook64.dll','FrameLockHook32.dll') {
             if (-not (Test-Path "FrameLock-dist/$f")) {

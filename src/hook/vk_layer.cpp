@@ -1,4 +1,4 @@
-// FrameLock Vulkan capture - implemented as an implicit Vulkan layer inside FrameLockHook{64,32}.dll (phase opus55).
+// FrameLock Vulkan capture - implemented as an implicit Vulkan layer inside FrameLockHook{64,32}.dll.
 //
 // Why a layer and not an inline hook of vkQueuePresentKHR: a layer is the officially supported interception point,
 // it sees every device/queue/swapchain from creation (so it can add TRANSFER_SRC usage to swapchain images, which a

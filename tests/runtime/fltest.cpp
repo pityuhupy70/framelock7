@@ -35,8 +35,8 @@
 #include <string>
 #include <thread>
 #include <vector>
-#include "../../src/shared.h"
-#include "../../src/hook/clock_math.h"
+#include "common/shared.h"
+#include "core/clock_math.h"
 
 namespace {
 

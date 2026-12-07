@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "x64",
+      "displayName": "64-bit games (Visual Studio 2022, x64)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build64",
+      "cacheVariables": { "FL_ENABLE_VULKAN": "ON" }
+    },
+    {
+      "name": "x86",
+      "displayName": "32-bit games (Visual Studio 2022, Win32)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "Win32",
+      "binaryDir": "${sourceDir}/build32",
+      "cacheVariables": { "FL_ENABLE_VULKAN": "ON" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "x64-release", "configurePreset": "x64", "configuration": "Release" },
+    { "name": "x86-release", "configurePreset": "x86", "configuration": "Release" }
+  ],
+  "testPresets": [
+    { "name": "x64-release", "configurePreset": "x64", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "x86-release", "configurePreset": "x86", "configuration": "Release", "output": { "outputOnFailure": true } }
+  ]
+}

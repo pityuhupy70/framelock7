@@ -1,4 +1,5 @@
 // FrameLock launcher: pick a game, inject the hook DLL, set FPS/output, Record/Stop.
+// UI only; injection lives in injector.cpp and Vulkan layer registration in vulkan_layer_registration.cpp.
 #ifndef UNICODE
 #define UNICODE
 #endif
@@ -17,15 +18,21 @@
 #include <cwctype>
 #include <cerrno>
 #include <climits>
-#include "../shared.h"
-#include "../hook/fps_parse.h"
+#include "common/shared.h"
+#include "common/fps_parse.h"
+#include "common/version.h"
+#include "injector.h"
+#include "vulkan_layer_registration.h"
+
+// Common Controls 6 (visual styles) for the launcher window.
+#pragma comment(linker, "\"/manifestdependency:type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='*' publicKeyToken='6595b64144ccf1df' language='*'\"")
 
 #ifdef _WIN64
 #define DLL_NAME L"FrameLockHook64.dll"
-#define APP_TITLE L"FrameLock Recorder (64-bit games)"
+#define APP_TITLE L"FrameLock " FRAMELOCK_VERSION_W L" (64-bit games)"
 #else
 #define DLL_NAME L"FrameLockHook32.dll"
-#define APP_TITLE L"FrameLock Recorder (32-bit games)"
+#define APP_TITLE L"FrameLock " FRAMELOCK_VERSION_W L" (32-bit games)"
 #endif
 
 enum { IDC_PROC = 101, IDC_REFRESH, IDC_LAUNCH, IDC_FPS, IDC_OUT, IDC_BROWSE, IDC_ATTACH, IDC_RECORD, IDC_STATUS, IDC_REALTIME, IDC_TEST, IDC_STRICT };
@@ -33,7 +40,7 @@ static HWND g_wnd, hProc, hFps, hOut, hRecord, hStatus, hRealtime, hStrict;
 static LONG UiClockPolicy() { return SendMessageW(hStrict, BM_GETCHECK, 0, 0) == BST_CHECKED ? FL_CLOCK_STRICT : FL_CLOCK_AUTO; }
 static std::vector<DWORD> g_pids;
 static DWORD g_pid = 0; static HANDLE g_hProcess = nullptr;
-static HANDLE g_map = nullptr; static FLShared* g_sh = nullptr;
+static HANDLE g_map = nullptr; static FLShared* g_sh = nullptr; static DWORD g_shPid = 0;
 static DWORD g_launchPid = 0; static ULONGLONG g_launchTime = 0;
 
 static void Msg(const wchar_t* t) { MessageBoxW(g_wnd, t, L"FrameLock", MB_OK | MB_ICONINFORMATION); }
@@ -66,8 +73,13 @@ static bool ParseFps(const wchar_t* s, LONG& num, LONG& den) {
     den = static_cast<LONG>(d);
     return true;
 }
+// Creates (or reopens) Local\FrameLock_<pid>. Re-attaching to the same PID keeps the existing mapping, so the
+// session created by 'Launch game' is never torn down and recreated while the hook DLL may be opening it.
 static bool OpenShared(DWORD pid) {
-    if (g_sh) { UnmapViewOfFile(g_sh); g_sh = nullptr; } if (g_map) { CloseHandle(g_map); g_map = nullptr; }
+    if (g_sh && g_shPid == pid) return true;
+    if (g_sh) { UnmapViewOfFile(g_sh); g_sh = nullptr; }
+    if (g_map) { CloseHandle(g_map); g_map = nullptr; }
+    g_shPid = 0;
     wchar_t name[64]; swprintf_s(name, FL_SHARED_FMT, pid);
     g_map = CreateFileMappingW(INVALID_HANDLE_VALUE, nullptr, PAGE_READWRITE, 0, sizeof(FLShared), name);
     bool existed = GetLastError() == ERROR_ALREADY_EXISTS;
@@ -75,65 +87,21 @@ static bool OpenShared(DWORD pid) {
     g_sh = (FLShared*)MapViewOfFile(g_map, FILE_MAP_ALL_ACCESS, 0, 0, sizeof(FLShared));
     if (!g_sh) { CloseHandle(g_map); g_map = nullptr; return false; }
     if (!existed || g_sh->magic != FL_MAGIC) { ZeroMemory(g_sh, sizeof(FLShared)); g_sh->magic = FL_MAGIC; g_sh->fpsNum = 24; g_sh->fpsDen = 1; }
-    return true;
-}
-static bool Inject(DWORD pid, std::wstring& err) {
-    wchar_t dll[MAX_PATH];
-    if (!GetModuleFileNameW(nullptr, dll, MAX_PATH)) { err = L"GetModuleFileNameW failed."; return false; }
-    wchar_t* slash = wcsrchr(dll, L'\\');
-    if (!slash) { err = L"Cannot resolve the launcher folder."; return false; }
-    *(slash + 1) = 0;
-    if (wcscat_s(dll, DLL_NAME) != 0 || GetFileAttributesW(dll) == INVALID_FILE_ATTRIBUTES) {
-        err = L"Hook DLL not found next to the launcher."; return false;
-    }
-    HANDLE p = OpenProcess(PROCESS_CREATE_THREAD | PROCESS_QUERY_INFORMATION | PROCESS_VM_OPERATION |
-        PROCESS_VM_WRITE | PROCESS_VM_READ | SYNCHRONIZE, FALSE, pid);
-    if (!p) { err = L"Cannot open the game process. Run FrameLock with sufficient permissions."; return false; }
-    BOOL tw = FALSE, sw = FALSE;
-    if (!IsWow64Process(p, &tw) || !IsWow64Process(GetCurrentProcess(), &sw)) {
-        CloseHandle(p); err = L"Cannot determine process architecture."; return false;
-    }
-    if (tw != sw) { CloseHandle(p); err = sw ? L"This game is 64-bit: use FrameLock64.exe." : L"This game is 32-bit: use FrameLock32.exe."; return false; }
-    HMODULE kernel = GetModuleHandleW(L"kernel32.dll");
-    auto ll = kernel ? (LPTHREAD_START_ROUTINE)GetProcAddress(kernel, "LoadLibraryW") : nullptr;
-    if (!ll) { CloseHandle(p); err = L"LoadLibraryW was not found in kernel32.dll."; return false; }
-    size_t bytes = (wcslen(dll) + 1) * sizeof(wchar_t);
-    void* mem = VirtualAllocEx(p, nullptr, bytes, MEM_COMMIT | MEM_RESERVE, PAGE_READWRITE);
-    if (!mem) { CloseHandle(p); err = L"Allocating memory in the game process failed."; return false; }
-    SIZE_T written = 0;
-    if (!WriteProcessMemory(p, mem, dll, bytes, &written) || written != bytes) {
-        VirtualFreeEx(p, mem, 0, MEM_RELEASE); CloseHandle(p);
-        err = L"Writing the DLL path into the game process failed."; return false;
-    }
-    HANDLE t = CreateRemoteThread(p, nullptr, 0, ll, mem, 0, nullptr);
-    if (!t) {
-        VirtualFreeEx(p, mem, 0, MEM_RELEASE); CloseHandle(p);
-        err = L"CreateRemoteThread failed (anti-cheat or protected process?)."; return false;
-    }
-    // The remote thread may still be reading `mem` until LoadLibraryW returns. Never time out and free it early.
-    DWORD wait = WaitForSingleObject(t, INFINITE);
-    DWORD code = 0;
-    BOOL gotCode = wait == WAIT_OBJECT_0 && GetExitCodeThread(t, &code);
-    CloseHandle(t);
-    if (wait != WAIT_OBJECT_0 || !gotCode) {
-        // Keep the remote allocation alive on an abnormal wait failure to avoid a use-after-free in LoadLibraryW.
-        CloseHandle(p); err = L"Waiting for the remote loader thread failed."; return false;
-    }
-    VirtualFreeEx(p, mem, 0, MEM_RELEASE);
-    if (!code) { CloseHandle(p); err = L"LoadLibraryW failed inside the game (possibly blocked by anti-cheat)."; return false; }
-    if (g_hProcess) CloseHandle(g_hProcess);
-    g_hProcess = p;
+    g_shPid = pid;
     return true;
 }
 static void Attach(DWORD pid) {
     if (!OpenShared(pid)) { Msg(L"Shared memory creation failed."); return; }
     std::wstring err;
-    if (!Inject(pid, err)) { Msg(err.c_str()); return; }
+    HANDLE process = nullptr;
+    if (!InjectHookDll(pid, DLL_NAME, process, err)) { Msg(err.c_str()); return; }
+    if (g_hProcess) CloseHandle(g_hProcess);
+    g_hProcess = process;
     g_pid = pid;
 }
 static bool ApplySettings() {
     wchar_t fps[64]; GetWindowTextW(hFps, fps, 64);
-    LONG n, d; if (!ParseFps(fps, n, d)) { Msg(L"Invalid FPS. Examples: 24, 30, 60, 23.976, 60000/1001"); return false; }
+    LONG n, d; if (!ParseFps(fps, n, d)) { Msg(L"Invalid FPS. Examples: 24, 30, 60, 24000/1001 (23.976), 30000/1001 (29.97), 60000/1001 (59.94)"); return false; }
     wchar_t out[MAX_PATH]; GetWindowTextW(hOut, out, MAX_PATH);
     if (!out[0]) { Msg(L"Choose an output folder."); return false; }
     int r = SHCreateDirectoryExW(nullptr, out, nullptr);
@@ -159,95 +127,6 @@ static BOOL CALLBACK FindPidWin(HWND w, LPARAM lp) {
     DWORD pid; GetWindowThreadProcessId(w, &pid);
     if (pid == g_launchPid && IsWindowVisible(w) && !GetWindow(w, GW_OWNER)) { *(bool*)lp = true; return FALSE; }
     return TRUE;
-}
-// phase opus55: Vulkan capture runs as an implicit Vulkan layer inside the hook DLL. Write its manifest next to the
-// DLL and register it for the current user. The layer is gated by FRAMELOCK_VK_CAPTURE=1, which is set only for the
-// process started by LaunchGame(), so other Vulkan apps are unaffected even though the registration persists.
-// review4: BOTH layer architectures are registered whenever both hook DLLs sit next to the launcher, so a 32-bit
-// Vulkan game started from FrameLock64.exe (or a 32-bit launcher stub that starts a 64-bit game, and vice versa) still
-// gets the matching layer. HKCU\Software\Khronos\Vulkan\ImplicitLayers is read by both the 32-bit and the 64-bit
-// Vulkan loader (HKCU\Software is not WOW64-redirected), so one key serves both. Manifest file_format_version 1.2.1
-// adds "library_arch", which lets current loaders skip the wrong-bitness manifest without calling LoadLibrary; older
-// loaders try LoadLibrary, fail with ERROR_BAD_EXE_FORMAT and skip the implicit layer (non-fatal). Layer names differ
-// per bitness, so the two manifests never shadow each other.
-struct VkLayerDesc { const wchar_t* dll; const wchar_t* manifest; const char* name; const char* arch; };
-static const VkLayerDesc kVkLayers[2] = {
-    { L"FrameLockHook64.dll", L"FrameLock_VkLayer64.json", "VK_LAYER_FRAMELOCK_capture64", "64" },
-    { L"FrameLockHook32.dll", L"FrameLock_VkLayer32.json", "VK_LAYER_FRAMELOCK_capture32", "32" },
-};
-#ifdef _WIN64
-static const int kOwnLayer = 0;
-#else
-static const int kOwnLayer = 1;
-#endif
-static std::string JsonEscapeUtf8(const std::wstring& w) {
-    int n = WideCharToMultiByte(CP_UTF8, 0, w.c_str(), (int)w.size(), nullptr, 0, nullptr, nullptr);
-    std::string u(n > 0 ? n : 0, '\0');
-    if (n > 0) WideCharToMultiByte(CP_UTF8, 0, w.c_str(), (int)w.size(), &u[0], n, nullptr, nullptr);
-    std::string o;
-    for (char c : u) { if (c == '\\' || c == '"') o += '\\'; o += c; }
-    return o;
-}
-static bool WriteLayerManifest(const std::wstring& dir, const VkLayerDesc& ly, std::wstring& json, std::wstring& err) {
-    std::wstring dll = dir + ly.dll;
-    json = dir + ly.manifest;
-    if (GetFileAttributesW(dll.c_str()) == INVALID_FILE_ATTRIBUTES) { err = std::wstring(ly.dll) + L" not found next to the launcher"; return false; }
-    std::string body = std::string("{\n  \"file_format_version\": \"1.2.1\",\n  \"layer\": {\n    \"name\": \"") + ly.name +
-        "\",\n    \"type\": \"GLOBAL\",\n    \"library_path\": \"" + JsonEscapeUtf8(dll) +
-        "\",\n    \"library_arch\": \"" + ly.arch +
-        "\",\n    \"api_version\": \"1.3.0\",\n    \"implementation_version\": \"1\",\n"
-        "    \"description\": \"FrameLock frame-locked capture (active only for games started from FrameLock)\",\n"
-        "    \"enable_environment\": { \"FRAMELOCK_VK_CAPTURE\": \"1\" },\n"
-        "    \"disable_environment\": { \"DISABLE_FRAMELOCK_VK_CAPTURE\": \"1\" }\n  }\n}\n";
-    HANDLE f = CreateFileW(json.c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
-    if (f == INVALID_HANDLE_VALUE) { err = std::wstring(L"cannot write ") + ly.manifest + L" next to the launcher (folder read-only?)"; return false; }
-    DWORD wr = 0; BOOL ok = WriteFile(f, body.data(), (DWORD)body.size(), &wr, nullptr); CloseHandle(f);
-    if (!ok || wr != body.size()) { err = std::wstring(L"writing ") + ly.manifest + L" failed"; return false; }
-    return true;
-}
-// Returns true if the layer for the launcher's own bitness is registered (required). The other bitness is registered
-// best-effort when its DLL is present; a note is put in 'err' if it is missing so the user can be told.
-static bool RegisterVulkanLayer(std::wstring& err) {
-    wchar_t dirBuf[MAX_PATH]; GetModuleFileNameW(nullptr, dirBuf, MAX_PATH);
-    if (wchar_t* s = wcsrchr(dirBuf, L'\\')) *(s + 1) = 0;
-    const std::wstring dir = dirBuf;
-    std::wstring json[2], werr[2]; bool wrote[2] = { false, false };
-    for (int i = 0; i < 2; i++) wrote[i] = WriteLayerManifest(dir, kVkLayers[i], json[i], werr[i]);
-    if (!wrote[kOwnLayer]) { err = werr[kOwnLayer]; return false; }
-    HKEY k = nullptr;
-    if (RegCreateKeyExW(HKEY_CURRENT_USER, L"Software\\Khronos\\Vulkan\\ImplicitLayers", 0, nullptr, 0, KEY_SET_VALUE | KEY_QUERY_VALUE, nullptr, &k, nullptr) != ERROR_SUCCESS) { err = L"cannot open HKCU Vulkan ImplicitLayers key"; return false; }
-    // review3/4: remove stale FrameLock entries left behind when the FrameLock folder was moved or deleted. Only values
-    // whose name ends in "\FrameLock_VkLayer64.json" or "\FrameLock_VkLayer32.json", that are not one of the current
-    // manifests, AND whose file no longer exists are deleted, so other FrameLock copies and unrelated layers are never
-    // touched. Best effort.
-    {
-        std::vector<std::wstring> stale;
-        std::vector<wchar_t> name(32768);
-        for (DWORD i = 0;; i++) {
-            DWORD len = (DWORD)name.size();
-            LONG e = RegEnumValueW(k, i, name.data(), &len, nullptr, nullptr, nullptr, nullptr);
-            if (e == ERROR_NO_MORE_ITEMS) break;
-            if (e != ERROR_SUCCESS) { if (i > 100000) break; continue; }   // e.g. ERROR_MORE_DATA: skip this value
-            std::wstring n(name.data(), len);
-            bool ours = false;
-            for (int j = 0; j < 2; j++) {
-                const std::wstring suffix = std::wstring(L"\\") + kVkLayers[j].manifest;
-                if (n.size() > suffix.size() && _wcsicmp(n.c_str() + n.size() - suffix.size(), suffix.c_str()) == 0) ours = true;
-            }
-            if (ours && _wcsicmp(n.c_str(), json[0].c_str()) != 0 && _wcsicmp(n.c_str(), json[1].c_str()) != 0 &&
-                GetFileAttributesW(n.c_str()) == INVALID_FILE_ATTRIBUTES)
-                stale.push_back(n);
-        }
-        for (const auto& n : stale) RegDeleteValueW(k, n.c_str());   // delete after enumeration (indices shift)
-    }
-    DWORD zero = 0;   // 0 = enabled (still gated by enable_environment)
-    LONG r = RegSetValueExW(k, json[kOwnLayer].c_str(), 0, REG_DWORD, (const BYTE*)&zero, sizeof(zero));
-    const int other = 1 - kOwnLayer;
-    if (wrote[other]) RegSetValueExW(k, json[other].c_str(), 0, REG_DWORD, (const BYTE*)&zero, sizeof(zero));   // best effort
-    RegCloseKey(k);
-    if (r != ERROR_SUCCESS) { err = L"cannot register the Vulkan layer manifest"; return false; }
-    if (!wrote[other]) err = werr[other];   // informational only (return value stays true)
-    return true;
 }
 
 static void LaunchGame() {
@@ -345,7 +224,7 @@ static LRESULT CALLBACK WndProc(HWND w, UINT m, WPARAM wp, LPARAM lp) {
         Ctl(L"BUTTON", L"Launch game .exe and attach...", WS_TABSTOP, 105, 42, 250, 24, IDC_LAUNCH);
         Ctl(L"STATIC", L"FPS:", 0, 12, 80, 90, 20, 0);
         hFps = Ctl(L"EDIT", L"24", ES_AUTOHSCROLL | WS_TABSTOP, 105, 77, 120, 24, IDC_FPS);
-        Ctl(L"STATIC", L"(24, 30, 60, 23.976, 60000/1001 ...)   JPEG quality: 100% (4:4:4), native resolution", 0, 235, 80, 450, 20, 0);
+        Ctl(L"STATIC", L"(24, 30, 60, 24000/1001, 30000/1001, 60000/1001)   JPEG 100%, 4:4:4", 0, 235, 80, 450, 20, 0);
         Ctl(L"STATIC", L"Output folder:", 0, 12, 114, 90, 20, 0);
         wchar_t def[MAX_PATH] = {};
         const DWORD profileLen = GetEnvironmentVariableW(L"USERPROFILE", def, MAX_PATH);
@@ -399,6 +278,15 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int show) {
     HWND w = CreateWindowExW(WS_EX_TOPMOST, wc.lpszClassName, APP_TITLE, WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX,
         CW_USEDEFAULT, CW_USEDEFAULT, 706, 432, nullptr, nullptr, hi, nullptr);
     ShowWindow(w, show);
-    MSG msg; while (GetMessageW(&msg, nullptr, 0, 0)) { if (!IsDialogMessageW(w, &msg)) { TranslateMessage(&msg); DispatchMessageW(&msg); } }
+    MSG msg;
+    while (GetMessageW(&msg, nullptr, 0, 0)) {
+        // F9/F10 while the launcher has focus. The hook DLL reacts to these keys only while the game has focus,
+        // so one key press is never handled twice. Bit 30 of lParam filters auto-repeat.
+        if (msg.message == WM_KEYDOWN && (msg.wParam == VK_F9 || msg.wParam == VK_F10) && !(msg.lParam & (1 << 30))) {
+            if (msg.wParam == VK_F9) ToggleRecord(); else StartTest();
+            continue;
+        }
+        if (!IsDialogMessageW(w, &msg)) { TranslateMessage(&msg); DispatchMessageW(&msg); }
+    }
     return 0;
 }

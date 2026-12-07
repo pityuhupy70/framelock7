@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.1
+
+### Fixed
+- **CI: Win32 "Verify hook DLL exports" failed on a correct DLL.** 2.0.0 started building with debug information (`/Zi`, `/DEBUG`). With a PDB available, `dumpbin /exports` prints the linked symbol after the exported name: `vkNegotiateLoaderLayerInterfaceVersion = _vkNegotiateLoaderLayerInterfaceVersion@4`. The exported name is undecorated (which is what the Vulkan loader looks up), but the check searched the whole output for `_vkNegotiateLoaderLayerInterfaceVersion@` and matched the symbol column. x64 was not affected because x64 names are never decorated. Review 7 built without a PDB, so dumpbin printed no symbol column and the same check passed.
+
+### Verification (stricter, not weaker)
+- New `tools/check_pe_exports.py` reads the PE export directory directly and parses the dumpbin columns. It requires exactly the expected export set (nothing missing or extra), undecorated names, no ordinal-only or forwarded exports, matching dumpbin and PE results, the right machine type, and, on x86, the `__stdcall` symbol `_name@N` whenever dumpbin shows one (a cdecl entry point now fails).
+- New CTest `FrameLockHookExports` runs the same check on the built DLL in every Windows configuration; CI fails if it is not registered. `FrameLockExportCheckerSelfTest` (20 cases, synthetic x86/x64 PE images) runs on Linux and Windows.
+- Compile-time check that `vkNegotiateLoaderLayerInterfaceVersion` uses `VKAPI_CALL`.
+- CI now builds and tests all four configurations: x64 and Win32, each with Vulkan ON and OFF. Runtime capture tests run in all four.
+
 ## 2.0.0
 
 Full review and restructure of the Review 7 code base. The launcher <-> hook shared-memory protocol (`FLShared`, `FL_MAGIC`) is unchanged.

@@ -30,6 +30,7 @@
 #include <cstdint>
 #include <limits>
 #include <new>
+#include <type_traits>
 #include "flcore.h"
 
 static std::atomic<bool> g_vkLayerActive{ false };
@@ -759,6 +760,13 @@ static VKAPI_ATTR PFN_vkVoidFunction VKAPI_CALL FL_vkGetInstanceProcAddr(VkInsta
 }
 
 // Exported via FrameLockHook.def (undecorated on x86 too). Loader-layer interface version 2.
+extern "C" VKAPI_ATTR VkResult VKAPI_CALL vkNegotiateLoaderLayerInterfaceVersion(VkNegotiateLayerInterface* p);
+// The loader calls this entry point through a VKAPI_PTR (__stdcall on x86) pointer. A different calling convention
+// would still export and link, then corrupt the stack on the first call, so make it a compile error instead.
+typedef VkResult(VKAPI_PTR* FL_PFN_NegotiateLayer)(VkNegotiateLayerInterface*);
+static_assert(std::is_same<decltype(&vkNegotiateLoaderLayerInterfaceVersion), FL_PFN_NegotiateLayer>::value,
+              "vkNegotiateLoaderLayerInterfaceVersion must use VKAPI_CALL");
+
 extern "C" VKAPI_ATTR VkResult VKAPI_CALL vkNegotiateLoaderLayerInterfaceVersion(VkNegotiateLayerInterface* p) {
     if (!p || p->sType != LAYER_NEGOTIATE_INTERFACE_STRUCT) return VK_ERROR_INITIALIZATION_FAILED;
     if (p->loaderLayerInterfaceVersion < 2) return VK_ERROR_INITIALIZATION_FAILED;

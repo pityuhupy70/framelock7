@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(FrameLock VERSION 2.0.0 LANGUAGES C CXX)
+project(FrameLock VERSION 2.0.1 LANGUAGES C CXX)
 
 include(CTest)
 
@@ -110,6 +110,21 @@ endif()
 if(BUILD_TESTING)
   find_package(Threads REQUIRED)
 
+  # Python 3 runs the DLL export verifier (tools/check_pe_exports.py) and its self-test.
+  option(FL_REQUIRE_PYTHON_TESTS "Fail the configure when Python 3 is missing instead of skipping the export tests" OFF)
+  if(FL_REQUIRE_PYTHON_TESTS)
+    find_package(Python3 REQUIRED COMPONENTS Interpreter)
+  else()
+    find_package(Python3 COMPONENTS Interpreter)
+  endif()
+  set(FL_PYTHON_OK ${Python3_Interpreter_FOUND})
+  if(FL_PYTHON_OK)
+    add_test(NAME FrameLockExportCheckerSelfTest
+      COMMAND Python3::Interpreter ${PROJECT_SOURCE_DIR}/tests/tools/test_check_pe_exports.py)
+  else()
+    message(WARNING "Python 3 not found: the hook DLL export tests are NOT registered")
+  endif()
+
   add_executable(FrameLockClockTests tests/unit/clock_test.cpp)
   target_include_directories(FrameLockClockTests PRIVATE ${PROJECT_SOURCE_DIR}/src)
   target_link_libraries(FrameLockClockTests PRIVATE Threads::Threads)
@@ -123,6 +138,20 @@ if(BUILD_TESTING)
   # LOCKED take and verifies every saved frame against the exact clock schedule. Not registered with ctest (it needs
   # a desktop session and the DLL path); CI runs it explicitly.
   if(WIN32)
+    # Export check of the BUILT hook DLL: exact export set, undecorated names, no ordinal-only or forwarded exports,
+    # correct machine type. Reads the PE file only (the DLL is never loaded). It needs Python 3; CI passes
+    # -DFL_REQUIRE_PYTHON_TESTS=ON so a missing interpreter fails the configure instead of silently skipping it.
+    if(FL_PYTHON_OK)
+      if(CMAKE_SIZEOF_VOID_P EQUAL 8)
+        set(FL_PE_MACHINE x64)
+      else()
+        set(FL_PE_MACHINE x86)
+      endif()
+      add_test(NAME FrameLockHookExports
+        COMMAND Python3::Interpreter ${PROJECT_SOURCE_DIR}/tools/check_pe_exports.py $<TARGET_FILE:FrameLockHook>
+                --machine ${FL_PE_MACHINE} --expect vkNegotiateLoaderLayerInterfaceVersion)
+    endif()
+
     add_executable(fltest tests/runtime/fltest.cpp)
     fl_configure_target(fltest)
     set_target_properties(fltest PROPERTIES OUTPUT_NAME fltest${FL_SUFFIX})

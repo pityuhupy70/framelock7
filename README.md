@@ -27,9 +27,9 @@ Decimal rates are taken literally: `23.976` is 2997/125, not NTSC. Use `24000/10
 
 ## Building
 
-**GitHub Actions (recommended, no local toolchain).** Push the repository. The **Build FrameLock** workflow runs the portable tests on Linux, builds x64 and Win32 with MSVC, runs CTest and the runtime capture tests (D3D11/D3D12/D3D9/OpenGL on WARP), checks the DLL exports, and publishes a combined `FrameLock-dist` artifact.
+**GitHub Actions (recommended, no local toolchain).** Push the repository. The **Build FrameLock** workflow runs the portable tests on Linux, builds x64 and Win32 (each with Vulkan ON and OFF) with MSVC, runs CTest and the runtime capture tests (D3D11/D3D12/D3D9/OpenGL on WARP), verifies the hook DLL exports with `dumpbin` and `tools/check_pe_exports.py`, and publishes a combined `FrameLock-dist` artifact.
 
-**Local.** Run `build.bat` on Windows with Visual Studio 2022 ("Desktop development with C++"). It configures both presets, builds, runs the tests and copies the binaries to `dist\`. Manual equivalent:
+**Local.** Run `build.bat` on Windows with Visual Studio 2022 ("Desktop development with C++"). It configures both presets, builds, runs the tests and copies the binaries to `dist\`. Python 3 on `PATH` is needed for the DLL export test; without it CMake warns and skips that test. Manual equivalent:
 
 ```bat
 cmake --preset x64 && cmake --build --preset x64-release && ctest --preset x64-release
@@ -49,6 +49,8 @@ src/launcher/  launcher UI, DLL injector, Vulkan layer registration
 tests/unit/    portable unit tests (clock, FPS parsing, Present gate, pixel conversion)
 tests/runtime/ Windows runtime harness (real hook DLL + real graphics API)
 tests/model/   Python model of the clock policy
+tests/tools/   self-test of the DLL export checker
+tools/         check_pe_exports.py: DLL export and machine-type verifier (CTest + CI)
 docs/          architecture notes and the history of earlier review rounds
 ```
 

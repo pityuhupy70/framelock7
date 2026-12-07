@@ -13,7 +13,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Configure
-        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DFL_REQUIRE_PYTHON_TESTS=ON
       - name: Build
         run: cmake --build build --parallel
       - name: Test
@@ -25,11 +25,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # Every shipped architecture with the Vulkan layer ON (release) and OFF (stub layer).
         arch: [x64, Win32]
-        vulkan: [ON]
-        include:
-          - arch: x64
-            vulkan: OFF
+        vulkan: [ON, OFF]
 
     steps:
       - name: Checkout
@@ -64,16 +62,19 @@ jobs:
             -B "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" `
             -G "Visual Studio 17 2022" `
             -A "${{ matrix.arch }}" `
-            -DFL_ENABLE_VULKAN=${{ matrix.vulkan }}
+            -DFL_ENABLE_VULKAN=${{ matrix.vulkan }} `
+            -DFL_REQUIRE_PYTHON_TESTS=ON
 
       - name: Build (Release)
         run: cmake --build "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" --config Release --parallel
 
       - name: Run portable correctness tests
-        run: ctest --test-dir "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" -C Release --output-on-failure
+        run: |
+          ctest --test-dir "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" -C Release --output-on-failure
+          # The export test must exist and run in every Windows leg; "no tests" is an error, not a pass.
+          ctest --test-dir "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" -C Release -R "^FrameLockHookExports$" --no-tests=error --output-on-failure
 
       - name: Runtime capture tests (real hook DLL + real D3D/OpenGL runtime; CI VM uses WARP/software, NOT a GPU)
-        if: matrix.vulkan == 'ON'
         shell: pwsh
         run: |
           $b = "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}"
@@ -81,7 +82,7 @@ jobs:
           $exe = Get-ChildItem $b -Recurse -File -Filter "fltest$suffix.exe" | Where-Object { $_.FullName -match '[\\/]Release[\\/]' } | Select-Object -First 1
           $dll = Get-ChildItem $b -Recurse -File -Filter "FrameLockHook$suffix.dll" | Where-Object { $_.FullName -match '[\\/]Release[\\/]' } | Select-Object -First 1
           if (-not $exe -or -not $dll) { Write-Error "fltest or hook DLL not built"; exit 1 }
-          $root = Join-Path $env:RUNNER_TEMP "fltest-${{ matrix.arch }}"
+          $root = Join-Path $env:RUNNER_TEMP "fltest-${{ matrix.arch }}-vk${{ matrix.vulkan }}"
           New-Item -ItemType Directory -Force -Path $root | Out-Null
           # req = must PASS on the CI VM (D3D11 WARP is always present on Windows Server 2022).
           # Optional cases may SKIP when the VM has no such device; a SKIP is reported, never counted as a pass.
@@ -117,7 +118,7 @@ jobs:
             $line = ($log -split "`n" | Where-Object { $_ -match 'FLTEST' } | Select-Object -Last 1)
             $rows += "| $($c.n) | $res | $(if ($c.req) {'required'} else {'optional'}) | $($line -replace '\|','/') |"
           }
-          $summary = @("### FrameLock runtime tests (${{ matrix.arch }}) - real hook DLL, real D3D/OpenGL runtime, WARP/software rendering", '',
+          $summary = @("### FrameLock runtime tests (${{ matrix.arch }}, Vulkan ${{ matrix.vulkan }}) - real hook DLL, real D3D/OpenGL runtime, WARP/software rendering", '',
                        '| case | result | requirement | detail |', '|---|---|---|---|') + $rows
           $summary | Out-File -Append -Encoding utf8 $env:GITHUB_STEP_SUMMARY
           $summary | Out-File -Encoding utf8 (Join-Path $root 'runtime_results.md')
@@ -125,15 +126,16 @@ jobs:
           if ($bad -gt 0) { Write-Error "$bad runtime test(s) failed or a required test was skipped"; exit 1 }
 
       - name: Upload runtime test evidence
-        if: always() && matrix.vulkan == 'ON'
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: FrameLock-runtime-tests-${{ matrix.arch }}
+          # Deliberately not "FrameLock-*-vkON": the package job merges artifacts matching that pattern.
+          name: runtime-tests-${{ matrix.arch }}-vk${{ matrix.vulkan }}
           path: |
-            ${{ runner.temp }}/fltest-${{ matrix.arch }}/runtime_results.md
-            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*.log
-            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*/*/take_info.txt
-            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*/*/test_report.txt
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}-vk${{ matrix.vulkan }}/runtime_results.md
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}-vk${{ matrix.vulkan }}/*.log
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}-vk${{ matrix.vulkan }}/*/*/take_info.txt
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}-vk${{ matrix.vulkan }}/*/*/test_report.txt
           if-no-files-found: warn
 
       - name: Collect binaries
@@ -153,23 +155,26 @@ jobs:
       - name: Verify hook DLL exports
         shell: pwsh
         run: |
-          foreach ($dll in Get-ChildItem "dist-${{ matrix.arch }}" -Filter FrameLockHook*.dll) {
-            $ex = dumpbin /nologo /exports $dll.FullName | Out-String
-            Write-Host $ex
-            if ($ex -notmatch '\svkNegotiateLoaderLayerInterfaceVersion\s') {
-              Write-Error "$($dll.Name): undecorated vkNegotiateLoaderLayerInterfaceVersion export missing"
-              exit 1
-            }
-            if ($ex -match '_vkNegotiateLoaderLayerInterfaceVersion@') {
-              Write-Error "$($dll.Name): export is decorated"
-              exit 1
-            }
+          # The Vulkan loader resolves the layer entry point with GetProcAddress on the EXPORTED NAME. dumpbin prints
+          # that name in its "name" column; when a PDB is available it appends " = <linked symbol>", which on x86 is
+          # the decorated __stdcall symbol (_vkNegotiateLoaderLayerInterfaceVersion@4) even though the export itself is
+          # undecorated. tools/check_pe_exports.py parses the columns (and the PE export directory independently) and
+          # requires: exactly the expected export set, undecorated names, no ordinal-only or forwarded exports, the
+          # __stdcall symbol on x86 when dumpbin shows it, and the right machine type.
+          $machine = if ('${{ matrix.arch }}' -eq 'Win32') { 'x86' } else { 'x64' }
+          $want = if ($machine -eq 'x86') { '14C machine \(x86\)' } else { '8664 machine \(x64\)' }
+          $dlls = @(Get-ChildItem "dist-${{ matrix.arch }}" -Filter FrameLockHook*.dll)
+          if ($dlls.Count -ne 1) { Write-Error "expected exactly one hook DLL in dist-${{ matrix.arch }}, found $($dlls.Count)"; exit 1 }
+          foreach ($dll in $dlls) {
+            $dump = Join-Path $env:RUNNER_TEMP "$($dll.BaseName)-exports.txt"
+            dumpbin /nologo /exports $dll.FullName | Out-File -Encoding utf8 $dump
+            if ($LASTEXITCODE -ne 0) { Write-Error "dumpbin /exports failed on $($dll.Name)"; exit 1 }
+            Get-Content $dump | Write-Host
+            python tools/check_pe_exports.py $dll.FullName --machine $machine `
+              --expect vkNegotiateLoaderLayerInterfaceVersion --dumpbin-exports $dump
+            if ($LASTEXITCODE -ne 0) { Write-Error "$($dll.Name): export verification failed (see the FAIL lines above)"; exit 1 }
             $hdr = dumpbin /nologo /headers $dll.FullName | Out-String
-            $want = if ('${{ matrix.arch }}' -eq 'Win32') { '14C machine \(x86\)' } else { '8664 machine \(x64\)' }
-            if ($hdr -notmatch $want) {
-              Write-Error "$($dll.Name): wrong machine type"
-              exit 1
-            }
+            if ($hdr -notmatch $want) { Write-Error "$($dll.Name): wrong machine type"; exit 1 }
           }
 
       - name: Upload artifacts

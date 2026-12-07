@@ -1,3 +1,5 @@
+NOTE (Review7): this is the historical Review6 record. Review7 test code has NOT been compiled or executed; see REVIEW7_REPORT.md.
+
 FrameLock — Portable test execution record
 ==========================================
 

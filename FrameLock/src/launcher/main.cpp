@@ -28,8 +28,9 @@
 #define APP_TITLE L"FrameLock Recorder (32-bit games)"
 #endif
 
-enum { IDC_PROC = 101, IDC_REFRESH, IDC_LAUNCH, IDC_FPS, IDC_OUT, IDC_BROWSE, IDC_ATTACH, IDC_RECORD, IDC_STATUS, IDC_REALTIME, IDC_TEST };
-static HWND g_wnd, hProc, hFps, hOut, hRecord, hStatus, hRealtime;
+enum { IDC_PROC = 101, IDC_REFRESH, IDC_LAUNCH, IDC_FPS, IDC_OUT, IDC_BROWSE, IDC_ATTACH, IDC_RECORD, IDC_STATUS, IDC_REALTIME, IDC_TEST, IDC_STRICT };
+static HWND g_wnd, hProc, hFps, hOut, hRecord, hStatus, hRealtime, hStrict;
+static LONG UiClockPolicy() { return SendMessageW(hStrict, BM_GETCHECK, 0, 0) == BST_CHECKED ? FL_CLOCK_STRICT : FL_CLOCK_AUTO; }
 static std::vector<DWORD> g_pids;
 static DWORD g_pid = 0; static HANDLE g_hProcess = nullptr;
 static HANDLE g_map = nullptr; static FLShared* g_sh = nullptr;
@@ -139,6 +140,7 @@ static bool ApplySettings() {
     if (r != ERROR_SUCCESS && r != ERROR_ALREADY_EXISTS) { Msg(L"Cannot create the output folder."); return false; }
     g_sh->fpsNum = n; g_sh->fpsDen = d; wcsncpy_s(g_sh->outDir, out, _TRUNCATE);
     InterlockedExchange(&g_sh->mode, SendMessageW(hRealtime, BM_GETCHECK, 0, 0) == BST_CHECKED ? FL_MODE_REALTIME : FL_MODE_LOCKED);
+    InterlockedExchange(&g_sh->clockPolicy, UiClockPolicy());
     return true;
 }
 static void ToggleRecord() {
@@ -302,6 +304,8 @@ static void SyncSettingsQuiet() {
     if (out[0] && wcscmp(out, g_sh->outDir)) wcsncpy_s(g_sh->outDir, out, _TRUNCATE);
     LONG mode = SendMessageW(hRealtime, BM_GETCHECK, 0, 0) == BST_CHECKED ? FL_MODE_REALTIME : FL_MODE_LOCKED;
     if (g_sh->mode != mode) InterlockedExchange(&g_sh->mode, mode);
+    const LONG policy = UiClockPolicy();
+    if (g_sh->clockPolicy != policy) InterlockedExchange(&g_sh->clockPolicy, policy);
 }
 static void UpdateStatus() {
     SyncSettingsQuiet();
@@ -315,9 +319,11 @@ static void UpdateStatus() {
     if (!g_sh || !g_pid) { swprintf_s(txt, L"Not attached. Start your game, select it above and press Attach.%s", g_launchPid ? L"\r\nWaiting for launched game window..." : L""); }
     else {
         swprintf_s(txt, L"Attached to PID %lu   |   Hooks: %s   |   API: %s   |   Resolution: %ld x %ld\r\n"
-            L"State: %s (%s)   |   Frames committed: %lld   saved: %lld   |   Stall warnings: %lld   |   Last HRESULT: 0x%08X\r\nTake folder: %s\r\n%s",
+            L"State: %s (%s)   |   Frames committed: %lld   saved: %lld   |   Stall warnings: %lld   |   Last HRESULT: 0x%08X\r\n"
+            L"Clock: %s, hold %ld ms, limiter releases %lld\r\nTake folder: %s\r\n%s",
             g_pid, g_sh->hooksReady ? L"active" : L"loading", g_sh->api[0] ? g_sh->api : L"(waiting for first frame)", g_sh->width, g_sh->height,
-            g_sh->isRecording ? L"RECORDING" : L"idle", g_sh->mode == FL_MODE_REALTIME ? L"real-time" : L"locked clock", (long long)g_sh->framesCommitted, (long long)g_sh->framesSaved, (long long)g_sh->slipEvents, (unsigned)g_sh->lastHr, g_sh->takeDir, g_sh->status);
+            g_sh->isRecording ? L"RECORDING" : L"idle", g_sh->mode == FL_MODE_REALTIME ? L"real-time" : L"locked clock", (long long)g_sh->framesCommitted, (long long)g_sh->framesSaved, (long long)g_sh->slipEvents, (unsigned)g_sh->lastHr,
+            g_sh->clockPolicy == FL_CLOCK_STRICT ? L"STRICT" : L"AUTO", (long)g_sh->holdMs, (long long)g_sh->boundaryReleases, g_sh->takeDir, g_sh->status);
     }
     wchar_t old[2048]; GetWindowTextW(hStatus, old, 2048); if (wcscmp(old, txt)) SetWindowTextW(hStatus, txt);
     const wchar_t* lbl = (g_sh && (g_sh->wantRecord || g_sh->isRecording)) ? L"\u25A0  STOP  (F9)" : L"\u25CF  RECORD  (F9)";
@@ -361,7 +367,8 @@ static LRESULT CALLBACK WndProc(HWND w, UINT m, WPARAM wp, LPARAM lp) {
         hRecord = Ctl(L"BUTTON", L"\u25CF  RECORD  (F9)", WS_TABSTOP, 105, 148, 380, 44, IDC_RECORD);
         Ctl(L"BUTTON", L"Self-test: 120 frames (F10)", WS_TABSTOP, 492, 148, 186, 44, IDC_TEST);
         hRealtime = Ctl(L"BUTTON", L"Real-time capture (NOT frame-locked: saves only frames the game presents; encode at measured FPS)", BS_AUTOCHECKBOX | WS_TABSTOP, 105, 198, 573, 20, IDC_REALTIME);
-        hStatus = Ctl(L"EDIT", L"", ES_MULTILINE | ES_READONLY | WS_VSCROLL, 12, 226, 666, 110, IDC_STATUS);
+        hStrict = Ctl(L"BUTTON", L"Strict clock (never release a held frame boundary; games whose FPS limiter waits on the clock will stall)", BS_AUTOCHECKBOX | WS_TABSTOP, 105, 222, 573, 20, IDC_STRICT);
+        hStatus = Ctl(L"EDIT", L"", ES_MULTILINE | ES_READONLY | WS_VSCROLL, 12, 250, 666, 130, IDC_STATUS);
         RefreshProcs(); SetTimer(w, 1, 250, nullptr);
         return 0; }
     case WM_TIMER: UpdateStatus(); return 0;
@@ -390,7 +397,7 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int show) {
     wc.hCursor = LoadCursor(nullptr, IDC_ARROW); wc.hbrBackground = (HBRUSH)(COLOR_BTNFACE + 1); wc.hIcon = LoadIcon(nullptr, IDI_APPLICATION);
     RegisterClassExW(&wc);
     HWND w = CreateWindowExW(WS_EX_TOPMOST, wc.lpszClassName, APP_TITLE, WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX,
-        CW_USEDEFAULT, CW_USEDEFAULT, 706, 390, nullptr, nullptr, hi, nullptr);
+        CW_USEDEFAULT, CW_USEDEFAULT, 706, 432, nullptr, nullptr, hi, nullptr);
     ShowWindow(w, show);
     MSG msg; while (GetMessageW(&msg, nullptr, 0, 0)) { if (!IsDialogMessageW(w, &msg)) { TranslateMessage(&msg); DispatchMessageW(&msg); } }
     return 0;

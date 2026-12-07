@@ -71,4 +71,16 @@ if(BUILD_TESTING)
   target_compile_features(FrameLockClockTests PRIVATE cxx_std_17)
   target_link_libraries(FrameLockClockTests PRIVATE Threads::Threads)
   add_test(NAME FrameLockClockTests COMMAND FrameLockClockTests)
+
+  # review7: Windows runtime harness. Injects the real hook DLL into itself, renders through a real graphics
+  # API, records a LOCKED take and verifies every saved frame's pixels against the exact clock schedule.
+  # Not registered with ctest (it needs a desktop session and the DLL path); CI runs it explicitly.
+  if(WIN32)
+    add_executable(fltest tests/runtime/fltest.cpp)
+    set_target_properties(fltest PROPERTIES OUTPUT_NAME fltest${FL_SUFFIX})
+    target_compile_definitions(fltest PRIVATE UNICODE _UNICODE)
+    target_compile_options(fltest PRIVATE /O2 /utf-8 /W3)
+    target_link_libraries(fltest PRIVATE d3d9 d3d11 d3d12 dxgi opengl32 windowscodecs ole32 user32 gdi32)
+    add_dependencies(fltest FrameLockHook)
+  endif()
 endif()

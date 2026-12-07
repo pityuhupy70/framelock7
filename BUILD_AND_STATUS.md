@@ -1,14 +1,9 @@
-# Build and current status
+# Build and current status (Review7)
 
-The current source audit and repairs are documented in [`FINAL_AUDIT_REPORT.md`](FINAL_AUDIT_REPORT.md). User setup and build instructions are in [`FrameLock/README.md`](FrameLock/README.md).
+The current changes are in [`REVIEW7_REPORT.md`](REVIEW7_REPORT.md). Setup and usage are in [`FrameLock/README.md`](FrameLock/README.md). Earlier reports are kept for history.
 
-## Current disposition
+- Review7 source changes: written and reviewed, **not compiled** (no compiler was available).
+- GitHub Actions: workflow updated with runtime tests, **not yet triggered**.
+- Windows runtime, GPU, game and Vulkan tests: **not yet run**.
 
-- The Review5 source has received targeted timing, capture-commit, encoder finalization, DXGI, Vulkan, FPS parsing, test, CI, and documentation repairs.
-- Portable g++ clock/parser/model tests passed in the Linux sandbox.
-- **Windows x64/x86 builds have not been run or verified.**
-- **GitHub Actions has not been triggered.**
-- **No Direct3D, Vulkan, or OpenGL game/GPU runtime test has been performed.**
-- Weak-hardware, real slow-storage, high-resolution and long-recording stress tests remain outstanding.
-
-This is not a certified finished release. The report separates portable tests from compile/runtime verification and lists the release gates that remain.
+Build: push this folder to a GitHub repository, open **Actions**, run **Build FrameLock**, and download `FrameLock-dist` plus the `FrameLock-runtime-tests-*` evidence.

@@ -2,7 +2,7 @@
 
 FrameLock is a Windows frame-sequence recorder. It injects a hook DLL into a game, captures the presented back buffer, writes sequential JPEG files, and can generate an FFmpeg batch file for locked-rate export.
 
-> **Verification status:** This source package has received a static audit and portable clock tests. It has **not** been compiled or run on Windows in the environment where this package was prepared. No Direct3D, Vulkan, OpenGL, driver, GPU, game, or physical-storage stress test has been run. Treat it as an audited candidate, not a certified release. See [`FINAL_AUDIT_REPORT.md`](../FINAL_AUDIT_REPORT.md) before use.
+> **Verification status (Review7):** source audited and repaired; NOT yet compiled or run on Windows. GitHub Actions builds x64/Win32 and runs a real runtime test suite (D3D11/D3D12/D3D9/OpenGL on WARP) after you push. See [`REVIEW7_REPORT.md`](../REVIEW7_REPORT.md).
 
 ## Recording modes
 
@@ -14,7 +14,7 @@ The target rate is represented as an exact rational number. Decimal input is kep
 
 **Important:** FrameLock cannot enforce the number of private simulation updates performed by an external game engine. It serializes the hooked time reads and captured Present steps, but fixed-step engines, separate simulation threads, multiple updates per render, repeated Presents, `RDTSC/RDTSCP`, direct shared-kernel-time reads, audio/GPU clocks, or other unhooked timers can bypass it. A literal guarantee that every internal game simulation step maps one-to-one to one saved image requires game-specific engine integration. See the audit report.
 
-A game limiter that requires more virtual elapsed time per frame than the selected locked step can stall at the frame boundary. Disable that limiter or select a locked FPS no higher than the game's own frame cap. The stall monitor warns after three seconds. Press F9 to stop. If a frame capture/write is already in progress, FrameLock lets that frame finish and commit before stopping; it does not cancel or drop a partially written frame. If the game is waiting for the next virtual-time boundary before starting a capture, F9 releases that unrecorded step so the game can unwind.
+**Clock policy.** *Auto* (default): if the game waits on its own clock in a frame-limiter loop for longer than the adaptive hold (20 ms to 1 s), reads return the next frame boundary exactly and never go beyond it, so limiter games do not deadlock and the schedule stays exact. *Strict* (checkbox): the boundary is never released. Use it for games without clock-based limiters when you want zero `boundary_releases`. If the game's FPS cap is below the export FPS, it stalls with a warning in either mode: raise or disable the cap, or lower the export FPS. Press F9 to stop. A frame already being captured is finished and committed first. If the output disk fills up, recording pauses with the clock held and resumes when space is freed.
 
 ### Real-time capture
 

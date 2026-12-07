@@ -255,9 +255,15 @@ static int64_t FrameTicks(int64_t n) {
 }
 
 // LOCKED clock: every clock read during simulation step n returns exactly B(n).
-// The timestamp changes only after the current image has been GPU-read back, encoded,
-// flushed, and atomically renamed into its final frame_NNNNNN.jpg path. No adaptive hold,
-// wall-clock creep, or watchdog advancement is permitted in strict mode.
+// The timestamp changes to B(n+1) only after the current image has been GPU-read back, encoded,
+// flushed, and atomically renamed into its final frame_NNNNNN.jpg path.
+// review7: Review6 removed every release path. That made ANY game whose frame limiter waits on
+// its own clock (busy-wait or Sleep loop before Present) deadlock inside the first step, because
+// the limiter waits for a time the frozen clock never reaches. The AUTO policy restores liveness
+// without breaking the frame schedule: when a thread is demonstrably polling the clock in a wait
+// loop, FrameLock is not busy, and the adaptive hold (20 ms .. 1 s, from measured game work time)
+// has expired, reads return the NEXT boundary B(n+1) - never a value beyond it. The next step
+// starts at exactly B(n+1), so the per-frame schedule stays exact. STRICT never releases.
 static SRWLOCK              g_clk = SRWLOCK_INIT;
 static flclock::StepState           g_cs = {};
 static std::atomic<bool>    g_lock{ false };
@@ -265,9 +271,44 @@ static std::atomic<int64_t> g_offset{ 0 };          // virtual - real while not 
 static int64_t              g_recBase = 0;
 static std::atomic<int64_t> g_stepIdx{ 0 };
 static std::atomic<bool>    g_clockReleased{ false };
+static std::atomic<bool>    g_targetBusy{ false };    // target render thread is inside FrameLock's Present transaction
+static std::atomic<int>     g_policy{ (int)flclock::Policy::Auto };
+static std::atomic<int64_t> g_holdTicks{ 0 };
+static std::atomic<int64_t> g_boundaryReleases{ 0 };
+static std::atomic<int64_t> g_suspectReleases{ 0 };   // releases after which the game kept working before Present
+static std::atomic<int64_t> g_lastWaitStart{ 0 };     // waitStartReal of the thread that triggered the last release
+static flclock::HoldTuner   g_tuner;                  // touched only under g_stepMx (render thread) / at take start
+static thread_local flclock::ThreadWaitObs t_obs;
+static thread_local bool    t_internal = false;       // FrameLock's own threads never contribute wait evidence
 
 static int64_t ClockEval(const flclock::StepState& c, int64_t real) {
     return flclock::Evaluate(c, real);
+}
+static void LogBoundaryRelease(int64_t step, int64_t heldTicks, uint32_t reads, uint32_t waits);
+// AUTO policy: release the held boundary of `step` to B(step+1). Re-validated under the
+// exclusive lock; returns the value the caller must report.
+static int64_t ReleaseBoundary(int64_t step, const flclock::ThreadWaitObs& obs) {
+    AcquireSRWLockExclusive(&g_clk);
+    const int64_t real = RealQPC();
+    bool did = false; int64_t held = 0;
+    if (g_lock.load(std::memory_order_relaxed) && g_stepIdx.load(std::memory_order_relaxed) == step &&
+        flclock::ShouldReleaseBoundary((flclock::Policy)g_policy.load(std::memory_order_relaxed),
+            g_holdTicks.load(std::memory_order_relaxed), g_cs, step, real,
+            g_targetBusy.load(std::memory_order_acquire), obs)) {
+        g_cs.boundaryReleased = true;
+        g_cs.boundaryReleaseAt = real;
+        held = real - g_cs.anchor;
+        g_lastWaitStart.store(obs.waitStartReal ? obs.waitStartReal : real, std::memory_order_relaxed);
+        did = true;
+    }
+    const int64_t value = g_lock.load(std::memory_order_relaxed) ? ClockEval(g_cs, real)
+                                                                 : real + g_offset.load(std::memory_order_relaxed);
+    ReleaseSRWLockExclusive(&g_clk);
+    if (did) {                                    // never log/allocate while holding g_clk exclusively
+        g_boundaryReleases.fetch_add(1, std::memory_order_relaxed);
+        LogBoundaryRelease(step, held, obs.reads, obs.waits);
+    }
+    return value;
 }
 static int64_t VirtQPC() {
     // Keep the shared lock through the real-QPC read and evaluation. This linearizes
@@ -275,11 +316,29 @@ static int64_t VirtQPC() {
     // step timestamp after another thread has observed the next step.
     AcquireSRWLockShared(&g_clk);
     const int64_t real = RealQPC();
-    const int64_t value = g_lock.load(std::memory_order_relaxed)
-        ? ClockEval(g_cs, real)
-        : real + g_offset.load(std::memory_order_relaxed);
+    if (!g_lock.load(std::memory_order_relaxed)) {
+        const int64_t v = real + g_offset.load(std::memory_order_relaxed);
+        ReleaseSRWLockShared(&g_clk);
+        return v;
+    }
+    const int64_t value = ClockEval(g_cs, real);
+    bool wantRelease = false; int64_t step = 0;
+    if (!t_internal) {
+        step = g_stepIdx.load(std::memory_order_relaxed);
+        flclock::ObserveRead(t_obs, step, real);
+        wantRelease = flclock::ShouldReleaseBoundary((flclock::Policy)g_policy.load(std::memory_order_relaxed),
+            g_holdTicks.load(std::memory_order_relaxed), g_cs, step, real,
+            g_targetBusy.load(std::memory_order_acquire), t_obs);
+    }
     ReleaseSRWLockShared(&g_clk);
+    if (wantRelease) return ReleaseBoundary(step, t_obs);
     return value;
+}
+// Sleep / yield evidence for the AUTO wait detector (see clock_math.h). Called from the
+// NtDelayExecution / NtYieldExecution detours; it never changes the wait itself.
+static void NoteClockWait() {
+    if (t_internal || !g_lock.load(std::memory_order_relaxed)) return;
+    flclock::ObserveWait(t_obs, g_stepIdx.load(std::memory_order_relaxed), RealQPC());
 }
 static int64_t VirtDelta(int64_t unitsPerSec) {
     int64_t d = VirtQPC() - g_qpc0;
@@ -297,6 +356,8 @@ static bool SetStep(int64_t n, int64_t real) {   // caller holds g_clk exclusive
     g_cs.anchor = real;
     g_cs.released = false;
     g_cs.releaseAt = 0;
+    g_cs.boundaryReleased = false;
+    g_cs.boundaryReleaseAt = 0;
     g_stepIdx.store(n, std::memory_order_relaxed);
     g_clockReleased.store(false, std::memory_order_release);
     return true;
@@ -334,14 +395,18 @@ static bool ClockAdvance() {
 // Explicit user stop: the unrecorded in-flight step is discarded and time is released
 // so a game blocked on a time-based wait can return to Present and stop cleanly.
 static void ClockRelease() {
+    bool did = false;
     AcquireSRWLockExclusive(&g_clk);
     if (g_lock.load(std::memory_order_relaxed) && !g_cs.released) {
         g_cs.released = true;
         g_cs.releaseAt = RealQPC();
         g_clockReleased.store(true, std::memory_order_release);
-        Log(L"CLOCK: released on user stop during step %lld (no frame from this step will be saved)", (long long)g_stepIdx.load());
+        did = true;
     }
     ReleaseSRWLockExclusive(&g_clk);
+    // review7: Log() performs file I/O. Never do that while holding g_clk exclusively: anything in
+    // that path reading a hooked clock on this thread would deadlock on the SRW lock.
+    if (did) Log(L"CLOCK: released on user stop during step %lld (no frame from this step will be saved)", (long long)g_stepIdx.load());
 }
 static void ClockStop() {
     AcquireSRWLockExclusive(&g_clk);
@@ -368,6 +433,19 @@ static void WINAPI Hk_GetSysTimeFT(LPFILETIME ft) {
 }
 static void WINAPI Hk_QIT(PULONGLONG p) { if (p) *p = (ULONGLONG)(g_it0 + VirtDelta(10000000)); }
 static void WINAPI Hk_QUITPrecise(PULONGLONG p) { if (p) *p = (ULONGLONG)(g_uit0 + VirtDelta(10000000)); }
+// review7: wait-loop evidence. These detours only observe; durations are passed through unchanged.
+typedef LONG(NTAPI* NtDelayExecution_t)(BOOLEAN, PLARGE_INTEGER);
+typedef LONG(NTAPI* NtYieldExecution_t)();
+static NtDelayExecution_t o_NtDelayExecution = nullptr;
+static NtYieldExecution_t o_NtYieldExecution = nullptr;
+static LONG NTAPI Hk_NtDelayExecution(BOOLEAN alertable, PLARGE_INTEGER interval) {
+    NoteClockWait();
+    return o_NtDelayExecution(alertable, interval);
+}
+static LONG NTAPI Hk_NtYieldExecution() {
+    NoteClockWait();
+    return o_NtYieldExecution();
+}
 static BOOL WINAPI Hk_QUIT(PULONGLONG p) {
     if (!p) { SetLastError(ERROR_INVALID_PARAMETER); return FALSE; }
     *p = (ULONGLONG)(g_uit0 + VirtDelta(10000000)); return TRUE;
@@ -456,6 +534,13 @@ static void InstallTimeHooks() {
     if (g_haveUit0) Hook(Proc(L"kernelbase.dll", "QueryUnbiasedInterruptTimePrecise"), (void*)Hk_QUITPrecise, nullptr, "QueryUnbiasedInterruptTimePrecise");
     Hook(Proc(L"winmm.dll", "timeGetTime"), (void*)Hk_timeGetTime, nullptr, "winmm!timeGetTime");
     Hook(Proc(L"winmmbase.dll", "timeGetTime"), (void*)Hk_timeGetTime, nullptr, "winmmbase!timeGetTime");
+    // Sleep/SleepEx/std::this_thread::sleep_for/SwitchToThread all end in these two ntdll entrypoints.
+    // Failure is not fatal: pure busy-wait limiters are still detected from the read count alone.
+    const bool hDelay = Hook(Proc(L"ntdll.dll", "NtDelayExecution"), (void*)Hk_NtDelayExecution, (void**)&o_NtDelayExecution, "NtDelayExecution");
+    const bool hYield = Hook(Proc(L"ntdll.dll", "NtYieldExecution"), (void*)Hk_NtYieldExecution, (void**)&o_NtYieldExecution, "NtYieldExecution");
+    if (!hDelay || !hYield)
+        Log(L"WARNING: Sleep/yield observation incomplete (NtDelayExecution=%d NtYieldExecution=%d); AUTO clock policy will detect Sleep-based frame limiters only after %u clock reads",
+            (int)hDelay, (int)hYield, (unsigned)flclock::kSpinReadsForRelease);
 }
 
 // ============================================================ pixel conversion -> BGR24
@@ -564,6 +649,14 @@ static bool ValidateDXGIColorSpace(IDXGISwapChain* sc, PF& pf, const wchar_t*& s
         hr = S_OK;
         return true;
     }
+    if (cs == DXGI_COLOR_SPACE_RGB_FULL_G10_NONE_P709 && pf == PF::RGBA16F) {
+        // Linear scRGB: SDR content occupies [0,1] and is sRGB-encoded by Convert(); values above 1.0
+        // (HDR highlights) are clipped. Logged once so a clipped HDR take is never silent.
+        static std::atomic<bool> noted{ false };
+        if (!noted.exchange(true)) Log(L"[DXGI] FP16 linear scRGB swapchain: saving sRGB-encoded SDR range; values above 1.0 (HDR highlights) are clipped");
+        hr = S_OK;
+        return true;
+    }
     if (cs != DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709 && cs != DXGI_COLOR_SPACE_RGB_STUDIO_G22_NONE_P709) {
         stage = L"DXGI HDR/wide-gamut color space unsupported by the SDR JPEG encoder";
         hr = E_NOTIMPL;
@@ -636,6 +729,7 @@ struct Job {
     std::shared_ptr<Completion> completion;
     bool end = false; int64_t endCount = 0; int64_t testTarget = 0; bool realtime = false; double wallSec = 0;
     int64_t fpsNum = 24, fpsDen = 1;
+    int64_t boundaryReleases = 0, suspectReleases = 0; bool strictClock = false;   // review7: reported in take_info.txt
 };
 static const size_t kMaxJobs = 1;     // one bounded in-flight frame; the render thread waits for disk commit
 static std::mutex g_jMx; static std::condition_variable g_jCv; static std::deque<Job> g_jobs;
@@ -739,6 +833,92 @@ static bool EncodeJpeg(IWICImagingFactory* fac, const wchar_t* path, int w, int 
     return ok;
 }
 
+// ---- review7: storage robustness. The game clock is held while the worker is in here, so waiting
+// or retrying costs only wall time; it can never change which simulation state a frame shows.
+// Fault injection (used by the CI runtime tests only; read once from the environment at init):
+//   FRAMELOCK_TEST_FAIL_AT=<n>           frame n fails with a permanent write error
+//   FRAMELOCK_TEST_TRANSIENT_FAILS=<k>   the first k write attempts of frame 1 fail with a sharing violation
+//   FRAMELOCK_TEST_WRITE_DELAY_MS=<ms>   every frame write is delayed (slow-storage simulation)
+static int64_t g_testFailAt = -1;
+static int     g_testTransientFails = 0;
+static DWORD   g_testWriteDelayMs = 0;
+static int64_t EnvInt(const wchar_t* name, int64_t dflt) {
+    wchar_t b[32] = {};
+    const DWORD n = GetEnvironmentVariableW(name, b, 32);
+    if (n == 0 || n >= 32) return dflt;
+    wchar_t* e = nullptr; const long long v = wcstoll(b, &e, 10);
+    return (e && e != b) ? (int64_t)v : dflt;
+}
+static bool IsTransientWriteError(HRESULT hr) {
+    return hr == HRESULT_FROM_WIN32(ERROR_SHARING_VIOLATION) || hr == HRESULT_FROM_WIN32(ERROR_LOCK_VIOLATION) ||
+           hr == HRESULT_FROM_WIN32(ERROR_ACCESS_DENIED) || hr == HRESULT_FROM_WIN32(ERROR_NETWORK_BUSY) ||
+           hr == HRESULT_FROM_WIN32(ERROR_UNEXP_NET_ERR) || hr == HRESULT_FROM_WIN32(ERROR_SEM_TIMEOUT) ||
+           hr == HRESULT_FROM_WIN32(ERROR_USER_MAPPED_FILE) ||
+           hr == STG_E_SHAREVIOLATION || hr == STG_E_LOCKVIOLATION || hr == STG_E_ACCESSDENIED;
+}
+static bool OutputDiskFull(const std::wstring& dir, HRESULT hr, uint64_t needBytes) {
+    if (hr == HRESULT_FROM_WIN32(ERROR_DISK_FULL) || hr == HRESULT_FROM_WIN32(ERROR_HANDLE_DISK_FULL) || hr == STG_E_MEDIUMFULL)
+        return true;
+    ULARGE_INTEGER freeBytes{};
+    return GetDiskFreeSpaceExW(dir.c_str(), &freeBytes, nullptr, nullptr) && freeBytes.QuadPart < needBytes + (64ull << 20);
+}
+// Encode + flush + atomic rename with bounded retries for transient errors (antivirus or indexer
+// holding the .tmp, network share hiccup) and an indefinite, reported wait while the disk is full.
+// Returns false only for a permanent error or when the user stops during a disk-full wait.
+static bool EncodeJpeg(IWICImagingFactory* fac, const wchar_t* path, int w, int h, const uint8_t* data, bool v, HRESULT& hr, const wchar_t*& stage);
+static bool CommitFrame(IWICImagingFactory* fac, const wchar_t* path, const std::wstring& dir, int64_t idx,
+                        int w, int h, const uint8_t* data, bool v, HRESULT& hr, const wchar_t*& stage) {
+    if (g_testWriteDelayMs) Sleep(g_testWriteDelayMs);
+    if (idx == g_testFailAt) {
+        stage = L"test-injected permanent write failure (FRAMELOCK_TEST_FAIL_AT)"; hr = HRESULT_FROM_WIN32(ERROR_WRITE_FAULT);
+        return false;
+    }
+    const uint64_t need = (uint64_t)w * (uint64_t)h * 3u;
+    unsigned transientTries = 0;
+    for (;;) {
+        bool ok;
+        if (idx == 1 && g_testTransientFails > 0) {
+            --g_testTransientFails;
+            ok = false; stage = L"test-injected transient sharing violation"; hr = HRESULT_FROM_WIN32(ERROR_SHARING_VIOLATION);
+        } else {
+            ok = EncodeJpeg(fac, path, w, h, data, v, hr, stage);
+        }
+        if (ok) {
+            if (transientTries) Log(L"frame %lld: write succeeded after %u retries", (long long)idx, transientTries);
+            return true;
+        }
+        if (IsTransientWriteError(hr) && transientTries < 8) {
+            const DWORD backoff = (DWORD)(std::min)(1000u, 25u << transientTries);
+            ++transientTries;
+            Log(L"frame %lld: transient write error at '%s' (0x%08X); retry %u/8 in %lu ms (game clock held)",
+                (long long)idx, stage, (unsigned)hr, transientTries, backoff);
+            Sleep(backoff);
+            continue;
+        }
+        if (OutputDiskFull(dir, hr, need)) {
+            wchar_t m[512];
+            swprintf_s(m, L"PAUSED: output disk is full while saving frame_%06lld (0x%08X). The game clock is held, no frame is lost. "
+                L"Free disk space to continue automatically, or press F9 to stop (frames 0..%lld stay valid).",
+                (long long)idx, (unsigned)hr, (long long)idx - 1);
+            SetStatus(m);
+            for (;;) {
+                Sleep(1000);
+                if (g_sh && InterlockedCompareExchange(&g_sh->wantRecord, 0, 0) == 0) {
+                    stage = L"output disk full (user stopped while waiting for free space)";
+                    if (SUCCEEDED(hr)) hr = HRESULT_FROM_WIN32(ERROR_DISK_FULL);
+                    return false;
+                }
+                ULARGE_INTEGER freeBytes{};
+                if (GetDiskFreeSpaceExW(dir.c_str(), &freeBytes, nullptr, nullptr) && freeBytes.QuadPart >= need + (256ull << 20)) break;
+            }
+            SetStatus(L"Disk space available again: resuming the take (game clock was held while waiting).");
+            transientTries = 0;
+            continue;
+        }
+        return false;   // permanent error: the caller stops the take and reports it
+    }
+}
+
 static uint64_t Fnv1a(const uint8_t* p, size_t n) { uint64_t x = 1469598103934665603ull; for (size_t i = 0; i < n; i++) { x ^= p[i]; x *= 1099511628211ull; } return x; }
 
 // Self-test verification: file count, sequential names, sizes, decodability, repeated hashes.
@@ -802,6 +982,13 @@ static bool WriteTakeInfo(const Job& j) {
                 L"game_seconds=%.6f\nvideo_seconds_at_fps=%.6f\nfirst=frame_000000.jpg\nlast=frame_%06lld.jpg\n",
                 (long long)j.endCount, (long long)j.fpsNum, (long long)j.fpsDen, fps,
                 j.endCount / fps, j.endCount / fps, (long long)(j.endCount > 0 ? j.endCount - 1 : 0));
+        if (!j.realtime)
+            fwprintf(f, L"clock_policy=%s\nboundary_releases=%lld\nsuspect_releases=%lld\n"
+                L"note=suspect_releases counts releases after which the game kept working before presenting; clock reads made after such a release in that step saw B(n+1). "
+                L"Frame-start timestamps are unaffected. Use the Strict clock policy for a guarantee of 0.\n"
+                L"note=boundary_releases counts steps in which the game polled its own clock (frame limiter / Sleep loop) longer than the adaptive hold; "
+                L"clock reads after that point returned the next frame boundary exactly. 0 means every read in every step returned that step's own timestamp.\n",
+                j.strictClock ? L"STRICT" : L"AUTO", (long long)j.boundaryReleases, (long long)j.suspectReleases);
         if (ferror(f) || fflush(f) != 0) ok = false;
         if (fclose(f) != 0) ok = false;
     }
@@ -829,6 +1016,8 @@ static DWORD WINAPI WorkerThread(LPVOID) {
     Log(L"Encoder thread: CoInitializeEx hr=0x%08X, WIC factory hr=0x%08X", (unsigned)hc, (unsigned)hf);
     std::vector<uint8_t> bgr;
     int savedTake = -1; int64_t savedCount = 0, savedNext = 0;   // review5: per-take integrity counters
+    int takeW = 0, takeH = 0;                                     // review7: one resolution per take
+    t_internal = true;
     for (;;) {
         Job j;
         { std::unique_lock<std::mutex> l(g_jMx); g_jCv.wait(l, [] { return !g_jobs.empty(); }); j = std::move(g_jobs.front()); g_jobs.pop_front(); }
@@ -861,20 +1050,31 @@ static DWORD WINAPI WorkerThread(LPVOID) {
                     if (j.realtime) swprintf_s(m, L"%sFinished (real-time, NOT frame-locked): %lld frames actually presented by the game in %.2f s (%.2f fps measured) -> %s",
                         j.testTarget > 0 ? L"TEST PASS. " : L"", (long long)j.endCount, j.wallSec,
                         j.wallSec > 0 ? j.endCount / j.wallSec : 0.0, j.dir.c_str());
-                    else swprintf_s(m, L"%sFinished (locked): %lld committed frames = %lld clock steps at %lld/%lld fps "
-                        L"(%.6f fps; rendering took %.1f s real time). Encode with make_video.bat in %s",
-                        j.testTarget > 0 ? L"TEST PASS. " : L"", (long long)j.endCount, (long long)j.endCount,
-                        (long long)j.fpsNum, (long long)j.fpsDen, fps, j.wallSec, j.dir.c_str());
+                    else swprintf_s(m, L"%sFinished (locked, %s clock): %lld committed frames = %lld clock steps at %lld/%lld fps "
+                        L"(%.6f fps; rendering took %.1f s real time; %lld limiter boundary releases). Encode with make_video.bat in %s",
+                        j.testTarget > 0 ? L"TEST PASS. " : L"", j.strictClock ? L"strict" : L"auto", (long long)j.endCount, (long long)j.endCount,
+                        (long long)j.fpsNum, (long long)j.fpsDen, fps, j.wallSec, (long long)j.boundaryReleases, j.dir.c_str());
                     SetStatus(m);
                 }
             }
+            // Published last, after the final status text, so observers (launcher, CI harness) see a complete result.
+            if (g_sh) InterlockedExchange(&g_sh->takeResult, takeValid ? FL_RESULT_OK : FL_RESULT_FAILED);
             continue;
         }
         if (j.takeId == g_failedTake) {
             CompleteJob(j, false, E_FAIL, L"take already failed");
             continue;
         }
-        if (savedTake != j.takeId) { savedTake = j.takeId; savedCount = 0; savedNext = 0; }
+        if (savedTake != j.takeId) { savedTake = j.takeId; savedCount = 0; savedNext = 0; takeW = j.w; takeH = j.h; }
+        if (j.w != takeW || j.h != takeH) {
+            // An image sequence with mixed sizes cannot be encoded as one video at the recorded FPS.
+            // Stop with a clear error instead of silently writing frames of another size.
+            Log(L"ERROR: frame %lld is %dx%d but this take started at %dx%d (window/swapchain resized during recording)",
+                (long long)j.idx, j.w, j.h, takeW, takeH);
+            ReportAsyncFailure(j.takeId, j.idx, L"resolution changed during the take (resize/fullscreen toggle)", E_UNEXPECTED);
+            CompleteJob(j, false, E_UNEXPECTED, L"resolution changed during the take (resize/fullscreen toggle)");
+            continue;
+        }
         if (j.idx != savedNext) {
             ReportAsyncFailure(j.takeId, savedNext, L"frame order check (expected index differs)", E_UNEXPECTED);
             CompleteJob(j, false, E_UNEXPECTED, L"frame order check");
@@ -899,7 +1099,7 @@ static DWORD WINAPI WorkerThread(LPVOID) {
                 bgr.resize((size_t)outBytes);
                 Convert(j.pf, j.raw.data(), j.pitch, j.w, j.h, bgr.data());
                 if (v) Log(L"frame %lld: converted %dx%d (pf %d) -> BGR24", (long long)j.idx, j.w, j.h, (int)j.pf);
-                ok = EncodeJpeg(fac, path, j.w, j.h, bgr.data(), v, e, stage);
+                ok = CommitFrame(fac, path, j.dir, j.idx, j.w, j.h, bgr.data(), v, e, stage);
             }
         }
         if (ok) {
@@ -932,25 +1132,12 @@ static DWORD WINAPI WorkerThread(LPVOID) {
     }
 }
 
-// A flip-model swapchain rotates through its back-buffer array. GetBuffer(0) is
-// therefore NOT necessarily the image that is about to be presented. Use the DXGI 1.4
-// current index; if it cannot be obtained, fail closed rather than save a stale buffer.
-static bool DXGIBackBufferIndex(IDXGISwapChain* sc, const DXGI_SWAP_CHAIN_DESC& desc,
-                                UINT& index, const wchar_t*& stage, HRESULT& hr) {
-    index = 0;
-    if (desc.SwapEffect != DXGI_SWAP_EFFECT_FLIP_DISCARD &&
-        desc.SwapEffect != DXGI_SWAP_EFFECT_FLIP_SEQUENTIAL) return true;
-    IDXGISwapChain3* sc3 = nullptr;
-    stage = L"flip-model swapchain requires IDXGISwapChain3 current back-buffer index";
-    hr = sc->QueryInterface(IID_PPV_ARGS(&sc3));
-    if (FAILED(hr) || !sc3) { hr = FAILED(hr) ? hr : E_NOINTERFACE; return false; }
-    index = sc3->GetCurrentBackBufferIndex();
-    sc3->Release();
-    stage = L"flip-model current back-buffer index out of range";
-    if (index >= desc.BufferCount) { hr = E_UNEXPECTED; return false; }
-    hr = S_OK;
-    return true;
-}
+// Back-buffer selection (review7):
+//  * D3D10/D3D11: the runtime renames buffer identities at every Present, for bitblt and flip model alike,
+//    so GetBuffer(0) is always the image about to be presented (Review6 used GetCurrentBackBufferIndex here,
+//    which on flip-model swapchains can address a different, older buffer).
+//  * D3D12: no renaming; IDXGISwapChain3::GetCurrentBackBufferIndex selects the buffer (SubmitD3D12).
+// The CI runtime test encodes each frame's clock value into its pixels and fails on a stale buffer.
 
 // ============================================================ Direct3D 11 capture (synchronous: copy + blocking Map)
 struct D3D11ContextLock {
@@ -988,8 +1175,10 @@ static bool SubmitD3D11(IDXGISwapChain* sc, ID3D11Device* dev, int64_t idx, bool
         }
         DXGI_SWAP_CHAIN_DESC sd = {};
         stage = L"D3D11 SwapChain::GetDesc"; hr = sc->GetDesc(&sd); if (FAILED(hr)) break;
-        UINT bi = 0;
-        if (!DXGIBackBufferIndex(sc, sd, bi, stage, hr)) break;
+        // review7: D3D10/D3D11 swapchains (bitblt AND flip model) rename buffer identities on every
+        // Present: GetBuffer(0) is ALWAYS the image about to be presented. GetCurrentBackBufferIndex is
+        // a D3D12 concept; using it here selected a different (older) buffer on flip-model swapchains.
+        const UINT bi = 0;
         stage = L"D3D11 SwapChain::GetBuffer(current)"; hr = sc->GetBuffer(bi, __uuidof(ID3D11Texture2D), (void**)&bb); if (FAILED(hr)) break;
         D3D11_TEXTURE2D_DESC d; bb->GetDesc(&d);
         if (!d.Width || !d.Height || d.Width > 32768 || d.Height > 32768) {
@@ -1284,8 +1473,7 @@ static bool SubmitD3D10(IDXGISwapChain* sc, ID3D10Device* dev, int64_t idx, bool
         D3D10DeviceLock deviceLock(g10.mt);
         DXGI_SWAP_CHAIN_DESC sd = {};
         stage = L"D3D10 SwapChain::GetDesc"; hr = sc->GetDesc(&sd); if (FAILED(hr)) break;
-        UINT bi = 0;
-        if (!DXGIBackBufferIndex(sc, sd, bi, stage, hr)) break;
+        const UINT bi = 0;   // review7: see SubmitD3D11 - D3D10/11 buffer 0 is always the current back buffer
         stage = L"D3D10 SwapChain::GetBuffer(current)"; hr = sc->GetBuffer(bi, __uuidof(ID3D10Texture2D), (void**)&bb); if (FAILED(hr)) break;
         D3D10_TEXTURE2D_DESC d; bb->GetDesc(&d);
         if (!d.Width || !d.Height || d.Width > 32768 || d.Height > 32768) {
@@ -1409,6 +1597,7 @@ typedef const unsigned char* (WINAPI* glGetString_t)(unsigned);
 typedef void(WINAPI* glReadBuffer_t)(unsigned);
 typedef void(WINAPI* glPixelStorei_t)(unsigned, int);
 typedef void(WINAPI* glReadPixels_t)(int, int, int, int, unsigned, unsigned, void*);
+typedef unsigned(WINAPI* glGetError_t)();
 typedef void(WINAPI* glBind_t)(unsigned, unsigned);
 typedef PROC(WINAPI* wglGetProcAddress_t)(LPCSTR);
 typedef HGLRC(WINAPI* wglGetCurrentContext_t)();
@@ -1431,7 +1620,8 @@ static bool CaptureGL(HDC hdc, Frame& fr) {
     auto glReadBuffer = (glReadBuffer_t)Proc(L"opengl32.dll", "glReadBuffer");
     auto glPixelStorei = (glPixelStorei_t)Proc(L"opengl32.dll", "glPixelStorei");
     auto glReadPixels = (glReadPixels_t)Proc(L"opengl32.dll", "glReadPixels");
-    if (!pCur || !pCurDC || !pGPA || !glGetIntegerv || !glGetString || !glReadBuffer || !glPixelStorei || !glReadPixels || !pCur() || pCurDC() != hdc) return false;
+    auto glGetError = (glGetError_t)Proc(L"opengl32.dll", "glGetError");
+    if (!pCur || !pCurDC || !pGPA || !glGetIntegerv || !glGetString || !glReadBuffer || !glPixelStorei || !glReadPixels || !glGetError || !pCur() || pCurDC() != hdc) return false;
     auto glBindFramebuffer = (glBind_t)SafeWglProc(pGPA, "glBindFramebuffer");
     if (!glBindFramebuffer) glBindFramebuffer = (glBind_t)SafeWglProc(pGPA, "glBindFramebufferEXT");
     auto glBindBuffer = (glBind_t)SafeWglProc(pGPA, "glBindBuffer");
@@ -1444,6 +1634,9 @@ static bool CaptureGL(HDC hdc, Frame& fr) {
         (size_t)h > (std::numeric_limits<size_t>::max)() / ((size_t)w * 4)) return false;
     const size_t rgbaBytes = (size_t)w * (size_t)h * 4;
     std::vector<uint8_t> tmp(rgbaBytes);   // allocate before changing any game GL state
+    // review7: a failed glReadPixels leaves the buffer untouched (it would be saved as a black frame).
+    // Drain errors the game left pending (bounded: a lost context returns errors forever), then check ours.
+    for (int i = 0; i < 16 && glGetError() != 0; ++i) {}
     const unsigned VERSION = 0x1F02, EXTENSIONS = 0x1F03, READ_BUFFER = 0x0C02, DOUBLEBUFFER = 0x0C32,
         PACK_ALIGN = 0x0D05, PACK_ROW_LEN = 0x0D02, PACK_SKIP_ROWS = 0x0D03, PACK_SKIP_PIX = 0x0D04,
         READ_FB = 0x8CA8, READ_FB_BINDING = 0x8CAA,
@@ -1503,6 +1696,7 @@ static bool CaptureGL(HDC hdc, Frame& fr) {
     glReadBuffer(doubleBuffered ? BACK : FRONT);
     glPixelStorei(PACK_ALIGN, 1);
     glReadPixels(0, 0, w, h, RGBA, UBYTE, tmp.data());   // synchronous GPU readback; GL_RGBA is core in OpenGL 1.1
+    const unsigned readErr = glGetError();
     // Restore the read-buffer selector only after restoring its framebuffer binding.
     if (restoreSeparateRead) glBindFramebuffer(READ_FB, (unsigned)prevFbo);
     if (restoreCombinedFbo) glBindFramebuffer(FRAMEBUFFER, (unsigned)prevFbo);
@@ -1510,6 +1704,7 @@ static bool CaptureGL(HDC hdc, Frame& fr) {
     glPixelStorei(PACK_ALIGN, prevAlign);
     if (hasPackRows) { glPixelStorei(PACK_ROW_LEN, prevRow); glPixelStorei(PACK_SKIP_ROWS, prevSkipRows); glPixelStorei(PACK_SKIP_PIX, prevSkipPixels); }
     if (restorePbo) glBindBuffer(PACK_BUF, (unsigned)prevPbo);
+    if (readErr != 0) { Log(L"[OpenGL] glReadPixels failed with GL error 0x%04X; frame not saved", readErr); return false; }
     if (!fr.alloc(w, h)) return false;
     for (int y = 0; y < h; y++) {
         const uint8_t* src = tmp.data() + (size_t)(h - 1 - y) * (size_t)w * 4;
@@ -1522,7 +1717,16 @@ static bool CaptureGL(HDC hdc, Frame& fr) {
 // ============================================================ take control (runs inside Present hooks)
 static int64_t           g_preroll = 0;            // warm-up steps before frame 0 (locked mode)
 static int               g_otherPresents = 0;      // presents of other objects since the target last presented
-static std::atomic<bool> g_targetBusy{ false };    // render thread is capturing / presenting the target frame
+// (g_targetBusy is declared with the virtual clock: the AUTO hold-release logic must see it.)
+static void LogBoundaryRelease(int64_t step, int64_t heldTicks, uint32_t reads, uint32_t waits) {
+    // Every release is logged (first 20 in detail, then every 500th) and counted in take_info.txt.
+    const int64_t n = g_boundaryReleases.load(std::memory_order_relaxed);
+    if (g_sh) InterlockedExchange64(&g_sh->boundaryReleases, n);
+    if (n <= 20 || n % 500 == 0)
+        Log(L"CLOCK(auto): step %lld held %.1f ms while a thread polled the clock (%u reads, %u sleep/yield calls); "
+            L"reads now return the next boundary B(n+1) exactly - never beyond it [release #%lld]",
+            (long long)step, RealMs(heldTicks), reads, waits, (long long)n);
+}
 
 static bool StartTakeImpl(void* obj) {
     const bool lockedRequested = g_sh->mode != FL_MODE_REALTIME;
@@ -1601,6 +1805,18 @@ static bool StartTakeImpl(void* obj) {
     g_takeId++; g_asyncFail = false; g_nextIdx = 0; g_stepIdx.store(0, std::memory_order_relaxed);
     g_fails = 0; g_target = obj; g_api = Api::None;
     g_preroll = g_lockMode ? 1 : 0; g_otherPresents = 0;
+    {
+        const LONG pol = g_sh->clockPolicy == FL_CLOCK_STRICT ? FL_CLOCK_STRICT : FL_CLOCK_AUTO;
+        g_policy.store(pol == FL_CLOCK_STRICT ? (int)flclock::Policy::Strict : (int)flclock::Policy::Auto, std::memory_order_relaxed);
+        // Adaptive hold window: 20 ms .. 1 s of real time, 100 ms until 4 work-time samples exist.
+        g_tuner.Reset(g_freq / 50, g_freq, g_freq / 10);
+        g_holdTicks.store(g_tuner.Hold(), std::memory_order_relaxed);
+        g_boundaryReleases.store(0, std::memory_order_relaxed);
+        g_suspectReleases.store(0, std::memory_order_relaxed);
+        InterlockedExchange64(&g_sh->boundaryReleases, 0);
+        InterlockedExchange(&g_sh->holdMs, (LONG)(g_tuner.Hold() * 1000 / g_freq));
+        InterlockedExchange(&g_sh->takeResult, FL_RESULT_RUNNING);
+    }
     g_takeStartReal = RealQPC();
     g_rec = true; InterlockedExchange(&g_sh->isRecording, 1);
     wchar_t m[700];
@@ -1647,6 +1863,9 @@ static void StopTake(const wchar_t* why) noexcept {
     try {
         Job e; e.end = true; e.takeId = g_takeId; e.dir = g_takeDir; e.endCount = g_nextIdx; e.testTarget = g_testTarget; e.realtime = !g_lockMode; e.wallSec = wall;
         e.fpsNum = g_fpsNum; e.fpsDen = g_fpsDen;
+        e.boundaryReleases = g_boundaryReleases.load(std::memory_order_relaxed);
+        e.suspectReleases = g_suspectReleases.load(std::memory_order_relaxed);
+        e.strictClock = g_policy.load(std::memory_order_relaxed) == (int)flclock::Policy::Strict;
         Enqueue(std::move(e));
     } catch (...) {
         g_failedTake.store(g_takeId.load(std::memory_order_relaxed), std::memory_order_relaxed);
@@ -1671,6 +1890,30 @@ template <class Cap> static int FrameStepPre(void* obj, Cap& cap) {
     }
     g_otherPresents = 0;
     g_targetBusy = true; t_ownsBusy = true;              // cleared in FrameStepPost (by this thread only)
+    if (g_lockMode && g_lock.load(std::memory_order_acquire)) {
+        // Adaptive hold: measure how long the game worked in this step before presenting (or before
+        // it started polling the clock, when the step needed a release). Busy is already set, so no
+        // release can happen while FrameLock captures, saves, or presents.
+        AcquireSRWLockShared(&g_clk); const flclock::StepState c = g_cs; ReleaseSRWLockShared(&g_clk);
+        if (!c.released) {
+            const int64_t now = RealQPC();
+            int64_t work = now - c.anchor;
+            if (c.boundaryReleased) {
+                // Negative feedback: a release counts as a clean limiter release only if the game presented
+                // promptly after it. If the game kept working (e.g. an audio thread polled the clock during a
+                // long stall), sample the full work time so the hold grows and such releases become rarer,
+                // and count the release as suspect in take_info.txt.
+                const int64_t latency = now - c.boundaryReleaseAt;
+                const int64_t slack = (std::max)(g_freq / 500, (c.boundaryReleaseAt - c.anchor) / 10);
+                if (latency <= slack) work = g_lastWaitStart.load(std::memory_order_relaxed) - c.anchor;
+                else g_suspectReleases.fetch_add(1, std::memory_order_relaxed);
+            }
+            g_tuner.Add(work);
+            const int64_t hold = g_tuner.Hold();
+            g_holdTicks.store(hold, std::memory_order_relaxed);
+            if (g_sh) InterlockedExchange(&g_sh->holdMs, (LONG)(hold * 1000 / g_freq));
+        }
+    }
     if (g_asyncFail) { StopTake(L"async failure"); return 0; }
     if (!want || g_clockReleased) { StopTake(L"user"); return 0; }
     if (g_preroll > 0) {
@@ -1804,6 +2047,7 @@ double FL_RealMs(int64_t ticks) { return RealMs(ticks); }
 
 // Hotkeys + stall monitor on its own thread (works even when the game is stuck waiting on the clock).
 static DWORD WINAPI ControlThread(LPVOID) {
+    t_internal = true;
     bool p9 = false, p10 = false; int64_t warnedStep = -1;
     for (;;) {
         Sleep(10);
@@ -1830,10 +2074,13 @@ static DWORD WINAPI ControlThread(LPVOID) {
             warnedStep = step;
             InterlockedIncrement64(&g_sh->slipEvents);   // now counts stall warnings (time is never slipped)
             wchar_t m[700];
-            swprintf_s(m, L"WAITING before frame_%06lld: no new frame for %.1f s. Game time is held at the frame boundary and will NOT be skipped or sped up. "
-                L"If the game looks frozen, it is waiting for more than 1/FPS of game time (in-game FPS cap / VSync limiter below the output FPS). "
-                L"Disable the cap or pick an output FPS <= the cap. Press F9 to stop; saved frames stay valid.",
-                (long long)g_sh->framesCommitted, heldMs / 1000.0);
+            const bool strict = g_policy.load(std::memory_order_relaxed) == (int)flclock::Policy::Strict;
+            swprintf_s(m, L"WAITING before frame_%06lld: no new frame for %.1f s. Game time is held at the frame boundary and will NOT be skipped or sped up. %s"
+                L"Press F9 to stop; saved frames stay valid.",
+                (long long)g_sh->framesCommitted, heldMs / 1000.0,
+                strict ? L"STRICT clock: a game whose frame limiter waits on its own clock cannot continue. Use the AUTO clock policy or disable the in-game FPS cap. "
+                       : (c.boundaryReleased ? L"The game still waits after reaching the next frame boundary: its FPS cap is BELOW the output FPS. Raise/disable the cap or choose an output FPS <= the cap. "
+                                             : L"The game is not polling the clock (GPU/loading/blocked thread?). "));
             SetStatus(m);
         }
     }
@@ -1863,13 +2110,15 @@ static void DxgiStandDownLog() {
     static std::atomic<bool> once{ false };
     if (!once.exchange(true)) Log(L"DXGI Present seen while the Vulkan layer is presenting: DXGI hooks stand down (Vulkan path owns capture/clock)");
 }
+// DXGI_PRESENT_TEST presents nothing; DXGI_PRESENT_DO_NOT_SEQUENCE re-presents an earlier image without a
+// new frame. Neither may consume a frame index or advance the game clock.
 static HRESULT STDMETHODCALLTYPE Hk_Present(IDXGISwapChain* sc, UINT sync, UINT flags) {
-    if (flags & DXGI_PRESENT_TEST) return o_Present(sc, sync, flags);
+    if (flags & (DXGI_PRESENT_TEST | DXGI_PRESENT_DO_NOT_SEQUENCE)) return o_Present(sc, sync, flags);
     if (FL_VkLayerPresenting()) { DxgiStandDownLog(); return o_Present(sc, sync, flags); }   // review2: Vulkan layer owns the take
     return PresentWrap(sc, [&](int64_t i, bool v, const wchar_t*& s, HRESULT& h) { return SubmitDXGI(sc, i, v, s, h); }, [&] { return o_Present(sc, sync, flags); });
 }
 static HRESULT STDMETHODCALLTYPE Hk_Present1(IDXGISwapChain1* sc, UINT sync, UINT flags, const DXGI_PRESENT_PARAMETERS* pp) {
-    if (flags & DXGI_PRESENT_TEST) return o_Present1(sc, sync, flags, pp);
+    if (flags & (DXGI_PRESENT_TEST | DXGI_PRESENT_DO_NOT_SEQUENCE)) return o_Present1(sc, sync, flags, pp);
     if (FL_VkLayerPresenting()) { DxgiStandDownLog(); return o_Present1(sc, sync, flags, pp); }   // review2
     return PresentWrap((IDXGISwapChain*)sc, [&](int64_t i, bool v, const wchar_t*& s, HRESULT& h) { return SubmitDXGI(sc, i, v, s, h); }, [&] { return o_Present1(sc, sync, flags, pp); });
 }
@@ -1887,24 +2136,57 @@ static HRESULT STDMETHODCALLTYPE Hk_SetColorSpace1(IDXGISwapChain3* sc, DXGI_COL
     if (SUCCEEDED(hr)) RememberSwapchainColorSpace(sc, colorSpace);
     return hr;
 }
+// review7: the DXGI default colour space depends on the buffer format. FP16 swapchains are composed as
+// linear scRGB (G10/P709) unless the game calls SetColorSpace1; 8- and 10-bit default to sRGB-like G22/P709.
+// Review6 recorded G22 for every swapchain, so FP16 frames were saved without the linear->sRGB transfer.
+static DXGI_COLOR_SPACE_TYPE DefaultColorSpace(DXGI_FORMAT f) {
+    return (f == DXGI_FORMAT_R16G16B16A16_FLOAT || f == DXGI_FORMAT_R16G16B16A16_TYPELESS)
+        ? DXGI_COLOR_SPACE_RGB_FULL_G10_NONE_P709 : DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709;
+}
 static HRESULT STDMETHODCALLTYPE Hk_CSC(IDXGIFactory* f, IUnknown* dev, DXGI_SWAP_CHAIN_DESC* d, IDXGISwapChain** out) {
     HRESULT hr = o_CSC(f, dev, d, out);
-    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709); RememberSwapchainQueue(dev, *out); }
+    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DefaultColorSpace(d ? d->BufferDesc.Format : DXGI_FORMAT_UNKNOWN)); RememberSwapchainQueue(dev, *out); }
     return hr;
 }
 static HRESULT STDMETHODCALLTYPE Hk_CSCHwnd(IDXGIFactory2* f, IUnknown* dev, HWND w, const DXGI_SWAP_CHAIN_DESC1* d, const DXGI_SWAP_CHAIN_FULLSCREEN_DESC* fd, IDXGIOutput* o, IDXGISwapChain1** out) {
     HRESULT hr = o_CSCHwnd(f, dev, w, d, fd, o, out);
-    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709); RememberSwapchainQueue(dev, *out); }
+    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DefaultColorSpace(d ? d->Format : DXGI_FORMAT_UNKNOWN)); RememberSwapchainQueue(dev, *out); }
     return hr;
 }
 static HRESULT STDMETHODCALLTYPE Hk_CSCCore(IDXGIFactory2* f, IUnknown* dev, IUnknown* win, const DXGI_SWAP_CHAIN_DESC1* d, IDXGIOutput* o, IDXGISwapChain1** out) {
     HRESULT hr = o_CSCCore(f, dev, win, d, o, out);
-    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709); RememberSwapchainQueue(dev, *out); }
+    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DefaultColorSpace(d ? d->Format : DXGI_FORMAT_UNKNOWN)); RememberSwapchainQueue(dev, *out); }
     return hr;
 }
 static HRESULT STDMETHODCALLTYPE Hk_CSCComp(IDXGIFactory2* f, IUnknown* dev, const DXGI_SWAP_CHAIN_DESC1* d, IDXGIOutput* o, IDXGISwapChain1** out) {
     HRESULT hr = o_CSCComp(f, dev, d, o, out);
-    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709); RememberSwapchainQueue(dev, *out); }
+    if (SUCCEEDED(hr) && out && *out) { RememberSwapchainColorSpace(*out, DefaultColorSpace(d ? d->Format : DXGI_FORMAT_UNKNOWN)); RememberSwapchainQueue(dev, *out); }
+    return hr;
+}
+// review7: ResizeBuffers can change the buffer format (and thus the default colour space); ResizeBuffers1 can
+// also move a D3D12 swapchain to a different present queue. Keep both records exact.
+typedef HRESULT(STDMETHODCALLTYPE* ResizeBuffers_t)(IDXGISwapChain*, UINT, UINT, UINT, DXGI_FORMAT, UINT);
+typedef HRESULT(STDMETHODCALLTYPE* ResizeBuffers1_t)(IDXGISwapChain3*, UINT, UINT, UINT, DXGI_FORMAT, UINT, const UINT*, IUnknown* const*);
+static ResizeBuffers_t o_ResizeBuffers = nullptr; static ResizeBuffers1_t o_ResizeBuffers1 = nullptr;
+// The colour space set by SetColorSpace1 survives a resize; only a FORMAT change re-derives the default.
+static bool FormatChanges(IDXGISwapChain* sc, DXGI_FORMAT fmt) {
+    if (fmt == DXGI_FORMAT_UNKNOWN) return false;
+    DXGI_SWAP_CHAIN_DESC d = {};
+    return FAILED(sc->GetDesc(&d)) || d.BufferDesc.Format != fmt;
+}
+static HRESULT STDMETHODCALLTYPE Hk_ResizeBuffers(IDXGISwapChain* sc, UINT n, UINT w, UINT h, DXGI_FORMAT fmt, UINT fl) {
+    const bool changes = FormatChanges(sc, fmt);
+    HRESULT hr = o_ResizeBuffers(sc, n, w, h, fmt, fl);
+    if (SUCCEEDED(hr) && changes) RememberSwapchainColorSpace(sc, DefaultColorSpace(fmt));
+    return hr;
+}
+static HRESULT STDMETHODCALLTYPE Hk_ResizeBuffers1(IDXGISwapChain3* sc, UINT n, UINT w, UINT h, DXGI_FORMAT fmt, UINT fl, const UINT* nodes, IUnknown* const* queues) {
+    const bool changes = FormatChanges(sc, fmt);
+    HRESULT hr = o_ResizeBuffers1(sc, n, w, h, fmt, fl, nodes, queues);
+    if (SUCCEEDED(hr)) {
+        if (changes) RememberSwapchainColorSpace(sc, DefaultColorSpace(fmt));
+        if (queues && queues[0]) RememberSwapchainQueue(queues[0], sc);   // the present queue may have moved
+    }
     return hr;
 }
 static HRESULT STDMETHODCALLTYPE Hk_D9Present(IDirect3DDevice9* d, const RECT* s, const RECT* r, HWND w, const RGNDATA* rg) {
@@ -1973,6 +2255,7 @@ static bool HookDXGI() {
     if (FAILED(hr) || !sc) { Log(L"Dummy D3D11 swapchain failed 0x%08X", hr); return false; }
     void** vt = *(void***)sc;
     bool ok = Hook(vt[8], (void*)Hk_Present, (void**)&o_Present, "IDXGISwapChain::Present");
+    Hook(vt[13], (void*)Hk_ResizeBuffers, (void**)&o_ResizeBuffers, "IDXGISwapChain::ResizeBuffers");
     IDXGISwapChain1* sc1 = nullptr;
     if (SUCCEEDED(sc->QueryInterface(IID_PPV_ARGS(&sc1))) && sc1) {
         Hook((*(void***)sc1)[22], (void*)Hk_Present1, (void**)&o_Present1, "IDXGISwapChain1::Present1"); sc1->Release();
@@ -1980,6 +2263,7 @@ static bool HookDXGI() {
     IDXGISwapChain3* sc3 = nullptr;
     if (SUCCEEDED(sc->QueryInterface(IID_PPV_ARGS(&sc3))) && sc3) {
         const bool colorHook = Hook((*(void***)sc3)[38], (void*)Hk_SetColorSpace1, (void**)&o_SetColorSpace1, "IDXGISwapChain3::SetColorSpace1");
+        Hook((*(void***)sc3)[39], (void*)Hk_ResizeBuffers1, (void**)&o_ResizeBuffers1, "IDXGISwapChain3::ResizeBuffers1");
         g_colorSpaceHookReady.store(colorHook, std::memory_order_release);
         sc3->Release();
     } else {
@@ -2101,6 +2385,7 @@ static bool SharedExists() {
     return true;
 }
 static DWORD WINAPI InitThread(LPVOID) {
+    t_internal = true;
     wchar_t tmp[MAX_PATH]; GetTempPathW(MAX_PATH, tmp);
     swprintf_s(g_logPath, L"%sFrameLock_%lu.log", tmp, GetCurrentProcessId());
     if (!SharedExists()) {
@@ -2110,6 +2395,12 @@ static DWORD WINAPI InitThread(LPVOID) {
     }
     OpenShared();
     if (!g_sh) { Log(L"Shared memory failed"); return 0; }
+    g_testFailAt = EnvInt(L"FRAMELOCK_TEST_FAIL_AT", -1);
+    g_testTransientFails = (int)EnvInt(L"FRAMELOCK_TEST_TRANSIENT_FAILS", 0);
+    { const int64_t d = EnvInt(L"FRAMELOCK_TEST_WRITE_DELAY_MS", 0); g_testWriteDelayMs = d > 0 && d < 60000 ? (DWORD)d : 0; }
+    if (g_testFailAt >= 0 || g_testTransientFails > 0 || g_testWriteDelayMs)
+        Log(L"TEST FAULT INJECTION ACTIVE: fail_at=%lld transient_fails=%d write_delay_ms=%lu (CI runtime tests only)",
+            (long long)g_testFailAt, g_testTransientFails, g_testWriteDelayMs);
     InitLut();
     HANDLE worker = CreateThread(nullptr, 0, WorkerThread, nullptr, 0, nullptr);
     if (worker) { CloseHandle(worker); g_workerStarted.store(true, std::memory_order_release); }

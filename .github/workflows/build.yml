@@ -68,6 +68,70 @@ jobs:
       - name: Run portable correctness tests
         run: ctest --test-dir "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}" -C Release --output-on-failure
 
+      - name: Runtime capture tests (real hook DLL + real D3D/OpenGL runtime; CI VM uses WARP/software, NOT a GPU)
+        if: matrix.vulkan == 'ON'
+        shell: pwsh
+        run: |
+          $b = "build-${{ matrix.arch }}-vk${{ matrix.vulkan }}"
+          $suffix = if ('${{ matrix.arch }}' -eq 'Win32') { '32' } else { '64' }
+          $exe = Get-ChildItem $b -Recurse -File -Filter "fltest$suffix.exe" | Where-Object { $_.FullName -match '[\\/]Release[\\/]' } | Select-Object -First 1
+          $dll = Get-ChildItem $b -Recurse -File -Filter "FrameLockHook$suffix.dll" | Where-Object { $_.FullName -match '[\\/]Release[\\/]' } | Select-Object -First 1
+          if (-not $exe -or -not $dll) { Write-Error "fltest or hook DLL not built"; exit 1 }
+          $root = Join-Path $env:RUNNER_TEMP "fltest-${{ matrix.arch }}"
+          New-Item -ItemType Directory -Force -Path $root | Out-Null
+          # req = must PASS on the CI VM (D3D11 WARP is always present on Windows Server 2022).
+          # Optional cases may SKIP when the VM has no such device; a SKIP is reported, never counted as a pass.
+          $cases = @(
+            @{ n='d3d11-flip3';        req=$true;  a='--api d3d11 --frames 240' },
+            @{ n='d3d11-legacy';       req=$true;  a='--api d3d11-legacy --frames 120' },
+            @{ n='d3d11-ntsc-59.94';   req=$true;  a='--api d3d11 --frames 240 --fps 60000/1001' },
+            @{ n='d3d11-23.976';       req=$true;  a='--api d3d11 --frames 120 --fps 24000/1001' },
+            @{ n='d3d11-sleep-limiter';req=$true;  a='--api d3d11 --frames 120 --limiter sleep' },
+            @{ n='d3d11-spin-limiter'; req=$true;  a='--api d3d11 --frames 120 --limiter spin' },
+            @{ n='d3d11-slowcpu-reader';req=$true; a='--api d3d11 --frames 120 --slowcpu --reader' },
+            @{ n='d3d11-strict';       req=$true;  a='--api d3d11 --frames 120 --strict --reader' },
+            @{ n='d3d11-slow-storage'; req=$true;  a='--api d3d11 --frames 60 --inject-delay-ms 250' },
+            @{ n='d3d11-transient-io'; req=$true;  a='--api d3d11 --frames 30 --inject-transient 3' },
+            @{ n='d3d11-write-failure';req=$true;  a='--api d3d11 --frames 60 --inject-fail-at 17' },
+            @{ n='d3d11-4k';           req=$true;  a='--api d3d11 --frames 30 --size 3840x2160' },
+            @{ n='d3d11-long-3000';    req=$true;  a='--api d3d11 --frames 3000 --size 320x180' },
+            @{ n='d3d12-flip3';        req=$false; a='--api d3d12 --frames 240' },
+            @{ n='d3d12-sleep-limiter';req=$false; a='--api d3d12 --frames 120 --limiter sleep' },
+            @{ n='d3d9';               req=$false; a='--api d3d9 --frames 120' },
+            @{ n='opengl';             req=$false; a='--api gl --frames 120' }
+          )
+          $rows = @(); $bad = 0
+          foreach ($c in $cases) {
+            $out = Join-Path $root $c.n
+            $argv = @('--dll', $dll.FullName, '--out', $out) + $c.a.Split(' ')
+            Write-Host "=== $($c.n): $($c.a)"
+            $log = & $exe.FullName @argv 2>&1 | Out-String
+            $code = $LASTEXITCODE
+            Write-Host $log
+            $res = switch ($code) { 0 { 'PASS' } 77 { 'SKIP' } default { 'FAIL' } }
+            if ($res -eq 'FAIL' -or ($res -eq 'SKIP' -and $c.req)) { $bad++ }
+            $line = ($log -split "`n" | Where-Object { $_ -match 'FLTEST' } | Select-Object -Last 1)
+            $rows += "| $($c.n) | $res | $(if ($c.req) {'required'} else {'optional'}) | $($line -replace '\|','/') |"
+          }
+          $summary = @("### FrameLock runtime tests (${{ matrix.arch }}) - real hook DLL, real D3D/OpenGL runtime, WARP/software rendering", '',
+                       '| case | result | requirement | detail |', '|---|---|---|---|') + $rows
+          $summary | Out-File -Append -Encoding utf8 $env:GITHUB_STEP_SUMMARY
+          $summary | Out-File -Encoding utf8 (Join-Path $root 'runtime_results.md')
+          Get-ChildItem $env:TEMP -Filter 'FrameLock*.log' -ErrorAction SilentlyContinue | Copy-Item -Destination $root -ErrorAction SilentlyContinue
+          if ($bad -gt 0) { Write-Error "$bad runtime test(s) failed or a required test was skipped"; exit 1 }
+
+      - name: Upload runtime test evidence
+        if: always() && matrix.vulkan == 'ON'
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrameLock-runtime-tests-${{ matrix.arch }}
+          path: |
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}/runtime_results.md
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*.log
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*/*/take_info.txt
+            ${{ runner.temp }}/fltest-${{ matrix.arch }}/*/*/test_report.txt
+          if-no-files-found: warn
+
       - name: Collect binaries
         shell: pwsh
         run: |

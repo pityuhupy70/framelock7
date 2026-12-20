@@ -151,7 +151,7 @@
 		"electron-updater": "6.8.9",
 		"electron-window-state": "5.0.3",
 		"entities": "8.1.0",
-		"i18next": "26.4.4",
+		"i18next": "27.2.12",
 		"iso-639-2": "3.0.2",
 		"lucide-react": "1.55.0",
 		"make-fetch-happen": "16.0.1",

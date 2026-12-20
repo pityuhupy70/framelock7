@@ -180,7 +180,7 @@
 		"@svgr/plugin-jsx": "8.1.0",
 		"@tailwindcss/vite": "4.3.3",
 		"@testing-library/dom": "10.4.2",
-		"@testing-library/jest-dom": "7.0.1",
+		"@testing-library/jest-dom": "8.0.0",
 		"@testing-library/react": "16.3.3",
 		"@types/cacache": "20.0.1",
 		"@types/culori": "4.0.1",

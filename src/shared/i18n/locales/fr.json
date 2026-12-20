@@ -1,0 +1,1843 @@
+{
+	"about": {
+		"button": "À propos",
+		"githubLink": "GitHub",
+		"licenseLine": "GPLv3 · par Antonio Orionus",
+		"openTitle": "À propos d'Arroxy",
+		"tagline": "Téléchargeur rapide et convivial pour YouTube et plus de 2000 autres sites.",
+		"thirdPartyNotices": "Voir les mentions tierces",
+		"websiteLink": "Site web"
+	},
+	"aiUpscaled": {
+		"allow": "Autoriser",
+		"allowedSummary": "Flux agrandis par IA autorisés",
+		"description": "YouTube propose certaines anciennes vidéos dans des tailles créées par IA. « Ignorer » conserve les flux d’origine ; vous pouvez toujours choisir un flux agrandi manuellement.",
+		"label": "Flux agrandis par IA",
+		"skip": "Ignorer"
+	},
+	"app": {
+		"feedback": "Commentaires",
+		"feedbackNudge": "Tu apprécies Arroxy ? J'adorerais avoir ton avis ! 💬",
+		"logs": "Journaux",
+		"saveDiagnostics": "Enregistrer le fichier de diagnostic",
+		"saveDiagnosticsDescription": "Rassemble les journaux et les informations de l'app dans un seul fichier du dossier Téléchargements, prêt à joindre à une issue GitHub. Le nom du dossier utilisateur est supprimé ; les liens et titres des vidéos sont conservés.",
+		"styleHint": "Nouveau : choisissez Aurora ou Minimaliste ici",
+		"theme": "Thème",
+		"zoomIn": "Zoom avant",
+		"zoomOut": "Zoom arrière"
+	},
+	"common": {
+		"back": "Retour",
+		"cancel": "Annuler",
+		"close": "Fermer",
+		"continue": "Continuer",
+		"loading": "Chargement…",
+		"retry": "Réessayer",
+		"startOver": "Recommencer"
+	},
+	"dialogs": {
+		"closeToTray": {
+			"detail": "Arroxy continue et termine les téléchargements actifs. Modifiez cela dans Paramètres avancés.",
+			"hide": "Masquer dans la barre",
+			"message": "Masquer Arroxy dans la barre des tâches lors de la fermeture ?",
+			"quit": "Quitter",
+			"remember": "Ne plus demander"
+		},
+		"quitWithActiveDownloads": {
+			"continueDetail": "Votre file d’attente est conservée, et les téléchargements reprennent là où ils se sont arrêtés à la prochaine ouverture d’Arroxy.",
+			"keep": "Continuer le téléchargement",
+			"message_many": "{{count}} de téléchargements en cours",
+			"message_one": "{{count}} téléchargement en cours",
+			"message_other": "{{count}} téléchargements en cours",
+			"quit": "Quitter"
+		},
+		"rendererCrashed": {
+			"detail": "Le processus de rendu a planté ({{reason}}). Rechargez pour réessayer.",
+			"message": "Arroxy a rencontré un problème",
+			"quit": "Quitter",
+			"reload": "Recharger"
+		}
+	},
+	"donate": {
+		"copied": "Copié !",
+		"copyAddress": "Copier l'adresse",
+		"description": "Arroxy est gratuit et open source, sans publicité ni offre payante. Les dons sont facultatifs et ne donnent aucune influence sur la feuille de route.",
+		"footerLabel": "Faire un don",
+		"footerTooltip": "Soutenir Arroxy",
+		"qrAlt": "Code QR de l'adresse de don {{coin}}",
+		"title": "Soutenir Arroxy",
+		"warning": "Les paiements en crypto sont irréversibles. Envoyez uniquement sur le réseau indiqué et comparez l'adresse en entier."
+	},
+	"errors": {
+		"noSubtitlesIn": "Cette vidéo n'a pas de sous-titres en {{languages}}.",
+		"ytdlp": {
+			"ageRestricted": "Cette vidéo est limitée par âge et ne peut pas être téléchargée sans compte connecté.",
+			"botBlock": "La protection anti-bot du site a bloqué ce téléchargement. Patientez un moment puis réessayez, ou téléchargez moins de vidéos à la fois. Si l'échec persiste, il peut s'agir d'un changement temporaire côté site — Arroxy met à jour son moteur de téléchargement au démarrage, donc le correctif sera appliqué automatiquement dès sa publication.",
+			"chunkTransferFailure": "Le serveur a interrompu le téléchargement en cours de route à plusieurs reprises et Arroxy a abandonné après plusieurs tentatives. Cela touche généralement les formats vidéo les plus lourds (4K HDR / VP9 haut débit). Réessaie, change de réseau/VPN ou sélectionne un format de résolution inférieure.",
+			"drmProtected": "Cette vidéo est protégée par DRM. Arroxy ne peut pas supprimer le DRM, donc le fichier ne peut pas être téléchargé.",
+			"formatUnavailable": "Cette vidéo ne propose plus le format que tu as choisi. Colle à nouveau le lien et choisis parmi les formats proposés actuellement.",
+			"geoBlocked": "Cette vidéo n'est pas disponible dans ta région.",
+			"ipBlock": "Le site bloque les requêtes de cette connexion. Réessayez plus tard.",
+			"loginRequired": "Cette vidéo nécessite un compte connecté.",
+			"missingDependency": "Arroxy n'a pas trouvé FFmpeg ni FFprobe. Relancez la configuration ou définissez un emplacement FFmpeg, puis relancez le téléchargement.",
+			"network": "Erreur réseau. Vérifie ta connexion et réessaie.",
+			"noSubtitles": "Cette vidéo n'a pas de sous-titres dans les langues demandées.",
+			"outOfDiskSpace": "Espace disque insuffisant. Libère de l'espace et réessaie.",
+			"outputNotWritable": "Arroxy ne peut pas écrire dans le dossier de téléchargement. Il est peut-être en lecture seule, sur un lecteur verrouillé ou bloqué par les réglages de confidentialité de ton système. Choisis un autre dossier ou autorise l'accès, puis réessaie.",
+			"parse": "Impossible d’analyser la réponse du site. Il a peut-être changé sa façon de diffuser les vidéos. Arroxy met à jour son moteur de téléchargement au démarrage — réessaie dans quelques minutes, le temps que le correctif arrive.",
+			"postprocessFailure": "Le téléchargement est terminé, mais le post-traitement (fusion / mux / conversion) a échoué. C’est souvent un souci ffmpeg passager — réessaie, et si ça persiste, essaie une autre combinaison de formats.",
+			"rateLimit": "Le site limite les requêtes de cette connexion.",
+			"unavailable": "Cette vidéo n'est pas disponible — elle est peut-être privée, supprimée ou restreinte par région.",
+			"unknown": "Échec du téléchargement. Consulte la sortie brute ci-dessous.",
+			"unsupportedUrl": "Arroxy ne prend pas en charge cette URL. Essaie un lien d'un autre site."
+		}
+	},
+	"explore": {
+		"error": {
+			"loadBody": "Vérifiez votre connexion, puis réessayez.",
+			"loadTitle": "Cette page ne s’est pas chargée",
+			"openSettings": "Ouvrir les Réglages",
+			"proxyBody": "Vérifiez le proxy dans les Réglages, puis réessayez.",
+			"proxyTitle": "Explorer ne peut pas se connecter via votre proxy",
+			"retry": "Réessayer"
+		},
+		"linkCallout": {
+			"body": "Faites un clic droit sur n’importe quel lien de vidéo, de playlist ou de chaîne de la page pour le télécharger avec votre profil actif, choisir un autre profil ou ouvrir le téléchargement interactif.",
+			"title": "Faites un clic droit sur un lien pour le télécharger"
+		},
+		"linkMenu": {
+			"background": {
+				"album": "Télécharger l’album en arrière-plan",
+				"liked": "Télécharger vos vidéos « J’aime » en arrière-plan",
+				"mix": "Télécharger le Mix en arrière-plan",
+				"playlist": "Télécharger la playlist en arrière-plan",
+				"uploads": "Télécharger les vidéos mises en ligne en arrière-plan",
+				"watchLater": "Télécharger À regarder plus tard en arrière-plan"
+			},
+			"copyLink": "Copier le lien",
+			"downloadFirst": "Télécharger les {{count}} premières",
+			"downloadThisVideo": "Télécharger cette vidéo · {{profileName}}",
+			"downloadWith": "Télécharger avec",
+			"fromList": {
+				"album": "Depuis cet album",
+				"liked": "Depuis vos vidéos « J’aime »",
+				"mix": "Depuis ce Mix",
+				"playlist": "Depuis cette playlist",
+				"uploads": "Depuis les vidéos mises en ligne de cette chaîne",
+				"watchLater": "Depuis À regarder plus tard"
+			},
+			"interactive": "Téléchargement interactif…",
+			"thisVideoWith": "Cette vidéo avec"
+		},
+		"newBadge": "Nouveau",
+		"notice": {
+			"body": "Trouvez une vidéo sur YouTube ou sur n’importe quel autre site et téléchargez-la d’ici, sans copier de liens. Connectez-vous ici à un site pour télécharger les vidéos qui nécessitent un compte.",
+			"continue": "Continuer",
+			"riskBody": "Des sites comme YouTube peuvent signaler — et parfois bannir — les comptes utilisés avec des outils de téléchargement comme Arroxy. Utilisez un compte que vous pouvez vous permettre de perdre, pas votre compte principal.",
+			"riskTitle": "Connectez-vous avec un compte secondaire",
+			"title": "Parcourez le web directement dans Arroxy"
+		},
+		"nudge": {
+			"browser": "Les téléchargements utilisent les cookies de votre navigateur, pas votre connexion Explorer.",
+			"file": "Les téléchargements utilisent votre fichier de cookies, pas votre connexion Explorer.",
+			"notNow": "Pas maintenant",
+			"off": "Les cookies sont désactivés : les téléchargements n’utilisent donc pas votre connexion Explorer.",
+			"useExplore": "Utiliser la connexion Explorer"
+		},
+		"settings": {
+			"description": "Parcourez YouTube ou n’importe quel autre site dans Arroxy et connectez-vous pour les vidéos qui nécessitent un compte.",
+			"idleUnload": "Libérer la mémoire en arrière-plan",
+			"idleUnloadDescription": "Après 5 minutes sur un autre onglet, ferme la page d'accueil ou de recherche de YouTube. Au retour, elle se recharge, ce qui prend quelques secondes.",
+			"searchEngine": "Moteur de recherche",
+			"searchEngineDescription": "Où le texte saisi dans la barre d’adresse est recherché. Les liens s’ouvrent tels quels.",
+			"showTab": "Afficher l’onglet Explorer",
+			"showTabDescription": "Le désactiver empêche aussi les téléchargements d’utiliser votre connexion Explorer.",
+			"signOut": "Se déconnecter d’Explorer",
+			"signOutConfirm": "Se déconnecter",
+			"signOutConfirmBody": "Cela efface vos connexions et vos données de navigation dans Explorer, sur tous les sites. Les téléchargements qui nécessitent un compte échoueront tant que vous ne vous reconnecterez pas.",
+			"signOutConfirmTitle": "Se déconnecter d’Explorer ?",
+			"signOutDescription": "Efface vos connexions et vos données de navigation dans Explorer, sur tous les sites.",
+			"title": "Explorer"
+		},
+		"tabLabel": "Explorer",
+		"toolbar": {
+			"adBlock": {
+				"accountNote": "YouTube peut résister aux bloqueurs de publicités pour les comptes connectés.",
+				"aria": "Bloqueur de publicités",
+				"off": "Bloqueur de publicités : désactivé — cliquez pour l'activer",
+				"on": "Bloqueur de publicités : activé — cliquez pour le désactiver",
+				"starting": "Bloqueur de publicités : démarrage — cliquez pour le désactiver",
+				"unavailable": "Bloqueur de publicités : indisponible, ses listes de filtres n'ont pas pu être téléchargées — cliquez pour le désactiver"
+			},
+			"addressAria": "Adresse",
+			"addressPlaceholder": "Rechercher sur {{engine}} ou ouvrir n’importe quel site (Vimeo, Instagram…)",
+			"aria": "Commandes de navigation d’Explorer",
+			"back": "Retour",
+			"compactLayout": "Disposition compacte",
+			"download": "Télécharger",
+			"downloadWithProfile": "Télécharger · {{profileName}}",
+			"forward": "Avancer",
+			"fullLayout": "Afficher la disposition complète",
+			"grabUnavailable": "Ouvrez une vidéo, une playlist ou une chaîne pour la télécharger",
+			"home": "Accueil YouTube",
+			"interactiveHint": "Téléchargement interactif : choisissez le format, les sous-titres et plus…",
+			"refusedHint": "Explorer ne peut pas ouvrir cette adresse.",
+			"reload": "Recharger",
+			"searchTooLong": "Cette recherche est trop longue.",
+			"thisVideo": "Cette vidéo",
+			"thisVideoHint": "Télécharger uniquement cette vidéo avec {{profileName}}",
+			"zoom": {
+				"hint": "Zoom de la page : {{percent}}%",
+				"in": "Zoom avant",
+				"label": "Zoom de la page",
+				"out": "Zoom arrière",
+				"percent": "Pourcentage de zoom",
+				"reset": "Réinitialiser le zoom à 100%"
+			}
+		}
+	},
+	"fileType": {
+		"auto": "Auto",
+		"autoValue": "Auto (.{{ext}})",
+		"description": {
+			"auto": "Les flux choisis déterminent le type de fichier.",
+			"mkv": "Accepte tous les codecs. Certains téléviseurs et téléphones ne peuvent pas l'ouvrir.",
+			"mp4": "Se lit presque partout. Du VP9 en MP4 n'affiche pas la vidéo dans QuickTime.",
+			"webm": "Format ouvert pour les navigateurs. Accepte uniquement VP9 ou AV1 avec Opus."
+		},
+		"mkv": "MKV",
+		"mp4": "MP4",
+		"mp4CaveatAv1": "L'AV1 en MP4 demande un Mac récent pour se lire dans QuickTime. Le H.264 se lit partout.",
+		"mp4CaveatVp9": "Du VP9 en MP4 n'affiche pas la vidéo dans QuickTime. Le H.264 se lit partout.",
+		"profileMark": "Profil",
+		"smartTvNoWebm": "WebM n'est pas proposé avec TV connectée : il ne peut pas contenir de H.264.",
+		"webm": "WebM",
+		"webmBlocked": "WebM ne peut pas contenir de {{codec}}. Choisis MKV ou MP4."
+	},
+	"filenameTemplate": {
+		"description": "Choisis comment les fichiers téléchargés sont nommés. Clique sur un jeton pour l'insérer. Utilise / pour trier les téléchargements dans des dossiers.",
+		"error": {
+			"empty": "Saisissez un modèle de nom de fichier.",
+			"empty-segment": "Supprime le / en trop — chaque dossier doit avoir un nom.",
+			"forbidden-char": "Supprime les caractères interdits dans les noms de fichiers : \\ : * ? \" < > |",
+			"invalid-segment": "Ce nom de dossier n'est pas autorisé. Évite . et .. ainsi que les noms réservés comme CON.",
+			"no-unique-token": "Ajoute {title} ou {id} au nom de fichier pour que chaque téléchargement ait le sien.",
+			"resolution-in-dir": "{resolution} ne peut pas nommer un dossier — la qualité n'est connue qu'au démarrage du téléchargement.",
+			"stray-brace": "{ ou } non fermée — écrivez les éléments comme {title}.",
+			"too-long": "Le modèle est trop long.",
+			"unknown-token": "Élément inconnu {{token}}."
+		},
+		"idEndingWarning": "Terminez le nom par [{id}] pour qu’Arroxy puisse détecter les éléments de playlist déjà téléchargés et générer des playlists .m3u.",
+		"label": "Modèle de nom de fichier",
+		"m3uDisabledIdEnding": "Indisponible car votre modèle de nom de fichier ne se termine pas par [{id}] ou trie les téléchargements dans des dossiers.",
+		"previewPlaylist": "Dans une playlist",
+		"previewSingle": "Vidéo seule",
+		"profileOverrideDescription": "Laissez vide pour hériter du modèle global.",
+		"profileOverrideLabel": "Modèle de nom de fichier"
+	},
+	"formatLabel": {
+		"audioFallback": "Audio",
+		"audioOnlyDot": "Audio uniquement · {{audio}}",
+		"videoDot": "{{resolution}} · {{audio}}"
+	},
+	"hdrPreference": {
+		"auto": "Auto",
+		"description": "Auto choisit HDR si cet écran peut l'afficher, sinon SDR. Le HDR paraît délavé sur les écrans classiques.",
+		"hdr": "HDR",
+		"label": "Vidéo HDR",
+		"sdr": "SDR"
+	},
+	"language": {
+		"label": "Langue"
+	},
+	"notifications": {
+		"exploreSignInRetrying_many": "Connecté avec Explore — nouvelle tentative pour {{count}} de liens",
+		"exploreSignInRetrying_one": "Connecté avec Explorer — nouvelle tentative pour 1 lien",
+		"exploreSignInRetrying_other": "Connecté avec Explorer — nouvelle tentative pour {{count}} liens",
+		"exploreSignOutFailed": "Impossible de se déconnecter d’Explorer. Réessayez.",
+		"filenameFolderTooDeep": "Ce dossier est trop profond pour votre système. Le téléchargement peut quand même échouer — choisissez un dossier plus court.",
+		"filenameTemplateCannotFit": "Le nom de cette vidéo ne tient pas dans toutes les parties de votre modèle, le nom par défaut a donc été utilisé.",
+		"folderSelectFailed": "Impossible d'ouvrir le sélecteur de dossier.",
+		"hotkey": {
+			"alreadyQueued": "Déjà dans la file — aucune copie ajoutée",
+			"cookiesSetup": "Terminez la configuration des cookies dans Arroxy, puis réessayez",
+			"invalidClipboard": "Aucun lien dans le presse-papiers — copiez-en un d'abord",
+			"multipleUrls": "Plusieurs liens copiés — utilisez « URLs en lot » dans Arroxy",
+			"needsReview": "Ce lien attend votre choix — voir Téléchargements dans Arroxy",
+			"queued": "Téléchargement ajouté depuis le presse-papiers",
+			"submissionFailed": "Impossible d'ajouter ce lien — réessayez dans Arroxy"
+		},
+		"playlistFolderRejected": "Ce dossier ne peut pas être utilisé pour cette playlist.",
+		"queue": {
+			"skippedAlreadyQueued_many": "{{count}} de vidéos sont déjà dans la file — ignorées",
+			"skippedAlreadyQueued_one": "{{count}} vidéo est déjà dans la file — ignorée",
+			"skippedAlreadyQueued_other": "{{count}} vidéos sont déjà dans la file — ignorées"
+		},
+		"quickDownload": {
+			"added": "Ajouté : {{title}}",
+			"alreadyQueued": "Déjà dans la file",
+			"batchAdded_many": "{{count}} de liens ajoutés à Téléchargements",
+			"batchAdded_one": "{{count}} lien ajouté à Téléchargements",
+			"batchAdded_other": "{{count}} liens ajoutés à Téléchargements",
+			"batchAlreadyQueued_many": "{{count}} déjà dans la file",
+			"batchAlreadyQueued_one": "{{count}} déjà dans la file",
+			"batchAlreadyQueued_other": "{{count}} déjà dans la file",
+			"batchNoneAdded_many": "{{count}} de liens n’ont pas pu être ajoutés",
+			"batchNoneAdded_one": "{{count}} lien n’a pas pu être ajouté",
+			"batchNoneAdded_other": "{{count}} liens n’ont pas pu être ajoutés",
+			"batchNotAdded_many": "{{count}} n’ont pas pu être ajoutés",
+			"batchNotAdded_one": "{{count}} n’a pas pu être ajouté",
+			"batchNotAdded_other": "{{count}} n’ont pas pu être ajoutés",
+			"chooseFromList_many": "{{count}} de vidéos dans cette liste — choisissez quoi télécharger",
+			"chooseFromList_one": "{{count}} vidéo dans cette liste — choisissez quoi télécharger",
+			"chooseFromList_other": "{{count}} vidéos dans cette liste — choisissez quoi télécharger",
+			"chooseHowMany_many": "{{count}}+ de vidéos — choisissez combien",
+			"chooseHowMany_one": "{{count}}+ vidéo — choisissez combien",
+			"chooseHowMany_other": "{{count}}+ vidéos — choisissez combien",
+			"failed": "Impossible de préparer {{title}}",
+			"notAdded": "Impossible d'ajouter ce lien — réessayez",
+			"view": "Voir"
+		},
+		"settingsSaveFailed": "Impossible d'enregistrer vos paramètres.",
+		"shellActionFailed": "Impossible d'ouvrir cet élément.",
+		"warmupFailed": "La configuration ne s'est pas terminée. Certains téléchargements peuvent échouer d'ici là."
+	},
+	"playlistPresets": {
+		"audioFormat": {
+			"best": "Audio (meilleur)",
+			"m4a": "M4A",
+			"mp3": "MP3",
+			"opus": "Opus"
+		},
+		"audioFormatBitrate": "Audio ({{format}} {{kbps}}K)",
+		"audioFormatDesc": {
+			"best": "Meilleur audio natif, sans réencodage",
+			"m4a": "Convertir en M4A (AAC)",
+			"mp3": "Convertir en MP3",
+			"opus": "Convertir en Opus"
+		},
+		"mp4Cap": "H.264 au-dessus de 1080p n’est pas disponible sur YouTube — limité automatiquement à 1080p",
+		"subtitles": {
+			"deliveryHeading": "Enregistrer en tant que",
+			"deliveryLoose": "Directement dans le dossier de destination",
+			"languages": "Langues",
+			"languagesRequired": "Choisissez au moins une langue pour continuer.",
+			"note": "Seuls les fichiers de sous-titres sont enregistrés pour chaque vidéo — aucune vidéo ni aucun audio n'est téléchargé.",
+			"source": "Source"
+		},
+		"tier": {
+			"144": "Jusqu’à 144p",
+			"240": "Jusqu’à 240p",
+			"360": "Jusqu’à 360p",
+			"480": "Jusqu’à 480p",
+			"720": "Jusqu’à 720p",
+			"1080": "Jusqu’à 1080p",
+			"1440": "Jusqu’à 1440p",
+			"2160": "Jusqu’à 4K",
+			"best": "Meilleure qualité"
+		},
+		"tierDesc": {
+			"144": "Fichiers les plus petits possibles",
+			"240": "Très petits fichiers, faible qualité",
+			"360": "Petits fichiers pour bande passante limitée",
+			"480": "Faible bande passante",
+			"720": "Fichiers plus petits, large compatibilité",
+			"1080": "Limité à 1080p, baisse par élément si nécessaire",
+			"1440": "Limité à 2K, baisse par élément si nécessaire",
+			"2160": "Limité à 2160p, baisse par élément si nécessaire",
+			"best": "Meilleurs vidéo + audio disponibles par élément"
+		},
+		"type": {
+			"audio": "Audio",
+			"subtitles": "Sous-titres",
+			"video": "Vidéo"
+		},
+		"videoFormat": {
+			"best": "Meilleur format natif",
+			"mp4": "TV connectée H.264 MP4"
+		},
+		"videoFormatDesc": {
+			"best": "Codec le plus élevé disponible par élément",
+			"mp4": "H.264 + AAC privilégiés, conteneur MP4 · au mieux"
+		}
+	},
+	"queue": {
+		"artifact": {
+			"companion": "Fichier associé",
+			"description": "Description",
+			"media": "Média",
+			"missing": "Manquant",
+			"subtitle": "Sous-titre",
+			"thumbnail": "Miniature",
+			"unknown": "Fichier"
+		},
+		"attentionBadge_many": "{{count}} de téléchargements demandent votre attention",
+		"attentionBadge_one": "{{count}} téléchargement demande votre attention",
+		"attentionBadge_other": "{{count}} téléchargements demandent votre attention",
+		"autoRemoveCompleted": {
+			"hint": "Retire chaque téléchargement de la liste quelques secondes après sa fin. Les fichiers restent dans votre dossier.",
+			"label": "Effacer à la fin"
+		},
+		"cancelAllTitle": "Annuler tous les téléchargements actifs et en attente",
+		"choice": {
+			"all": "Toutes les vidéos",
+			"cappedBody_many": "Plus de {{count}} de vidéos dans cette playlist. Téléchargez-les toutes, les {{count}} premières ou choisissez après examen.",
+			"cappedBody_one": "Plus de {{count}} vidéo dans cette playlist. Téléchargez-les toutes, les {{count}} premières ou choisissez après examen.",
+			"cappedBody_other": "Plus de {{count}} vidéos dans cette playlist. Téléchargez-les toutes, les {{count}} premières ou choisissez après examen.",
+			"first": "{{count}} premières",
+			"list": {
+				"album": "L’album",
+				"liked": "Vidéos « J’aime »",
+				"mix": "Le Mix",
+				"playlist": "La playlist",
+				"uploads": "Toutes les vidéos mises en ligne",
+				"watchLater": "À regarder plus tard"
+			},
+			"pick": "Choisir dans la liste…",
+			"review": "Examiner",
+			"uncappedBody_many": "Ce lien est une liste de {{count}} de vidéos. Téléchargez-les toutes, ou choisissez après examen.",
+			"uncappedBody_one": "Ce lien est une liste de {{count}} vidéo. Téléchargez-la, ou choisissez après examen.",
+			"uncappedBody_other": "Ce lien est une liste de {{count}} vidéos. Téléchargez-les toutes, ou choisissez après examen.",
+			"video": "Cette vidéo",
+			"videoOrList": {
+				"album": "Ce lien est une vidéo d’un album. Télécharger seulement la vidéo, ou l’album ?",
+				"liked": "Ce lien est une vidéo de vos vidéos « J’aime ». Télécharger seulement la vidéo, ou toutes vos vidéos « J’aime » ?",
+				"mix": "Ce lien est une vidéo d’un Mix. Télécharger seulement la vidéo, ou le Mix ?",
+				"playlist": "Ce lien est une vidéo d’une playlist. Télécharger seulement la vidéo, ou la playlist ?",
+				"uploads": "Ce lien est une vidéo parmi les vidéos mises en ligne d’une chaîne. Télécharger seulement la vidéo, ou toutes les vidéos mises en ligne ?",
+				"watchLater": "Ce lien est une vidéo de votre liste À regarder plus tard. Télécharger seulement la vidéo, ou toute la liste ?"
+			}
+		},
+		"clearTitle": "Effacer les téléchargements terminés",
+		"empty": "Les téléchargements en file d’attente apparaîtront ici",
+		"filterAll": "Tout",
+		"filtersLabel": "Filtres d’état de la file",
+		"globalActionsLabel": "Tous les éléments",
+		"header": "Téléchargements",
+		"item": {
+			"audioKept": "Son non supprimé",
+			"audioKeptSubtitlesFailed": "Son non supprimé · certains sous-titres ont échoué",
+			"cancel": "Annuler",
+			"defaultError": "Échec du téléchargement",
+			"openDestinationFolder": "Ouvrir le dossier de destination",
+			"pause": "Pause",
+			"pendingOnly": "En attente uniquement",
+			"pullNow": "Télécharger maintenant — ignorer la file",
+			"qualityLimited": "Limité à {{height}}p",
+			"qualityLimitedSubtitlesFailed": "Limité à {{height}}p · certains sous-titres ont échoué",
+			"remove": "Supprimer",
+			"resume": "Reprendre",
+			"retry": "Réessayer",
+			"retryingSoon": "nouvelle tentative automatique (tentative {{attempt}})",
+			"setLocation": "Définir l’emplacement",
+			"setLocationHint": "Sélectionnez des éléments en attente pour définir l’emplacement.",
+			"statusCancelled": "Annulé",
+			"statusDone": "Terminé",
+			"statusError": "Erreur",
+			"statusHeld": "Retenu",
+			"statusNeedsChoice": "Attend votre choix",
+			"statusPaused": "En pause",
+			"statusPending": "En attente",
+			"statusProbing": "Récupération des détails",
+			"statusRunning": "Téléchargement",
+			"subtitleLanguagesMissing": "Aucun sous-titre en {{languages}}",
+			"waitingForSite": "Attend {{site}} jusqu’à {{time}}",
+			"waitingHint": "{{site}} limite le débit de cette connexion. Arroxy récupère les détails de ce lien après {{time}}, le temps que la limite se lève."
+		},
+		"listOffer": {
+			"dismiss": "Ignorer",
+			"from": {
+				"album": "Depuis un album",
+				"liked": "Depuis vos vidéos « J’aime »",
+				"mix": "Depuis un Mix",
+				"playlist": "Depuis une playlist",
+				"uploads": "Depuis les vidéos mises en ligne d’une chaîne",
+				"watchLater": "Depuis À regarder plus tard"
+			},
+			"get": {
+				"album": "Télécharger tout l’album",
+				"liked": "Télécharger toutes les vidéos « J’aime »",
+				"mix": "Télécharger tout le Mix",
+				"playlist": "Télécharger toute la playlist",
+				"uploads": "Télécharger toutes les vidéos mises en ligne",
+				"watchLater": "Télécharger tout À regarder plus tard"
+			},
+			"hint": "Ajoute la liste comme une ligne à part. Cette vidéo est laissée de côté."
+		},
+		"pauseAllTitle": "Mettre en pause tous les téléchargements actifs",
+		"pausedBanner": "La file est en pause — les éléments en attente ne démarreront pas avant la reprise",
+		"resumeAllTitle": "Reprendre les téléchargements en pause et laisser la file continuer",
+		"resumeQueueAction": "Reprendre la file",
+		"selectedActionsLabel": "Éléments sélectionnés",
+		"selectionSummary": "{{selected}} sélectionné(s) · {{total}} au total",
+		"tabLabel": "Téléchargements",
+		"tabTip": "Les téléchargements sont maintenant dans l’onglet Téléchargements — ouvrez-le à tout moment pour suivre la progression.",
+		"table": {
+			"added": "Ajouté",
+			"artifacts": "Fichiers créés",
+			"columnDropped": "Colonne {{column}} déposée.",
+			"columnMoveCancelled": "Déplacement de la colonne {{column}} annulé.",
+			"columnMovedOver": "La colonne {{column}} est au-dessus de {{target}}.",
+			"columnPickedUp": "Colonne {{column}} saisie.",
+			"columns": "Colonnes",
+			"finished": "Terminé",
+			"format": "Format",
+			"hideArtifactsFor": "Masquer les fichiers de {{title}}",
+			"movableColumn": "colonne déplaçable",
+			"moveColumnInstructions": "Pour déplacer une colonne, appuyez sur Espace ou Entrée, déplacez-la avec les touches fléchées, puis appuyez sur Espace ou Entrée pour la déposer. Appuyez sur Échap pour annuler.",
+			"notAvailable": "—",
+			"outputTarget": "Destination de sortie",
+			"progress": "Progression",
+			"resetColumns": "Réinitialiser les colonnes",
+			"resizeColumn": "Redimensionner la colonne {{column}}",
+			"showArtifactsFor": "Afficher les fichiers de {{title}}",
+			"size": "Taille",
+			"sortBy": "Trier par {{label}}",
+			"status": "État",
+			"title": "Titre"
+		}
+	},
+	"releaseNotes": {
+		"continue": "Continuer",
+		"description": "Vous utilisez une mise à jour récente. Voici les points forts.",
+		"fullNotes": "Notes de version complètes ↗",
+		"title": "Nouveautés d'Arroxy {{version}}"
+	},
+	"repair": {
+		"actions": {
+			"cancel": "Annuler",
+			"chooseExecutable": "Choisir un exécutable",
+			"installWithHomebrew": "Installer avec Homebrew",
+			"installWithWinget": "Installer avec WinGet",
+			"openDependencyFolder": "Ouvrir le dossier des dépendances",
+			"resetToDefault": "Réinitialiser par défaut",
+			"retrySetup": "Réessayer",
+			"viewSetupLog": "Voir le journal de configuration"
+		},
+		"causes": {
+			"badExitCode": {
+				"body": "Réessayez. Si cela échoue encore, choisissez une copie fonctionnelle ci-dessous.",
+				"title": "Un outil ne fonctionne pas correctement"
+			},
+			"blockedOrQuarantined": {
+				"body": "Autorisez Arroxy dans votre antivirus ou dans SmartScreen, puis réessayez.",
+				"title": "Votre antivirus a bloqué un outil"
+			},
+			"downloadFailed": {
+				"body": "Vérifiez votre connexion Internet, puis réessayez.",
+				"title": "Impossible de télécharger ce dont Arroxy a besoin"
+			},
+			"extractFailed": {
+				"body": "Réessayez pour le télécharger à nouveau.",
+				"title": "Un téléchargement est arrivé endommagé"
+			},
+			"hashFailed": {
+				"body": "Réessayez pour le télécharger à nouveau.",
+				"title": "Un téléchargement ne correspondait pas à sa somme de contrôle"
+			},
+			"pairIncomplete": {
+				"body": "Choisissez les deux ci-dessous, ou rétablissez-les par défaut.",
+				"title": "FFmpeg et FFprobe doivent être définis ensemble"
+			},
+			"permissionDenied": {
+				"body": "Réessayez. Si cela échoue encore, choisissez ci-dessous une copie de confiance.",
+				"title": "Votre système n'autorise pas Arroxy à lancer un outil"
+			},
+			"spawnFailed": {
+				"body": "Réessayez. Si cela échoue encore, choisissez une copie fonctionnelle ci-dessous.",
+				"title": "Un outil est introuvable ou ne démarre pas"
+			},
+			"timeout": {
+				"body": "C'est souvent dû à une analyse de sécurité au premier lancement. Réessayez.",
+				"title": "Un outil a mis trop de temps à répondre"
+			},
+			"unknown": {
+				"body": "Réessayez, ou ouvrez le journal de configuration pour plus de détails.",
+				"title": "Un problème est survenu pendant la configuration"
+			}
+		},
+		"deps": {
+			"ffmpeg": "FFmpeg",
+			"ffprobe": "FFprobe",
+			"ytDlp": "yt-dlp"
+		},
+		"groups": {
+			"engine": "Moteur de téléchargement",
+			"media": "Outils multimédias"
+		},
+		"installing": {
+			"homebrew": "Installation avec Homebrew… Cela peut prendre quelques minutes.",
+			"winget": "Installation avec WinGet… Cela peut prendre quelques minutes."
+		},
+		"manual": {
+			"intro": "Indiquez à Arroxy des copies que vous avez déjà, ou installez-les autrement.",
+			"linuxHint": "Vous pouvez aussi installer yt-dlp et ffmpeg avec votre gestionnaire de paquets, puis cliquer sur Réessayer.",
+			"toggle": "Configurer manuellement"
+		},
+		"stopped": {
+			"body": "Réessayez, ou indiquez à Arroxy ci-dessous des outils que vous avez déjà.",
+			"title": "Configuration interrompue"
+		},
+		"title": "La configuration nécessite votre aide"
+	},
+	"selectionOrder": {
+		"editorTitle": "Comment ce profil choisit",
+		"rank": {
+			"aacFileType": {
+				"label": "Audio AAC",
+				"reason": "convient aux lecteurs MP4"
+			},
+			"aacSmartTv": {
+				"label": "Audio AAC",
+				"reason": "se lit partout"
+			},
+			"codec": {
+				"label": "AV1, puis VP9, puis H.264",
+				"reason": "le plus net à taille égale"
+			},
+			"codecH264First": {
+				"label": "H.264, puis VP9, puis AV1",
+				"reason": "le codec de ce profil"
+			},
+			"codecVp9First": {
+				"label": "VP9, puis H.264, puis AV1",
+				"reason": "le codec de ce profil"
+			},
+			"fps": {
+				"label": "Fréquence d'images maximale",
+				"reason": "mouvements plus fluides"
+			},
+			"h264": {
+				"label": "Vidéo H.264",
+				"reason": "se lit sur tous les appareils"
+			},
+			"hdrFirst": {
+				"label": "HDR avant SDR",
+				"reason": "couleurs plus riches sur les écrans HDR",
+				"reasonScreen": "cet écran affiche le HDR"
+			},
+			"hdrSdrFirst": {
+				"label": "SDR avant HDR",
+				"reason": "s'affiche bien sur tous les écrans",
+				"reasonScreen": "cet écran n'affiche pas le HDR"
+			},
+			"mp4Streams": {
+				"label": "Flux MP4",
+				"reason": "prêts pour un fichier MP4"
+			},
+			"nativeCompatible": {
+				"label": "Audio stéréo"
+			},
+			"nativeSource": {
+				"profile": "ce profil",
+				"settings": "depuis les Réglages"
+			},
+			"nativeSurround": {
+				"label": "Audio surround si disponible"
+			},
+			"opus": {
+				"label": "Audio Opus",
+				"reason": "convient à WebM"
+			},
+			"original": {
+				"label": "Flux d’origine, pas ceux agrandis par IA",
+				"reason": "une copie agrandie est plus haute mais n’ajoute aucun vrai détail"
+			},
+			"protocol": {
+				"label": "Téléchargements directs avant les copies en flux",
+				"reason": "la même image, téléchargée plus vite"
+			},
+			"resolution": {
+				"label": "Jusqu'à {{tier}}p",
+				"reason": "ta limite"
+			},
+			"resolutionBest": {
+				"label": "Résolution maximale",
+				"reason": "aucune limite définie"
+			},
+			"sitePreference": {
+				"label": "Flux que le site ne déclasse pas",
+				"reason": "ignore les copies endommagées, filigranées et de secours"
+			},
+			"size": {
+				"label": "Fichier plus volumineux",
+				"reason": "plus de détails avec les mêmes réglages"
+			},
+			"source": {
+				"label": "Flux à débit amélioré en premier",
+				"reason": "plus de détails à la même résolution"
+			}
+		},
+		"summary": {
+			"fileType": {
+				"auto": "type de fichier selon les flux",
+				"explicit": "enregistré en .{{ext}}"
+			},
+			"goal": {
+				"bestPicture": "meilleure image",
+				"smartTv": "se lit sur tous les appareils"
+			}
+		},
+		"whyLabel": "Pourquoi celui-ci ?",
+		"whyTitle": "Pourquoi le profil a choisi ceci"
+	},
+	"share": {
+		"copied": "Copié !",
+		"copyLink": "Copier le lien",
+		"defaultMessage": "Arroxy — Téléchargeur de vidéos gratuit et open source pour Windows, macOS et Linux. Fonctionne avec YouTube, Vimeo, Twitch et plus de 2000 sites.\n4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock",
+		"description": "Arroxy est gratuit et open-source. Le partager aide davantage de personnes à le découvrir.",
+		"footerLabel": "Partager",
+		"footerTooltip": "Partager Arroxy",
+		"shareAction": "Partager Arroxy",
+		"title": "Partager Arroxy"
+	},
+	"splash": {
+		"cancel": "Un problème ? Configurer manuellement",
+		"greeting": "Salut, content de te revoir !",
+		"setup": {
+			"left": {
+				"minutes_many": "environ {{count}} min restantes",
+				"minutes_one": "environ {{count}} min restante",
+				"minutes_other": "environ {{count}} min restantes",
+				"underMinute": "moins d'une minute restante"
+			},
+			"stage": {
+				"checking": "Vérification du bon fonctionnement",
+				"connecting": "Connexion…",
+				"unpacking": "Décompression des outils multimédias",
+				"unpackingEngine": "Décompression du moteur de téléchargement"
+			},
+			"title": {
+				"both": "Mise à jour des outils d’Arroxy",
+				"engine": "Mise à jour du moteur de téléchargement",
+				"firstRun": "Première configuration",
+				"media": "Mise à jour des outils multimédias"
+			}
+		},
+		"verifyFirstCheck": "Première vérification de cette version — celle-ci est lente. En général une minute environ.",
+		"verifying": "Vérification de {{binary}}…",
+		"warmup": "Préparation des téléchargements…",
+		"warmupFailedNoDiag": "Échec de la configuration. Ouvre le journal de configuration pour plus de détails."
+	},
+	"status": {
+		"audioKept": "Vidéo enregistrée avec le son — impossible de supprimer l'audio",
+		"audioKeptSubtitlesFailed": "Vidéo enregistrée avec le son — impossible de supprimer l'audio, et certains sous-titres n'ont pu être téléchargés",
+		"cancelled": "Téléchargement annulé",
+		"complete": "Téléchargement terminé",
+		"convertingVideo": "Conversion vidéo…",
+		"diskSpaceInsufficient": "Espace disque insuffisant — {{required}} nécessaires, seulement {{free}} disponibles",
+		"downloadingBinary": "Téléchargement du binaire {{name}}…",
+		"downloadingMedia": "Téléchargement vidéo & audio…",
+		"embeddingMetadata": "Intégration des métadonnées…",
+		"exploreSignedOut": "Déconnexion d’Explorer — reconnectez-vous",
+		"extractingAudio": "Conversion audio…",
+		"fetchingSponsorBlock": "Contacter SponsorBlock…",
+		"fetchingSubtitles": "Récupération des sous-titres…",
+		"mergingFormats": "Fusion audio et vidéo…",
+		"mintingToken": "Préparation du téléchargement YouTube…",
+		"movingFiles": "Déplacement des fichiers…",
+		"noSubtitles": "Aucun sous-titre en {{languages}}",
+		"outputNotWritable": "Impossible d'enregistrer dans {{dir}} — Arroxy n'a pas le droit d'y écrire",
+		"preparingBinaries": "Préparation des binaires…",
+		"qualityLimited": "Enregistré en {{height}}p — YouTube a retenu les qualités supérieures pour ce téléchargement. Réessayer plus tard peut aider.",
+		"qualityLimitedSubtitlesFailed": "Enregistré en {{height}}p — YouTube a retenu les qualités supérieures pour ce téléchargement, et certains sous-titres n'ont pu être téléchargés. Réessayer plus tard peut aider.",
+		"remintingToken": "Nouvelle préparation du téléchargement YouTube…",
+		"retryingSponsorBlock": "SponsorBlock indisponible, nouvelle tentative ({{attempt}}/{{total}})…",
+		"retryingTransfer": "Connexion bloquée, nouvelle tentative ({{attempt}}/{{total}})…",
+		"signingInWithExplore": "Connexion avec votre compte Explorer…",
+		"sleepingBetweenRequests": "Attente {{seconds}}s pour éviter les limites…",
+		"startingYtdlp": "Démarrage du moteur de téléchargement…",
+		"subtitleLanguagesMissing": "Cette vidéo n'a pas de sous-titres en {{languages}}. La vidéo a été enregistrée sans eux.",
+		"subtitleLanguagesMissingOthersSaved": "Cette vidéo n'a pas de sous-titres en {{languages}}. Les autres langues ont été enregistrées.",
+		"subtitlesFailed": "Vidéo enregistrée — certains sous-titres n'ont pu être téléchargés",
+		"unknownStartupFailure": "Échec inconnu au démarrage du téléchargement",
+		"usedExtractorFallback": "Téléchargé avec un extracteur assoupli — configurez un cookies.txt pour des téléchargements plus fiables",
+		"ytdlpExitCode": "Le moteur de téléchargement s'est terminé avec le code {{code}}",
+		"ytdlpProcessError": "Erreur du moteur de téléchargement : {{error}}"
+	},
+	"theme": {
+		"dark": "Mode sombre",
+		"light": "Mode clair",
+		"system": "Système par défaut"
+	},
+	"titleBar": {
+		"close": "Fermer",
+		"maximize": "Agrandir",
+		"minimize": "Réduire",
+		"restore": "Restaurer"
+	},
+	"tray": {
+		"menu": {
+			"downloadFromClipboard": "Télécharger depuis le presse-papiers",
+			"open": "Ouvrir Arroxy",
+			"quit": "Quitter Arroxy",
+			"statusActive_many": "{{count}} de téléchargements · {{percent}}%",
+			"statusActive_one": "1 téléchargement · {{percent}}%",
+			"statusActive_other": "{{count}} téléchargements · {{percent}}%",
+			"statusIdle": "Inactif"
+		},
+		"tooltip": "Arroxy"
+	},
+	"update": {
+		"copied": "Commande copiée dans le presse-papiers",
+		"copy": "Copier la commande dans le presse-papiers",
+		"dismiss": "Masquer la bannière de mise à jour",
+		"download": "Télécharger ↗",
+		"downloadDmg": "Télécharger le DMG ↗",
+		"downloading": "Téléchargement…",
+		"install": "Installer et redémarrer",
+		"installFailed": "Échec de la mise à jour",
+		"message": {
+			"generic": "Arroxy {{version}} est disponible — tu as {{currentVersion}}.",
+			"homebrew": "Arroxy {{version}} est disponible — mets à jour avec Homebrew.",
+			"macosDirect": "Arroxy {{version}} est disponible — télécharge le nouveau DMG.",
+			"macosDirectHomebrew": "Arroxy {{version}} est disponible — télécharge le DMG ou passe à Homebrew.",
+			"portable": "Arroxy {{version}} est disponible — télécharge la nouvelle version."
+		},
+		"retry": "Réessayer",
+		"runAndRestart": "Exécuter et redémarrer",
+		"upgrading": "Mise à jour…"
+	},
+	"videoCard": {
+		"chapters_many": "{{count}} de chapitres",
+		"chapters_one": "{{count}} chapitre",
+		"chapters_other": "{{count}} chapitres",
+		"titlePlaceholder": "Chargement…"
+	},
+	"videoCodec": {
+		"auto": "Auto",
+		"description": "Quel codec prendre en premier parmi les flux de même hauteur. Auto garde l’ordre propre à yt-dlp, qui favorise l’AV1, le plus léger ; le H.264 passe sur les anciennes TV et les anciens téléphones.",
+		"h264": "H.264 en premier",
+		"label": "Codec vidéo",
+		"smartTv": "TV connectée prend toujours le H.264.",
+		"vp9": "VP9 en premier"
+	},
+	"wizard": {
+		"bulk": {
+			"acceptedCount": "Prêtes",
+			"description": "Collez des URLs de vidéos, playlists, chaînes, recherches ou audio. Arroxy nettoiera les doublons avant la mise en file.",
+			"emptyPreview": "Collez une ou plusieurs URLs pour prévisualiser le lot.",
+			"ignoredCount": "Ignorées",
+			"needsAtLeastOne": "Ajoutez au moins une URL prise en charge pour continuer.",
+			"reject": {
+				"duplicate": "Doublon"
+			},
+			"textareaLabel": "Liste d’URLs",
+			"textareaPlaceholder": "https://video.example/one\nhttps://video.example/two\nhttps://video.example/three",
+			"title": "URLs en lot"
+		},
+		"confirm": {
+			"addToQueue": "+ File",
+			"addToQueueTooltip": "Démarre quand les autres téléchargements terminent — bande passante complète",
+			"itemsValueAudio_many": "{{count}} sur {{total}} pistes",
+			"itemsValueAudio_one": "{{count}} sur {{total}} piste",
+			"itemsValueAudio_other": "{{count}} sur {{total}} pistes",
+			"itemsValueBulk_many": "{{count}} URLs sur {{total}}",
+			"itemsValueBulk_one": "{{count}} URL sur {{total}}",
+			"itemsValueBulk_other": "{{count}} URLs sur {{total}}",
+			"itemsValue_many": "{{count}} sur {{total}} vidéos",
+			"itemsValue_one": "{{count}} sur {{total}} vidéo",
+			"itemsValue_other": "{{count}} sur {{total}} vidéos",
+			"labelAudio": "Audio",
+			"labelBulk": "URLs en lot",
+			"labelItems": "Éléments",
+			"labelPlaylist": "Liste de lecture",
+			"labelPreset": "Qualité",
+			"labelSaveTo": "Dossier",
+			"labelSize": "Taille",
+			"labelSubtitles": "Sous-titres",
+			"labelVideo": "Vidéo",
+			"landIn": "Ton fichier atterrira dans",
+			"landInMultiProfile_many": "Ils atterriront dans les {{count}} de destinations ci-dessous",
+			"landInMultiProfile_one": "Il atterrira dans la destination ci-dessous",
+			"landInMultiProfile_other": "Ils atterriront dans les {{count}} destinations ci-dessous",
+			"nothingToDownload": "Le profil « Sous-titres uniquement » est actif, mais aucune langue de sous-titres n’est sélectionnée — rien ne sera téléchargé.",
+			"profileBreakdownCount_many": "{{count}} d’éléments",
+			"profileBreakdownCount_one": "{{count}} élément",
+			"profileBreakdownCount_other": "{{count}} éléments",
+			"profileBreakdownHeading": "Profils de ce lot",
+			"pullIt": "Récupère-le ! ↓",
+			"pullItTooltip": "Démarre tout de suite — en parallèle des autres téléchargements actifs",
+			"readyHeadline": "Prêt à le récupérer !",
+			"sizeUnknown": "Inconnue",
+			"subtitleEmbedAudioOnly": "Subtitle embed remplacé par sidecar — les pistes audio ne prennent pas en charge les flux de sous-titres embarqués.",
+			"subtitleEmbedForcesMkv": "Les sous-titres intégrés à la vidéo nécessitent un fichier MKV, ce téléchargement est donc enregistré en .mkv.",
+			"subtitlesNone": "—",
+			"thumbnailEmbedNotSupported": "Thumbnail embed ignoré — le container de sortie ne le prend pas en charge."
+		},
+		"folder": {
+			"custom": "Personnalisé…",
+			"desktop": "Bureau",
+			"documents": "Documents",
+			"downloads": "Téléchargements",
+			"heading": "Enregistrer dans",
+			"home": "Dossier personnel",
+			"music": "Musique",
+			"pictures": "Images",
+			"subfolder": {
+				"invalid": "Le nom contient des caractères invalides",
+				"placeholder": "p. ex. cours",
+				"toggle": "Enregistrer dans un sous-dossier"
+			},
+			"videos": "Films"
+		},
+		"formats": {
+			"audio": "Audio",
+			"audioLanguage": "Langue audio",
+			"audioLanguageCount_many": "{{count}} de langues",
+			"audioLanguageCount_one": "{{count}} langue",
+			"audioLanguageCount_other": "{{count}} langues",
+			"bitrateValue": "Débit : {{bitrate}}",
+			"botWall": {
+				"bodyDisabled": "Les cookies sont configurés mais désactivés. Activez-les et réessayez pour obtenir la liste complète, ou changez de réseau et réessayez.",
+				"bodyEnabled": "Même avec les cookies, YouTube a limité cette analyse. Réessayez plus tard ou changez de réseau.",
+				"bodyExplore": "YouTube a limité cette requête. Réessayez plus tard ou changez de réseau.",
+				"bodyUnconfigured": "La liste des formats est peut-être incomplète. Configurez les cookies dans les paramètres avancés, ou changez de réseau et réessayez.",
+				"enableRetryCta": "Activer les cookies et réessayer",
+				"heading": "YouTube a limité cette analyse",
+				"retryCta": "Réessayer"
+			},
+			"convert": {
+				"bitrate": "Débit",
+				"bitrateCopyHint": "Une source déjà en {{target}} conserve son propre flux et son débit : elle est copiée, sans réencodage.",
+				"copyLabel": "{{target}} {{bitrate}} kbit/s, sans réencodage",
+				"copyLabelNoBitrate": "{{target}}, sans réencodage",
+				"copyNote": "{{kbps}} kbit/s comme dans la source : le flux est déjà en {{target}}, il est donc copié, sans réencodage",
+				"copyNoteNoBitrate": "Comme dans la source : le flux est déjà en {{target}}, il est donc copié, sans réencodage",
+				"label": "Convertir",
+				"lossyLabel": "{{target}} {{bitrate}} kbps",
+				"sourceKbps": "Source : {{kbps}} kbit/s",
+				"wavLabel": "WAV (uncompressed)"
+			},
+			"cookiesError": {
+				"currentModeBrowser": "Navigateur",
+				"currentModeExplore": "Connexion Explorer",
+				"currentModeFile": "Fichier",
+				"currentModeLabel": "Source des cookies",
+				"dpapi": {
+					"docsLinkLabel": "Documentation yt-dlp (issue #10927)",
+					"explanation": "Chrome 127 et versions ultérieures chiffrent les cookies d'une façon que les autres applications ne peuvent pas lire sur Windows. Essayez l'une des solutions ci-dessous.",
+					"fixFileBody": "Exportez les cookies depuis Chrome avec une extension de navigateur, puis passez cette application en mode Fichier et sélectionnez le fichier exporté.",
+					"fixFileLabel": "Exporter cookies.txt",
+					"fixFirefoxBody": "Firefox n'utilise pas App-Bound Encryption. Ouvrez les paramètres des cookies et choisissez Firefox dans la liste des navigateurs.",
+					"fixFirefoxLabel": "Passer à Firefox",
+					"fixUnsafeBody": "Ajoutez --disable-features=LockProfileCookieDatabase au raccourci de lancement de Chrome. Avertissement : cela invalide les cookies chiffrés précédemment, vous serez donc déconnecté de tous les sites et devrez vous reconnecter.",
+					"fixUnsafeLabel": "Lancer Chrome avec App-Bound Encryption désactivée",
+					"heading": "Cookies Chrome bloqués par le chiffrement Windows"
+				},
+				"explanationBrowser": "Les cookies sont lus directement depuis le navigateur. Si le navigateur est en cours d'exécution, sa base de données de cookies est peut-être verrouillée (famille Chromium). Le navigateur doit également être connecté à YouTube. Essayez de fermer le navigateur, d'en choisir un autre, de passer en mode Fichier ou de désactiver les cookies.",
+				"explanationFile": "Votre fichier de cookies est peut-être vide, expiré ou dans un mauvais format (Arroxy a besoin d’un fichier Netscape cookies.txt). Essayez de ré-exporter les cookies, de choisir un autre fichier, de passer en mode Navigateur ou de désactiver les cookies.",
+				"exploreOffer": {
+					"body": "Connectez-vous dans Explorer et Arroxy réessaiera.",
+					"cta": "Se connecter dans Explorer",
+					"heading": "Cette vidéo peut nécessiter un compte YouTube"
+				},
+				"exploreRefused": {
+					"body": "Arroxy a déjà essayé en étant connecté via Explorer, se reconnecter ne servirait donc à rien. Le site rencontre peut-être un problème, ou ce compte ne peut pas l’ouvrir. Réessayez plus tard.",
+					"heading": "Le site a refusé même avec votre connexion dans Explorer"
+				},
+				"exploreReuse": {
+					"body": "Vous êtes connecté à Explorer, mais les téléchargements n'utilisent pas cette connexion pour le moment.",
+					"cta": "Utiliser ma connexion Explorer et réessayer",
+					"heading": "Cette vidéo peut nécessiter un compte YouTube"
+				},
+				"exploreSignIn": {
+					"body": "Si cette vidéo nécessite un compte YouTube, connectez-vous dans Explorer et réessayez. Arroxy n’utilise cette connexion que lorsqu’un téléchargement en a besoin.",
+					"cta": "Se connecter dans Explorer",
+					"heading": "Cette vidéo peut nécessiter un compte YouTube"
+				},
+				"exploreSignedIn": {
+					"body": "Si cette vidéo nécessite un compte, Arroxy utilise automatiquement votre connexion Explorer. Elle peut être indisponible pour une autre raison.",
+					"heading": "Connecté à Explorer"
+				},
+				"exploreSite": {
+					"heading": "Ce lien peut nécessiter un compte {{host}}",
+					"offerBody": "Connectez-vous à {{host}} dans Explorer et réessayez.",
+					"signInBody": "Connectez-vous à {{host}} dans Explorer et réessayez. Arroxy n’utilise cette connexion que lorsqu’un téléchargement en a besoin."
+				},
+				"heading": "Les cookies pourraient être en cause",
+				"needsCookies": {
+					"body": "Arroxy n'a pas pu accéder à cette vidéo sans authentification. Configure les cookies dans les paramètres avancés — pointe-les vers un navigateur auquel tu es déjà connecté, ou importe un fichier cookies.txt.",
+					"heading": "Ce site nécessite une connexion"
+				},
+				"openSettingsCta": "Ouvrir les paramètres des cookies",
+				"otherCookiesCta": "Utiliser plutôt un fichier de cookies ou un navigateur…"
+			},
+			"drc": {
+				"description": "Atténue les passages forts et renforce les passages faibles, pour les haut-parleurs et les pièces bruyantes.",
+				"label": "Égaliser le volume (DRC)",
+				"tag": "Volume égalisé"
+			},
+			"fit": {
+				"mp4Unavailable": "Ton profil est TV connectée (H.264). Cette vidéo ne propose pas de H.264, le flux le plus proche est donc sélectionné.",
+				"noVideo": "Ce lien ne contient pas de vidéo, l’audio est donc sélectionné.",
+				"subtitlesMissing": "Votre profil demande des sous-titres en {{languages}}. Cette vidéo n’en a pas.",
+				"tierAbove": "Votre profil demande du {{wanted}}p. Cette vidéo n’a rien d’aussi petit, {{picked}}p est donc sélectionné.",
+				"tierAbovePassedOver": "Votre profil demande du {{wanted}}p. Les flux plus petits de cette vidéo ne correspondent pas au reste de votre profil, {{picked}}p est donc sélectionné.",
+				"tierBelowTakeable": "Votre profil demande du {{wanted}}p. Cette vidéo n’a pas de {{wanted}}p utilisable, {{picked}}p est donc sélectionné.",
+				"tierPassedOverAiUpscaled": "Votre profil demande du {{wanted}}p. Le {{wanted}}p de cette vidéo est agrandi par IA, le {{picked}}p d’origine est donc sélectionné.",
+				"tierPassedOverH264": "Votre profil demande du {{wanted}}p en H.264. Cette vidéo n’a du {{wanted}}p que dans d’autres codecs, {{picked}}p en H.264 est donc sélectionné.",
+				"tierPassedOverProfile": "Votre profil demande du {{wanted}}p. Le {{wanted}}p de cette vidéo ne correspond pas au reste de votre profil, {{picked}}p est donc sélectionné.",
+				"webmUnavailable": "Ton profil demande du WebM. Les flux choisis pour cette vidéo contiennent du {{codec}}, que WebM ne peut pas contenir, le type de fichier est donc Auto."
+			},
+			"footer": {
+				"addToQueue": "Ajouter à la file sans démarrer",
+				"download": "Télécharger",
+				"moreActions": "Plus d’options de téléchargement",
+				"subtitlesRequired": "Choisissez au moins une langue de sous-titres."
+			},
+			"keepAudio": "Garder tel quel",
+			"keepAudioMeta": "Audio intégré",
+			"kind": {
+				"audio": "Audio uniquement",
+				"label": "Que télécharger",
+				"subtitles": "Sous-titres uniquement",
+				"video": "Vidéo + audio",
+				"videoOnly": "Vidéo, sans audio"
+			},
+			"loadingAria": "Chargement des formats",
+			"loadingHint": "Veuillez patienter pendant l’analyse — les playlists et les recherches peuvent prendre un moment.",
+			"marker": {
+				"aiDubbed": "Doublé par IA",
+				"aiUpscaled": "Agrandi par IA",
+				"audioDescription": "Audiodescription",
+				"damaged": "Endommagé",
+				"enhancedBitrate": "Débit amélioré",
+				"original": "Original",
+				"spatialAudio": "Audio spatial",
+				"vr": "360° / VR",
+				"watermarked": "Filigrané"
+			},
+			"noAudio": "Sans audio",
+			"profile": {
+				"calloutBody": "Votre profil actif présélectionne les flux pour vous. Changez de profil depuis le menu, ou utilisez le crayon pour en ajuster un sans quitter ce téléchargement.",
+				"calloutTitle": "Les formats partent de votre profil",
+				"closestTag": "Le plus proche du profil",
+				"edit": "Modifier {{name}}",
+				"keepEdits": "Garder mes modifications",
+				"menuDescription": "Pour ce téléchargement uniquement. Votre profil par défaut reste inchangé.",
+				"preselected": "Présélectionné d’après",
+				"resetAll": "Tout réinitialiser",
+				"switchBody": "Vous avez modifié {{areas}} pour ce téléchargement. « {{profile}} » choisit la vidéo et l’audio dans tous les cas. Garder vos autres modifications, ou tout réinitialiser selon le profil ?",
+				"switchTitle": "Changer de profil ?",
+				"tag": "Profil",
+				"updatedBody": "Vous avez modifié {{areas}} pour ce téléchargement. Le profil mis à jour choisit la vidéo et l’audio dans tous les cas. Garder vos autres modifications, ou tout réinitialiser selon le profil ?",
+				"updatedTitle": "Utiliser le profil mis à jour ?"
+			},
+			"quality": {
+				"high": "Haute qualité",
+				"low": "Basse qualité",
+				"medium": "Qualité moyenne"
+			},
+			"rateLimit": {
+				"heading": "{{site}} limite cette connexion",
+				"leadDegraded": "La liste des formats est peut-être incomplète.",
+				"leadFailed": "{{site}} a refusé cette requête pour le moment.",
+				"retryCta": "Réessayer",
+				"sessionNote": "{{site}} peut maintenir cette limite jusqu’à une heure.",
+				"tryNowCta": "Essayer maintenant",
+				"waitOver": "L’attente est terminée, vous pouvez réessayer.",
+				"waitUntil": "Arroxy attend jusqu’à {{time}} avant de solliciter de nouveau {{site}}, le temps que la limite se lève."
+			},
+			"resolutionUnknown": "Résolution inconnue",
+			"savesAs": {
+				"label": "Enregistrer en",
+				"reset": "WebM ne peut pas contenir de {{codec}}, le type de fichier est donc revenu à Auto.",
+				"value": "Enregistré en .{{ext}}"
+			},
+			"sizeUnknown": "Taille inconnue",
+			"skipToConfirm": "Passer à la confirmation",
+			"skipToConfirmTooltip": "Utilise tes préférences enregistrées pour toutes les étapes restantes. Pour modifier un réglage, continue étape par étape — ton choix sera sauvegardé pour la prochaine fois.",
+			"sniffing": "Recherche des meilleurs formats pour toi…",
+			"total": "Total",
+			"video": "Vidéo",
+			"withAudio": "avec audio"
+		},
+		"listPrompt": {
+			"backgroundHint": "Avec {{profileName}}. Au-delà de {{count}} vidéos, Téléchargements demande combien en prendre.",
+			"backgroundLabel": "Télécharger en arrière-plan",
+			"escOnly": "Échap annule.",
+			"firstHint": "Exactement les {{count}} premières, avec {{profileName}}.",
+			"firstLabel": "Télécharger les premières :",
+			"interactiveHint": "Choisissez parmi les {{count}} premières vidéos (ou changez le nombre à l’étape suivante), puis configurez le téléchargement.",
+			"interactiveLabel": "Téléchargement interactif…",
+			"limitHint": "Combien de vidéos prendre dans la liste : la première option demande au-delà de ce nombre, la deuxième en prend exactement autant. Identique à Réglages › Éléments de playlist à scanner.",
+			"limitLabel": "Limite",
+			"mixNote": "Un Mix change à chaque ouverture.",
+			"pickLoadAfter": "premières pour choisir.",
+			"pickLoadBefore": "Charger les",
+			"pickLoadNote": "Vous pourrez le changer à l’étape suivante.",
+			"pickTitle": {
+				"album": "Choisir dans cet album",
+				"liked": "Choisir dans vos vidéos « J’aime »",
+				"mix": "Choisir dans ce Mix",
+				"playlist": "Choisir dans cette playlist",
+				"uploads": "Choisir dans les vidéos mises en ligne de cette chaîne",
+				"watchLater": "Choisir dans À regarder plus tard"
+			},
+			"title": {
+				"album": "Télécharger depuis cet album",
+				"liked": "Télécharger depuis vos vidéos « J’aime »",
+				"mix": "Télécharger depuis ce Mix",
+				"playlist": "Télécharger depuis cette playlist",
+				"uploads": "Télécharger depuis les vidéos mises en ligne de cette chaîne",
+				"watchLater": "Télécharger depuis À regarder plus tard"
+			},
+			"videoHint": "Seulement la vidéo ouverte, avec {{profileName}}. La liste n’est pas chargée.",
+			"videoLabel": "Seulement cette vidéo",
+			"videoPickHint": "Configurez seulement la vidéo ouverte. La liste n’est pas chargée.",
+			"withProfile": "Avec {{profileName}}"
+		},
+		"output": {
+			"embedChapters": {
+				"description": "Marqueurs de chapitres navigables dans tout lecteur moderne.",
+				"label": "Intégrer les chapitres",
+				"short": "chapitres"
+			},
+			"embedMetadata": {
+				"description": "Titre, artiste, description et date de mise en ligne écrits dans le fichier.",
+				"label": "Intégrer les métadonnées",
+				"short": "métadonnées"
+			},
+			"embedThumbnail": {
+				"description": "Pochette dans le fichier. Les vidéos WebM seront remuxées en MKV ; ignoré quand les sous-titres sont intégrés.",
+				"label": "Intégrer la miniature",
+				"short": "pochette"
+			},
+			"writeDescription": {
+				"description": "Enregistre la description de la vidéo en fichier .description à côté du téléchargement.",
+				"label": "Enregistrer la description",
+				"short": "fichier de description"
+			},
+			"writeM3u": {
+				"description": "Enregistre une playlist .m3u à côté des vidéos pour les ouvrir dans l’ordre dans votre lecteur.",
+				"label": "Générer un fichier playlist .m3u"
+			},
+			"writeThumbnail": {
+				"description": "Enregistre la miniature en fichier .jpg à côté du téléchargement.",
+				"label": "Enregistrer la miniature",
+				"short": "fichier de miniature"
+			}
+		},
+		"part": {
+			"calloutBody": "Passez sur « Partie » dans la carte de la vidéo pour choisir un début et une fin, ou un chapitre, et ne téléchargez que ce passage.",
+			"calloutTitle": "Téléchargez seulement une partie d’une vidéo",
+			"chapterUntitled": "Chapitre {{number}}",
+			"chapters": "Chapitres",
+			"connectionsNote": "Une partie se télécharge via ffmpeg : vos connexions de téléchargement et vos réglages de cadence ne s'appliquent donc pas.",
+			"downloadBlocked": "Corrigez d'abord le début et la fin de la partie.",
+			"end": "Fin",
+			"error": {
+				"endBeyondDuration": "La vidéo se termine à {{duration}}.",
+				"endInvalid": "Saisissez la fin au format h:mm:ss, m:ss ou en secondes.",
+				"startInvalid": "Saisissez le début au format h:mm:ss, m:ss ou en secondes.",
+				"startNotBeforeEnd": "Le début doit précéder la fin."
+			},
+			"exactCut": {
+				"hint": "Désactivé : chaque coupe tombe sur l'image clé la plus proche, qui peut se trouver à quelques secondes du temps saisi.",
+				"label": "Coupe exacte (réencode, plus lent)"
+			},
+			"length": "{{length}} sur {{duration}}",
+			"part": "Partie",
+			"rangeLabel": "Partie de la vidéo",
+			"start": "Début",
+			"subtitlesFullLength": "vidéo entière",
+			"summary": "Partie {{start}}–{{end}}",
+			"switchLabel": "Quelle partie de la vidéo",
+			"timeHint": "h:mm:ss, m:ss ou secondes",
+			"totalEstimate": "Partie, estimée",
+			"unavailableDuration": "Cette vidéo n'indique pas sa durée, elle ne peut donc être téléchargée qu'en entier.",
+			"unavailableSubtitles": "Les sous-titres couvrent toujours la vidéo entière.",
+			"urlStart": "Votre lien commence à {{time}}",
+			"useUrlStart": "Utiliser comme début",
+			"whole": "Vidéo entière",
+			"wholeTrack": "Piste entière"
+		},
+		"playlist": {
+			"allRemovedDescription": "Restaurez-les pour continuer.",
+			"allRemovedTitle": "Tous les éléments ont été supprimés",
+			"alreadyDownloaded": "Déjà téléchargé",
+			"bulkCappedDesc_many": "Elles en comptent davantage. Pour choisir combien, collez chaque lien séparément.",
+			"bulkCappedDesc_one": "Elle en compte davantage. Pour choisir combien, collez son lien seul.",
+			"bulkCappedDesc_other": "Elles en comptent davantage. Pour choisir combien, collez chaque lien séparément.",
+			"bulkCappedTitle_many": "{{count}} de listes sont limitées à {{limit}} vidéos chacune",
+			"bulkCappedTitle_one": "La liste « {{title}} » est limitée à {{limit}} vidéos",
+			"bulkCappedTitle_other": "{{count}} listes sont limitées à {{limit}} vidéos chacune",
+			"bulkHeading": "URLs en lot",
+			"bulkMetadataOptional": "Pas besoin d'attendre — les fichiers mis en file d'attente recevront quand même leurs vrais noms au téléchargement.",
+			"bulkMetadataResolving": "Récupération des détails vidéo… {{done}}/{{total}}",
+			"bulkRowFailed": "Détails indisponibles",
+			"bulkRowResolving": "Récupération des détails",
+			"bulkRowWaiting": "En attente",
+			"durationUnknown": "live",
+			"heading": "Éléments de la Playlist",
+			"headingGeneric": "Vidéos à télécharger",
+			"itemCountAudio_many": "{{count}} de pistes",
+			"itemCountAudio_one": "{{count}} piste",
+			"itemCountAudio_other": "{{count}} pistes",
+			"itemCountBulk_many": "{{count}} d’URLs",
+			"itemCountBulk_one": "{{count}} URL",
+			"itemCountBulk_other": "{{count}} URLs",
+			"itemCount_many": "{{count}} de vidéos",
+			"itemCount_one": "{{count}} vidéo",
+			"itemCount_other": "{{count}} vidéos",
+			"loadingItems": "Récupération de la Playlist…",
+			"loadingItemsGeneric": "Récupération des vidéos…",
+			"loadingLimitHint": "Limité aux {{count}} premiers éléments",
+			"loadingPagesFound_many": "{{count}} de pages trouvées",
+			"loadingPagesFound_one": "{{count}} page trouvée",
+			"loadingPagesFound_other": "{{count}} pages trouvées",
+			"loadingPhaseItems": "Collecte des vidéos",
+			"loadingPhasePages": "Analyse des pages de la chaîne",
+			"multiProfileEntry": "Attribuer des profils par élément",
+			"multiProfileEntryTooltip": "Ignore Qualité, SponsorBlock, Sortie et Enregistrer — attribue à la place un profil de téléchargement par élément",
+			"nestedPlaylistBadge": "Liste de lecture",
+			"nestedPlaylistHint_many": "{{count}} de ces éléments sont des listes de lecture, pas des vidéos — collez leurs liens un par un pour les télécharger.",
+			"nestedPlaylistHint_one": "{{count}} de ces éléments est une liste de lecture, pas une vidéo — collez son lien séparément pour la télécharger.",
+			"nestedPlaylistHint_other": "{{count}} de ces éléments sont des listes de lecture, pas des vidéos — collez leurs liens un par un pour les télécharger.",
+			"noSelection": "Sélectionnez au moins une vidéo pour continuer",
+			"probeLimitAlertDesc": "Arroxy a trouvé plus de {{count}} éléments, donc la limite de scan actuelle masque le reste.",
+			"probeLimitAlertTitle": "Le scan de la playlist est limité",
+			"probeLimitAlertTitleGeneric": "L’analyse est limitée",
+			"rangeApply": "Appliquer la plage",
+			"rangeFrom": "De",
+			"rangeTo": "À",
+			"removeFromListCount_many": "Supprimer {{count}} de la liste",
+			"removeFromListCount_one": "Supprimer {{count}} de la liste",
+			"removeFromListCount_other": "Supprimer {{count}} de la liste",
+			"removedCount_many": "{{count}} supprimé(s)",
+			"removedCount_one": "{{count}} supprimé(s)",
+			"removedCount_other": "{{count}} supprimé(s)",
+			"restore": "Restaurer",
+			"selectAll": "Tout sélectionner",
+			"selectNone": "Tout désélectionner",
+			"selectedCount_many": "{{count}} sélectionnées",
+			"selectedCount_one": "{{count}} sélectionnée",
+			"selectedCount_other": "{{count}} sélectionnées",
+			"sortApi": "Ordre de la liste",
+			"sortFetchingDates": "Récupération des dates de mise en ligne…",
+			"sortLabel": "Trier",
+			"sortUploadAsc": "Plus anciens d'abord",
+			"sortUploadDesc": "Plus récents d'abord",
+			"syncApply": "Appliquer la synchronisation",
+			"syncChange": "Changer de dossier…",
+			"syncFoundDesc": "{{n}} de ces vidéos sont déjà dans {{dir}}. Synchroniser pour télécharger uniquement les nouvelles ?",
+			"syncFoundTitle": "Déjà dans le dossier",
+			"syncNoneDesc": "Aucune vidéo de cette playlist n’a été trouvée dans {{dir}}.",
+			"syncNoneDescGeneric": "Aucune vidéo de cette source n’a été trouvée dans {{dir}}.",
+			"syncNoneTitle": "Rien de téléchargé pour le moment",
+			"syncScanning": "Vérification du dossier…",
+			"thumbnailAlt": "Miniature de la vidéo"
+		},
+		"playlistPresets": {
+			"heading": "Choisir la qualité pour le lot",
+			"itemCount_many": "{{count}} d’éléments",
+			"itemCount_one": "{{count}} élément",
+			"itemCount_other": "{{count}} éléments",
+			"subhead": "Chaque vidéo résout le niveau choisi indépendamment — les playlists hétérogènes fonctionnent sans surprise."
+		},
+		"playlistProfiles": {
+			"assignTriggerEmpty": "Attribuer un profil",
+			"assignTrigger_many": "Attribuer à {{count}} vidéos",
+			"assignTrigger_one": "Attribuer à {{count}} vidéo",
+			"assignTrigger_other": "Attribuer à {{count}} vidéos",
+			"columnDuration": "Durée",
+			"columnProfile": "Profil",
+			"editProfile": "Modifier {{name}}",
+			"empty": "Aucun élément ne correspond à ce filtre",
+			"filterChip": "{{name}} · {{count}}",
+			"filtersLabel": "Filtres de profil",
+			"heading": "Attribuer des profils de téléchargement",
+			"menuDescription_many": "Choisissez le profil de ces {{count}} vidéos.",
+			"menuDescription_one": "Choisissez le profil de cette vidéo.",
+			"menuDescription_other": "Choisissez le profil de ces {{count}} vidéos.",
+			"selectedSummary": "{{selected}} sur {{total}} sélectionné(s)"
+		},
+		"profileEditor": {
+			"action": {
+				"changeGlobalShort": "Modifier le global",
+				"chooseFolder": "Choisir le dossier de destination",
+				"chooseIcon": "Choisir l'icône du profil",
+				"removeLanguage": "Supprimer {{code}}",
+				"reset": "Réinitialiser le profil",
+				"resetDisabledHint": "Ce profil utilise déjà les paramètres intégrés",
+				"resetHint": "Restaurer les paramètres intégrés du profil",
+				"save": "Enregistrer le profil",
+				"setOverride": "Définir une dérogation de profil",
+				"setOverrideShort": "Définir une dérogation",
+				"useGlobalDefault": "Utiliser la valeur globale",
+				"useLanguageCode": "Utiliser le code de langue « {{code}} »"
+			},
+			"advanced": "Avancé",
+			"appSetting": "Utiliser le réglage de l'appli ({{value}})",
+			"audioFormat": {
+				"best": "Meilleur",
+				"wav": "WAV"
+			},
+			"audioQuality": {
+				"128": "Jusqu'à 128K",
+				"192": "Jusqu'à 192K",
+				"320": "Jusqu'à 320K",
+				"best": "Meilleure qualité"
+			},
+			"defaultName": "Nouveau profil",
+			"destination": {
+				"defaultFolder": "Dossier de téléchargements par défaut",
+				"defaultFolderWithSubfolder": "Dossier de téléchargements par défaut / {{subfolder}}",
+				"global": "Destination globale",
+				"globalActive": "Actif",
+				"globalInherited": "Hérité",
+				"override": "Dérogation de profil",
+				"overrideChoosing": "Choisir un dossier",
+				"overrideNone": "Aucune dérogation",
+				"overrideNoneNote": "Aucune dérogation définie. Ce profil utilise la destination globale ci-dessus.",
+				"overrideSet": "Remplace le global",
+				"overrideSetNote": "Ce profil enregistre dans sa propre racine avant l'ajout du sous-dossier.",
+				"resolved": "Destination résolue"
+			},
+			"dialogDescription": "Une configuration réutilisable pour le téléchargement rapide, les URL en lot et les playlists.",
+			"dialogTitle": "Profil de téléchargement",
+			"error": {
+				"changeGlobalDestination": "Impossible de modifier la destination globale.",
+				"folderPicker": "Impossible d'ouvrir le sélecteur de dossier. Saisissez le chemin manuellement.",
+				"reset": "Impossible de réinitialiser les paramètres du profil.",
+				"save": "Impossible d'enregistrer les paramètres du profil."
+			},
+			"field": {
+				"delivery": "Livraison",
+				"fileType": "Type de fichier",
+				"goal": "Optimiser pour",
+				"icon": "Icône du profil",
+				"languages": "Langues",
+				"name": "Nom du profil",
+				"nameAndIcon": "Nom et icône du profil",
+				"nativeAudio": "Audio natif",
+				"overridePath": "Chemin de la dérogation de profil",
+				"quality": "Qualité",
+				"resolution": "Résolution",
+				"source": "Source",
+				"subfolderName": "Nom du sous-dossier",
+				"subtitleDownloads": "Téléchargements de sous-titres",
+				"subtitleDownloadsDescription": "Les profils demandent des codes de langue ; la disponibilité est vérifiée pour chaque URL."
+			},
+			"goal": {
+				"bestPicture": {
+					"description": "Le plus net à taille égale. Les anciens téléviseurs, QuickTime et certains éditeurs ne peuvent pas le lire.",
+					"name": "Meilleure image",
+					"tag": "AV1 · VP9"
+				},
+				"smartTv": {
+					"description": "Se lit sur les téléviseurs, les téléphones, WhatsApp, QuickTime et les éditeurs vidéo. YouTube ne propose le H.264 que jusqu'à 1080p.",
+					"name": "TV connectée",
+					"tag": "MP4 · H.264"
+				}
+			},
+			"icon": {
+				"archive": "Archive",
+				"audio": "Audio",
+				"captions": "Sous-titres",
+				"classes": "Cours",
+				"clip": "Clip",
+				"controls": "Réglages",
+				"download": "Téléchargement",
+				"music": "Musique",
+				"podcast": "Podcast",
+				"video": "Vidéo"
+			},
+			"mediaMode": {
+				"audioOnly": {
+					"description": "Musique ou podcasts"
+				},
+				"subtitlesOnly": {
+					"description": "Fichiers de sous-titres uniquement"
+				},
+				"videoAudio": {
+					"description": "Fichiers vidéo normaux"
+				},
+				"videoOnly": {
+					"description": "Vidéo muette uniquement"
+				}
+			},
+			"note": {
+				"autoCaptionsSrt": "Les sous-titres automatiques seront enregistrés en SRT plutôt qu'en ASS.",
+				"noLanguageMatches": "Aucune langue correspondante",
+				"noSubtitles": "Aucun fichier de sous-titres ni piste intégrée ne sera demandé pour ce profil.",
+				"searchLanguages": "Rechercher par nom ou code de langue",
+				"skippedForOutputType": "Ignoré pour ce type de sortie.",
+				"subtitleLanguagesRequired": "Choisissez au moins une langue.",
+				"subtitleLanguagesRequiredOrOff": "Choisissez au moins une langue ou désactivez le téléchargement des sous-titres.",
+				"subtitlesOnly": "Ce profil ne met en file d'attente que des fichiers de sous-titres. La vidéo, l'audio, SponsorBlock et la conversion média sont ignorés."
+			},
+			"panel": {
+				"advanced": {
+					"description": "Les profils héritent de la destination globale sauf si vous définissez une dérogation de profil.",
+					"title": "Options avancées"
+				},
+				"downloadType": {
+					"description": "Choisissez la façon principale dont vous voulez télécharger.",
+					"title": "Type de téléchargement"
+				},
+				"identity": {
+					"description": "Nom et icône affichés dans le téléchargement rapide, les URL en lot et les listes de profils.",
+					"title": "Identité du profil"
+				},
+				"output": {
+					"enabledCount_many": "{{count}} activées",
+					"enabledCount_one": "{{count}} activées",
+					"enabledCount_other": "{{count}} activées",
+					"title": "Options de sortie"
+				},
+				"sponsorBlock": {
+					"title": "SponsorBlock"
+				}
+			},
+			"placeholder": {
+				"folder": "Choisir un dossier pour ce profil"
+			},
+			"skipped": "Ignoré",
+			"sponsorBlockHint": {
+				"mark": "Marque les segments sponsorisés comme chapitres (non destructif).",
+				"off": "Pas de SponsorBlock — la vidéo est lue telle qu'elle a été mise en ligne.",
+				"remove": "Coupe les segments sponsorisés de la vidéo avec FFmpeg."
+			},
+			"subtitleFormat": {
+				"ass": "ASS",
+				"srt": "SRT",
+				"vtt": "VTT"
+			},
+			"subtitleSource": {
+				"autoOnly": "Générés automatiquement uniquement",
+				"manualAndAuto": "Manuel et automatique",
+				"manualFirst": "Manuel d'abord, puis automatique",
+				"manualOnly": "Manuel uniquement"
+			}
+		},
+		"profileSwitchRow": {
+			"helpAria": "Aide pour {{label}}"
+		},
+		"review": {
+			"areas": {
+				"extras": "extras",
+				"fileName": "nom du fichier",
+				"format": "format",
+				"saveTo": "dossier",
+				"sponsorBlock": "SponsorBlock",
+				"subtitles": "sous-titres"
+			},
+			"callout": {
+				"body": "Les sous-titres, SponsorBlock, les extras comme la miniature, le dossier et le nom du fichier étaient auparavant des étapes séparées. Cliquez sur une ligne pour la modifier.",
+				"title": "Tous les autres réglages sont désormais sur cette page"
+			},
+			"changeFormat": "Changer de format",
+			"changed": "Modifié par rapport à {{profile}} : {{areas}}. S’applique uniquement à ce téléchargement.",
+			"changedFrom": "Modifié par rapport à {{profile}} :",
+			"nextTime": {
+				"action": "Enregistrer comme profil",
+				"defaultName": "{{profile}} (modifié)",
+				"title": "Ce téléchargement utilisait des réglages modifiés. Les réutiliser la prochaine fois ?"
+			},
+			"reset": "Annuler les modifications, revenir à « {{profile}} »",
+			"rows": {
+				"extras": "Extras",
+				"fileName": "Nom du fichier",
+				"saveTo": "Dossier",
+				"sponsorBlock": "SponsorBlock",
+				"subtitles": "Sous-titres"
+			},
+			"rowsHeading": "Tout le reste",
+			"save": {
+				"action": "Enregistrer le profil",
+				"description": "Enregistre ces réglages comme un profil à choisir la prochaine fois. Votre profil Téléchargement rapide reste inchangé.",
+				"failed": "Impossible d’enregistrer le profil.",
+				"nameLabel": "Nom du profil",
+				"saved": "Enregistré comme profil « {{name}} »",
+				"title": "Enregistrer comme profil"
+			},
+			"saveAsProfile": "Enregistrer comme nouveau profil",
+			"update": {
+				"action": "Mettre à jour le profil",
+				"builtinNote": "Ce profil est intégré. Vous pouvez restaurer ses réglages d’origine dans l’onglet Profils.",
+				"description": "Désormais, chaque téléchargement avec ce profil utilisera les nouveaux réglages.",
+				"rows": {
+					"format": "Format"
+				},
+				"title": "Mettre à jour « {{profile}} » ?",
+				"updated": "Profil « {{name}} » mis à jour"
+			},
+			"updateProfile": "Mettre à jour « {{profile}} » avec ces modifications",
+			"value": {
+				"extrasNone": "Aucun",
+				"sponsorBlockOff": "Désactivé",
+				"subtitlesOff": "Désactivés"
+			}
+		},
+		"sponsorblock": {
+			"cat": {
+				"filler": "Remplissage",
+				"intro": "Intro",
+				"music_offtopic": "Musique hors sujet",
+				"outro": "Outro",
+				"preview": "Aperçu",
+				"selfpromo": "Autopromotion",
+				"sponsor": "Sponsor"
+			},
+			"categoriesHeading": "Catégories",
+			"mode": {
+				"mark": "Marquer comme chapitres",
+				"off": "Désactivé",
+				"remove": "Supprimer les segments"
+			},
+			"modeHeading": "Filtrer les sponsors",
+			"modeHint": {
+				"mark": "Marque les segments sponsors comme chapitres (non destructif).",
+				"off": "Pas de SponsorBlock — la vidéo est lue telle qu'elle a été mise en ligne.",
+				"remove": "Supprime les segments sponsors avec FFmpeg."
+			}
+		},
+		"steps": {
+			"confirm": "Confirmer",
+			"folder": "Enregistrer",
+			"formats": "Format",
+			"output": "Sortie",
+			"playlistItems": "Liste de lecture",
+			"playlistItemsGeneric": "Vidéos",
+			"playlistPresets": "Qualité",
+			"playlistProfiles": "Profils",
+			"review": "Examiner",
+			"sponsorblock": "SponsorBlock",
+			"subtitles": "Sous-titres",
+			"url": "URL"
+		},
+		"subtitles": {
+			"autoAssNote": "Les sous-titres automatiques seront enregistrés en SRT au lieu d'ASS — ils sont toujours nettoyés des duplications de cues en cascade de YouTube, ce que notre convertisseur ASS ne peut pas encore reproduire.",
+			"autoBadge": "Auto",
+			"clearAll": "Tout effacer",
+			"embedNote": "Le mode « incorporé » enregistre la sortie en .mkv pour que les pistes de sous-titres soient intégrées de façon fiable.",
+			"format": {
+				"heading": "Format"
+			},
+			"noLanguages": "Aucun sous-titre disponible pour cette vidéo",
+			"noMatches": "Aucune langue ne correspond",
+			"noSelected": "Aucun sous-titre sélectionné",
+			"removeLanguage": "Supprimer {{name}}",
+			"saveMode": {
+				"embed": "Intégrer dans la vidéo",
+				"heading": "Enregistrer en tant que",
+				"sidecar": "À côté de la vidéo",
+				"sidecarNoVideo": "Dans le dossier de téléchargement",
+				"subfolder": "Sous-dossier subtitles/"
+			},
+			"searchPlaceholder": "Rechercher des langues…",
+			"sectionAuto": "Généré automatiquement",
+			"sectionManual": "Manuel"
+		},
+		"tabsNavAria": "Navigation des profils de téléchargement",
+		"url": {
+			"advanced": "Avancé",
+			"autoRemoveCompleted": {
+				"description": "Retire un téléchargement de la liste Téléchargements quelques secondes après sa fin. Les fichiers restent dans votre dossier ; les téléchargements échoués et annulés restent dans la liste.",
+				"label": "Retirer les téléchargements terminés"
+			},
+			"autoRetry": {
+				"description": "Réessaie automatiquement après un incident réseau ou serveur, en attendant plus longtemps avant chaque tentative. Les téléchargements bloqués par le site ne sont jamais réessayés automatiquement.",
+				"label": "Réessayer les téléchargements échoués",
+				"unit": "fois"
+			},
+			"bulkButton": "URLs en lot",
+			"bulkTooltip": "Ajoutez plusieurs URLs et placez-les dans la file.",
+			"clearAria": "Effacer l'URL",
+			"clipboard": {
+				"autofilledLink": "Lien ajouté depuis le presse-papiers",
+				"bulkHint": "Plusieurs liens copiés — ajoutez-les via « URLs en lot »",
+				"dialog": {
+					"cancelButton": "Annuler"
+				},
+				"noLink": "Aucun lien dans le presse-papiers",
+				"readFailed": "Impossible de lire le presse-papiers — collez le lien dans le champ à la place",
+				"replacedLink": "Remplacé par le lien copié",
+				"toggle": "Surveiller le presse-papiers",
+				"toggleDescription": "Remplit automatiquement le champ URL lorsque vous copiez un lien YouTube.",
+				"undo": "Annuler"
+			},
+			"closeToTray": {
+				"toggle": "Masquer dans la barre des tâches à la fermeture",
+				"toggleDescription": "Continuer les téléchargements en arrière-plan après la fermeture de la fenêtre."
+			},
+			"concurrentDownloads": {
+				"description": "Combien d'éléments de la file se téléchargent en même temps. Plus à la fois termine une longue file plus vite, mais augmente le risque que le site vous limite.",
+				"label": "Téléchargements simultanés",
+				"unit": "téléchargements"
+			},
+			"concurrentProbes": {
+				"description": "Nombre de liens dont Arroxy récupère les détails en même temps, avant leur téléchargement. Moins, c’est plus doux pour les sites qui bloquent les connexions très sollicitées. Un lien ouvert dans Téléchargement interactif passe toujours en premier.",
+				"label": "Liens vérifiés en même temps",
+				"unit": "liens"
+			},
+			"cookies": {
+				"banWarning": "Des sites comme YouTube peuvent signaler — et parfois bannir — les comptes dont les cookies sont utilisés par des outils de téléchargement comme Arroxy. Préférez un compte jetable.",
+				"browserHelp": "Lit les cookies directement depuis le navigateur. Le navigateur doit être fermé pour les navigateurs basés sur Chromium.",
+				"browserLabel": "Navigateur",
+				"browserPlaceholder": "Choisir un navigateur…",
+				"choose": "Choisir…",
+				"clear": "Effacer",
+				"enabledButNoBrowser": "Choisissez un navigateur pour utiliser les cookies",
+				"enabledButNoFile": "Choisissez un fichier pour utiliser les cookies",
+				"exploreDescription": "Utilise votre connexion Explorer uniquement quand un téléchargement en a besoin.",
+				"exploreDisabled": "L’onglet Explorer est désactivé : les téléchargements n’utilisent donc pas votre connexion Explorer. Activez-le ci-dessous dans Explorer.",
+				"extensionChrome": "Obtenir cookies.txt EN LOCAL (Chrome)",
+				"extensionFirefox": "cookies.txt (Firefox)",
+				"fileLabel": "Fichier de cookies",
+				"helpLink": "Comment exporter les cookies ?",
+				"openExplore": "Ouvrir Explorer",
+				"placeholder": "Aucun fichier sélectionné",
+				"recommended": "Recommandé",
+				"risk": "Risque : un cookies.txt contient toutes les sessions connectées de ce navigateur — gardez-le privé.",
+				"sourceBrowser": "Navigateur",
+				"sourceExplore": "Connexion Explorer",
+				"sourceFile": "Fichier",
+				"sourceLabel": "Source des cookies",
+				"sourceOff": "Désactivé",
+				"toggleDescription": "Aide pour les vidéos que votre propre compte peut regarder, comme vos vidéos privées."
+			},
+			"downloadConnections": {
+				"description": "Accélère les gros téléchargements en récupérant plusieurs parties d'une vidéo à la fois. Des valeurs élevées augmentent le risque que le site vous limite.",
+				"label": "Connexions de téléchargement",
+				"unit": "connexions"
+			},
+			"downloadList": {
+				"album": "Télécharger l’album…",
+				"liked": "Télécharger les vidéos « J’aime »…",
+				"mix": "Télécharger le Mix…",
+				"playlist": "Télécharger la playlist…",
+				"uploads": "Télécharger les vidéos mises en ligne…",
+				"watchLater": "Télécharger À regarder plus tard…"
+			},
+			"features": {
+				"always": {
+					"audioOnly": "Audio uniquement",
+					"subtitles": "Sous-titres"
+				},
+				"anySite": {
+					"heading": "2000+ sites",
+					"musicPlaylist": "Playlists musicales",
+					"video": "Vidéos",
+					"videoPlaylist": "Playlists vidéo"
+				},
+				"heading": "Ce qu'Arroxy peut récupérer",
+				"youtube": {
+					"channel": "Chaînes",
+					"heading": "YouTube",
+					"music": "Musique",
+					"playlist": "Listes de lecture",
+					"podcast": "Podcasts",
+					"short": "Shorts",
+					"video": "Vidéos"
+				}
+			},
+			"fetchFormatsTooltip": "Assistant pas à pas. Choisissez le format, la qualité et plus encore.",
+			"heading": "Télécharger depuis une URL",
+			"hotkey": {
+				"changeShortcut": "Changer le raccourci",
+				"conflict": "Ce raccourci est déjà utilisé par une autre application — choisissez-en un autre.",
+				"globalLabel": "Raccourci global",
+				"recording": "Appuyez sur les touches…",
+				"reset": "Réinitialiser par défaut",
+				"sectionDescription": "Téléchargez n’importe quel lien copié, depuis n’importe quelle application, sans ouvrir Arroxy.",
+				"sectionTitle": "Raccourci global",
+				"test": "Tester",
+				"toggle": "Activer le raccourci global",
+				"toggleDescriptionDetail": "Copiez un lien vidéo dans n’importe quelle application et appuyez sur le raccourci : Arroxy le met en file d’attente avec votre profil actif, sans changer de fenêtre. Un lien vers une vidéo d’une playlist télécharge la vidéo."
+			},
+			"interactiveDownload": "Téléchargement interactif",
+			"interactiveDownloadAsks": "Téléchargement interactif…",
+			"limitRate": {
+				"activeWarning": "Les téléchargements actifs gardent leur limite actuelle. Pause + Reprendre pour appliquer.",
+				"custom": "Personnalisé…",
+				"customPlaceholder": "ex. 750K ou 1.5M",
+				"description": "Limite la bande passante des téléchargements média. Le rythme des requêtes ci-dessous est souvent le levier le plus fort.",
+				"invalid": "Utilisez un nombre suivi de K ou M (ex. 500K, 1.5M)",
+				"label": "Limite de vitesse de téléchargement",
+				"off": "Désactivé"
+			},
+			"mascotBusy": "Téléchargement en arrière-plan… je peux faire plusieurs choses à la fois 😎",
+			"mascotCollection": "Téléchargement rapide met en file d’attente les éléments chargés avec {{profileName}}. Téléchargement interactif te laisse d’abord inspecter ou sélectionner les éléments.",
+			"mascotIdle": "Dépose un lien et laisse Arroxy le récupérer ✨",
+			"mascotSingle": "Téléchargement rapide lance un téléchargement avec {{profileName}}. Utilise Téléchargement interactif pour des réglages ponctuels.",
+			"mascotVideoInList": "Ce lien désigne une vidéo et la liste qui la contient : téléchargez seulement la vidéo, ou la liste.",
+			"nativeAudioPreference": {
+				"compatible": "Stéréo compatible",
+				"description": "Stéréo ou surround quand un profil choisit l'audio natif. Un profil peut le remplacer.",
+				"label": "Préférence audio native",
+				"surround": "Préférer le surround / Dolby"
+			},
+			"networkPacing": {
+				"description": "Ajoute de petites pauses pendant chaque téléchargement afin qu'Arroxy ne sollicite pas le site de manière trop agressive. Les valeurs sont en secondes.",
+				"fields": {
+					"maxSleepInterval": "Pause avant le début du média : max",
+					"sleepInterval": "Pause avant le début du média : min",
+					"sleepRequests": "Pause entre les vérifications de métadonnées",
+					"sleepSubtitles": "Pause avant les fichiers de sous-titres"
+				},
+				"heading": "Téléchargements en douceur",
+				"presetLabel": "Jusqu'à quel point Arroxy doit-il être prudent ?",
+				"presets": {
+					"balanced": "Équilibré",
+					"careful": "Prudent",
+					"custom": "Personnalisé",
+					"off": "Désactivé"
+				},
+				"summary": "Pauses : {{requests}} entre vérifications, {{downloads}} avant le début du média, {{subtitles}} avant les fichiers de sous-titres.",
+				"tooltip": "Ces pauses se produisent à l'intérieur de chaque téléchargement. Le nombre de téléchargements simultanés se règle séparément, sous « Téléchargements simultanés ».",
+				"tooltips": {
+					"balanced": "Par défaut. Ajoute de courtes pauses entre les requêtes et avant le début du média.",
+					"careful": "Ajoute de plus longues pauses pour les grandes playlists ou les réseaux qui atteignent souvent les limites.",
+					"custom": "Ajustez vous-même les contrôles avancés par téléchargement.",
+					"off": "Utilise uniquement les petites pauses de base qu'Arroxy conserve pour les médias et les sous-titres."
+				},
+				"units": {
+					"seconds": "sec"
+				}
+			},
+			"openedLink": {
+				"added": "Lien ouvert dans Arroxy",
+				"replaced": "Remplacé par le lien ouvert dans Arroxy"
+			},
+			"pasteLink": "Coller le lien",
+			"placeholder": "https://www.youtube.com/watch?v=...",
+			"playlistProbeLimit": {
+				"current": "Limite actuelle : {{count}} éléments",
+				"custom": "Personnalisé…",
+				"customDialogCancel": "Annuler",
+				"customDialogDescription": "Utilisez un nombre entier de {{min}} à {{max}}.",
+				"customDialogSave": "Enregistrer la limite",
+				"customDialogTitle": "Limite de scan de playlist personnalisée",
+				"customValue": "Personnalisé : {{count}} éléments",
+				"description": "Nombre maximum d'entrées qu'Arroxy charge lors de l'ouverture d'une playlist, d'une chaîne ou d'un résultat de recherche.",
+				"invalid": "Utilisez un nombre entier de 1 à 5000",
+				"label": "Éléments de playlist à scanner",
+				"option": "{{count}} éléments"
+			},
+			"playlistScope": {
+				"appLimit": "Utiliser la limite de l’app : {{count}}",
+				"apply": "Appliquer",
+				"applyError": "Impossible d’appliquer cette portée de la liste : {{message}}",
+				"applyReload": "Appliquer et recharger",
+				"cancel": "Annuler",
+				"change": "Modifier",
+				"dialogDescription": "Choisissez ce qu’Arroxy charge pour cette playlist.",
+				"dialogTitle": "Portée de la liste",
+				"emptyTitle": "Aucune vidéo dans cette portée",
+				"first": "Premiers",
+				"invalid": "Utilisez des nombres entiers de 1 à {{max}}, le début ne dépassant pas la fin.",
+				"itemsLabel": "Éléments à charger",
+				"label": "Portée de la liste",
+				"range": "Plage",
+				"reloading": "Rechargement...",
+				"reset": "Réinitialiser",
+				"summaryAppLimit": "Charger les premiers éléments : {{count}}",
+				"summaryFirst": "Charger les premiers éléments : {{count}}",
+				"summaryRange": "Charger les éléments {{from}}-{{to}}",
+				"to": "à"
+			},
+			"profile": {
+				"activeLabel": "Profil actif",
+				"badgeBuiltIn": "Intégré",
+				"badgeCustom": "Personnalisé",
+				"badgeDisabled": "Masqué",
+				"badgeModified": "Modifié",
+				"builtinName": {
+					"audio-only": "Audio uniquement",
+					"balanced": "Équilibré 720p",
+					"best-1440": "QHD 1440p",
+					"best-2160": "4K UHD 2160p",
+					"best-quality": "Meilleure qualité",
+					"hd-1080": "Full HD 1080p",
+					"low-144": "Qualité minimale 144p",
+					"low-240": "Économie de données 240p",
+					"mp4-1080": "TV connectée 1080p",
+					"mp4-480": "TV connectée 480p",
+					"mp4-720": "TV connectée 720p",
+					"small-file": "Petit fichier 480p",
+					"subtitles-only": "Sous-titres uniquement"
+				},
+				"changeGlobalDestination": "Changer la destination globale",
+				"destinationDetail": {
+					"global": "Destination globale utilisée",
+					"globalSubfolder": "Destination globale + sous-dossier du profil utilisés",
+					"override": "Dérogation du profil utilisée",
+					"overrideSubfolder": "Dérogation + sous-dossier du profil utilisés"
+				},
+				"destinationEditHint": "Pour changer l’emplacement d’enregistrement, modifiez le profil.",
+				"destinationFallback": "Destination",
+				"edit": "Modifier",
+				"editActive": "Modifier le profil actif",
+				"enableHint": "Les profils masqués restent ici, mais disparaissent de tous les sélecteurs.",
+				"enableToggleAria": "Afficher le profil dans les sélecteurs : {{profileName}}",
+				"lastEnabledHint": "Gardez au moins un profil disponible.",
+				"manageProfiles": "Gérer les profils",
+				"menuDescription": "Change le profil actif pour le téléchargement rapide, les URL groupées et les playlists.",
+				"menuTitle": "Changer de profil",
+				"movableProfile": "profil déplaçable",
+				"moveCancelled": "Déplacement annulé. Le profil {{profileName}} reste en position {{position}} sur {{count}}.",
+				"moveDropped": "Profil {{profileName}} déposé en position {{position}} sur {{count}}.",
+				"moveHandleAria": "Déplacer {{profileName}}",
+				"moveInstructions": "Pour déplacer un profil, appuyez sur Espace ou Entrée, déplacez-le avec les touches fléchées, puis appuyez sur Espace ou Entrée pour le déposer. Appuyez sur Échap pour annuler.",
+				"moveOver": "Le profil {{profileName}} est au-dessus de la position {{position}} sur {{count}}.",
+				"movePickedUp": "Profil {{profileName}} saisi. Il est en position {{position}} sur {{count}}.",
+				"newProfile": "Nouveau profil",
+				"outputMissing": "Ce profil enregistre dans un dossier qui n’est pas défini. Choisissez un dossier dans le profil, ou revenez au dossier par défaut.",
+				"panelDescription": "Créez, sélectionnez, modifiez ou supprimez des configurations de téléchargement réutilisables.",
+				"panelTitle": "Profils de téléchargement",
+				"remove": "Supprimer",
+				"reorderHint": "Faites glisser un profil pour le déplacer. Tous les sélecteurs de profil suivent cet ordre.",
+				"reset": "Réinitialiser",
+				"savesTo": "Enregistre dans",
+				"switchAria": "Changer le profil de téléchargement : {{profileName}}",
+				"switchTitle": "Changer le profil de téléchargement"
+			},
+			"proxy": {
+				"clear": "Effacer",
+				"description": "Acheminer le trafic via un serveur proxy.",
+				"label": "Proxy URL",
+				"placeholder": "http://host:port"
+			},
+			"quickDownload": "Téléchargement rapide",
+			"quickDownloadTooltip": "Téléchargera avec : {{profileName}}",
+			"quickFailed": "Impossible d’ajouter cet élément : {{error}}",
+			"quickPrepareFailed": "Impossible de préparer l’élément de file",
+			"quickPreparing": "Préparation",
+			"quickProbeFailed": "Analyse échouée",
+			"quickSingleOnly": "Collez une URL de vidéo, playlist, chaîne ou recherche pour commencer.",
+			"reports": {
+				"toggle": "Envoyer des signaux de présence et de configuration anonymes",
+				"toggleDescription": "Aucun suivi. Une fois par jour, un signal de présence anonyme envoie la version de l’app, le canal d’installation, le système, la langue, le pays et, approximativement, depuis combien de temps Arroxy est installé, pour compter les utilisateurs actifs et nouveaux. Quand Arroxy configure ou met à jour son moteur de téléchargement ou ses outils multimédias, il indique aussi si cela a fonctionné et combien de temps cela a pris environ. Aucun identifiant, URL, titre de vidéo ni nom de fichier."
+			},
+			"settings": {
+				"behaviorDescription": "Comportement global qui affecte aussi les téléchargements pilotés par les profils.",
+				"behaviorHeading": "Comportement de téléchargement",
+				"inputHeading": "Entrée"
+			},
+			"style": {
+				"aurora": {
+					"description": "Des panneaux de verre sur un ciel animé. Nécessite l’accélération graphique.",
+					"label": "Aurora"
+				},
+				"minimal": {
+					"description": "Des surfaces unies et discrètes. Fonctionne tout en légèreté sur n’importe quel ordinateur.",
+					"label": "Minimaliste"
+				},
+				"modeDescription": "Les deux styles existent en clair et en sombre.",
+				"modeLabel": "Style",
+				"panelDescription": "L’apparence d’Arroxy. Passez du clair au sombre depuis le pied de page.",
+				"panelTitle": "Apparence",
+				"unavailableNotice": "{{style}} nécessite l’accélération graphique, qui n’est pas disponible pour le moment. Arroxy affiche donc {{fallback}}."
+			},
+			"tabs": {
+				"profiles": "Profils",
+				"settings": "Réglages"
+			},
+			"thisVideo": "Cette vidéo",
+			"thisVideoTooltip": "Télécharge seulement cette vidéo avec {{profileName}}"
+		}
+	}
+}

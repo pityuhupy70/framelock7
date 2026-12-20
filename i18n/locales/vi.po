@@ -1,0 +1,5233 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arroxy\n"
+"Report-Msgid-Bugs-To: https://github.com/antonio-orionus/Arroxy/issues\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "about.button"
+msgid "About"
+msgstr "Giới thiệu"
+
+msgctxt "about.githubLink"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "about.licenseLine"
+msgid "GPLv3 · by Antonio Orionus"
+msgstr "GPLv3 · bởi Antonio Orionus"
+
+msgctxt "about.openTitle"
+msgid "About Arroxy"
+msgstr "Giới thiệu về Arroxy"
+
+msgctxt "about.tagline"
+msgid "Fast, friendly downloader for YouTube and 2000+ other sites."
+msgstr "Trình tải xuống nhanh, thân thiện cho YouTube và hơn 2000 trang web khác."
+
+msgctxt "about.thirdPartyNotices"
+msgid "View third-party notices"
+msgstr "Xem thông báo bên thứ ba"
+
+msgctxt "about.websiteLink"
+msgid "Website"
+msgstr "Trang web"
+
+msgctxt "aiUpscaled.allow"
+msgid "Allow"
+msgstr "Cho phép"
+
+msgctxt "aiUpscaled.allowedSummary"
+msgid "AI-upscaled allowed"
+msgstr "Cho phép nâng cấp bằng AI"
+
+msgctxt "aiUpscaled.description"
+msgid "YouTube offers some old videos in sizes it made with AI. Skip keeps the original streams; you can still pick an upscaled one by hand."
+msgstr "YouTube cung cấp một số video cũ ở các kích thước được tạo bằng AI. Bỏ qua sẽ giữ các luồng gốc; bạn vẫn có thể tự chọn một luồng đã nâng cấp."
+
+msgctxt "aiUpscaled.label"
+msgid "AI-upscaled streams"
+msgstr "Luồng nâng cấp bằng AI"
+
+msgctxt "aiUpscaled.skip"
+msgid "Skip"
+msgstr "Bỏ qua"
+
+msgctxt "app.feedback"
+msgid "Feedback"
+msgstr "Phản hồi"
+
+msgctxt "app.feedbackNudge"
+msgid "Enjoying Arroxy? I'd love to hear from you! 💬"
+msgstr "Bạn thích Arroxy không? Tôi rất muốn nghe ý kiến của bạn! 💬"
+
+msgctxt "app.logs"
+msgid "Logs"
+msgstr "Nhật ký"
+
+msgctxt "app.saveDiagnostics"
+msgid "Save diagnostics file"
+msgstr "Lưu tệp chẩn đoán"
+
+msgctxt "app.saveDiagnosticsDescription"
+msgid "Puts your logs and app details into one file in Downloads, ready to attach to a GitHub issue. Your user folder name is removed; video links and titles stay."
+msgstr "Gom nhật ký và thông tin ứng dụng vào một tệp trong thư mục Tải xuống, sẵn sàng đính kèm vào issue trên GitHub. Tên thư mục người dùng của bạn sẽ được xóa; liên kết và tiêu đề video vẫn được giữ lại."
+
+msgctxt "app.styleHint"
+msgid "New: choose Aurora or Minimal here"
+msgstr "Mới: chọn Aurora hoặc Tối giản tại đây"
+
+msgctxt "app.theme"
+msgid "Theme"
+msgstr "Giao diện"
+
+msgctxt "app.zoomIn"
+msgid "Zoom in"
+msgstr "Phóng to"
+
+msgctxt "app.zoomOut"
+msgid "Zoom out"
+msgstr "Thu nhỏ"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr "Quay lại"
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "common.close"
+msgid "Close"
+msgstr "Đóng"
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgctxt "common.loading"
+msgid "Loading"
+msgstr "Đang tải…"
+
+msgctxt "common.retry"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "common.startOver"
+msgid "Start over"
+msgstr "Bắt đầu lại"
+
+msgctxt "dialogs.closeToTray.detail"
+msgid "Arroxy keeps running and finishes active downloads. Change this later in Advanced settings."
+msgstr "Arroxy vẫn tiếp tục chạy và hoàn thành các tải xuống đang hoạt động. Thay đổi điều này sau trong cài đặt Nâng cao."
+
+msgctxt "dialogs.closeToTray.hide"
+msgid "Hide to tray"
+msgstr "Ẩn xuống khay"
+
+msgctxt "dialogs.closeToTray.message"
+msgid "Hide Arroxy to the system tray when closing?"
+msgstr "Ẩn Arroxy xuống khay hệ thống khi đóng?"
+
+msgctxt "dialogs.closeToTray.quit"
+msgid "Quit"
+msgstr "Thoát"
+
+msgctxt "dialogs.closeToTray.remember"
+msgid "Don't ask again"
+msgstr "Không hỏi lại"
+
+msgctxt "dialogs.quitWithActiveDownloads.continueDetail"
+msgid "Your queue is kept, and downloads pick up where they stopped the next time you open Arroxy."
+msgstr "Hàng đợi của bạn được giữ nguyên, và các lượt tải sẽ tiếp tục từ chỗ đã dừng vào lần tới bạn mở Arroxy."
+
+msgctxt "dialogs.quitWithActiveDownloads.keep"
+msgid "Keep Downloading"
+msgstr "Tiếp tục tải xuống"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "dialogs.quitWithActiveDownloads.message_other"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}} tải xuống đang tiến hành"
+
+msgctxt "dialogs.quitWithActiveDownloads.quit"
+msgid "Quit"
+msgstr "Thoát"
+
+msgctxt "dialogs.rendererCrashed.detail"
+msgid "The renderer process crashed ({{reason}}). Reload to try again."
+msgstr "Tiến trình renderer bị crash ({{reason}}). Tải lại để thử lại."
+
+msgctxt "dialogs.rendererCrashed.message"
+msgid "Arroxy encountered a problem"
+msgstr "Arroxy đã gặp sự cố"
+
+msgctxt "dialogs.rendererCrashed.quit"
+msgid "Quit"
+msgstr "Thoát"
+
+msgctxt "dialogs.rendererCrashed.reload"
+msgid "Reload"
+msgstr "Tải lại"
+
+msgctxt "donate.copied"
+msgid "Copied!"
+msgstr "Đã sao chép!"
+
+msgctxt "donate.copyAddress"
+msgid "Copy address"
+msgstr "Sao chép địa chỉ"
+
+msgctxt "donate.description"
+msgid "Arroxy is free and open-source, with no ads or paid tier. Donations are optional and buy no influence over the roadmap."
+msgstr "Arroxy miễn phí và mã nguồn mở, không quảng cáo, không gói trả phí. Quyên góp là tùy chọn và không mang lại ảnh hưởng đến lộ trình phát triển."
+
+msgctxt "donate.footerLabel"
+msgid "Donate"
+msgstr "Ủng hộ"
+
+msgctxt "donate.footerTooltip"
+msgid "Support Arroxy"
+msgstr "Ủng hộ Arroxy"
+
+msgctxt "donate.qrAlt"
+msgid "{{coin}} donation address QR code"
+msgstr "Mã QR địa chỉ quyên góp {{coin}}"
+
+msgctxt "donate.title"
+msgid "Support Arroxy"
+msgstr "Ủng hộ Arroxy"
+
+msgctxt "donate.warning"
+msgid "Crypto payments are irreversible. Send only on the network shown, and compare the whole address."
+msgstr "Thanh toán bằng tiền mã hóa không thể hoàn lại. Chỉ gửi qua mạng được hiển thị và so sánh toàn bộ địa chỉ."
+
+msgctxt "errors.noSubtitlesIn"
+msgid "This video has no subtitles in {{languages}}."
+msgstr "Video này không có phụ đề bằng {{languages}}."
+
+msgctxt "errors.ytdlp.ageRestricted"
+msgid "This video is age-restricted and cannot be downloaded without a signed-in account."
+msgstr "Video này bị giới hạn độ tuổi và không thể tải xuống nếu không có tài khoản đã đăng nhập."
+
+msgctxt "errors.ytdlp.botBlock"
+msgid "The site's bot protection stopped this download. Wait a while and try again, or download fewer videos at once. If it keeps failing, this may be a temporary site-side change — Arroxy updates its download engine on launch, so the fix lands automatically once it ships."
+msgstr "Cơ chế chống bot của trang web đã chặn lượt tải này. Hãy chờ một lúc rồi thử lại, hoặc tải ít video cùng lúc hơn. Nếu vẫn thất bại, đây có thể là thay đổi tạm thời từ phía trang web — Arroxy cập nhật bộ máy tải xuống khi khởi động, vì vậy bản sửa lỗi sẽ tự động áp dụng ngay khi được phát hành."
+
+msgctxt "errors.ytdlp.chunkTransferFailure"
+msgid "The server kept cutting the download mid-stream, and Arroxy gave up after retrying. This usually hits the largest video formats (4K HDR / high-bitrate VP9). Retry, switch network/VPN, or pick a lower-resolution format."
+msgstr "Máy chủ liên tục ngắt kết nối giữa chừng và Arroxy đã bỏ cuộc sau nhiều lần thử lại. Lỗi này thường xảy ra với các định dạng video lớn nhất (4K HDR / VP9 bitrate cao). Hãy thử lại, đổi mạng/VPN, hoặc chọn định dạng độ phân giải thấp hơn."
+
+msgctxt "errors.ytdlp.drmProtected"
+msgid "This video is DRM-protected. Arroxy can't remove DRM, so the file can't be downloaded."
+msgstr "Video này được bảo vệ bởi DRM. Arroxy không thể gỡ DRM, vì vậy tệp không thể được tải xuống."
+
+msgctxt "errors.ytdlp.formatUnavailable"
+msgid "This video no longer offers the format you picked. Paste the link again and pick from the formats it offers now."
+msgstr "Video này không còn cung cấp định dạng bạn đã chọn. Hãy dán lại liên kết và chọn từ các định dạng hiện có."
+
+msgctxt "errors.ytdlp.geoBlocked"
+msgid "This video is not available in your region."
+msgstr "Video này không có sẵn ở khu vực của bạn."
+
+msgctxt "errors.ytdlp.ipBlock"
+msgid "The site is blocking requests from this connection. Try again later."
+msgstr "Trang web đang chặn các yêu cầu từ kết nối này. Hãy thử lại sau."
+
+msgctxt "errors.ytdlp.loginRequired"
+msgid "This video needs a signed-in account."
+msgstr "Video này cần một tài khoản đã đăng nhập."
+
+msgctxt "errors.ytdlp.missingDependency"
+msgid "Arroxy could not find FFmpeg or FFprobe. Run setup again or set an FFmpeg location, then retry the download."
+msgstr "Arroxy không tìm thấy FFmpeg hoặc FFprobe. Hãy chạy lại thiết lập hoặc chọn vị trí FFmpeg, rồi thử tải lại."
+
+msgctxt "errors.ytdlp.network"
+msgid "Network error. Check your connection and retry."
+msgstr "Lỗi mạng. Hãy kiểm tra kết nối và thử lại."
+
+msgctxt "errors.ytdlp.noSubtitles"
+msgid "This video has no subtitles in the requested languages."
+msgstr "Video này không có phụ đề bằng các ngôn ngữ đã yêu cầu."
+
+msgctxt "errors.ytdlp.outOfDiskSpace"
+msgid "Not enough disk space. Free up space and retry."
+msgstr "Không đủ dung lượng đĩa. Hãy giải phóng dung lượng rồi thử lại."
+
+msgctxt "errors.ytdlp.outputNotWritable"
+msgid "Arroxy can't write to the download folder. It may be read-only, on a locked drive, or blocked by your system's privacy settings. Choose another folder or allow access, then retry."
+msgstr "Arroxy không thể ghi vào thư mục tải xuống. Thư mục có thể chỉ cho phép đọc, nằm trên ổ đĩa bị khóa, hoặc bị chặn bởi cài đặt quyền riêng tư của hệ thống. Hãy chọn thư mục khác hoặc cho phép truy cập rồi thử lại."
+
+msgctxt "errors.ytdlp.parse"
+msgid "Couldn't parse the response from the site. The site may have changed how it serves videos. Arroxy updates its download engine on launch — retry in a few minutes once the fix ships."
+msgstr "Không thể phân tích phản hồi từ trang web. Trang web có thể đã thay đổi cách cung cấp video. Arroxy cập nhật bộ máy tải xuống khi khởi động — hãy thử lại sau vài phút khi bản sửa lỗi được phát hành."
+
+msgctxt "errors.ytdlp.postprocessFailure"
+msgid "The download finished, but post-processing (merge / mux / convert) failed. Often this is a transient ffmpeg issue — retry, and if it persists try a different format combination."
+msgstr "Đã tải xong nhưng quá trình xử lý hậu kỳ (gộp / mux / chuyển đổi) bị lỗi. Thường đây là sự cố tạm thời của ffmpeg — hãy thử lại, và nếu vẫn lỗi thì thử một tổ hợp định dạng khác."
+
+msgctxt "errors.ytdlp.rateLimit"
+msgid "The site is rate-limiting requests from this connection."
+msgstr "Trang web đang giới hạn yêu cầu từ kết nối này."
+
+msgctxt "errors.ytdlp.unavailable"
+msgid "This video is unavailable — it may be private, deleted, or region-locked."
+msgstr "Video này không khả dụng — có thể là riêng tư, đã bị xóa hoặc bị chặn theo khu vực."
+
+msgctxt "errors.ytdlp.unknown"
+msgid "Download failed. See the raw output below."
+msgstr "Tải xuống thất bại. Xem đầu ra thô bên dưới."
+
+msgctxt "errors.ytdlp.unsupportedUrl"
+msgid "Arroxy doesn't support this URL. Try a link from a different site."
+msgstr "Arroxy không hỗ trợ URL này. Hãy thử liên kết từ một trang web khác."
+
+msgctxt "explore.error.loadBody"
+msgid "Check your connection, then try again."
+msgstr "Hãy kiểm tra kết nối của bạn rồi thử lại."
+
+msgctxt "explore.error.loadTitle"
+msgid "This page didn't load"
+msgstr "Trang này không tải được"
+
+msgctxt "explore.error.openSettings"
+msgid "Open Settings"
+msgstr "Mở Cài đặt"
+
+msgctxt "explore.error.proxyBody"
+msgid "Check the proxy in Settings, then try again."
+msgstr "Hãy kiểm tra proxy trong Cài đặt rồi thử lại."
+
+msgctxt "explore.error.proxyTitle"
+msgid "Explore can't connect through your proxy"
+msgstr "Tab Khám phá không thể kết nối qua proxy của bạn"
+
+msgctxt "explore.error.retry"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "explore.linkCallout.body"
+msgid "Right-click any video, playlist or channel link on the page to download it with your active profile, pick another profile, or open the step-by-step flow."
+msgstr "Nhấp chuột phải vào bất kỳ liên kết video, danh sách phát hoặc kênh nào trên trang để tải xuống bằng hồ sơ đang dùng, chọn hồ sơ khác hoặc mở Tải tương tác."
+
+msgctxt "explore.linkCallout.title"
+msgid "Right-click a link to download it"
+msgstr "Nhấp chuột phải vào liên kết để tải xuống"
+
+msgctxt "explore.linkMenu.background.album"
+msgid "Download the album in the background"
+msgstr "Tải album ở chế độ nền"
+
+msgctxt "explore.linkMenu.background.liked"
+msgid "Download your liked videos in the background"
+msgstr "Tải video đã thích của bạn ở chế độ nền"
+
+msgctxt "explore.linkMenu.background.mix"
+msgid "Download the Mix in the background"
+msgstr "Tải Mix ở chế độ nền"
+
+msgctxt "explore.linkMenu.background.playlist"
+msgid "Download the playlist in the background"
+msgstr "Tải danh sách phát ở chế độ nền"
+
+msgctxt "explore.linkMenu.background.uploads"
+msgid "Download the uploads in the background"
+msgstr "Tải các video đã tải lên ở chế độ nền"
+
+msgctxt "explore.linkMenu.background.watchLater"
+msgid "Download Watch later in the background"
+msgstr "Tải Xem sau ở chế độ nền"
+
+msgctxt "explore.linkMenu.copyLink"
+msgid "Copy link"
+msgstr "Sao chép liên kết"
+
+msgctxt "explore.linkMenu.downloadFirst"
+msgid "Download the first {{count}}"
+msgstr "Tải {{count}} video đầu"
+
+msgctxt "explore.linkMenu.downloadThisVideo"
+msgid "Download this video · {{profileName}}"
+msgstr "Tải video này · {{profileName}}"
+
+msgctxt "explore.linkMenu.downloadWith"
+msgid "Download with"
+msgstr "Tải xuống với"
+
+msgctxt "explore.linkMenu.fromList.album"
+msgid "From this album"
+msgstr "Từ album này"
+
+msgctxt "explore.linkMenu.fromList.liked"
+msgid "From your liked videos"
+msgstr "Từ video đã thích của bạn"
+
+msgctxt "explore.linkMenu.fromList.mix"
+msgid "From this Mix"
+msgstr "Từ Mix này"
+
+msgctxt "explore.linkMenu.fromList.playlist"
+msgid "From this playlist"
+msgstr "Từ danh sách phát này"
+
+msgctxt "explore.linkMenu.fromList.uploads"
+msgid "From this channel’s uploads"
+msgstr "Từ video đã tải lên của kênh này"
+
+msgctxt "explore.linkMenu.fromList.watchLater"
+msgid "From Watch later"
+msgstr "Từ Xem sau"
+
+msgctxt "explore.linkMenu.interactive"
+msgid "Interactive Download…"
+msgstr "Tải tương tác…"
+
+msgctxt "explore.linkMenu.thisVideoWith"
+msgid "This video with"
+msgstr "Tải video này với"
+
+msgctxt "explore.newBadge"
+msgid "New"
+msgstr "Mới"
+
+msgctxt "explore.notice.body"
+msgid "Find a video on YouTube or any other site and download it from here — no copying links. Sign in to a site here to download videos that need an account."
+msgstr "Tìm video trên YouTube hoặc bất kỳ trang nào khác và tải xuống ngay tại đây — không cần sao chép liên kết. Đăng nhập vào trang tại đây để tải các video cần tài khoản."
+
+msgctxt "explore.notice.continue"
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgctxt "explore.notice.riskBody"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts used with download tools like Arroxy. Use an account you can afford to lose, not your main one."
+msgstr "Các trang như YouTube có thể gắn cờ — và đôi khi cấm — các tài khoản dùng với công cụ tải xuống như Arroxy. Hãy dùng tài khoản bạn có thể chấp nhận mất, không phải tài khoản chính."
+
+msgctxt "explore.notice.riskTitle"
+msgid "Sign in with a secondary account"
+msgstr "Đăng nhập bằng tài khoản phụ"
+
+msgctxt "explore.notice.title"
+msgid "Browse the web right inside Arroxy"
+msgstr "Duyệt web ngay trong Arroxy"
+
+msgctxt "explore.nudge.browser"
+msgid "Downloads use your browser's cookies, not your Explore sign-in."
+msgstr "Tải xuống dùng cookies của trình duyệt, không dùng đăng nhập Khám phá của bạn."
+
+msgctxt "explore.nudge.file"
+msgid "Downloads use your cookies file, not your Explore sign-in."
+msgstr "Tải xuống dùng tệp cookies của bạn, không dùng đăng nhập Khám phá."
+
+msgctxt "explore.nudge.notNow"
+msgid "Not now"
+msgstr "Để sau"
+
+msgctxt "explore.nudge.off"
+msgid "Cookies are off, so downloads don't use your Explore sign-in."
+msgstr "Cookies đang tắt nên tải xuống không dùng đăng nhập Khám phá của bạn."
+
+msgctxt "explore.nudge.useExplore"
+msgid "Use Explore sign-in"
+msgstr "Dùng đăng nhập Khám phá"
+
+msgctxt "explore.settings.description"
+msgid "Browse YouTube or any other site inside Arroxy, and sign in for videos that need an account."
+msgstr "Duyệt YouTube hoặc bất kỳ trang nào khác trong Arroxy và đăng nhập để xem các video cần tài khoản."
+
+msgctxt "explore.settings.idleUnload"
+msgid "Free memory while away"
+msgstr "Giải phóng bộ nhớ khi vắng mặt"
+
+msgctxt "explore.settings.idleUnloadDescription"
+msgid "After 5 minutes on another tab, closes the YouTube home or search page. Coming back reloads it, which takes a few seconds."
+msgstr "Sau 5 phút ở thẻ khác, đóng trang chủ hoặc trang tìm kiếm YouTube. Khi quay lại, trang sẽ tải lại, mất vài giây."
+
+msgctxt "explore.settings.searchEngine"
+msgid "Search engine"
+msgstr "Công cụ tìm kiếm"
+
+msgctxt "explore.settings.searchEngineDescription"
+msgid "Where text typed in the address bar is searched. Links open as typed."
+msgstr "Văn bản nhập vào thanh địa chỉ sẽ được tìm bằng công cụ này. Liên kết được mở đúng như đã nhập."
+
+msgctxt "explore.settings.showTab"
+msgid "Show the Explore tab"
+msgstr "Hiện tab Khám phá"
+
+msgctxt "explore.settings.showTabDescription"
+msgid "Turning it off also stops downloads from using your Explore sign-in."
+msgstr "Tắt tab này cũng khiến tải xuống ngừng dùng đăng nhập Khám phá của bạn."
+
+msgctxt "explore.settings.signOut"
+msgid "Sign out of Explore"
+msgstr "Đăng xuất khỏi Khám phá"
+
+msgctxt "explore.settings.signOutConfirm"
+msgid "Sign out"
+msgstr "Đăng xuất"
+
+msgctxt "explore.settings.signOutConfirmBody"
+msgid "This clears your sign-ins and browsing data in Explore, on every site. Downloads that need an account will fail until you sign in again."
+msgstr "Thao tác này xóa các lượt đăng nhập và dữ liệu duyệt web của bạn trong Khám phá, trên mọi trang. Các lượt tải cần tài khoản sẽ thất bại cho đến khi bạn đăng nhập lại."
+
+msgctxt "explore.settings.signOutConfirmTitle"
+msgid "Sign out of Explore?"
+msgstr "Đăng xuất khỏi Khám phá?"
+
+msgctxt "explore.settings.signOutDescription"
+msgid "Clears your sign-ins and browsing data in Explore, on every site."
+msgstr "Xóa các lượt đăng nhập và dữ liệu duyệt web của bạn trong Khám phá, trên mọi trang."
+
+msgctxt "explore.settings.title"
+msgid "Explore"
+msgstr "Khám phá"
+
+msgctxt "explore.tabLabel"
+msgid "Explore"
+msgstr "Khám phá"
+
+msgctxt "explore.toolbar.adBlock.accountNote"
+msgid "YouTube may push back on ad blockers for signed-in accounts."
+msgstr "YouTube có thể chống lại trình chặn quảng cáo với các tài khoản đã đăng nhập."
+
+msgctxt "explore.toolbar.adBlock.aria"
+msgid "Ad blocker"
+msgstr "Trình chặn quảng cáo"
+
+msgctxt "explore.toolbar.adBlock.off"
+msgid "Ad blocker: off — click to turn on"
+msgstr "Trình chặn quảng cáo: tắt — nhấp để bật"
+
+msgctxt "explore.toolbar.adBlock.on"
+msgid "Ad blocker: on — click to turn off"
+msgstr "Trình chặn quảng cáo: bật — nhấp để tắt"
+
+msgctxt "explore.toolbar.adBlock.starting"
+msgid "Ad blocker: starting — click to turn off"
+msgstr "Trình chặn quảng cáo: đang khởi động — nhấp để tắt"
+
+msgctxt "explore.toolbar.adBlock.unavailable"
+msgid "Ad blocker: unavailable, its filter lists couldn't be downloaded — click to turn off"
+msgstr "Trình chặn quảng cáo: không khả dụng, không tải được danh sách bộ lọc — nhấp để tắt"
+
+msgctxt "explore.toolbar.addressAria"
+msgid "Address"
+msgstr "Địa chỉ"
+
+msgctxt "explore.toolbar.addressPlaceholder"
+msgid "Search {{engine}} or open any site (Vimeo, Instagram…)"
+msgstr "Tìm bằng {{engine}} hoặc mở bất kỳ trang web nào (Vimeo, Instagram…)"
+
+msgctxt "explore.toolbar.aria"
+msgid "Explore browser controls"
+msgstr "Điều khiển trình duyệt Khám phá"
+
+msgctxt "explore.toolbar.back"
+msgid "Back"
+msgstr "Quay lại"
+
+msgctxt "explore.toolbar.compactLayout"
+msgid "Compact layout"
+msgstr "Bố cục thu gọn"
+
+msgctxt "explore.toolbar.download"
+msgid "Download"
+msgstr "Tải xuống"
+
+msgctxt "explore.toolbar.downloadWithProfile"
+msgid "Download · {{profileName}}"
+msgstr "Tải xuống · {{profileName}}"
+
+msgctxt "explore.toolbar.forward"
+msgid "Forward"
+msgstr "Tiến tới"
+
+msgctxt "explore.toolbar.fullLayout"
+msgid "Show full layout"
+msgstr "Hiện bố cục đầy đủ"
+
+msgctxt "explore.toolbar.grabUnavailable"
+msgid "Open a video, playlist, or channel to download it"
+msgstr "Mở một video, danh sách phát hoặc kênh để tải xuống"
+
+msgctxt "explore.toolbar.home"
+msgid "YouTube home"
+msgstr "Trang chủ YouTube"
+
+msgctxt "explore.toolbar.interactiveHint"
+msgid "Interactive Download: choose format, subtitles and more…"
+msgstr "Tải tương tác: chọn định dạng, phụ đề và hơn thế…"
+
+msgctxt "explore.toolbar.refusedHint"
+msgid "Explore can't open that address."
+msgstr "Tab Khám phá không thể mở địa chỉ đó."
+
+msgctxt "explore.toolbar.reload"
+msgid "Reload"
+msgstr "Tải lại"
+
+msgctxt "explore.toolbar.searchTooLong"
+msgid "That search is too long."
+msgstr "Cụm tìm kiếm quá dài."
+
+msgctxt "explore.toolbar.thisVideo"
+msgid "This video"
+msgstr "Video này"
+
+msgctxt "explore.toolbar.thisVideoHint"
+msgid "Download just this video with {{profileName}}"
+msgstr "Chỉ tải video này với {{profileName}}"
+
+msgctxt "explore.toolbar.zoom.hint"
+msgid "Page zoom: {{percent}}%"
+msgstr "Thu phóng trang: {{percent}}%"
+
+msgctxt "explore.toolbar.zoom.in"
+msgid "Zoom in"
+msgstr "Phóng to"
+
+msgctxt "explore.toolbar.zoom.label"
+msgid "Page zoom"
+msgstr "Thu phóng trang"
+
+msgctxt "explore.toolbar.zoom.out"
+msgid "Zoom out"
+msgstr "Thu nhỏ"
+
+msgctxt "explore.toolbar.zoom.percent"
+msgid "Zoom percent"
+msgstr "Phần trăm thu phóng"
+
+msgctxt "explore.toolbar.zoom.reset"
+msgid "Reset zoom to 100%"
+msgstr "Đặt lại thu phóng về 100%"
+
+msgctxt "filenameTemplate.description"
+msgid "Choose how downloaded files are named. Click a token to insert it. Use / to sort downloads into folders."
+msgstr "Chọn cách đặt tên tệp đã tải. Nhấp vào một token để chèn. Dùng / để sắp xếp tệp tải về vào các thư mục."
+
+msgctxt "filenameTemplate.error.empty"
+msgid "Enter a filename template."
+msgstr "Hãy nhập mẫu tên tệp."
+
+msgctxt "filenameTemplate.error.empty-segment"
+msgid "Remove the extra / — every folder needs a name."
+msgstr "Bỏ dấu / thừa — mỗi thư mục đều cần một tên."
+
+msgctxt "filenameTemplate.error.forbidden-char"
+msgid "Remove characters that aren't allowed in filenames: \\ : * ? \" < > |"
+msgstr "Bỏ các ký tự không được phép trong tên tệp: \\ : * ? \" < > |"
+
+msgctxt "filenameTemplate.error.invalid-segment"
+msgid "That folder name isn't allowed. Avoid . and .. and reserved names like CON."
+msgstr "Tên thư mục đó không được phép. Tránh . và .. cùng các tên dành riêng như CON."
+
+msgctxt "filenameTemplate.error.no-unique-token"
+msgid "Add {title} or {id} to the filename so each download gets its own name."
+msgstr "Thêm {title} hoặc {id} vào tên tệp để mỗi lần tải có tên riêng."
+
+msgctxt "filenameTemplate.error.resolution-in-dir"
+msgid "{resolution} can't name a folder — the quality isn't known until the download starts."
+msgstr "{resolution} không thể đặt tên thư mục — chỉ biết chất lượng khi bắt đầu tải."
+
+msgctxt "filenameTemplate.error.stray-brace"
+msgid "Unmatched { or } — wrap tokens like {title}."
+msgstr "{ hoặc } chưa đóng — hãy viết thẻ như {title}."
+
+msgctxt "filenameTemplate.error.too-long"
+msgid "Template is too long."
+msgstr "Mẫu quá dài."
+
+msgctxt "filenameTemplate.error.unknown-token"
+msgid "Unknown token {{token}}."
+msgstr "Thẻ không xác định {{token}}."
+
+msgctxt "filenameTemplate.idEndingWarning"
+msgid "End the name with [{id}] so Arroxy can detect already-downloaded playlist items and generate .m3u playlists."
+msgstr "Hãy kết thúc tên bằng [{id}] để Arroxy nhận biết các mục danh sách phát đã tải và tạo danh sách phát .m3u."
+
+msgctxt "filenameTemplate.label"
+msgid "Filename template"
+msgstr "Mẫu tên tệp"
+
+msgctxt "filenameTemplate.m3uDisabledIdEnding"
+msgid "Unavailable because your filename template either doesn't end with [{id}] or sorts downloads into folders."
+msgstr "Không khả dụng vì mẫu tên tệp của bạn không kết thúc bằng [{id}] hoặc phân loại các lượt tải vào thư mục."
+
+msgctxt "filenameTemplate.previewPlaylist"
+msgid "In a playlist"
+msgstr "Trong danh sách phát"
+
+msgctxt "filenameTemplate.previewSingle"
+msgid "Single video"
+msgstr "Video đơn"
+
+msgctxt "filenameTemplate.profileOverrideDescription"
+msgid "Leave empty to inherit the global template."
+msgstr "Để trống để dùng mẫu chung."
+
+msgctxt "filenameTemplate.profileOverrideLabel"
+msgid "Filename template"
+msgstr "Mẫu tên tệp"
+
+msgctxt "fileType.auto"
+msgid "Auto"
+msgstr "Tự động"
+
+msgctxt "fileType.autoValue"
+msgid "Auto (.{{ext}})"
+msgstr "Tự động (.{{ext}})"
+
+msgctxt "fileType.description.auto"
+msgid "The picked streams decide the file type."
+msgstr "Các luồng đã chọn quyết định loại tệp."
+
+msgctxt "fileType.description.mkv"
+msgid "Holds any codec. Some TVs and phones can't open it."
+msgstr "Chứa được mọi codec. Một số TV và điện thoại không mở được."
+
+msgctxt "fileType.description.mp4"
+msgid "Plays almost everywhere. VP9 in an MP4 won't play video in QuickTime."
+msgstr "Phát được trên hầu hết mọi nơi. VP9 trong MP4 sẽ không phát được hình trong QuickTime."
+
+msgctxt "fileType.description.webm"
+msgid "Open format for browsers. Holds only VP9 or AV1 with Opus."
+msgstr "Định dạng mở cho trình duyệt. Chỉ chứa VP9 hoặc AV1 với Opus."
+
+msgctxt "fileType.mkv"
+msgid "MKV"
+msgstr "MKV"
+
+msgctxt "fileType.mp4"
+msgid "MP4"
+msgstr "MP4"
+
+msgctxt "fileType.mp4CaveatAv1"
+msgid "AV1 in an MP4 needs a recent Mac to play in QuickTime. H.264 plays everywhere."
+msgstr "AV1 trong MP4 cần Mac đời mới để phát trong QuickTime. H.264 phát được ở mọi nơi."
+
+msgctxt "fileType.mp4CaveatVp9"
+msgid "VP9 in an MP4 won't play video in QuickTime. H.264 plays everywhere."
+msgstr "VP9 trong MP4 sẽ không phát được hình trong QuickTime. H.264 phát được ở mọi nơi."
+
+msgctxt "fileType.profileMark"
+msgid "Profile"
+msgstr "Hồ sơ"
+
+msgctxt "fileType.smartTvNoWebm"
+msgid "WebM isn't offered with Smart TV: it can't hold H.264."
+msgstr "WebM không có cho TV thông minh: nó không chứa được H.264."
+
+msgctxt "fileType.webm"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "fileType.webmBlocked"
+msgid "WebM can't hold {{codec}}. Choose MKV or MP4."
+msgstr "WebM không chứa được {{codec}}. Hãy chọn MKV hoặc MP4."
+
+msgctxt "formatLabel.audioFallback"
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgctxt "formatLabel.audioOnlyDot"
+msgid "Audio only · {{audio}}"
+msgstr "Chỉ âm thanh · {{audio}}"
+
+msgctxt "formatLabel.videoDot"
+msgid "{{resolution}} · {{audio}}"
+msgstr "{{resolution}} · {{audio}}"
+
+msgctxt "hdrPreference.auto"
+msgid "Auto"
+msgstr "Tự động"
+
+msgctxt "hdrPreference.description"
+msgid "Auto picks HDR when this screen can show it, otherwise SDR. HDR looks washed out on regular screens."
+msgstr "Tự động sẽ chọn HDR khi màn hình này hiển thị được HDR, nếu không thì chọn SDR. HDR trông bị nhạt trên màn hình thông thường."
+
+msgctxt "hdrPreference.hdr"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "hdrPreference.label"
+msgid "HDR video"
+msgstr "Video HDR"
+
+msgctxt "hdrPreference.sdr"
+msgid "SDR"
+msgstr "SDR"
+
+msgctxt "language.label"
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.exploreSignInRetrying_other"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "Đã đăng nhập qua Khám phá — đang thử lại {{count}} liên kết"
+
+msgctxt "notifications.exploreSignOutFailed"
+msgid "Could not sign out of Explore. Try again."
+msgstr "Không thể đăng xuất khỏi Khám phá. Hãy thử lại."
+
+msgctxt "notifications.filenameFolderTooDeep"
+msgid "This folder is too deep for your system. The download may still fail — pick a shorter folder."
+msgstr "Thư mục này quá sâu đối với hệ thống của bạn. Việc tải xuống vẫn có thể thất bại — hãy chọn thư mục ngắn hơn."
+
+msgctxt "notifications.filenameTemplateCannotFit"
+msgid "This video's name can't fit every part of your template, so the default name was used."
+msgstr "Tên video này không vừa với mọi phần trong mẫu của bạn, nên tên mặc định đã được dùng."
+
+msgctxt "notifications.folderSelectFailed"
+msgid "Could not open the folder picker."
+msgstr "Không thể mở trình chọn thư mục."
+
+msgctxt "notifications.hotkey.alreadyQueued"
+msgid "Already in the queue — no copy added"
+msgstr "Đã có trong hàng đợi — không thêm bản sao"
+
+msgctxt "notifications.hotkey.cookiesSetup"
+msgid "Finish setting up cookies in Arroxy, then try again"
+msgstr "Hãy hoàn tất thiết lập cookie trong Arroxy rồi thử lại"
+
+msgctxt "notifications.hotkey.invalidClipboard"
+msgid "No link on your clipboard — copy one first"
+msgstr "Không có liên kết nào trong bảng nhớ tạm — hãy sao chép một liên kết trước"
+
+msgctxt "notifications.hotkey.multipleUrls"
+msgid "Multiple links copied — use Bulk URLs in Arroxy"
+msgstr "Đã sao chép nhiều liên kết — dùng “URL hàng loạt” trong Arroxy"
+
+msgctxt "notifications.hotkey.needsReview"
+msgid "That link needs your choice — see Downloads in Arroxy"
+msgstr "Liên kết này cần bạn chọn — xem mục Tải xuống trong Arroxy"
+
+msgctxt "notifications.hotkey.queued"
+msgid "Download queued from clipboard"
+msgstr "Đã thêm tải xuống từ bảng nhớ tạm"
+
+msgctxt "notifications.hotkey.submissionFailed"
+msgid "Could not add that link — try again in Arroxy"
+msgstr "Không thể thêm liên kết đó — thử lại trong Arroxy"
+
+msgctxt "notifications.playlistFolderRejected"
+msgid "That folder can't be used for this playlist."
+msgstr "Không thể dùng thư mục đó cho danh sách phát này."
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.queue.skippedAlreadyQueued_other"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "{{count}} video đã có trong hàng đợi — đã bỏ qua"
+
+msgctxt "notifications.quickDownload.added"
+msgid "Added: {{title}}"
+msgstr "Đã thêm: {{title}}"
+
+msgctxt "notifications.quickDownload.alreadyQueued"
+msgid "Already in the queue"
+msgstr "Đã có trong hàng đợi"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAdded_other"
+msgid "Added {{count}} links to Downloads"
+msgstr "Đã thêm {{count}} liên kết vào Tải xuống"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_other"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} đã có trong hàng đợi"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNoneAdded_other"
+msgid "{{count}} links couldn't be added"
+msgstr "Không thể thêm {{count}} liên kết"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNotAdded_other"
+msgid "{{count}} couldn't be added"
+msgstr "Không thể thêm {{count}}"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseFromList_other"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "Danh sách này có {{count}} video — hãy chọn video cần tải"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseHowMany_other"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ video — chọn số lượng"
+
+msgctxt "notifications.quickDownload.failed"
+msgid "Couldn't prepare {{title}}"
+msgstr "Không thể chuẩn bị {{title}}"
+
+msgctxt "notifications.quickDownload.notAdded"
+msgid "Couldn't add that link — try again"
+msgstr "Không thể thêm liên kết này — hãy thử lại"
+
+msgctxt "notifications.quickDownload.view"
+msgid "View"
+msgstr "Xem"
+
+msgctxt "notifications.settingsSaveFailed"
+msgid "Could not save your settings."
+msgstr "Không thể lưu cài đặt của bạn."
+
+msgctxt "notifications.shellActionFailed"
+msgid "Could not open that."
+msgstr "Không thể mở mục đó."
+
+msgctxt "notifications.warmupFailed"
+msgid "Setup did not finish. Some downloads may fail until it does."
+msgstr "Thiết lập chưa hoàn tất. Một số lượt tải xuống có thể thất bại cho đến khi hoàn tất."
+
+msgctxt "playlistPresets.audioFormat.best"
+msgid "Audio (best)"
+msgstr "Âm thanh (tốt nhất)"
+
+msgctxt "playlistPresets.audioFormat.m4a"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "playlistPresets.audioFormat.mp3"
+msgid "MP3"
+msgstr "MP3"
+
+msgctxt "playlistPresets.audioFormat.opus"
+msgid "Opus"
+msgstr "Opus"
+
+msgctxt "playlistPresets.audioFormatBitrate"
+msgid "Audio ({{format}} {{kbps}}K)"
+msgstr "Âm thanh ({{format}} {{kbps}}K)"
+
+msgctxt "playlistPresets.audioFormatDesc.best"
+msgid "Native best audio, no re-encode"
+msgstr "Âm thanh gốc tốt nhất, không mã hóa lại"
+
+msgctxt "playlistPresets.audioFormatDesc.m4a"
+msgid "Convert to M4A (AAC)"
+msgstr "Chuyển sang M4A (AAC)"
+
+msgctxt "playlistPresets.audioFormatDesc.mp3"
+msgid "Convert to MP3"
+msgstr "Chuyển sang MP3"
+
+msgctxt "playlistPresets.audioFormatDesc.opus"
+msgid "Convert to Opus"
+msgstr "Chuyển sang Opus"
+
+msgctxt "playlistPresets.mp4Cap"
+msgid "H.264 above 1080p is not available on YouTube — capped to 1080p automatically"
+msgstr "H.264 trên 1080p không có trên YouTube — tự động giới hạn ở 1080p"
+
+msgctxt "playlistPresets.subtitles.deliveryHeading"
+msgid "Save as"
+msgstr "Lưu dưới dạng"
+
+msgctxt "playlistPresets.subtitles.deliveryLoose"
+msgid "Directly in the save folder"
+msgstr "Trực tiếp trong thư mục lưu"
+
+msgctxt "playlistPresets.subtitles.languages"
+msgid "Languages"
+msgstr "Ngôn ngữ"
+
+msgctxt "playlistPresets.subtitles.languagesRequired"
+msgid "Choose at least one language to continue."
+msgstr "Chọn ít nhất một ngôn ngữ để tiếp tục."
+
+msgctxt "playlistPresets.subtitles.note"
+msgid "Only subtitle files are saved for each video — no video or audio is downloaded."
+msgstr "Chỉ lưu các tệp phụ đề cho mỗi video — không tải xuống video hay âm thanh."
+
+msgctxt "playlistPresets.subtitles.source"
+msgid "Source"
+msgstr "Nguồn"
+
+msgctxt "playlistPresets.tier.1080"
+msgid "Up to 1080p"
+msgstr "Tối đa 1080p"
+
+msgctxt "playlistPresets.tier.144"
+msgid "Up to 144p"
+msgstr "Tối đa 144p"
+
+msgctxt "playlistPresets.tier.1440"
+msgid "Up to 1440p"
+msgstr "Tối đa 1440p"
+
+msgctxt "playlistPresets.tier.2160"
+msgid "Up to 4K"
+msgstr "Tối đa 4K"
+
+msgctxt "playlistPresets.tier.240"
+msgid "Up to 240p"
+msgstr "Tối đa 240p"
+
+msgctxt "playlistPresets.tier.360"
+msgid "Up to 360p"
+msgstr "Tối đa 360p"
+
+msgctxt "playlistPresets.tier.480"
+msgid "Up to 480p"
+msgstr "Tối đa 480p"
+
+msgctxt "playlistPresets.tier.720"
+msgid "Up to 720p"
+msgstr "Tối đa 720p"
+
+msgctxt "playlistPresets.tier.best"
+msgid "Best quality"
+msgstr "Chất lượng tốt nhất"
+
+msgctxt "playlistPresets.tierDesc.1080"
+msgid "Capped at 1080p, falls back to lower per item"
+msgstr "Giới hạn 1080p, hạ xuống theo từng mục nếu cần"
+
+msgctxt "playlistPresets.tierDesc.144"
+msgid "Smallest possible files"
+msgstr "Tệp nhỏ nhất có thể"
+
+msgctxt "playlistPresets.tierDesc.1440"
+msgid "Capped at 2K, falls back to lower per item"
+msgstr "Giới hạn 2K, hạ xuống theo từng mục nếu cần"
+
+msgctxt "playlistPresets.tierDesc.2160"
+msgid "Capped at 2160p, falls back to lower per item"
+msgstr "Giới hạn 2160p, hạ xuống theo từng mục nếu cần"
+
+msgctxt "playlistPresets.tierDesc.240"
+msgid "Very small files, low quality"
+msgstr "Tệp rất nhỏ, chất lượng thấp"
+
+msgctxt "playlistPresets.tierDesc.360"
+msgid "Small files for tight bandwidth"
+msgstr "Tệp nhỏ cho băng thông hạn chế"
+
+msgctxt "playlistPresets.tierDesc.480"
+msgid "Low bandwidth"
+msgstr "Băng thông thấp"
+
+msgctxt "playlistPresets.tierDesc.720"
+msgid "Smaller files, broad compatibility"
+msgstr "Tệp nhỏ hơn, tương thích rộng"
+
+msgctxt "playlistPresets.tierDesc.best"
+msgid "Highest available video + audio per item"
+msgstr "Video + âm thanh tốt nhất có sẵn cho từng mục"
+
+msgctxt "playlistPresets.type.audio"
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgctxt "playlistPresets.type.subtitles"
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgctxt "playlistPresets.type.video"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "playlistPresets.videoFormat.best"
+msgid "Best native"
+msgstr "Định dạng gốc tốt nhất"
+
+msgctxt "playlistPresets.videoFormat.mp4"
+msgid "Smart TV H.264 MP4"
+msgstr "TV thông minh H.264 MP4"
+
+msgctxt "playlistPresets.videoFormatDesc.best"
+msgid "Best available container and codecs per item"
+msgstr "Codec cao nhất có sẵn cho từng mục"
+
+msgctxt "playlistPresets.videoFormatDesc.mp4"
+msgid "Prefer H.264 video + AAC audio in MP4 when possible"
+msgstr "Ưu tiên H.264 + AAC, vùng chứa MP4 · cố gắng tốt nhất"
+
+msgctxt "queue.artifact.companion"
+msgid "Companion"
+msgstr "Tệp đi kèm"
+
+msgctxt "queue.artifact.description"
+msgid "Description"
+msgstr "Mô tả"
+
+msgctxt "queue.artifact.media"
+msgid "Media"
+msgstr "Phương tiện"
+
+msgctxt "queue.artifact.missing"
+msgid "Missing"
+msgstr "Thiếu"
+
+msgctxt "queue.artifact.subtitle"
+msgid "Subtitle"
+msgstr "Phụ đề"
+
+msgctxt "queue.artifact.thumbnail"
+msgid "Thumbnail"
+msgstr "Hình thu nhỏ"
+
+msgctxt "queue.artifact.unknown"
+msgid "Artifact"
+msgstr "Tệp"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.attentionBadge_other"
+msgid "{{count}} downloads need your attention"
+msgstr "{{count}} lượt tải cần bạn chú ý"
+
+msgctxt "queue.autoRemoveCompleted.hint"
+msgid "Remove each download from the list a few seconds after it finishes. Files stay in your folder."
+msgstr "Gỡ từng mục tải xuống khỏi danh sách vài giây sau khi hoàn tất. Tệp vẫn nằm trong thư mục của bạn."
+
+msgctxt "queue.autoRemoveCompleted.label"
+msgid "Auto-clear done"
+msgstr "Tự xóa khi xong"
+
+msgctxt "queue.cancelAllTitle"
+msgid "Cancel all active and pending downloads"
+msgstr "Hủy tất cả các tải xuống đang hoạt động và đang chờ"
+
+msgctxt "queue.choice.all"
+msgid "All videos"
+msgstr "Tất cả video"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.cappedBody_other"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "Danh sách phát này có hơn {{count}} video. Hãy tải tất cả, {{count}} video đầu tiên, hoặc xem lại để tự chọn."
+
+msgctxt "queue.choice.first"
+msgid "First {{count}}"
+msgstr "{{count}} video đầu"
+
+msgctxt "queue.choice.list.album"
+msgid "The album"
+msgstr "Album"
+
+msgctxt "queue.choice.list.liked"
+msgid "Liked videos"
+msgstr "Video đã thích"
+
+msgctxt "queue.choice.list.mix"
+msgid "The Mix"
+msgstr "Mix"
+
+msgctxt "queue.choice.list.playlist"
+msgid "The playlist"
+msgstr "Danh sách phát"
+
+msgctxt "queue.choice.list.uploads"
+msgid "All the uploads"
+msgstr "Tất cả video đã tải lên"
+
+msgctxt "queue.choice.list.watchLater"
+msgid "Watch later"
+msgstr "Xem sau"
+
+msgctxt "queue.choice.pick"
+msgid "Pick from it…"
+msgstr "Chọn từ đó…"
+
+msgctxt "queue.choice.review"
+msgid "Review"
+msgstr "Xem lại"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.uncappedBody_other"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "Liên kết này là một danh sách {{count}} video. Hãy tải tất cả, hoặc xem lại để tự chọn."
+
+msgctxt "queue.choice.video"
+msgid "This video"
+msgstr "Video này"
+
+msgctxt "queue.choice.videoOrList.album"
+msgid "This link is a video in an album. Download just the video, or the album?"
+msgstr "Liên kết này là một video trong album. Chỉ tải video, hay tải cả album?"
+
+msgctxt "queue.choice.videoOrList.liked"
+msgid "This link is a video in your liked videos. Download just the video, or all your liked videos?"
+msgstr "Liên kết này là một video trong danh sách video đã thích của bạn. Chỉ tải video, hay tải tất cả video đã thích?"
+
+msgctxt "queue.choice.videoOrList.mix"
+msgid "This link is a video in a Mix. Download just the video, or the Mix?"
+msgstr "Liên kết này là một video trong Mix. Chỉ tải video, hay tải cả Mix?"
+
+msgctxt "queue.choice.videoOrList.playlist"
+msgid "This link is a video in a playlist. Download just the video, or the playlist?"
+msgstr "Liên kết này là một video trong danh sách phát. Chỉ tải video, hay tải cả danh sách phát?"
+
+msgctxt "queue.choice.videoOrList.uploads"
+msgid "This link is a video in a channel's uploads. Download just the video, or all the uploads?"
+msgstr "Liên kết này là một video trong các video đã tải lên của một kênh. Chỉ tải video, hay tải tất cả video đã tải lên?"
+
+msgctxt "queue.choice.videoOrList.watchLater"
+msgid "This link is a video in your Watch later list. Download just the video, or the whole list?"
+msgstr "Liên kết này là một video trong danh sách Xem sau của bạn. Chỉ tải video, hay tải cả danh sách?"
+
+msgctxt "queue.clearTitle"
+msgid "Clear completed downloads"
+msgstr "Xóa các tải xuống đã hoàn tất"
+
+msgctxt "queue.empty"
+msgid "Queued downloads will appear here"
+msgstr "Các lượt tải đã xếp hàng sẽ xuất hiện ở đây"
+
+msgctxt "queue.filterAll"
+msgid "All"
+msgstr "Tất cả"
+
+msgctxt "queue.filtersLabel"
+msgid "Queue status filters"
+msgstr "Bộ lọc trạng thái hàng đợi"
+
+msgctxt "queue.globalActionsLabel"
+msgid "All items"
+msgstr "Tất cả mục"
+
+msgctxt "queue.header"
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgctxt "queue.item.audioKept"
+msgid "Sound not removed"
+msgstr "Không xóa được âm thanh"
+
+msgctxt "queue.item.audioKeptSubtitlesFailed"
+msgid "Sound not removed · some subtitles failed"
+msgstr "Không xóa được âm thanh · một số phụ đề bị lỗi"
+
+msgctxt "queue.item.cancel"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "queue.item.defaultError"
+msgid "Download failed"
+msgstr "Tải xuống thất bại"
+
+msgctxt "queue.item.openDestinationFolder"
+msgid "Open destination folder"
+msgstr "Mở thư mục đích"
+
+msgctxt "queue.item.pause"
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgctxt "queue.item.pendingOnly"
+msgid "Pending only"
+msgstr "Chỉ mục đang chờ"
+
+msgctxt "queue.item.pullNow"
+msgid "Pull now — skip the queue"
+msgstr "Tải ngay — bỏ qua hàng đợi"
+
+msgctxt "queue.item.qualityLimited"
+msgid "Limited to {{height}}p"
+msgstr "Giới hạn ở {{height}}p"
+
+msgctxt "queue.item.qualityLimitedSubtitlesFailed"
+msgid "Limited to {{height}}p · some subtitles failed"
+msgstr "Giới hạn ở {{height}}p · một số phụ đề bị lỗi"
+
+msgctxt "queue.item.remove"
+msgid "Remove"
+msgstr "Xóa"
+
+msgctxt "queue.item.resume"
+msgid "Resume"
+msgstr "Tiếp tục"
+
+msgctxt "queue.item.retry"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "queue.item.retryingSoon"
+msgid "retrying automatically (attempt {{attempt}})"
+msgstr "đang tự động thử lại (lần {{attempt}})"
+
+msgctxt "queue.item.setLocation"
+msgid "Set location"
+msgstr "Đặt vị trí"
+
+msgctxt "queue.item.setLocationHint"
+msgid "Select pending items to set location."
+msgstr "Chọn các mục đang chờ để đặt vị trí."
+
+msgctxt "queue.item.statusCancelled"
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+msgctxt "queue.item.statusDone"
+msgid "Done"
+msgstr "Xong"
+
+msgctxt "queue.item.statusError"
+msgid "Error"
+msgstr "Lỗi"
+
+msgctxt "queue.item.statusHeld"
+msgid "Held"
+msgstr "Đang giữ"
+
+msgctxt "queue.item.statusNeedsChoice"
+msgid "Needs your choice"
+msgstr "Cần bạn chọn"
+
+msgctxt "queue.item.statusPaused"
+msgid "Paused"
+msgstr "Tạm dừng"
+
+msgctxt "queue.item.statusPending"
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgctxt "queue.item.statusProbing"
+msgid "Fetching details"
+msgstr "Đang lấy chi tiết"
+
+msgctxt "queue.item.statusRunning"
+msgid "Downloading"
+msgstr "Đang tải"
+
+msgctxt "queue.item.subtitleLanguagesMissing"
+msgid "No subtitles in {{languages}}"
+msgstr "Không có phụ đề bằng {{languages}}"
+
+msgctxt "queue.item.waitingForSite"
+msgid "Waits for {{site}} until {{time}}"
+msgstr "Chờ {{site}} đến {{time}}"
+
+msgctxt "queue.item.waitingHint"
+msgid "{{site}} is rate-limiting this connection. Arroxy fetches this link's details after {{time}}, so the limit can clear."
+msgstr "{{site}} đang giới hạn tốc độ yêu cầu của kết nối này. Arroxy sẽ lấy chi tiết của liên kết này sau {{time}}, để giới hạn có thể được gỡ."
+
+msgctxt "queue.listOffer.dismiss"
+msgid "Dismiss"
+msgstr "Đóng"
+
+msgctxt "queue.listOffer.from.album"
+msgid "From an album"
+msgstr "Từ một album"
+
+msgctxt "queue.listOffer.from.liked"
+msgid "From your liked videos"
+msgstr "Từ video đã thích của bạn"
+
+msgctxt "queue.listOffer.from.mix"
+msgid "From a Mix"
+msgstr "Từ một Mix"
+
+msgctxt "queue.listOffer.from.playlist"
+msgid "From a playlist"
+msgstr "Từ một danh sách phát"
+
+msgctxt "queue.listOffer.from.uploads"
+msgid "From a channel's uploads"
+msgstr "Từ video đã tải lên của một kênh"
+
+msgctxt "queue.listOffer.from.watchLater"
+msgid "From Watch later"
+msgstr "Từ Xem sau"
+
+msgctxt "queue.listOffer.get.album"
+msgid "Get the whole album"
+msgstr "Lấy cả album"
+
+msgctxt "queue.listOffer.get.liked"
+msgid "Get all liked videos"
+msgstr "Lấy tất cả video đã thích"
+
+msgctxt "queue.listOffer.get.mix"
+msgid "Get the whole Mix"
+msgstr "Lấy cả Mix"
+
+msgctxt "queue.listOffer.get.playlist"
+msgid "Get the whole playlist"
+msgstr "Lấy cả danh sách phát"
+
+msgctxt "queue.listOffer.get.uploads"
+msgid "Get all uploads"
+msgstr "Lấy tất cả video đã tải lên"
+
+msgctxt "queue.listOffer.get.watchLater"
+msgid "Get all of Watch later"
+msgstr "Lấy toàn bộ Xem sau"
+
+msgctxt "queue.listOffer.hint"
+msgid "Adds the list as its own row. This video is left out."
+msgstr "Thêm danh sách thành một hàng riêng. Video này được bỏ ra ngoài."
+
+msgctxt "queue.pauseAllTitle"
+msgid "Pause every active download and stop new ones from starting"
+msgstr "Tạm dừng tất cả các tải xuống đang hoạt động"
+
+msgctxt "queue.pausedBanner"
+msgid "The queue is paused — waiting items won't start until you resume it"
+msgstr "Hàng đợi đang tạm dừng — các mục đang chờ sẽ không bắt đầu cho đến khi bạn tiếp tục"
+
+msgctxt "queue.resumeAllTitle"
+msgid "Resume paused downloads and let the queue keep going"
+msgstr "Tiếp tục các tải xuống đã tạm dừng và cho hàng đợi chạy tiếp"
+
+msgctxt "queue.resumeQueueAction"
+msgid "Resume queue"
+msgstr "Tiếp tục hàng đợi"
+
+msgctxt "queue.selectedActionsLabel"
+msgid "Selected items"
+msgstr "Mục đã chọn"
+
+msgctxt "queue.selectionSummary"
+msgid "{{selected}} selected · {{total}} total"
+msgstr "Đã chọn {{selected}} · tổng {{total}}"
+
+msgctxt "queue.tabLabel"
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgctxt "queue.table.added"
+msgid "Added"
+msgstr "Đã thêm"
+
+msgctxt "queue.table.artifacts"
+msgid "Artifacts"
+msgstr "Tệp đầu ra"
+
+msgctxt "queue.table.columnDropped"
+msgid "Dropped the {{column}} column."
+msgstr "Đã thả cột {{column}}."
+
+msgctxt "queue.table.columnMoveCancelled"
+msgid "Moving the {{column}} column was cancelled."
+msgstr "Đã hủy việc di chuyển cột {{column}}."
+
+msgctxt "queue.table.columnMovedOver"
+msgid "The {{column}} column is over {{target}}."
+msgstr "Cột {{column}} đang ở trên {{target}}."
+
+msgctxt "queue.table.columnPickedUp"
+msgid "Picked up the {{column}} column."
+msgstr "Đã nhấc cột {{column}}."
+
+msgctxt "queue.table.columns"
+msgid "Columns"
+msgstr "Cột"
+
+msgctxt "queue.table.finished"
+msgid "Finished"
+msgstr "Đã hoàn tất"
+
+msgctxt "queue.table.format"
+msgid "Format"
+msgstr "Định dạng"
+
+msgctxt "queue.table.hideArtifactsFor"
+msgid "Hide artifacts for {{title}}"
+msgstr "Ẩn tệp của {{title}}"
+
+msgctxt "queue.table.movableColumn"
+msgid "movable column"
+msgstr "cột có thể di chuyển"
+
+msgctxt "queue.table.moveColumnInstructions"
+msgid "To move a column, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "Để di chuyển một cột, nhấn Space hoặc Enter, di chuyển bằng các phím mũi tên, rồi nhấn Space hoặc Enter để thả. Nhấn Escape để hủy."
+
+msgctxt "queue.table.notAvailable"
+msgid "—"
+msgstr "—"
+
+msgctxt "queue.table.outputTarget"
+msgid "Output target"
+msgstr "Đích đầu ra"
+
+msgctxt "queue.table.progress"
+msgid "Progress"
+msgstr "Tiến trình"
+
+msgctxt "queue.table.resetColumns"
+msgid "Reset columns"
+msgstr "Đặt lại cột"
+
+msgctxt "queue.table.resizeColumn"
+msgid "Resize {{column}} column"
+msgstr "Đổi kích thước cột {{column}}"
+
+msgctxt "queue.table.showArtifactsFor"
+msgid "Show artifacts for {{title}}"
+msgstr "Hiện tệp của {{title}}"
+
+msgctxt "queue.table.size"
+msgid "Size"
+msgstr "Kích thước"
+
+msgctxt "queue.table.sortBy"
+msgid "Sort by {{label}}"
+msgstr "Sắp xếp theo {{label}}"
+
+msgctxt "queue.table.status"
+msgid "Status"
+msgstr "Trạng thái"
+
+msgctxt "queue.table.title"
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgctxt "queue.tabTip"
+msgid "Downloads live in the Downloads tab now — open it anytime to track progress."
+msgstr "Các lượt tải xuống giờ nằm trong tab Tải xuống — mở bất cứ lúc nào để theo dõi tiến trình."
+
+msgctxt "releaseNotes.continue"
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgctxt "releaseNotes.description"
+msgid "You're running a fresh update. Here are the highlights."
+msgstr "Bạn đang dùng bản cập nhật mới. Đây là các điểm nổi bật."
+
+msgctxt "releaseNotes.fullNotes"
+msgid "Full release notes ↗"
+msgstr "Ghi chú phát hành đầy đủ ↗"
+
+msgctxt "releaseNotes.title"
+msgid "What's new in Arroxy {{version}}"
+msgstr "Có gì mới trong Arroxy {{version}}"
+
+msgctxt "repair.actions.cancel"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "repair.actions.chooseExecutable"
+msgid "Choose executable"
+msgstr "Chọn tệp thực thi"
+
+msgctxt "repair.actions.installWithHomebrew"
+msgid "Install with Homebrew"
+msgstr "Cài bằng Homebrew"
+
+msgctxt "repair.actions.installWithWinget"
+msgid "Install with WinGet"
+msgstr "Cài bằng WinGet"
+
+msgctxt "repair.actions.openDependencyFolder"
+msgid "Open dependency folder"
+msgstr "Mở thư mục phụ thuộc"
+
+msgctxt "repair.actions.resetToDefault"
+msgid "Reset to default"
+msgstr "Đặt lại về mặc định"
+
+msgctxt "repair.actions.retrySetup"
+msgid "Try again"
+msgstr "Thử lại"
+
+msgctxt "repair.actions.viewSetupLog"
+msgid "View setup log"
+msgstr "Xem nhật ký thiết lập"
+
+msgctxt "repair.causes.badExitCode.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "Hãy thử lại. Nếu vẫn lỗi, hãy chọn một bản hoạt động tốt bên dưới."
+
+msgctxt "repair.causes.badExitCode.title"
+msgid "A tool isn't working right"
+msgstr "Một công cụ không hoạt động đúng"
+
+msgctxt "repair.causes.blockedOrQuarantined.body"
+msgid "Allow Arroxy in your antivirus or SmartScreen, then try again."
+msgstr "Hãy cho phép Arroxy trong phần mềm diệt virus hoặc SmartScreen, rồi thử lại."
+
+msgctxt "repair.causes.blockedOrQuarantined.title"
+msgid "Your antivirus blocked a tool"
+msgstr "Phần mềm diệt virus đã chặn một công cụ"
+
+msgctxt "repair.causes.downloadFailed.body"
+msgid "Check your internet connection, then try again."
+msgstr "Hãy kiểm tra kết nối internet của bạn rồi thử lại."
+
+msgctxt "repair.causes.downloadFailed.title"
+msgid "Couldn't download what Arroxy needs"
+msgstr "Không thể tải về những gì Arroxy cần"
+
+msgctxt "repair.causes.extractFailed.body"
+msgid "Try again to download it fresh."
+msgstr "Hãy thử lại để tải về bản mới."
+
+msgctxt "repair.causes.extractFailed.title"
+msgid "A download arrived damaged"
+msgstr "Một tệp tải về bị hỏng"
+
+msgctxt "repair.causes.hashFailed.body"
+msgid "Try again to download it fresh."
+msgstr "Hãy thử lại để tải về bản mới."
+
+msgctxt "repair.causes.hashFailed.title"
+msgid "A download didn't match its checksum"
+msgstr "Một tệp tải về không khớp mã kiểm tra"
+
+msgctxt "repair.causes.pairIncomplete.body"
+msgid "Choose both below, or reset them to default."
+msgstr "Hãy chọn cả hai bên dưới, hoặc đặt lại về mặc định."
+
+msgctxt "repair.causes.pairIncomplete.title"
+msgid "FFmpeg and FFprobe have to be set together"
+msgstr "FFmpeg và FFprobe phải được thiết lập cùng nhau"
+
+msgctxt "repair.causes.permissionDenied.body"
+msgid "Try again. If it keeps failing, choose a copy you trust below."
+msgstr "Hãy thử lại. Nếu vẫn lỗi, hãy chọn một bản mà bạn tin tưởng bên dưới."
+
+msgctxt "repair.causes.permissionDenied.title"
+msgid "Your system won't let Arroxy run a tool"
+msgstr "Hệ thống không cho phép Arroxy chạy một công cụ"
+
+msgctxt "repair.causes.spawnFailed.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "Hãy thử lại. Nếu vẫn lỗi, hãy chọn một bản hoạt động tốt bên dưới."
+
+msgctxt "repair.causes.spawnFailed.title"
+msgid "A tool is missing or won't start"
+msgstr "Một công cụ bị thiếu hoặc không khởi động được"
+
+msgctxt "repair.causes.timeout.body"
+msgid "This is often a security scan on first run. Try again."
+msgstr "Điều này thường do quét bảo mật ở lần chạy đầu tiên. Hãy thử lại."
+
+msgctxt "repair.causes.timeout.title"
+msgid "A tool took too long to respond"
+msgstr "Một công cụ phản hồi quá lâu"
+
+msgctxt "repair.causes.unknown.body"
+msgid "Try again, or open the setup log for details."
+msgstr "Hãy thử lại, hoặc mở nhật ký thiết lập để xem chi tiết."
+
+msgctxt "repair.causes.unknown.title"
+msgid "Something went wrong during setup"
+msgstr "Đã xảy ra sự cố trong lúc thiết lập"
+
+msgctxt "repair.deps.ffmpeg"
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+msgctxt "repair.deps.ffprobe"
+msgid "FFprobe"
+msgstr "FFprobe"
+
+msgctxt "repair.deps.ytDlp"
+msgid "yt-dlp"
+msgstr "yt-dlp"
+
+msgctxt "repair.groups.engine"
+msgid "Download engine"
+msgstr "Bộ máy tải xuống"
+
+msgctxt "repair.groups.media"
+msgid "Media tools"
+msgstr "Công cụ đa phương tiện"
+
+msgctxt "repair.installing.homebrew"
+msgid "Installing with Homebrew… This can take a few minutes."
+msgstr "Đang cài đặt bằng Homebrew… Việc này có thể mất vài phút."
+
+msgctxt "repair.installing.winget"
+msgid "Installing with WinGet… This can take a few minutes."
+msgstr "Đang cài đặt bằng WinGet… Việc này có thể mất vài phút."
+
+msgctxt "repair.manual.intro"
+msgid "Point Arroxy at copies you already have, or install them another way."
+msgstr "Chỉ cho Arroxy những bản bạn đã có, hoặc cài đặt bằng cách khác."
+
+msgctxt "repair.manual.linuxHint"
+msgid "You can also install yt-dlp and ffmpeg with your package manager, then click Try again."
+msgstr "Bạn cũng có thể cài yt-dlp và ffmpeg bằng trình quản lý gói, rồi nhấn Thử lại."
+
+msgctxt "repair.manual.toggle"
+msgid "Set it up manually"
+msgstr "Thiết lập thủ công"
+
+msgctxt "repair.stopped.body"
+msgid "Try again, or point Arroxy at tools you already have below."
+msgstr "Hãy thử lại, hoặc chỉ cho Arroxy những công cụ bạn đã có bên dưới."
+
+msgctxt "repair.stopped.title"
+msgid "Setup stopped"
+msgstr "Thiết lập đã dừng"
+
+msgctxt "repair.title"
+msgid "Setup needs your help"
+msgstr "Thiết lập cần sự giúp đỡ của bạn"
+
+msgctxt "selectionOrder.editorTitle"
+msgid "How this profile picks"
+msgstr "Cách hồ sơ này chọn"
+
+msgctxt "selectionOrder.rank.aacFileType.label"
+msgid "AAC audio"
+msgstr "Âm thanh AAC"
+
+msgctxt "selectionOrder.rank.aacFileType.reason"
+msgid "fits MP4 players"
+msgstr "hợp với trình phát MP4"
+
+msgctxt "selectionOrder.rank.aacSmartTv.label"
+msgid "AAC audio"
+msgstr "Âm thanh AAC"
+
+msgctxt "selectionOrder.rank.aacSmartTv.reason"
+msgid "plays everywhere"
+msgstr "phát được ở mọi nơi"
+
+msgctxt "selectionOrder.rank.codec.label"
+msgid "AV1, then VP9, then H.264"
+msgstr "AV1, rồi VP9, rồi H.264"
+
+msgctxt "selectionOrder.rank.codec.reason"
+msgid "sharpest at a given size"
+msgstr "nét nhất ở cùng dung lượng"
+
+msgctxt "selectionOrder.rank.codecH264First.label"
+msgid "H.264, then VP9, then AV1"
+msgstr "H.264, rồi VP9, rồi AV1"
+
+msgctxt "selectionOrder.rank.codecH264First.reason"
+msgid "this profile's codec"
+msgstr "codec của hồ sơ này"
+
+msgctxt "selectionOrder.rank.codecVp9First.label"
+msgid "VP9, then H.264, then AV1"
+msgstr "VP9, rồi H.264, rồi AV1"
+
+msgctxt "selectionOrder.rank.codecVp9First.reason"
+msgid "this profile's codec"
+msgstr "codec của hồ sơ này"
+
+msgctxt "selectionOrder.rank.fps.label"
+msgid "Highest frame rate"
+msgstr "Tốc độ khung hình cao nhất"
+
+msgctxt "selectionOrder.rank.fps.reason"
+msgid "smoother motion"
+msgstr "chuyển động mượt hơn"
+
+msgctxt "selectionOrder.rank.h264.label"
+msgid "H.264 video"
+msgstr "Video H.264"
+
+msgctxt "selectionOrder.rank.h264.reason"
+msgid "plays on every device"
+msgstr "phát được trên mọi thiết bị"
+
+msgctxt "selectionOrder.rank.hdrFirst.label"
+msgid "HDR before SDR"
+msgstr "HDR trước SDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reason"
+msgid "richer colour on HDR screens"
+msgstr "màu sắc rực rỡ hơn trên màn hình HDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reasonScreen"
+msgid "this screen shows HDR"
+msgstr "màn hình này hiển thị được HDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.label"
+msgid "SDR before HDR"
+msgstr "SDR trước HDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reason"
+msgid "looks right on any screen"
+msgstr "hiển thị đúng trên mọi màn hình"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reasonScreen"
+msgid "this screen isn't HDR"
+msgstr "màn hình này không phải HDR"
+
+msgctxt "selectionOrder.rank.mp4Streams.label"
+msgid "MP4 streams"
+msgstr "Luồng MP4"
+
+msgctxt "selectionOrder.rank.mp4Streams.reason"
+msgid "ready for an MP4 file"
+msgstr "sẵn sàng cho tệp MP4"
+
+msgctxt "selectionOrder.rank.nativeCompatible.label"
+msgid "Stereo audio"
+msgstr "Âm thanh stereo"
+
+msgctxt "selectionOrder.rank.nativeSource.profile"
+msgid "this profile"
+msgstr "hồ sơ này"
+
+msgctxt "selectionOrder.rank.nativeSource.settings"
+msgid "from Settings"
+msgstr "từ Cài đặt"
+
+msgctxt "selectionOrder.rank.nativeSurround.label"
+msgid "Surround audio when offered"
+msgstr "Âm thanh vòm nếu có"
+
+msgctxt "selectionOrder.rank.opus.label"
+msgid "Opus audio"
+msgstr "Âm thanh Opus"
+
+msgctxt "selectionOrder.rank.opus.reason"
+msgid "fits WebM"
+msgstr "hợp với WebM"
+
+msgctxt "selectionOrder.rank.original.label"
+msgid "Original streams, not AI-upscaled ones"
+msgstr "Luồng gốc, không phải luồng nâng cấp bằng AI"
+
+msgctxt "selectionOrder.rank.original.reason"
+msgid "an upscaled copy is taller but adds no real detail"
+msgstr "bản nâng cấp có độ phân giải cao hơn nhưng không thêm chi tiết thật"
+
+msgctxt "selectionOrder.rank.protocol.label"
+msgid "Direct downloads before streamed copies"
+msgstr "Ưu tiên tải xuống trực tiếp hơn bản sao luồng"
+
+msgctxt "selectionOrder.rank.protocol.reason"
+msgid "the same picture, downloaded faster"
+msgstr "cùng hình ảnh, tải nhanh hơn"
+
+msgctxt "selectionOrder.rank.resolution.label"
+msgid "Up to {{tier}}p"
+msgstr "Tối đa {{tier}}p"
+
+msgctxt "selectionOrder.rank.resolution.reason"
+msgid "your limit"
+msgstr "giới hạn của bạn"
+
+msgctxt "selectionOrder.rank.resolutionBest.label"
+msgid "Highest resolution"
+msgstr "Độ phân giải cao nhất"
+
+msgctxt "selectionOrder.rank.resolutionBest.reason"
+msgid "no limit set"
+msgstr "không đặt giới hạn"
+
+msgctxt "selectionOrder.rank.sitePreference.label"
+msgid "Streams the site does not mark down"
+msgstr "Luồng không bị trang web hạ ưu tiên"
+
+msgctxt "selectionOrder.rank.sitePreference.reason"
+msgid "skips damaged, watermarked and fallback copies"
+msgstr "bỏ qua bản bị hỏng, có hình mờ và bản dự phòng"
+
+msgctxt "selectionOrder.rank.size.label"
+msgid "Larger file"
+msgstr "Tệp lớn hơn"
+
+msgctxt "selectionOrder.rank.size.reason"
+msgid "more detail at the same settings"
+msgstr "nhiều chi tiết hơn với cùng cài đặt"
+
+msgctxt "selectionOrder.rank.source.label"
+msgid "Enhanced-bitrate streams first"
+msgstr "Ưu tiên luồng có tốc độ bit nâng cao"
+
+msgctxt "selectionOrder.rank.source.reason"
+msgid "more detail at the same resolution"
+msgstr "nhiều chi tiết hơn với cùng độ phân giải"
+
+msgctxt "selectionOrder.summary.fileType.auto"
+msgid "file type from the streams"
+msgstr "loại tệp theo các luồng"
+
+msgctxt "selectionOrder.summary.fileType.explicit"
+msgid "saves as .{{ext}}"
+msgstr "lưu thành .{{ext}}"
+
+msgctxt "selectionOrder.summary.goal.bestPicture"
+msgid "best picture"
+msgstr "hình ảnh đẹp nhất"
+
+msgctxt "selectionOrder.summary.goal.smartTv"
+msgid "plays on any device"
+msgstr "phát được trên mọi thiết bị"
+
+msgctxt "selectionOrder.whyLabel"
+msgid "Why this one?"
+msgstr "Vì sao chọn cái này?"
+
+msgctxt "selectionOrder.whyTitle"
+msgid "Why the profile picked this"
+msgstr "Vì sao hồ sơ chọn cái này"
+
+msgctxt "share.copied"
+msgid "Copied!"
+msgstr "Đã sao chép!"
+
+msgctxt "share.copyLink"
+msgid "Copy link"
+msgstr "Sao chép liên kết"
+
+msgctxt "share.defaultMessage"
+msgid ""
+"Arroxy — free, open-source video downloader for Windows, macOS & Linux. Works with YouTube, Vimeo, Twitch, and 2000+ sites.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+msgstr ""
+"Arroxy — trình tải video miễn phí, mã nguồn mở cho Windows, macOS và Linux. Hoạt động với YouTube, Vimeo, Twitch và hơn 2000 trang web.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+
+msgctxt "share.description"
+msgid "Arroxy is free and open-source. Sharing helps more people discover it."
+msgstr "Arroxy miễn phí và mã nguồn mở. Chia sẻ giúp nhiều người hơn khám phá ra nó."
+
+msgctxt "share.footerLabel"
+msgid "Share"
+msgstr "Chia sẻ"
+
+msgctxt "share.footerTooltip"
+msgid "Share Arroxy"
+msgstr "Chia sẻ Arroxy"
+
+msgctxt "share.shareAction"
+msgid "Share Arroxy"
+msgstr "Chia sẻ Arroxy"
+
+msgctxt "share.title"
+msgid "Share Arroxy"
+msgstr "Chia sẻ Arroxy"
+
+msgctxt "splash.cancel"
+msgid "Having trouble? Set it up manually"
+msgstr "Gặp sự cố? Thiết lập thủ công"
+
+msgctxt "splash.greeting"
+msgid "Hey, welcome back!"
+msgstr "Xin chào, chào mừng bạn quay lại!"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "splash.setup.left.minutes_other"
+msgid "about {{count}} min left"
+msgstr "còn khoảng {{count}} phút"
+
+msgctxt "splash.setup.left.underMinute"
+msgid "less than a minute left"
+msgstr "còn chưa đến một phút"
+
+msgctxt "splash.setup.stage.checking"
+msgid "Checking everything works"
+msgstr "Đang kiểm tra mọi thứ hoạt động"
+
+msgctxt "splash.setup.stage.connecting"
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgctxt "splash.setup.stage.unpacking"
+msgid "Unpacking the media tools"
+msgstr "Đang giải nén công cụ đa phương tiện"
+
+msgctxt "splash.setup.stage.unpackingEngine"
+msgid "Unpacking the download engine"
+msgstr "Đang giải nén bộ máy tải xuống"
+
+msgctxt "splash.setup.title.both"
+msgid "Updating Arroxy's tools"
+msgstr "Đang cập nhật công cụ của Arroxy"
+
+msgctxt "splash.setup.title.engine"
+msgid "Updating the download engine"
+msgstr "Đang cập nhật bộ máy tải xuống"
+
+msgctxt "splash.setup.title.firstRun"
+msgid "First-time setup"
+msgstr "Thiết lập lần đầu"
+
+msgctxt "splash.setup.title.media"
+msgid "Updating the media tools"
+msgstr "Đang cập nhật công cụ đa phương tiện"
+
+msgctxt "splash.verifyFirstCheck"
+msgid "First check of this version — this one is slow. Usually about a minute."
+msgstr "Lần kiểm tra đầu tiên của phiên bản này — lần này chậm. Thường mất khoảng một phút."
+
+msgctxt "splash.verifying"
+msgid "Checking {{binary}}…"
+msgstr "Đang kiểm tra {{binary}}…"
+
+msgctxt "splash.warmup"
+msgid "Preparing downloads…"
+msgstr "Đang chuẩn bị tải xuống…"
+
+msgctxt "splash.warmupFailedNoDiag"
+msgid "Setup failed. Open the setup log for details."
+msgstr "Thiết lập thất bại. Mở nhật ký thiết lập để xem chi tiết."
+
+msgctxt "status.audioKept"
+msgid "Video saved with its sound — the audio could not be removed"
+msgstr "Đã lưu video kèm âm thanh — không thể xóa âm thanh"
+
+msgctxt "status.audioKeptSubtitlesFailed"
+msgid "Video saved with its sound — the audio could not be removed, and some subtitles could not be downloaded"
+msgstr "Đã lưu video kèm âm thanh — không thể xóa âm thanh và một số phụ đề không thể tải xuống"
+
+msgctxt "status.cancelled"
+msgid "Download cancelled"
+msgstr "Đã hủy tải xuống"
+
+msgctxt "status.complete"
+msgid "Download complete"
+msgstr "Tải xuống hoàn tất"
+
+msgctxt "status.convertingVideo"
+msgid "Converting video…"
+msgstr "Đang chuyển đổi video…"
+
+msgctxt "status.diskSpaceInsufficient"
+msgid "Not enough disk space — need {{required}}, only {{free}} available"
+msgstr "Không đủ dung lượng đĩa — cần {{required}}, chỉ còn {{free}}"
+
+msgctxt "status.downloadingBinary"
+msgid "Downloading {{name}} binary…"
+msgstr "Đang tải xuống tệp nhị phân {{name}}…"
+
+msgctxt "status.downloadingMedia"
+msgid "Downloading video & audio…"
+msgstr "Đang tải xuống video & âm thanh…"
+
+msgctxt "status.embeddingMetadata"
+msgid "Embedding metadata…"
+msgstr "Đang nhúng metadata…"
+
+msgctxt "status.exploreSignedOut"
+msgid "Signed out of Explore — sign in again"
+msgstr "Đã đăng xuất khỏi Khám phá — hãy đăng nhập lại"
+
+msgctxt "status.extractingAudio"
+msgid "Converting audio…"
+msgstr "Đang chuyển đổi âm thanh…"
+
+msgctxt "status.fetchingSponsorBlock"
+msgid "Contacting SponsorBlock…"
+msgstr "Đang kết nối SponsorBlock…"
+
+msgctxt "status.fetchingSubtitles"
+msgid "Fetching subtitles…"
+msgstr "Đang tải phụ đề…"
+
+msgctxt "status.mergingFormats"
+msgid "Merging audio and video…"
+msgstr "Đang ghép âm thanh và video…"
+
+msgctxt "status.mintingToken"
+msgid "Preparing YouTube download…"
+msgstr "Đang chuẩn bị tải xuống từ YouTube…"
+
+msgctxt "status.movingFiles"
+msgid "Moving files…"
+msgstr "Đang di chuyển tệp…"
+
+msgctxt "status.noSubtitles"
+msgid "No subtitles in {{languages}}"
+msgstr "Không có phụ đề bằng {{languages}}"
+
+msgctxt "status.outputNotWritable"
+msgid "Can't save to {{dir}} — Arroxy isn't allowed to write there"
+msgstr "Không thể lưu vào {{dir}} — Arroxy không được phép ghi vào đó"
+
+msgctxt "status.preparingBinaries"
+msgid "Preparing binaries…"
+msgstr "Đang chuẩn bị các tệp nhị phân…"
+
+msgctxt "status.qualityLimited"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download. Trying again later may help."
+msgstr "Đã lưu ở {{height}}p — YouTube đã giữ lại các chất lượng cao hơn cho lượt tải này. Thử lại sau có thể sẽ hiệu quả."
+
+msgctxt "status.qualityLimitedSubtitlesFailed"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download, and some subtitles could not be downloaded. Trying again later may help."
+msgstr "Đã lưu ở {{height}}p — YouTube đã giữ lại các chất lượng cao hơn cho lượt tải này, và không thể tải một số phụ đề. Thử lại sau có thể sẽ hiệu quả."
+
+msgctxt "status.remintingToken"
+msgid "Preparing YouTube download again…"
+msgstr "Đang chuẩn bị lại tải xuống từ YouTube…"
+
+msgctxt "status.retryingSponsorBlock"
+msgid "SponsorBlock unavailable, retrying ({{attempt}}/{{total}})…"
+msgstr "SponsorBlock không khả dụng, đang thử lại ({{attempt}}/{{total}})…"
+
+msgctxt "status.retryingTransfer"
+msgid "Connection stalled, retrying ({{attempt}}/{{total}})…"
+msgstr "Kết nối bị treo, đang thử lại ({{attempt}}/{{total}})…"
+
+msgctxt "status.signingInWithExplore"
+msgid "Signing in with your Explore account…"
+msgstr "Đang đăng nhập bằng tài khoản của bạn trong Khám phá…"
+
+msgctxt "status.sleepingBetweenRequests"
+msgid "Waiting {{seconds}}s to avoid rate limits…"
+msgstr "Đang chờ {{seconds}}s để tránh giới hạn tốc độ…"
+
+msgctxt "status.startingYtdlp"
+msgid "Starting the download engine…"
+msgstr "Đang khởi động bộ máy tải xuống…"
+
+msgctxt "status.subtitleLanguagesMissing"
+msgid "This video has no subtitles in {{languages}}. The video was saved without them."
+msgstr "Video này không có phụ đề bằng {{languages}}. Video đã được lưu mà không có phụ đề."
+
+msgctxt "status.subtitleLanguagesMissingOthersSaved"
+msgid "This video has no subtitles in {{languages}}. The other languages were saved."
+msgstr "Video này không có phụ đề bằng {{languages}}. Các ngôn ngữ khác đã được lưu."
+
+msgctxt "status.subtitlesFailed"
+msgid "Video saved — some subtitles could not be downloaded"
+msgstr "Đã lưu video — một số phụ đề không thể tải xuống"
+
+msgctxt "status.unknownStartupFailure"
+msgid "Unknown download startup failure"
+msgstr "Lỗi khởi động tải xuống không xác định"
+
+msgctxt "status.usedExtractorFallback"
+msgid "Downloaded with relaxed extractor — set up a cookies.txt for more reliable downloads"
+msgstr "Đã tải xuống với trình trích xuất dự phòng — thiết lập cookies.txt để tải xuống đáng tin cậy hơn"
+
+msgctxt "status.ytdlpExitCode"
+msgid "The download engine exited with code {{code}}"
+msgstr "Bộ máy tải xuống đã thoát với mã {{code}}"
+
+msgctxt "status.ytdlpProcessError"
+msgid "Download engine error: {{error}}"
+msgstr "Lỗi bộ máy tải xuống: {{error}}"
+
+msgctxt "theme.dark"
+msgid "Dark mode"
+msgstr "Chế độ tối"
+
+msgctxt "theme.light"
+msgid "Light mode"
+msgstr "Chế độ sáng"
+
+msgctxt "theme.system"
+msgid "System default"
+msgstr "Mặc định hệ thống"
+
+msgctxt "titleBar.close"
+msgid "Close"
+msgstr "Đóng"
+
+msgctxt "titleBar.maximize"
+msgid "Maximize"
+msgstr "Phóng to"
+
+msgctxt "titleBar.minimize"
+msgid "Minimize"
+msgstr "Thu nhỏ"
+
+msgctxt "titleBar.restore"
+msgid "Restore"
+msgstr "Khôi phục"
+
+msgctxt "tray.menu.downloadFromClipboard"
+msgid "Download from clipboard"
+msgstr "Tải từ bảng nhớ tạm"
+
+msgctxt "tray.menu.open"
+msgid "Open Arroxy"
+msgstr "Mở Arroxy"
+
+msgctxt "tray.menu.quit"
+msgid "Quit Arroxy"
+msgstr "Thoát Arroxy"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "tray.menu.statusActive_other"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}} đang tải · {{percent}}%"
+
+msgctxt "tray.menu.statusIdle"
+msgid "Idle"
+msgstr "Đang chờ"
+
+msgctxt "tray.tooltip"
+msgid "Arroxy"
+msgstr "Arroxy"
+
+msgctxt "update.copied"
+msgid "Copied command to clipboard"
+msgstr "Đã sao chép lệnh vào bộ nhớ tạm"
+
+msgctxt "update.copy"
+msgid "Copy command to clipboard"
+msgstr "Sao chép lệnh vào bộ nhớ tạm"
+
+msgctxt "update.dismiss"
+msgid "Dismiss update banner"
+msgstr "Ẩn thông báo cập nhật"
+
+msgctxt "update.download"
+msgid "Download ↗"
+msgstr "Tải xuống ↗"
+
+msgctxt "update.downloadDmg"
+msgid "Download DMG ↗"
+msgstr "Tải DMG ↗"
+
+msgctxt "update.downloading"
+msgid "Downloading…"
+msgstr "Đang tải xuống…"
+
+msgctxt "update.install"
+msgid "Install & Restart"
+msgstr "Cài đặt & Khởi động lại"
+
+msgctxt "update.installFailed"
+msgid "Update failed"
+msgstr "Cập nhật thất bại"
+
+msgctxt "update.message.generic"
+msgid "Arroxy {{version}} is available — you have {{currentVersion}}."
+msgstr "Arroxy {{version}} đã có — bạn đang dùng {{currentVersion}}."
+
+msgctxt "update.message.homebrew"
+msgid "Arroxy {{version}} is available — update with Homebrew."
+msgstr "Arroxy {{version}} đã có — cập nhật bằng Homebrew."
+
+msgctxt "update.message.macosDirect"
+msgid "Arroxy {{version}} is available — download the new DMG."
+msgstr "Arroxy {{version}} đã có — tải DMG mới."
+
+msgctxt "update.message.macosDirectHomebrew"
+msgid "Arroxy {{version}} is available — download the DMG or switch to Homebrew."
+msgstr "Arroxy {{version}} đã có — tải DMG hoặc chuyển sang Homebrew."
+
+msgctxt "update.message.portable"
+msgid "Arroxy {{version}} is available — download the new build."
+msgstr "Arroxy {{version}} đã có — tải bản dựng mới."
+
+msgctxt "update.retry"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "update.runAndRestart"
+msgid "Run & Restart"
+msgstr "Chạy & Khởi động lại"
+
+msgctxt "update.upgrading"
+msgid "Upgrading…"
+msgstr "Đang nâng cấp…"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "videoCard.chapters_other"
+msgid "{{count}} chapters"
+msgstr "{{count}} chương"
+
+msgctxt "videoCard.titlePlaceholder"
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgctxt "videoCodec.auto"
+msgid "Auto"
+msgstr "Tự động"
+
+msgctxt "videoCodec.description"
+msgid "Which codec to take first among streams of the same height. Auto keeps yt-dlp's own order, which favours AV1, the smallest; H.264 plays on older TVs and phones."
+msgstr "Codec nào được lấy trước trong các luồng cùng chiều cao. Tự động giữ nguyên thứ tự riêng của yt-dlp, vốn ưu tiên AV1, nhỏ nhất; H.264 phát được trên TV và điện thoại đời cũ."
+
+msgctxt "videoCodec.h264"
+msgid "H.264 first"
+msgstr "Ưu tiên H.264"
+
+msgctxt "videoCodec.label"
+msgid "Video codec"
+msgstr "Codec video"
+
+msgctxt "videoCodec.smartTv"
+msgid "Smart TV always takes H.264."
+msgstr "TV thông minh luôn lấy H.264."
+
+msgctxt "videoCodec.vp9"
+msgid "VP9 first"
+msgstr "Ưu tiên VP9"
+
+msgctxt "wizard.bulk.acceptedCount"
+msgid "Ready"
+msgstr "Sẵn sàng"
+
+msgctxt "wizard.bulk.description"
+msgid "Paste video, playlist, channel, search, or audio URLs. Arroxy will clean duplicates before queueing."
+msgstr "Dán URL video, danh sách phát, kênh, tìm kiếm hoặc âm thanh. Arroxy sẽ loại bỏ trùng lặp trước khi đưa vào hàng đợi."
+
+msgctxt "wizard.bulk.emptyPreview"
+msgid "Paste one or more URLs to preview the batch."
+msgstr "Dán một hoặc nhiều URL để xem trước lô."
+
+msgctxt "wizard.bulk.ignoredCount"
+msgid "Ignored"
+msgstr "Bị bỏ qua"
+
+msgctxt "wizard.bulk.needsAtLeastOne"
+msgid "Add at least one supported URL to continue."
+msgstr "Thêm ít nhất một URL được hỗ trợ để tiếp tục."
+
+msgctxt "wizard.bulk.reject.duplicate"
+msgid "Duplicate"
+msgstr "Trùng lặp"
+
+msgctxt "wizard.bulk.textareaLabel"
+msgid "URL list"
+msgstr "Danh sách URL"
+
+msgctxt "wizard.bulk.textareaPlaceholder"
+msgid ""
+"https://example.com/video-1\n"
+"https://example.com/video-2\n"
+"https://example.com/video-3"
+msgstr ""
+"https://video.example/one\n"
+"https://video.example/two\n"
+"https://video.example/three"
+
+msgctxt "wizard.bulk.title"
+msgid "Bulk URLs"
+msgstr "URL hàng loạt"
+
+msgctxt "wizard.confirm.addToQueue"
+msgid "+ Queue"
+msgstr "+ Hàng đợi"
+
+msgctxt "wizard.confirm.addToQueueTooltip"
+msgid "Adds to the queue — starts when the active download finishes"
+msgstr "Bắt đầu khi các tải xuống khác hoàn tất — sử dụng toàn bộ băng thông"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValue_other"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{count}} trong {{total}} video"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueAudio_other"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{count}} trong {{total}} bản nhạc"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueBulk_other"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{count}} trên {{total}} URL"
+
+msgctxt "wizard.confirm.labelAudio"
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgctxt "wizard.confirm.labelBulk"
+msgid "Batch"
+msgstr "URL hàng loạt"
+
+msgctxt "wizard.confirm.labelItems"
+msgid "Items"
+msgstr "Mục"
+
+msgctxt "wizard.confirm.labelPlaylist"
+msgid "Playlist"
+msgstr "Danh sách phát"
+
+msgctxt "wizard.confirm.labelPreset"
+msgid "Preset"
+msgstr "Cài đặt sẵn"
+
+msgctxt "wizard.confirm.labelSaveTo"
+msgid "Save to"
+msgstr "Lưu vào"
+
+msgctxt "wizard.confirm.labelSize"
+msgid "Size"
+msgstr "Kích thước"
+
+msgctxt "wizard.confirm.labelSubtitles"
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgctxt "wizard.confirm.labelVideo"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "wizard.confirm.landIn"
+msgid "Your file will land in"
+msgstr "Tệp của bạn sẽ được lưu vào"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.landInMultiProfile_other"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "Sẽ được lưu vào {{count}} điểm đến bên dưới"
+
+msgctxt "wizard.confirm.nothingToDownload"
+msgid "The Subtitles only profile is active but no subtitle language is selected — nothing will be downloaded."
+msgstr "Hồ sơ “Chỉ phụ đề” đang hoạt động nhưng chưa chọn ngôn ngữ phụ đề nào — sẽ không có gì được tải xuống."
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.profileBreakdownCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} mục"
+
+msgctxt "wizard.confirm.profileBreakdownHeading"
+msgid "Profiles in this batch"
+msgstr "Hồ sơ trong lô này"
+
+msgctxt "wizard.confirm.pullIt"
+msgid "Pull it! ↓"
+msgstr "Tải về! ↓"
+
+msgctxt "wizard.confirm.pullItTooltip"
+msgid "Skips the queue — starts now, runs alongside other active downloads"
+msgstr "Bắt đầu ngay lập tức — chạy song song với các tải xuống đang hoạt động"
+
+msgctxt "wizard.confirm.readyHeadline"
+msgid "Ready to pull it in!"
+msgstr "Sẵn sàng tải về!"
+
+msgctxt "wizard.confirm.sizeUnknown"
+msgid "Unknown"
+msgstr "Không xác định"
+
+msgctxt "wizard.confirm.subtitleEmbedAudioOnly"
+msgid "Subtitle embed changed to sidecar — audio tracks do not support embedded subtitle streams."
+msgstr "Subtitle embed đã chuyển sang sidecar — các track âm thanh không hỗ trợ luồng phụ đề được nhúng."
+
+msgctxt "wizard.confirm.subtitleEmbedForcesMkv"
+msgid "Subtitles inside the video need an MKV file, so this download saves as .mkv."
+msgstr "Phụ đề nằm trong video cần tệp MKV, nên bản tải này được lưu thành .mkv."
+
+msgctxt "wizard.confirm.subtitlesNone"
+msgid "—"
+msgstr "—"
+
+msgctxt "wizard.confirm.thumbnailEmbedNotSupported"
+msgid "Thumbnail embed skipped — output container does not support it."
+msgstr "Thumbnail embed bị bỏ qua — container đầu ra không hỗ trợ tính năng này."
+
+msgctxt "wizard.folder.custom"
+msgid "Custom…"
+msgstr "Tùy chỉnh…"
+
+msgctxt "wizard.folder.desktop"
+msgid "Desktop"
+msgstr "Màn hình desktop"
+
+msgctxt "wizard.folder.documents"
+msgid "Documents"
+msgstr "Tài liệu"
+
+msgctxt "wizard.folder.downloads"
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgctxt "wizard.folder.heading"
+msgid "Save to"
+msgstr "Lưu vào"
+
+msgctxt "wizard.folder.home"
+msgid "Home"
+msgstr "Thư mục gốc"
+
+msgctxt "wizard.folder.music"
+msgid "Music"
+msgstr "Nhạc"
+
+msgctxt "wizard.folder.pictures"
+msgid "Pictures"
+msgstr "Hình ảnh"
+
+msgctxt "wizard.folder.subfolder.invalid"
+msgid "Folder name has invalid characters"
+msgstr "Tên thư mục chứa ký tự không hợp lệ"
+
+msgctxt "wizard.folder.subfolder.placeholder"
+msgid "e.g. lectures"
+msgstr "vd: bài giảng"
+
+msgctxt "wizard.folder.subfolder.toggle"
+msgid "Save inside subfolder"
+msgstr "Lưu trong thư mục con"
+
+msgctxt "wizard.folder.videos"
+msgid "Movies"
+msgstr "Phim"
+
+msgctxt "wizard.formats.audio"
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgctxt "wizard.formats.audioLanguage"
+msgid "Audio language"
+msgstr "Ngôn ngữ âm thanh"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.formats.audioLanguageCount_other"
+msgid "{{count}} languages"
+msgstr "{{count}} ngôn ngữ"
+
+msgctxt "wizard.formats.bitrateValue"
+msgid "Bitrate {{bitrate}}"
+msgstr "Tốc độ bit {{bitrate}}"
+
+msgctxt "wizard.formats.botWall.bodyDisabled"
+msgid "Cookies are configured but turned off. Enable them and retry to get the full list, or change network and retry."
+msgstr "Cookies đã được cấu hình nhưng đang tắt. Bật lên và thử lại để có danh sách đầy đủ, hoặc đổi mạng và thử lại."
+
+msgctxt "wizard.formats.botWall.bodyEnabled"
+msgid "Even with cookies, YouTube limited this probe. Try again later or switch network."
+msgstr "Ngay cả với cookies, YouTube vẫn giới hạn lần kiểm tra này. Hãy thử lại sau hoặc đổi mạng."
+
+msgctxt "wizard.formats.botWall.bodyExplore"
+msgid "YouTube limited this request. Try again later or switch network."
+msgstr "YouTube đã giới hạn yêu cầu này. Hãy thử lại sau hoặc đổi mạng."
+
+msgctxt "wizard.formats.botWall.bodyUnconfigured"
+msgid "The format list may be incomplete. Set up cookies in advanced settings, or change network and retry."
+msgstr "Danh sách định dạng có thể không đầy đủ. Thiết lập cookies trong cài đặt nâng cao, hoặc đổi mạng và thử lại."
+
+msgctxt "wizard.formats.botWall.enableRetryCta"
+msgid "Enable cookies and retry"
+msgstr "Bật cookies và thử lại"
+
+msgctxt "wizard.formats.botWall.heading"
+msgid "Probe was limited"
+msgstr "YouTube đã giới hạn lần kiểm tra này"
+
+msgctxt "wizard.formats.botWall.retryCta"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "wizard.formats.convert.bitrate"
+msgid "Bitrate"
+msgstr "Tốc độ bit"
+
+msgctxt "wizard.formats.convert.bitrateCopyHint"
+msgid "A source that is already {{target}} keeps its own stream and bitrate: it is copied, not re-encoded."
+msgstr "Nguồn đã là {{target}} sẽ giữ nguyên luồng và tốc độ bit của nó: được sao chép, không mã hóa lại."
+
+msgctxt "wizard.formats.convert.copyLabel"
+msgid "{{target}} {{bitrate}} kbps, no re-encode"
+msgstr "{{target}} {{bitrate}} kbps, không mã hóa lại"
+
+msgctxt "wizard.formats.convert.copyLabelNoBitrate"
+msgid "{{target}}, no re-encode"
+msgstr "{{target}}, không mã hóa lại"
+
+msgctxt "wizard.formats.convert.copyNote"
+msgid "{{kbps}} kbps, as the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "{{kbps}} kbps, giữ nguyên như nguồn: luồng đã là {{target}} nên được sao chép, không mã hóa lại"
+
+msgctxt "wizard.formats.convert.copyNoteNoBitrate"
+msgid "As the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "Giữ nguyên như nguồn: luồng đã là {{target}} nên được sao chép, không mã hóa lại"
+
+msgctxt "wizard.formats.convert.label"
+msgid "Convert"
+msgstr "Chuyển đổi"
+
+msgctxt "wizard.formats.convert.lossyLabel"
+msgid "{{target}} {{bitrate}} kbps"
+msgstr "{{target}} {{bitrate}} kbps"
+
+msgctxt "wizard.formats.convert.sourceKbps"
+msgid "Source is {{kbps}} kbps"
+msgstr "Nguồn là {{kbps}} kbps"
+
+msgctxt "wizard.formats.convert.wavLabel"
+msgid "WAV (uncompressed)"
+msgstr "WAV (không nén)"
+
+msgctxt "wizard.formats.cookiesError.currentModeBrowser"
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgctxt "wizard.formats.cookiesError.currentModeExplore"
+msgid "Explore sign-in"
+msgstr "Đăng nhập Khám phá"
+
+msgctxt "wizard.formats.cookiesError.currentModeFile"
+msgid "File"
+msgstr "Tệp"
+
+msgctxt "wizard.formats.cookiesError.currentModeLabel"
+msgid "Cookies source"
+msgstr "Nguồn cookies"
+
+msgctxt "wizard.formats.cookiesError.dpapi.docsLinkLabel"
+msgid "yt-dlp docs (issue #10927)"
+msgstr "Tài liệu yt-dlp (issue #10927)"
+
+msgctxt "wizard.formats.cookiesError.dpapi.explanation"
+msgid "Chrome 127 and newer encrypts cookies in a way other apps can't read on Windows. Try one of the workarounds below."
+msgstr "Chrome 127 trở lên mã hóa cookies theo cách mà các ứng dụng khác không thể đọc trên Windows. Hãy thử một trong các cách khắc phục bên dưới."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileBody"
+msgid "Export cookies from Chrome with a browser extension, then switch this app to File mode and pick the exported file."
+msgstr "Xuất cookies từ Chrome bằng tiện ích mở rộng trình duyệt, sau đó chuyển ứng dụng này sang chế độ Tệp và chọn tệp đã xuất."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileLabel"
+msgid "Export cookies.txt"
+msgstr "Xuất cookies.txt"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxBody"
+msgid "Firefox doesn't use App-Bound Encryption. Open cookies settings and pick Firefox from the browser list."
+msgstr "Firefox không sử dụng App-Bound Encryption. Mở cài đặt cookies và chọn Firefox từ danh sách trình duyệt."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxLabel"
+msgid "Switch to Firefox"
+msgstr "Chuyển sang Firefox"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeBody"
+msgid "Add --disable-features=LockProfileCookieDatabase to Chrome's launch shortcut. Warning: this invalidates previously encrypted cookies, so you'll be signed out of every site and need to log in again."
+msgstr "Thêm --disable-features=LockProfileCookieDatabase vào shortcut khởi chạy Chrome. Cảnh báo: điều này sẽ làm mất hiệu lực các cookies đã mã hóa trước đó, khiến bạn bị đăng xuất khỏi mọi trang web và cần đăng nhập lại."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeLabel"
+msgid "Launch Chrome with App-Bound Encryption disabled"
+msgstr "Khởi chạy Chrome với App-Bound Encryption đã tắt"
+
+msgctxt "wizard.formats.cookiesError.dpapi.heading"
+msgid "Chrome cookies blocked by Windows encryption"
+msgstr "Cookies của Chrome bị chặn bởi mã hóa Windows"
+
+msgctxt "wizard.formats.cookiesError.explanationBrowser"
+msgid "Cookies are read directly from the browser. If the browser is currently running, its cookie database may be locked (Chromium-family). The browser must also be signed in to YouTube. Try closing the browser, switching to a different browser, switching to File mode, or turning cookies off."
+msgstr "Cookies được đọc trực tiếp từ trình duyệt. Nếu trình duyệt đang mở, cơ sở dữ liệu cookies có thể bị khóa (Chromium-family). Trình duyệt cũng phải đã đăng nhập vào YouTube. Hãy thử đóng trình duyệt, chuyển sang trình duyệt khác, chuyển sang chế độ Tệp hoặc tắt cookies."
+
+msgctxt "wizard.formats.cookiesError.explanationFile"
+msgid "Your cookies file might be empty, expired, or in the wrong format (Arroxy needs a Netscape cookies.txt file). Try re-exporting cookies, picking a different file, switching to Browser mode, or turning cookies off."
+msgstr "Tệp cookies của bạn có thể trống, đã hết hạn hoặc sai định dạng (Arroxy yêu cầu tệp Netscape cookies.txt). Hãy thử xuất lại cookies, chọn tệp khác, chuyển sang chế độ Trình duyệt hoặc tắt cookies."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.body"
+msgid "Sign in with Explore and Arroxy will retry it."
+msgstr "Đăng nhập qua Khám phá và Arroxy sẽ thử lại."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.cta"
+msgid "Sign in with Explore"
+msgstr "Đăng nhập qua Khám phá"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.heading"
+msgid "This video may need a YouTube account"
+msgstr "Video này có thể cần tài khoản YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.body"
+msgid "Arroxy already tried it signed in through Explore, so signing in again won't help. The site may be having trouble, or this account can't open it. Try again later."
+msgstr "Arroxy đã thử khi đăng nhập qua Khám phá rồi, nên đăng nhập lại cũng không giúp được. Có thể trang web đang gặp sự cố, hoặc tài khoản này không mở được. Hãy thử lại sau."
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.heading"
+msgid "The site refused this even with your Explore sign-in"
+msgstr "Trang web từ chối dù bạn đã đăng nhập trong Khám phá"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.body"
+msgid "You're signed in to Explore, but downloads aren't using that sign-in right now."
+msgstr "Bạn đã đăng nhập trong Khám phá, nhưng hiện các lượt tải chưa dùng đăng nhập đó."
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.cta"
+msgid "Use my Explore sign-in and retry"
+msgstr "Dùng đăng nhập Khám phá của tôi và thử lại"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.heading"
+msgid "This video may need a YouTube account"
+msgstr "Video này có thể cần tài khoản YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.body"
+msgid "If this video needs an account, Arroxy uses your Explore sign-in automatically. It may be unavailable for another reason."
+msgstr "Nếu video này cần tài khoản, Arroxy sẽ tự dùng đăng nhập Khám phá của bạn. Video cũng có thể không khả dụng vì lý do khác."
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.heading"
+msgid "Signed in to Explore"
+msgstr "Đã đăng nhập trong Khám phá"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.body"
+msgid "If this video needs a YouTube account, sign in in Explore and retry. Arroxy uses that sign-in only when a download needs it."
+msgstr "Nếu video này cần tài khoản YouTube, hãy đăng nhập trong Khám phá rồi thử lại. Arroxy chỉ dùng đăng nhập đó khi một lượt tải cần đến."
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.cta"
+msgid "Sign in in Explore"
+msgstr "Đăng nhập trong Khám phá"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.heading"
+msgid "This video may need a YouTube account"
+msgstr "Video này có thể cần tài khoản YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.heading"
+msgid "This link may need an account on {{host}}"
+msgstr "Liên kết này có thể cần tài khoản trên {{host}}"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.offerBody"
+msgid "Sign in to {{host}} with Explore, then try again."
+msgstr "Hãy đăng nhập {{host}} qua Khám phá rồi thử lại."
+
+msgctxt "wizard.formats.cookiesError.exploreSite.signInBody"
+msgid "Sign in to {{host}} in Explore, then try again. Arroxy uses that sign-in only when a download needs it."
+msgstr "Hãy đăng nhập {{host}} trong Khám phá rồi thử lại. Arroxy chỉ dùng đăng nhập đó khi một lượt tải cần đến."
+
+msgctxt "wizard.formats.cookiesError.heading"
+msgid "Cookies might be the cause"
+msgstr "Cookies có thể là nguyên nhân"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.body"
+msgid "Arroxy couldn't access this video without authentication. Configure cookies in advanced settings — point them at a browser you're already signed in to, or import a cookies.txt file."
+msgstr "Arroxy không thể truy cập video này mà không xác thực. Hãy cấu hình cookies trong cài đặt nâng cao — trỏ đến trình duyệt bạn đã đăng nhập, hoặc nhập tệp cookies.txt."
+
+msgctxt "wizard.formats.cookiesError.needsCookies.heading"
+msgid "This site requires sign-in"
+msgstr "Trang web này yêu cầu đăng nhập"
+
+msgctxt "wizard.formats.cookiesError.openSettingsCta"
+msgid "Open cookies settings"
+msgstr "Mở cài đặt cookies"
+
+msgctxt "wizard.formats.cookiesError.otherCookiesCta"
+msgid "Use a cookies file or browser instead…"
+msgstr "Dùng tệp cookie hoặc trình duyệt thay thế…"
+
+msgctxt "wizard.formats.drc.description"
+msgid "Quieter loud parts and louder quiet ones, for speakers and noisy rooms."
+msgstr "Giảm đoạn to, tăng đoạn nhỏ, hợp với loa ngoài và nơi ồn ào."
+
+msgctxt "wizard.formats.drc.label"
+msgid "Even out loudness (DRC)"
+msgstr "Cân bằng âm lượng (DRC)"
+
+msgctxt "wizard.formats.drc.tag"
+msgid "Even loudness"
+msgstr "Âm lượng đều"
+
+msgctxt "wizard.formats.fit.mp4Unavailable"
+msgid "Your profile is Smart TV (H.264). This video doesn't offer H.264, so the closest stream is selected."
+msgstr "Hồ sơ của bạn là TV thông minh (H.264). Video này không có H.264, nên luồng gần nhất được chọn."
+
+msgctxt "wizard.formats.fit.noVideo"
+msgid "This link has no video, so audio is selected."
+msgstr "Liên kết này không có video nên âm thanh được chọn."
+
+msgctxt "wizard.formats.fit.subtitlesMissing"
+msgid "Your profile asks for subtitles in {{languages}}. This video doesn't have them."
+msgstr "Hồ sơ của bạn yêu cầu phụ đề bằng: {{languages}}. Video này không có phụ đề đó."
+
+msgctxt "wizard.formats.fit.tierAbove"
+msgid "Your profile asks for {{wanted}}p. This video has nothing that small, so {{picked}}p is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p. Video này không có độ phân giải thấp như vậy nên {{picked}}p được chọn."
+
+msgctxt "wizard.formats.fit.tierAbovePassedOver"
+msgid "Your profile asks for {{wanted}}p. The smaller streams this video has don't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p. Các luồng nhỏ hơn của video này không khớp với phần còn lại của hồ sơ, nên {{picked}}p được chọn."
+
+msgctxt "wizard.formats.fit.tierBelowTakeable"
+msgid "Your profile asks for {{wanted}}p. This video has no {{wanted}}p it can take, so {{picked}}p is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p. Video này không có bản {{wanted}}p nào dùng được, nên {{picked}}p được chọn."
+
+msgctxt "wizard.formats.fit.tierPassedOverAiUpscaled"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p is AI-upscaled, so the original {{picked}}p is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p. Bản {{wanted}}p của video này được nâng cấp bằng AI, nên bản gốc {{picked}}p được chọn."
+
+msgctxt "wizard.formats.fit.tierPassedOverH264"
+msgid "Your profile asks for {{wanted}}p in H.264. This video has {{wanted}}p only in other codecs, so {{picked}}p in H.264 is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p ở H.264. Video này chỉ có {{wanted}}p ở các codec khác, nên {{picked}}p ở H.264 được chọn."
+
+msgctxt "wizard.formats.fit.tierPassedOverProfile"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p doesn't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "Hồ sơ của bạn yêu cầu {{wanted}}p. Bản {{wanted}}p của video này không khớp với phần còn lại của hồ sơ, nên {{picked}}p được chọn."
+
+msgctxt "wizard.formats.fit.webmUnavailable"
+msgid "Your profile asks for WebM. This video's picked streams include {{codec}}, which WebM can't hold, so the file type is Auto."
+msgstr "Hồ sơ của bạn yêu cầu WebM. Các luồng đã chọn của video này có {{codec}}, mà WebM không chứa được, nên loại tệp là Tự động."
+
+msgctxt "wizard.formats.footer.addToQueue"
+msgid "Add to queue without starting"
+msgstr "Thêm vào hàng đợi mà không bắt đầu"
+
+msgctxt "wizard.formats.footer.download"
+msgid "Download"
+msgstr "Tải xuống"
+
+msgctxt "wizard.formats.footer.moreActions"
+msgid "More download options"
+msgstr "Thêm tùy chọn tải xuống"
+
+msgctxt "wizard.formats.footer.subtitlesRequired"
+msgid "Choose at least one subtitle language."
+msgstr "Chọn ít nhất một ngôn ngữ phụ đề."
+
+msgctxt "wizard.formats.keepAudio"
+msgid "Keep as-is"
+msgstr "Giữ nguyên"
+
+msgctxt "wizard.formats.keepAudioMeta"
+msgid "Built-in audio"
+msgstr "Âm thanh tích hợp"
+
+msgctxt "wizard.formats.kind.audio"
+msgid "Audio only"
+msgstr "Chỉ âm thanh"
+
+msgctxt "wizard.formats.kind.label"
+msgid "What to download"
+msgstr "Tải gì"
+
+msgctxt "wizard.formats.kind.subtitles"
+msgid "Subtitles only"
+msgstr "Chỉ phụ đề"
+
+msgctxt "wizard.formats.kind.video"
+msgid "Video + audio"
+msgstr "Video + âm thanh"
+
+msgctxt "wizard.formats.kind.videoOnly"
+msgid "Video, no audio"
+msgstr "Video, không âm thanh"
+
+msgctxt "wizard.formats.loadingAria"
+msgid "Loading formats"
+msgstr "Đang tải định dạng"
+
+msgctxt "wizard.formats.loadingHint"
+msgid "Please wait until probing finishes — playlists and searches can take a while."
+msgstr "Vui lòng chờ cho đến khi quá trình kiểm tra hoàn tất — playlist và tìm kiếm có thể mất một lúc."
+
+msgctxt "wizard.formats.marker.aiDubbed"
+msgid "AI dubbed"
+msgstr "Lồng tiếng AI"
+
+msgctxt "wizard.formats.marker.aiUpscaled"
+msgid "AI upscaled"
+msgstr "Nâng cấp AI"
+
+msgctxt "wizard.formats.marker.audioDescription"
+msgid "Audio description"
+msgstr "Mô tả âm thanh"
+
+msgctxt "wizard.formats.marker.damaged"
+msgid "Damaged"
+msgstr "Bị hỏng"
+
+msgctxt "wizard.formats.marker.enhancedBitrate"
+msgid "Enhanced bitrate"
+msgstr "Tốc độ bit nâng cao"
+
+msgctxt "wizard.formats.marker.original"
+msgid "Original"
+msgstr "Gốc"
+
+msgctxt "wizard.formats.marker.spatialAudio"
+msgid "Spatial audio"
+msgstr "Âm thanh không gian"
+
+msgctxt "wizard.formats.marker.vr"
+msgid "360° / VR"
+msgstr "360° / VR"
+
+msgctxt "wizard.formats.marker.watermarked"
+msgid "Watermarked"
+msgstr "Có hình mờ"
+
+msgctxt "wizard.formats.noAudio"
+msgid "No audio"
+msgstr "Không có âm thanh"
+
+msgctxt "wizard.formats.profile.calloutBody"
+msgid "Your active profile pre-selects the streams for you. Switch profiles from the menu, or use the pencil to tune one without leaving this download."
+msgstr "Hồ sơ đang dùng sẽ chọn sẵn các luồng cho bạn. Đổi hồ sơ từ menu, hoặc dùng biểu tượng bút chì để chỉnh một hồ sơ mà không rời khỏi lần tải này."
+
+msgctxt "wizard.formats.profile.calloutTitle"
+msgid "Formats start from your profile"
+msgstr "Định dạng bắt đầu từ hồ sơ của bạn"
+
+msgctxt "wizard.formats.profile.closestTag"
+msgid "Closest to profile"
+msgstr "Gần nhất với hồ sơ"
+
+msgctxt "wizard.formats.profile.edit"
+msgid "Edit {{name}}"
+msgstr "Sửa {{name}}"
+
+msgctxt "wizard.formats.profile.keepEdits"
+msgid "Keep my changes"
+msgstr "Giữ thay đổi của tôi"
+
+msgctxt "wizard.formats.profile.menuDescription"
+msgid "For this download only. Your default profile stays as it is."
+msgstr "Chỉ cho lượt tải này. Hồ sơ mặc định của bạn vẫn giữ nguyên."
+
+msgctxt "wizard.formats.profile.preselected"
+msgid "Pre-selected from"
+msgstr "Chọn sẵn từ"
+
+msgctxt "wizard.formats.profile.resetAll"
+msgid "Reset all"
+msgstr "Đặt lại tất cả"
+
+msgctxt "wizard.formats.profile.switchBody"
+msgid "You changed {{areas}} for this download. “{{profile}}” picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "Bạn đã thay đổi {{areas}} cho lượt tải này. Dù thế nào, “{{profile}}” vẫn chọn video và âm thanh. Giữ các thay đổi khác của bạn, hay đặt lại mọi thứ theo hồ sơ?"
+
+msgctxt "wizard.formats.profile.switchTitle"
+msgid "Switch profile?"
+msgstr "Đổi hồ sơ?"
+
+msgctxt "wizard.formats.profile.tag"
+msgid "Profile"
+msgstr "Hồ sơ"
+
+msgctxt "wizard.formats.profile.updatedBody"
+msgid "You changed {{areas}} for this download. The updated profile picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "Bạn đã thay đổi {{areas}} cho lượt tải này. Dù thế nào, hồ sơ đã cập nhật vẫn chọn video và âm thanh. Giữ các thay đổi khác của bạn, hay đặt lại mọi thứ theo hồ sơ?"
+
+msgctxt "wizard.formats.profile.updatedTitle"
+msgid "Use the updated profile?"
+msgstr "Dùng hồ sơ đã cập nhật?"
+
+msgctxt "wizard.formats.quality.high"
+msgid "High quality"
+msgstr "Chất lượng cao"
+
+msgctxt "wizard.formats.quality.low"
+msgid "Low quality"
+msgstr "Chất lượng thấp"
+
+msgctxt "wizard.formats.quality.medium"
+msgid "Medium quality"
+msgstr "Chất lượng trung bình"
+
+msgctxt "wizard.formats.rateLimit.heading"
+msgid "{{site}} is rate-limiting this connection"
+msgstr "{{site}} đang giới hạn kết nối này"
+
+msgctxt "wizard.formats.rateLimit.leadDegraded"
+msgid "The format list may be incomplete."
+msgstr "Danh sách định dạng có thể chưa đầy đủ."
+
+msgctxt "wizard.formats.rateLimit.leadFailed"
+msgid "{{site}} turned this request away for now."
+msgstr "{{site}} tạm thời từ chối yêu cầu này."
+
+msgctxt "wizard.formats.rateLimit.retryCta"
+msgid "Retry"
+msgstr "Thử lại"
+
+msgctxt "wizard.formats.rateLimit.sessionNote"
+msgid "{{site}} can keep this limit for up to an hour."
+msgstr "{{site}} có thể duy trì giới hạn này đến một giờ."
+
+msgctxt "wizard.formats.rateLimit.tryNowCta"
+msgid "Try now"
+msgstr "Thử ngay"
+
+msgctxt "wizard.formats.rateLimit.waitOver"
+msgid "The wait is over, so you can try again."
+msgstr "Đã hết thời gian chờ, bạn có thể thử lại."
+
+msgctxt "wizard.formats.rateLimit.waitUntil"
+msgid "Arroxy waits until {{time}} before asking {{site}} again, so the limit can clear."
+msgstr "Arroxy sẽ chờ đến {{time}} rồi mới hỏi lại {{site}}, để giới hạn kịp gỡ bỏ."
+
+msgctxt "wizard.formats.resolutionUnknown"
+msgid "Unknown resolution"
+msgstr "Không rõ độ phân giải"
+
+msgctxt "wizard.formats.savesAs.label"
+msgid "Saves as"
+msgstr "Lưu thành"
+
+msgctxt "wizard.formats.savesAs.reset"
+msgid "WebM can't hold {{codec}}, so the file type went back to Auto."
+msgstr "WebM không chứa được {{codec}}, nên loại tệp đã quay về Tự động."
+
+msgctxt "wizard.formats.savesAs.value"
+msgid "Saves as .{{ext}}"
+msgstr "Được lưu thành .{{ext}}"
+
+msgctxt "wizard.formats.sizeUnknown"
+msgid "Size unknown"
+msgstr "Không biết kích thước"
+
+msgctxt "wizard.formats.skipToConfirm"
+msgid "Skip to confirm"
+msgstr "Bỏ qua đến xác nhận"
+
+msgctxt "wizard.formats.skipToConfirmTooltip"
+msgid "Uses your saved preferences for all remaining steps. To change a setting, continue step by step instead — your choice will be saved for next time."
+msgstr "Sử dụng tùy chọn đã lưu của bạn cho tất cả các bước còn lại. Để thay đổi một cài đặt, hãy tiếp tục từng bước — lựa chọn của bạn sẽ được lưu cho lần sau."
+
+msgctxt "wizard.formats.sniffing"
+msgid "Sniffing out the best formats for you…"
+msgstr "Đang tìm định dạng tốt nhất cho bạn…"
+
+msgctxt "wizard.formats.total"
+msgid "Total"
+msgstr "Tổng cộng"
+
+msgctxt "wizard.formats.video"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "wizard.formats.withAudio"
+msgid "with audio"
+msgstr "có âm thanh"
+
+msgctxt "wizard.listPrompt.backgroundHint"
+msgid "With {{profileName}}. If it has more than {{count}} videos, Downloads asks how many."
+msgstr "Dùng {{profileName}}. Nếu có hơn {{count}} video, mục Tải xuống sẽ hỏi lấy bao nhiêu."
+
+msgctxt "wizard.listPrompt.backgroundLabel"
+msgid "Download in the background"
+msgstr "Tải ở chế độ nền"
+
+msgctxt "wizard.listPrompt.escOnly"
+msgid "Esc cancels."
+msgstr "Esc để hủy."
+
+msgctxt "wizard.listPrompt.firstHint"
+msgid "Exactly the first {{count}}, with {{profileName}}."
+msgstr "Đúng {{count}} video đầu, dùng {{profileName}}."
+
+msgctxt "wizard.listPrompt.firstLabel"
+msgid "Download the first"
+msgstr "Tải các video đầu tiên:"
+
+msgctxt "wizard.listPrompt.interactiveHint"
+msgid "Pick from the first {{count}} videos (or change the count on the next step), then set up the download."
+msgstr "Chọn từ {{count}} video đầu (hoặc đổi số lượng ở bước tiếp theo), rồi thiết lập lượt tải."
+
+msgctxt "wizard.listPrompt.interactiveLabel"
+msgid "Interactive download…"
+msgstr "Tải tương tác…"
+
+msgctxt "wizard.listPrompt.limitHint"
+msgid "How many videos to take from the list: the first option asks past it, the second takes exactly that many. The same as Settings › Playlist items to scan."
+msgstr "Lấy bao nhiêu video từ danh sách: tùy chọn đầu hỏi khi vượt quá số này, tùy chọn thứ hai lấy đúng số đó. Giống Cài đặt › Số mục playlist cần quét."
+
+msgctxt "wizard.listPrompt.limitLabel"
+msgid "Limit"
+msgstr "Giới hạn"
+
+msgctxt "wizard.listPrompt.mixNote"
+msgid "A Mix changes every time you open it."
+msgstr "Mix thay đổi mỗi lần bạn mở."
+
+msgctxt "wizard.listPrompt.pickLoadAfter"
+msgid "to pick from."
+msgstr "video đầu để chọn."
+
+msgctxt "wizard.listPrompt.pickLoadBefore"
+msgid "Load the first"
+msgstr "Tải"
+
+msgctxt "wizard.listPrompt.pickLoadNote"
+msgid "You can change it on the next step."
+msgstr "Bạn có thể đổi số này ở bước tiếp theo."
+
+msgctxt "wizard.listPrompt.pickTitle.album"
+msgid "Pick from this album"
+msgstr "Chọn từ album này"
+
+msgctxt "wizard.listPrompt.pickTitle.liked"
+msgid "Pick from your liked videos"
+msgstr "Chọn từ video đã thích của bạn"
+
+msgctxt "wizard.listPrompt.pickTitle.mix"
+msgid "Pick from this Mix"
+msgstr "Chọn từ Mix này"
+
+msgctxt "wizard.listPrompt.pickTitle.playlist"
+msgid "Pick from this playlist"
+msgstr "Chọn từ danh sách phát này"
+
+msgctxt "wizard.listPrompt.pickTitle.uploads"
+msgid "Pick from this channel’s uploads"
+msgstr "Chọn từ video đã tải lên của kênh này"
+
+msgctxt "wizard.listPrompt.pickTitle.watchLater"
+msgid "Pick from Watch later"
+msgstr "Chọn từ Xem sau"
+
+msgctxt "wizard.listPrompt.title.album"
+msgid "Download from this album"
+msgstr "Tải xuống từ album này"
+
+msgctxt "wizard.listPrompt.title.liked"
+msgid "Download from your liked videos"
+msgstr "Tải xuống từ video đã thích của bạn"
+
+msgctxt "wizard.listPrompt.title.mix"
+msgid "Download from this Mix"
+msgstr "Tải xuống từ Mix này"
+
+msgctxt "wizard.listPrompt.title.playlist"
+msgid "Download from this playlist"
+msgstr "Tải xuống từ danh sách phát này"
+
+msgctxt "wizard.listPrompt.title.uploads"
+msgid "Download from this channel's uploads"
+msgstr "Tải xuống từ video đã tải lên của kênh này"
+
+msgctxt "wizard.listPrompt.title.watchLater"
+msgid "Download from Watch later"
+msgstr "Tải xuống từ Xem sau"
+
+msgctxt "wizard.listPrompt.videoHint"
+msgid "Only the video you opened, with {{profileName}}. The list isn't loaded."
+msgstr "Chỉ video bạn đã mở, dùng {{profileName}}. Danh sách không được tải."
+
+msgctxt "wizard.listPrompt.videoLabel"
+msgid "Just this video"
+msgstr "Chỉ video này"
+
+msgctxt "wizard.listPrompt.videoPickHint"
+msgid "Set up only the video you opened. The list isn't loaded."
+msgstr "Chỉ thiết lập video bạn đã mở. Danh sách không được tải."
+
+msgctxt "wizard.listPrompt.withProfile"
+msgid "With {{profileName}}"
+msgstr "Dùng {{profileName}}"
+
+msgctxt "wizard.output.embedChapters.description"
+msgid "Chapter markers navigable in any modern player."
+msgstr "Các mốc chương có thể điều hướng trong mọi trình phát hiện đại."
+
+msgctxt "wizard.output.embedChapters.label"
+msgid "Embed chapters"
+msgstr "Nhúng chương"
+
+msgctxt "wizard.output.embedChapters.short"
+msgid "Chapters"
+msgstr "Chương"
+
+msgctxt "wizard.output.embedMetadata.description"
+msgid "Title, artist, description, and upload date written into the file."
+msgstr "Tiêu đề, nghệ sĩ, mô tả và ngày tải lên được ghi vào tệp."
+
+msgctxt "wizard.output.embedMetadata.label"
+msgid "Embed metadata"
+msgstr "Nhúng metadata"
+
+msgctxt "wizard.output.embedMetadata.short"
+msgid "Metadata"
+msgstr "Metadata"
+
+msgctxt "wizard.output.embedThumbnail.description"
+msgid "Cover art inside the file. WebM video will be remuxed to MKV; skipped when subtitles are embedded."
+msgstr "Ảnh bìa bên trong tệp. Video WebM sẽ được remux sang MKV; bỏ qua khi có phụ đề được nhúng."
+
+msgctxt "wizard.output.embedThumbnail.label"
+msgid "Embed thumbnail"
+msgstr "Nhúng hình thu nhỏ"
+
+msgctxt "wizard.output.embedThumbnail.short"
+msgid "Cover art"
+msgstr "Ảnh bìa"
+
+msgctxt "wizard.output.writeDescription.description"
+msgid "Saves the video description as a .description text file next to the download."
+msgstr "Lưu mô tả video dưới dạng tệp văn bản .description cạnh tệp tải xuống."
+
+msgctxt "wizard.output.writeDescription.label"
+msgid "Save description"
+msgstr "Lưu mô tả"
+
+msgctxt "wizard.output.writeDescription.short"
+msgid "Description file"
+msgstr "Tệp mô tả"
+
+msgctxt "wizard.output.writeM3u.description"
+msgid "Save an .m3u playlist alongside the videos so they open in order in your media player."
+msgstr "Lưu playlist .m3u cạnh các video để mở đúng thứ tự trong trình phát."
+
+msgctxt "wizard.output.writeM3u.label"
+msgid "Generate .m3u playlist file"
+msgstr "Tạo tệp playlist .m3u"
+
+msgctxt "wizard.output.writeThumbnail.description"
+msgid "Saves the thumbnail as a .jpg image file next to the download."
+msgstr "Lưu hình thu nhỏ dưới dạng tệp ảnh .jpg cạnh tệp tải xuống."
+
+msgctxt "wizard.output.writeThumbnail.label"
+msgid "Save thumbnail"
+msgstr "Lưu hình thu nhỏ"
+
+msgctxt "wizard.output.writeThumbnail.short"
+msgid "Thumbnail file"
+msgstr "Tệp hình thu nhỏ"
+
+msgctxt "wizard.part.calloutBody"
+msgid "Switch to Part on the video card to pick a start and end, or a chapter, and download only that stretch."
+msgstr "Chuyển sang «Một đoạn» trên thẻ video để chọn điểm bắt đầu và kết thúc, hoặc một chương, rồi chỉ tải đoạn đó."
+
+msgctxt "wizard.part.calloutTitle"
+msgid "Download just part of a video"
+msgstr "Chỉ tải một đoạn của video"
+
+msgctxt "wizard.part.chapters"
+msgid "Chapters"
+msgstr "Chương"
+
+msgctxt "wizard.part.chapterUntitled"
+msgid "Chapter {{number}}"
+msgstr "Chương {{number}}"
+
+msgctxt "wizard.part.connectionsNote"
+msgid "A part downloads through ffmpeg, so your download connections and pacing settings don't apply to it."
+msgstr "Một đoạn được tải qua ffmpeg, nên số kết nối tải xuống và cài đặt nhịp độ của bạn không áp dụng cho nó."
+
+msgctxt "wizard.part.downloadBlocked"
+msgid "Fix the start and end of the part first."
+msgstr "Hãy sửa điểm bắt đầu và kết thúc của đoạn trước."
+
+msgctxt "wizard.part.end"
+msgid "End"
+msgstr "Kết thúc"
+
+msgctxt "wizard.part.error.endBeyondDuration"
+msgid "The video ends at {{duration}}."
+msgstr "Video kết thúc ở {{duration}}."
+
+msgctxt "wizard.part.error.endInvalid"
+msgid "Enter the end as h:mm:ss, m:ss or seconds."
+msgstr "Nhập thời điểm kết thúc theo dạng h:mm:ss, m:ss hoặc giây."
+
+msgctxt "wizard.part.error.startInvalid"
+msgid "Enter the start as h:mm:ss, m:ss or seconds."
+msgstr "Nhập thời điểm bắt đầu theo dạng h:mm:ss, m:ss hoặc giây."
+
+msgctxt "wizard.part.error.startNotBeforeEnd"
+msgid "The start must come before the end."
+msgstr "Điểm bắt đầu phải trước điểm kết thúc."
+
+msgctxt "wizard.part.exactCut.hint"
+msgid "Off: each cut lands on the nearest keyframe, which can be a few seconds from the time you typed."
+msgstr "Tắt: mỗi điểm cắt rơi vào keyframe gần nhất, có thể lệch vài giây so với thời gian bạn nhập."
+
+msgctxt "wizard.part.exactCut.label"
+msgid "Exact cut (re-encodes, slower)"
+msgstr "Cắt chính xác (mã hóa lại, chậm hơn)"
+
+msgctxt "wizard.part.length"
+msgid "{{length}} of {{duration}}"
+msgstr "{{length}} trên {{duration}}"
+
+msgctxt "wizard.part.part"
+msgid "Part"
+msgstr "Một đoạn"
+
+msgctxt "wizard.part.rangeLabel"
+msgid "Part of the video"
+msgstr "Đoạn của video"
+
+msgctxt "wizard.part.start"
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgctxt "wizard.part.subtitlesFullLength"
+msgid "whole video"
+msgstr "toàn bộ video"
+
+msgctxt "wizard.part.summary"
+msgid "Part {{start}}–{{end}}"
+msgstr "Đoạn {{start}}–{{end}}"
+
+msgctxt "wizard.part.switchLabel"
+msgid "How much of the video"
+msgstr "Tải bao nhiêu video"
+
+msgctxt "wizard.part.timeHint"
+msgid "h:mm:ss, m:ss or seconds"
+msgstr "h:mm:ss, m:ss hoặc giây"
+
+msgctxt "wizard.part.totalEstimate"
+msgid "Part, estimated"
+msgstr "Đoạn, ước tính"
+
+msgctxt "wizard.part.unavailableDuration"
+msgid "This video doesn't report its length, so it can only be downloaded whole."
+msgstr "Video này không cho biết độ dài, nên chỉ có thể tải toàn bộ."
+
+msgctxt "wizard.part.unavailableSubtitles"
+msgid "Subtitles always cover the whole video."
+msgstr "Phụ đề luôn áp dụng cho toàn bộ video."
+
+msgctxt "wizard.part.urlStart"
+msgid "Your link starts at {{time}}"
+msgstr "Liên kết của bạn bắt đầu từ {{time}}"
+
+msgctxt "wizard.part.useUrlStart"
+msgid "Use as start"
+msgstr "Dùng làm điểm bắt đầu"
+
+msgctxt "wizard.part.whole"
+msgid "Whole video"
+msgstr "Toàn bộ video"
+
+msgctxt "wizard.part.wholeTrack"
+msgid "Whole track"
+msgstr "Toàn bộ âm thanh"
+
+msgctxt "wizard.playlist.allRemovedDescription"
+msgid "Restore them to continue."
+msgstr "Khôi phục để tiếp tục."
+
+msgctxt "wizard.playlist.allRemovedTitle"
+msgid "Every item was removed"
+msgstr "Tất cả mục đã bị xóa"
+
+msgctxt "wizard.playlist.alreadyDownloaded"
+msgid "Already downloaded"
+msgstr "Đã tải xuống"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedDesc_other"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "Vẫn còn nhiều hơn. Để chọn số lượng, hãy dán riêng từng liên kết."
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedTitle_other"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} danh sách bị cắt ở {{limit}} video mỗi danh sách"
+
+msgctxt "wizard.playlist.bulkHeading"
+msgid "Bulk URLs"
+msgstr "URL hàng loạt"
+
+msgctxt "wizard.playlist.bulkMetadataOptional"
+msgid "No need to wait — files queued now still get their real names when they download."
+msgstr "Không cần chờ — các tệp cho vào hàng đợi bây giờ vẫn sẽ có tên thật khi tải xuống."
+
+msgctxt "wizard.playlist.bulkMetadataResolving"
+msgid "Fetching video details… {{done}}/{{total}}"
+msgstr "Đang lấy chi tiết video… {{done}}/{{total}}"
+
+msgctxt "wizard.playlist.bulkRowFailed"
+msgid "Details unavailable"
+msgstr "Không có chi tiết"
+
+msgctxt "wizard.playlist.bulkRowResolving"
+msgid "Fetching details"
+msgstr "Đang lấy chi tiết"
+
+msgctxt "wizard.playlist.bulkRowWaiting"
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgctxt "wizard.playlist.durationUnknown"
+msgid "live"
+msgstr "live"
+
+msgctxt "wizard.playlist.heading"
+msgid "Playlist items"
+msgstr "Các mục Playlist"
+
+msgctxt "wizard.playlist.headingGeneric"
+msgid "Videos to download"
+msgstr "Video để tải xuống"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCount_other"
+msgid "{{count}} videos"
+msgstr "{{count}} video"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountAudio_other"
+msgid "{{count}} tracks"
+msgstr "{{count}} bản nhạc"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountBulk_other"
+msgid "{{count}} URLs"
+msgstr "{{count}} URL"
+
+msgctxt "wizard.playlist.loadingItems"
+msgid "Fetching playlist…"
+msgstr "Đang tải Playlist…"
+
+msgctxt "wizard.playlist.loadingItemsGeneric"
+msgid "Fetching videos…"
+msgstr "Đang tải video…"
+
+msgctxt "wizard.playlist.loadingLimitHint"
+msgid "Limited to first {{count}} items"
+msgstr "Giới hạn ở {{count}} mục đầu tiên"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.loadingPagesFound_other"
+msgid "{{count}} pages found"
+msgstr "Đã tìm thấy {{count}} trang"
+
+msgctxt "wizard.playlist.loadingPhaseItems"
+msgid "Collecting videos"
+msgstr "Đang thu thập video"
+
+msgctxt "wizard.playlist.loadingPhasePages"
+msgid "Scanning channel pages"
+msgstr "Đang quét các trang kênh"
+
+msgctxt "wizard.playlist.multiProfileEntry"
+msgid "Assign profiles per item"
+msgstr "Gán hồ sơ cho từng mục"
+
+msgctxt "wizard.playlist.multiProfileEntryTooltip"
+msgid "Skips Quality, SponsorBlock, Output, and Save — assign a download profile per item instead"
+msgstr "Bỏ qua Chất lượng, SponsorBlock, Đầu ra và Lưu — thay vào đó gán hồ sơ tải xuống cho từng mục"
+
+msgctxt "wizard.playlist.nestedPlaylistBadge"
+msgid "Playlist"
+msgstr "Danh sách phát"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.nestedPlaylistHint_other"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "{{count}} trong số này là danh sách phát, không phải video — dán từng liên kết một để tải xuống."
+
+msgctxt "wizard.playlist.noSelection"
+msgid "Select at least one video to continue"
+msgstr "Chọn ít nhất một video để tiếp tục"
+
+msgctxt "wizard.playlist.probeLimitAlertDesc"
+msgid "Showing first {{count}} items. Increase the load limit to see more."
+msgstr "Arroxy tìm thấy nhiều hơn {{count}} mục, vì vậy giới hạn quét hiện tại đang ẩn phần còn lại."
+
+msgctxt "wizard.playlist.probeLimitAlertTitle"
+msgid "Playlist scan is capped"
+msgstr "Quét playlist đã bị giới hạn"
+
+msgctxt "wizard.playlist.probeLimitAlertTitleGeneric"
+msgid "Scan is capped"
+msgstr "Quét đã bị giới hạn"
+
+msgctxt "wizard.playlist.rangeApply"
+msgid "Apply range"
+msgstr "Áp dụng phạm vi"
+
+msgctxt "wizard.playlist.rangeFrom"
+msgid "From"
+msgstr "Từ"
+
+msgctxt "wizard.playlist.rangeTo"
+msgid "To"
+msgstr "Đến"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removedCount_other"
+msgid "{{count}} removed"
+msgstr "{{count}} đã xóa"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removeFromListCount_other"
+msgid "Remove {{count}} from list"
+msgstr "Xóa {{count}} mục khỏi danh sách"
+
+msgctxt "wizard.playlist.restore"
+msgid "Restore"
+msgstr "Khôi phục"
+
+msgctxt "wizard.playlist.selectAll"
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.selectedCount_other"
+msgid "{{count}} selected"
+msgstr "{{count}} đã chọn"
+
+msgctxt "wizard.playlist.selectNone"
+msgid "Select none"
+msgstr "Bỏ chọn tất cả"
+
+msgctxt "wizard.playlist.sortApi"
+msgid "Playlist order"
+msgstr "Thứ tự danh sách phát"
+
+msgctxt "wizard.playlist.sortFetchingDates"
+msgid "Fetching upload dates…"
+msgstr "Đang tải ngày tải lên…"
+
+msgctxt "wizard.playlist.sortLabel"
+msgid "Sort"
+msgstr "Sắp xếp"
+
+msgctxt "wizard.playlist.sortUploadAsc"
+msgid "Oldest first"
+msgstr "Cũ nhất trước"
+
+msgctxt "wizard.playlist.sortUploadDesc"
+msgid "Newest first"
+msgstr "Mới nhất trước"
+
+msgctxt "wizard.playlist.syncApply"
+msgid "Apply sync"
+msgstr "Áp dụng đồng bộ"
+
+msgctxt "wizard.playlist.syncChange"
+msgid "Change folder…"
+msgstr "Đổi thư mục…"
+
+msgctxt "wizard.playlist.syncFoundDesc"
+msgid "{{n}} of these videos are already in {{dir}}. Sync to download only the new ones?"
+msgstr "{{n}} video trong số này đã có trong {{dir}}. Đồng bộ để chỉ tải các video mới?"
+
+msgctxt "wizard.playlist.syncFoundTitle"
+msgid "Already in folder"
+msgstr "Đã có trong thư mục"
+
+msgctxt "wizard.playlist.syncNoneDesc"
+msgid "No videos from this playlist were found in {{dir}}."
+msgstr "Không tìm thấy video nào từ danh sách phát này trong {{dir}}."
+
+msgctxt "wizard.playlist.syncNoneDescGeneric"
+msgid "No videos from this source were found in {{dir}}."
+msgstr "Không tìm thấy video nào từ nguồn này trong {{dir}}."
+
+msgctxt "wizard.playlist.syncNoneTitle"
+msgid "Nothing downloaded yet"
+msgstr "Chưa có gì được tải xuống"
+
+msgctxt "wizard.playlist.syncScanning"
+msgid "Checking folder…"
+msgstr "Đang kiểm tra thư mục…"
+
+msgctxt "wizard.playlist.thumbnailAlt"
+msgid "Video thumbnail"
+msgstr "Hình thu nhỏ video"
+
+msgctxt "wizard.playlistPresets.heading"
+msgid "Pick quality for the batch"
+msgstr "Chọn chất lượng cho lô"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistPresets.itemCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} mục"
+
+msgctxt "wizard.playlistPresets.subhead"
+msgid "Each video resolves the chosen tier independently — heterogeneous playlists work without surprises."
+msgstr "Mỗi video tự xử lý cấp độ đã chọn một cách độc lập — danh sách phát không đồng nhất hoạt động mượt mà."
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.assignTrigger_other"
+msgid "Assign to {{count}} videos"
+msgstr "Gán cho {{count}} video"
+
+msgctxt "wizard.playlistProfiles.assignTriggerEmpty"
+msgid "Assign profile"
+msgstr "Gán hồ sơ"
+
+msgctxt "wizard.playlistProfiles.columnDuration"
+msgid "Duration"
+msgstr "Thời lượng"
+
+msgctxt "wizard.playlistProfiles.columnProfile"
+msgid "Profile"
+msgstr "Hồ sơ"
+
+msgctxt "wizard.playlistProfiles.editProfile"
+msgid "Edit {{name}}"
+msgstr "Sửa {{name}}"
+
+msgctxt "wizard.playlistProfiles.empty"
+msgid "No items match this filter"
+msgstr "Không có mục nào khớp với bộ lọc này"
+
+msgctxt "wizard.playlistProfiles.filterChip"
+msgid "{{name}} · {{count}}"
+msgstr "{{name}} · {{count}}"
+
+msgctxt "wizard.playlistProfiles.filtersLabel"
+msgid "Profile filters"
+msgstr "Bộ lọc hồ sơ"
+
+msgctxt "wizard.playlistProfiles.heading"
+msgid "Assign download profiles"
+msgstr "Gán hồ sơ tải xuống"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.menuDescription_other"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "Chọn hồ sơ cho {{count}} video này."
+
+msgctxt "wizard.playlistProfiles.selectedSummary"
+msgid "{{selected}} of {{total}} selected"
+msgstr "Đã chọn {{selected}}/{{total}}"
+
+msgctxt "wizard.profileEditor.action.changeGlobalShort"
+msgid "Change global"
+msgstr "Đổi mặc định chung"
+
+msgctxt "wizard.profileEditor.action.chooseFolder"
+msgid "Choose destination folder"
+msgstr "Chọn thư mục đích"
+
+msgctxt "wizard.profileEditor.action.chooseIcon"
+msgid "Choose profile icon"
+msgstr "Chọn biểu tượng hồ sơ"
+
+msgctxt "wizard.profileEditor.action.removeLanguage"
+msgid "Remove {{code}}"
+msgstr "Xóa {{code}}"
+
+msgctxt "wizard.profileEditor.action.reset"
+msgid "Reset profile"
+msgstr "Đặt lại hồ sơ"
+
+msgctxt "wizard.profileEditor.action.resetDisabledHint"
+msgid "This profile already uses built-in settings"
+msgstr "Hồ sơ này đã dùng cài đặt tích hợp"
+
+msgctxt "wizard.profileEditor.action.resetHint"
+msgid "Restore the built-in profile settings"
+msgstr "Khôi phục cài đặt hồ sơ tích hợp"
+
+msgctxt "wizard.profileEditor.action.save"
+msgid "Save profile"
+msgstr "Lưu hồ sơ"
+
+msgctxt "wizard.profileEditor.action.setOverride"
+msgid "Set profile override"
+msgstr "Đặt ghi đè hồ sơ"
+
+msgctxt "wizard.profileEditor.action.setOverrideShort"
+msgid "Set override"
+msgstr "Đặt ghi đè"
+
+msgctxt "wizard.profileEditor.action.useGlobalDefault"
+msgid "Use global default"
+msgstr "Dùng mặc định chung"
+
+msgctxt "wizard.profileEditor.action.useLanguageCode"
+msgid "Use language code “{{code}}”"
+msgstr "Dùng mã ngôn ngữ “{{code}}”"
+
+msgctxt "wizard.profileEditor.advanced"
+msgid "Advanced"
+msgstr "Nâng cao"
+
+msgctxt "wizard.profileEditor.appSetting"
+msgid "Use app setting ({{value}})"
+msgstr "Dùng cài đặt của ứng dụng ({{value}})"
+
+msgctxt "wizard.profileEditor.audioFormat.best"
+msgid "Best"
+msgstr "Tốt nhất"
+
+msgctxt "wizard.profileEditor.audioFormat.wav"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "wizard.profileEditor.audioQuality.128"
+msgid "Up to 128K"
+msgstr "Tối đa 128K"
+
+msgctxt "wizard.profileEditor.audioQuality.192"
+msgid "Up to 192K"
+msgstr "Tối đa 192K"
+
+msgctxt "wizard.profileEditor.audioQuality.320"
+msgid "Up to 320K"
+msgstr "Tối đa 320K"
+
+msgctxt "wizard.profileEditor.audioQuality.best"
+msgid "Best quality"
+msgstr "Chất lượng tốt nhất"
+
+msgctxt "wizard.profileEditor.defaultName"
+msgid "New profile"
+msgstr "Hồ sơ mới"
+
+msgctxt "wizard.profileEditor.destination.defaultFolder"
+msgid "Default downloads folder"
+msgstr "Thư mục tải xuống mặc định"
+
+msgctxt "wizard.profileEditor.destination.defaultFolderWithSubfolder"
+msgid "Default downloads folder / {{subfolder}}"
+msgstr "Thư mục tải xuống mặc định / {{subfolder}}"
+
+msgctxt "wizard.profileEditor.destination.global"
+msgid "Global destination"
+msgstr "Đích chung"
+
+msgctxt "wizard.profileEditor.destination.globalActive"
+msgid "Active"
+msgstr "Đang dùng"
+
+msgctxt "wizard.profileEditor.destination.globalInherited"
+msgid "Inherited"
+msgstr "Được kế thừa"
+
+msgctxt "wizard.profileEditor.destination.override"
+msgid "Profile override"
+msgstr "Ghi đè hồ sơ"
+
+msgctxt "wizard.profileEditor.destination.overrideChoosing"
+msgid "Choose folder"
+msgstr "Chọn thư mục"
+
+msgctxt "wizard.profileEditor.destination.overrideNone"
+msgid "No override set"
+msgstr "Chưa đặt ghi đè"
+
+msgctxt "wizard.profileEditor.destination.overrideNoneNote"
+msgid "No override set. This profile uses the global destination above."
+msgstr "Chưa đặt ghi đè. Hồ sơ này dùng đích chung ở trên."
+
+msgctxt "wizard.profileEditor.destination.overrideSet"
+msgid "Overrides global"
+msgstr "Ghi đè đích chung"
+
+msgctxt "wizard.profileEditor.destination.overrideSetNote"
+msgid "This profile saves to its own root before the subfolder is added."
+msgstr "Hồ sơ này lưu vào thư mục gốc riêng trước khi thêm thư mục con."
+
+msgctxt "wizard.profileEditor.destination.resolved"
+msgid "Resolved destination"
+msgstr "Đích cuối cùng"
+
+msgctxt "wizard.profileEditor.dialogDescription"
+msgid "One reusable setup for Quick Download, Bulk URLs, and playlists."
+msgstr "Một thiết lập dùng lại được cho Tải nhanh, URL hàng loạt và danh sách phát."
+
+msgctxt "wizard.profileEditor.dialogTitle"
+msgid "Download Profile"
+msgstr "Hồ sơ tải xuống"
+
+msgctxt "wizard.profileEditor.error.changeGlobalDestination"
+msgid "Could not change global destination."
+msgstr "Không thể đổi đích chung."
+
+msgctxt "wizard.profileEditor.error.folderPicker"
+msgid "Could not open folder picker. Enter a path manually."
+msgstr "Không thể mở trình chọn thư mục. Hãy nhập đường dẫn thủ công."
+
+msgctxt "wizard.profileEditor.error.reset"
+msgid "Could not reset profile settings."
+msgstr "Không thể đặt lại cài đặt hồ sơ."
+
+msgctxt "wizard.profileEditor.error.save"
+msgid "Could not save profile settings."
+msgstr "Không thể lưu cài đặt hồ sơ."
+
+msgctxt "wizard.profileEditor.field.delivery"
+msgid "Delivery"
+msgstr "Cách lưu"
+
+msgctxt "wizard.profileEditor.field.fileType"
+msgid "File type"
+msgstr "Loại tệp"
+
+msgctxt "wizard.profileEditor.field.goal"
+msgid "Optimize for"
+msgstr "Tối ưu cho"
+
+msgctxt "wizard.profileEditor.field.icon"
+msgid "Profile icon"
+msgstr "Biểu tượng hồ sơ"
+
+msgctxt "wizard.profileEditor.field.languages"
+msgid "Languages"
+msgstr "Ngôn ngữ"
+
+msgctxt "wizard.profileEditor.field.name"
+msgid "Profile name"
+msgstr "Tên hồ sơ"
+
+msgctxt "wizard.profileEditor.field.nameAndIcon"
+msgid "Profile name and icon"
+msgstr "Tên và biểu tượng hồ sơ"
+
+msgctxt "wizard.profileEditor.field.nativeAudio"
+msgid "Native audio"
+msgstr "Âm thanh gốc"
+
+msgctxt "wizard.profileEditor.field.overridePath"
+msgid "Profile override path"
+msgstr "Đường dẫn ghi đè hồ sơ"
+
+msgctxt "wizard.profileEditor.field.quality"
+msgid "Quality"
+msgstr "Chất lượng"
+
+msgctxt "wizard.profileEditor.field.resolution"
+msgid "Resolution"
+msgstr "Độ phân giải"
+
+msgctxt "wizard.profileEditor.field.source"
+msgid "Source"
+msgstr "Nguồn"
+
+msgctxt "wizard.profileEditor.field.subfolderName"
+msgid "Subfolder name"
+msgstr "Tên thư mục con"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloads"
+msgid "Subtitle downloads"
+msgstr "Tải phụ đề"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloadsDescription"
+msgid "Profiles request language codes; availability is resolved for each URL."
+msgstr "Hồ sơ yêu cầu mã ngôn ngữ; khả năng có sẵn được xác định cho từng URL."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.description"
+msgid "Sharpest at a given size. Older TVs, QuickTime and some editors can't play it."
+msgstr "Nét nhất ở cùng dung lượng. TV đời cũ, QuickTime và một số trình chỉnh sửa không phát được."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.name"
+msgid "Best picture"
+msgstr "Hình ảnh đẹp nhất"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.tag"
+msgid "AV1 · VP9"
+msgstr "AV1 · VP9"
+
+msgctxt "wizard.profileEditor.goal.smartTv.description"
+msgid "Plays on TVs, phones, WhatsApp, QuickTime and video editors. YouTube offers H.264 only up to 1080p."
+msgstr "Phát được trên TV, điện thoại, WhatsApp, QuickTime và trình chỉnh sửa video. YouTube chỉ có H.264 đến 1080p."
+
+msgctxt "wizard.profileEditor.goal.smartTv.name"
+msgid "Smart TV"
+msgstr "TV thông minh"
+
+msgctxt "wizard.profileEditor.goal.smartTv.tag"
+msgid "MP4 · H.264"
+msgstr "MP4 · H.264"
+
+msgctxt "wizard.profileEditor.icon.archive"
+msgid "Archive"
+msgstr "Lưu trữ"
+
+msgctxt "wizard.profileEditor.icon.audio"
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgctxt "wizard.profileEditor.icon.captions"
+msgid "Captions"
+msgstr "Phụ đề"
+
+msgctxt "wizard.profileEditor.icon.classes"
+msgid "Classes"
+msgstr "Lớp học"
+
+msgctxt "wizard.profileEditor.icon.clip"
+msgid "Clip"
+msgstr "Đoạn phim"
+
+msgctxt "wizard.profileEditor.icon.controls"
+msgid "Controls"
+msgstr "Điều khiển"
+
+msgctxt "wizard.profileEditor.icon.download"
+msgid "Download"
+msgstr "Tải xuống"
+
+msgctxt "wizard.profileEditor.icon.music"
+msgid "Music"
+msgstr "Nhạc"
+
+msgctxt "wizard.profileEditor.icon.podcast"
+msgid "Podcast"
+msgstr "Podcast"
+
+msgctxt "wizard.profileEditor.icon.video"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "wizard.profileEditor.mediaMode.audioOnly.description"
+msgid "Music or podcasts"
+msgstr "Nhạc hoặc podcast"
+
+msgctxt "wizard.profileEditor.mediaMode.subtitlesOnly.description"
+msgid "Caption files only"
+msgstr "Chỉ tệp phụ đề"
+
+msgctxt "wizard.profileEditor.mediaMode.videoAudio.description"
+msgid "Normal video files"
+msgstr "Tệp video thông thường"
+
+msgctxt "wizard.profileEditor.mediaMode.videoOnly.description"
+msgid "Silent video only"
+msgstr "Chỉ video không tiếng"
+
+msgctxt "wizard.profileEditor.note.autoCaptionsSrt"
+msgid "Auto-captions will be saved as SRT instead of ASS."
+msgstr "Phụ đề tự động sẽ được lưu dưới dạng SRT thay vì ASS."
+
+msgctxt "wizard.profileEditor.note.noLanguageMatches"
+msgid "No matching languages"
+msgstr "Không có ngôn ngữ phù hợp"
+
+msgctxt "wizard.profileEditor.note.noSubtitles"
+msgid "No subtitle files or embedded subtitle tracks will be requested for this profile."
+msgstr "Hồ sơ này sẽ không yêu cầu tệp phụ đề hay bản phụ đề nhúng nào."
+
+msgctxt "wizard.profileEditor.note.searchLanguages"
+msgid "Search by language name or code"
+msgstr "Tìm theo tên hoặc mã ngôn ngữ"
+
+msgctxt "wizard.profileEditor.note.skippedForOutputType"
+msgid "Skipped for this output type."
+msgstr "Đã bỏ qua với loại đầu ra này."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequired"
+msgid "Choose at least one language."
+msgstr "Chọn ít nhất một ngôn ngữ."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequiredOrOff"
+msgid "Choose at least one language, or turn subtitle downloads off."
+msgstr "Chọn ít nhất một ngôn ngữ hoặc tắt tải phụ đề."
+
+msgctxt "wizard.profileEditor.note.subtitlesOnly"
+msgid "This profile queues subtitle files only. Video, audio, SponsorBlock, and media conversion are skipped."
+msgstr "Hồ sơ này chỉ đưa tệp phụ đề vào hàng đợi. Video, âm thanh, SponsorBlock và chuyển đổi phương tiện đều bị bỏ qua."
+
+msgctxt "wizard.profileEditor.panel.advanced.description"
+msgid "Profiles inherit the global destination unless you set a profile override."
+msgstr "Hồ sơ kế thừa đích chung trừ khi bạn đặt ghi đè hồ sơ."
+
+msgctxt "wizard.profileEditor.panel.advanced.title"
+msgid "Advanced options"
+msgstr "Tùy chọn nâng cao"
+
+msgctxt "wizard.profileEditor.panel.downloadType.description"
+msgid "Choose the primary way you want to download."
+msgstr "Chọn cách tải xuống chính mà bạn muốn."
+
+msgctxt "wizard.profileEditor.panel.downloadType.title"
+msgid "Download type"
+msgstr "Kiểu tải xuống"
+
+msgctxt "wizard.profileEditor.panel.identity.description"
+msgid "Name and icon shown in Quick Download, Bulk URLs, and profile lists."
+msgstr "Tên và biểu tượng hiển thị trong Tải nhanh, URL hàng loạt và danh sách hồ sơ."
+
+msgctxt "wizard.profileEditor.panel.identity.title"
+msgid "Profile identity"
+msgstr "Danh tính hồ sơ"
+
+#. Plural form "other" for vi: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_other"
+msgid "{{count}} enabled"
+msgstr "Đã bật {{count}}"
+
+msgctxt "wizard.profileEditor.panel.output.title"
+msgid "Output options"
+msgstr "Tùy chọn đầu ra"
+
+msgctxt "wizard.profileEditor.panel.sponsorBlock.title"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.profileEditor.placeholder.folder"
+msgid "Choose a folder for this profile"
+msgstr "Chọn một thư mục cho hồ sơ này"
+
+msgctxt "wizard.profileEditor.skipped"
+msgid "Skipped"
+msgstr "Đã bỏ qua"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "Đánh dấu đoạn tài trợ thành chương (không sửa tệp)."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "Không dùng SponsorBlock — video phát nguyên như khi tải lên."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "Cắt các đoạn tài trợ khỏi video bằng FFmpeg."
+
+msgctxt "wizard.profileEditor.subtitleFormat.ass"
+msgid "ASS"
+msgstr "ASS"
+
+msgctxt "wizard.profileEditor.subtitleFormat.srt"
+msgid "SRT"
+msgstr "SRT"
+
+msgctxt "wizard.profileEditor.subtitleFormat.vtt"
+msgid "VTT"
+msgstr "VTT"
+
+msgctxt "wizard.profileEditor.subtitleSource.autoOnly"
+msgid "Auto-generated only"
+msgstr "Chỉ tự động tạo"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualAndAuto"
+msgid "Manual and auto"
+msgstr "Thủ công và tự động"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualFirst"
+msgid "Manual first, then auto"
+msgstr "Thủ công trước, rồi tự động"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualOnly"
+msgid "Manual only"
+msgstr "Chỉ thủ công"
+
+msgctxt "wizard.profileSwitchRow.helpAria"
+msgid "{{label}} help"
+msgstr "Trợ giúp {{label}}"
+
+msgctxt "wizard.review.areas.extras"
+msgid "extras"
+msgstr "bổ sung"
+
+msgctxt "wizard.review.areas.fileName"
+msgid "file name"
+msgstr "tên tệp"
+
+msgctxt "wizard.review.areas.format"
+msgid "format"
+msgstr "định dạng"
+
+msgctxt "wizard.review.areas.saveTo"
+msgid "folder"
+msgstr "thư mục"
+
+msgctxt "wizard.review.areas.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.areas.subtitles"
+msgid "subtitles"
+msgstr "phụ đề"
+
+msgctxt "wizard.review.callout.body"
+msgid "Subtitles, SponsorBlock, extras like the thumbnail, folder and file name used to be separate steps. Click a row to change it."
+msgstr "Phụ đề, SponsorBlock, các mục bổ sung như hình thu nhỏ, thư mục và tên tệp trước đây là các bước riêng. Nhấp vào một hàng để thay đổi."
+
+msgctxt "wizard.review.callout.title"
+msgid "All the other settings are on this page now"
+msgstr "Mọi cài đặt khác giờ nằm trên trang này"
+
+msgctxt "wizard.review.changed"
+msgid "Changed from {{profile}}: {{areas}}. Applies to this download only."
+msgstr "Khác với {{profile}}: {{areas}}. Chỉ áp dụng cho lượt tải này."
+
+msgctxt "wizard.review.changedFrom"
+msgid "Changed from {{profile}}:"
+msgstr "Khác với {{profile}}:"
+
+msgctxt "wizard.review.changeFormat"
+msgid "Change format"
+msgstr "Đổi định dạng"
+
+msgctxt "wizard.review.nextTime.action"
+msgid "Save as profile"
+msgstr "Lưu thành hồ sơ"
+
+msgctxt "wizard.review.nextTime.defaultName"
+msgid "{{profile}} (edited)"
+msgstr "{{profile}} (đã sửa)"
+
+msgctxt "wizard.review.nextTime.title"
+msgid "This download used edited settings. Use them next time?"
+msgstr "Lượt tải này dùng cài đặt đã chỉnh sửa. Dùng chúng cho lần sau?"
+
+msgctxt "wizard.review.reset"
+msgid "Undo changes, back to “{{profile}}”"
+msgstr "Hoàn tác thay đổi, quay lại “{{profile}}”"
+
+msgctxt "wizard.review.rows.extras"
+msgid "Extras"
+msgstr "Bổ sung"
+
+msgctxt "wizard.review.rows.fileName"
+msgid "File name"
+msgstr "Tên tệp"
+
+msgctxt "wizard.review.rows.saveTo"
+msgid "Save to"
+msgstr "Lưu vào"
+
+msgctxt "wizard.review.rows.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.rows.subtitles"
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgctxt "wizard.review.rowsHeading"
+msgid "Everything else"
+msgstr "Mọi thứ khác"
+
+msgctxt "wizard.review.save.action"
+msgid "Save profile"
+msgstr "Lưu hồ sơ"
+
+msgctxt "wizard.review.save.description"
+msgid "Keeps these settings as a profile you can pick next time. Your Quick Download profile stays the same."
+msgstr "Lưu các cài đặt này thành hồ sơ để bạn chọn lần sau. Hồ sơ Tải nhanh của bạn không thay đổi."
+
+msgctxt "wizard.review.save.failed"
+msgid "Couldn't save the profile."
+msgstr "Không thể lưu hồ sơ."
+
+msgctxt "wizard.review.save.nameLabel"
+msgid "Profile name"
+msgstr "Tên hồ sơ"
+
+msgctxt "wizard.review.save.saved"
+msgid "Saved as profile “{{name}}”"
+msgstr "Đã lưu thành hồ sơ “{{name}}”"
+
+msgctxt "wizard.review.save.title"
+msgid "Save as profile"
+msgstr "Lưu thành hồ sơ"
+
+msgctxt "wizard.review.saveAsProfile"
+msgid "Save as a new profile"
+msgstr "Lưu thành hồ sơ mới"
+
+msgctxt "wizard.review.update.action"
+msgid "Update profile"
+msgstr "Cập nhật hồ sơ"
+
+msgctxt "wizard.review.update.builtinNote"
+msgid "This is a built-in profile. You can restore its original settings in the Profiles tab."
+msgstr "Đây là hồ sơ tích hợp. Bạn có thể khôi phục cài đặt gốc của nó trong thẻ Hồ sơ."
+
+msgctxt "wizard.review.update.description"
+msgid "From now on, every download with this profile uses the new settings."
+msgstr "Từ giờ, mọi lượt tải dùng hồ sơ này sẽ dùng cài đặt mới."
+
+msgctxt "wizard.review.update.rows.format"
+msgid "Format"
+msgstr "Định dạng"
+
+msgctxt "wizard.review.update.title"
+msgid "Update “{{profile}}”?"
+msgstr "Cập nhật “{{profile}}”?"
+
+msgctxt "wizard.review.update.updated"
+msgid "Updated profile “{{name}}”"
+msgstr "Đã cập nhật hồ sơ “{{name}}”"
+
+msgctxt "wizard.review.updateProfile"
+msgid "Update “{{profile}}” with these changes"
+msgstr "Cập nhật “{{profile}}” với các thay đổi này"
+
+msgctxt "wizard.review.value.extrasNone"
+msgid "None"
+msgstr "Không có"
+
+msgctxt "wizard.review.value.sponsorBlockOff"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.review.value.subtitlesOff"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.sponsorblock.cat.filler"
+msgid "Filler"
+msgstr "Nội dung phụ"
+
+msgctxt "wizard.sponsorblock.cat.intro"
+msgid "Intro"
+msgstr "Mở đầu"
+
+msgctxt "wizard.sponsorblock.cat.music_offtopic"
+msgid "Music off-topic"
+msgstr "Nhạc ngoài chủ đề"
+
+msgctxt "wizard.sponsorblock.cat.outro"
+msgid "Outro"
+msgstr "Kết thúc"
+
+msgctxt "wizard.sponsorblock.cat.preview"
+msgid "Preview"
+msgstr "Xem trước"
+
+msgctxt "wizard.sponsorblock.cat.selfpromo"
+msgid "Self-promo"
+msgstr "Tự quảng cáo"
+
+msgctxt "wizard.sponsorblock.cat.sponsor"
+msgid "Sponsor"
+msgstr "Nhà tài trợ"
+
+msgctxt "wizard.sponsorblock.categoriesHeading"
+msgid "Categories"
+msgstr "Danh mục"
+
+msgctxt "wizard.sponsorblock.mode.mark"
+msgid "Mark as chapters"
+msgstr "Đánh dấu là chương"
+
+msgctxt "wizard.sponsorblock.mode.off"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.sponsorblock.mode.remove"
+msgid "Remove segments"
+msgstr "Xóa đoạn"
+
+msgctxt "wizard.sponsorblock.modeHeading"
+msgid "Sponsor filtering"
+msgstr "Lọc nhà tài trợ"
+
+msgctxt "wizard.sponsorblock.modeHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "Đánh dấu các đoạn nhà tài trợ là chương (không phá hủy)."
+
+msgctxt "wizard.sponsorblock.modeHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "Không dùng SponsorBlock — video phát như khi tải lên."
+
+msgctxt "wizard.sponsorblock.modeHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "Cắt các đoạn nhà tài trợ khỏi video bằng FFmpeg."
+
+msgctxt "wizard.steps.confirm"
+msgid "Confirm"
+msgstr "Xác nhận"
+
+msgctxt "wizard.steps.folder"
+msgid "Save"
+msgstr "Lưu"
+
+msgctxt "wizard.steps.formats"
+msgid "Format"
+msgstr "Định dạng"
+
+msgctxt "wizard.steps.output"
+msgid "Output"
+msgstr "Đầu ra"
+
+msgctxt "wizard.steps.playlistItems"
+msgid "Playlist"
+msgstr "Danh sách phát"
+
+msgctxt "wizard.steps.playlistItemsGeneric"
+msgid "Videos"
+msgstr "Video"
+
+msgctxt "wizard.steps.playlistPresets"
+msgid "Quality"
+msgstr "Chất lượng"
+
+msgctxt "wizard.steps.playlistProfiles"
+msgid "Profiles"
+msgstr "Hồ sơ"
+
+msgctxt "wizard.steps.review"
+msgid "Review"
+msgstr "Xem lại"
+
+msgctxt "wizard.steps.sponsorblock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.steps.subtitles"
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgctxt "wizard.steps.url"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "wizard.subtitles.autoAssNote"
+msgid "Auto-captions will be saved as SRT instead of ASS — for YouTube videos they're cleaned of rolling-cue duplication, which our ASS converter can't replicate yet."
+msgstr "Phụ đề tự động tạo sẽ được lưu dưới dạng SRT thay vì ASS — chúng luôn được làm sạch dữ liệu lặp rolling-cue của YouTube, điều mà trình chuyển đổi ASS của chúng tôi chưa hỗ trợ."
+
+msgctxt "wizard.subtitles.autoBadge"
+msgid "Auto"
+msgstr "Tự động"
+
+msgctxt "wizard.subtitles.clearAll"
+msgid "Clear all"
+msgstr "Xóa tất cả"
+
+msgctxt "wizard.subtitles.embedNote"
+msgid "Embed mode saves output as .mkv so subtitle tracks embed reliably."
+msgstr "Chế độ nhúng lưu đầu ra dưới dạng .mkv để các track phụ đề nhúng được đáng tin cậy."
+
+msgctxt "wizard.subtitles.format.heading"
+msgid "Format"
+msgstr "Định dạng"
+
+msgctxt "wizard.subtitles.noLanguages"
+msgid "No subtitles available for this video"
+msgstr "Không có phụ đề nào cho video này"
+
+msgctxt "wizard.subtitles.noMatches"
+msgid "No languages match"
+msgstr "Không tìm thấy ngôn ngữ nào"
+
+msgctxt "wizard.subtitles.noSelected"
+msgid "No subtitles selected"
+msgstr "Chưa chọn phụ đề nào"
+
+msgctxt "wizard.subtitles.removeLanguage"
+msgid "Remove {{name}}"
+msgstr "Xóa {{name}}"
+
+msgctxt "wizard.subtitles.saveMode.embed"
+msgid "Embed into video"
+msgstr "Nhúng vào video"
+
+msgctxt "wizard.subtitles.saveMode.heading"
+msgid "Save as"
+msgstr "Lưu dưới dạng"
+
+msgctxt "wizard.subtitles.saveMode.sidecar"
+msgid "Next to video"
+msgstr "Cạnh video"
+
+msgctxt "wizard.subtitles.saveMode.sidecarNoVideo"
+msgid "In the download folder"
+msgstr "Trong thư mục tải xuống"
+
+msgctxt "wizard.subtitles.saveMode.subfolder"
+msgid "subtitles/ subfolder"
+msgstr "Thư mục con subtitles/"
+
+msgctxt "wizard.subtitles.searchPlaceholder"
+msgid "Search languages…"
+msgstr "Tìm ngôn ngữ…"
+
+msgctxt "wizard.subtitles.sectionAuto"
+msgid "Auto-generated"
+msgstr "Tự động tạo"
+
+msgctxt "wizard.subtitles.sectionManual"
+msgid "Manual"
+msgstr "Thủ công"
+
+msgctxt "wizard.tabsNavAria"
+msgid "Download profile navigation"
+msgstr "Điều hướng hồ sơ tải xuống"
+
+msgctxt "wizard.url.advanced"
+msgid "Advanced"
+msgstr "Nâng cao"
+
+msgctxt "wizard.url.autoRemoveCompleted.description"
+msgid "Takes a download off the Downloads list a few seconds after it finishes. The files stay in your folder; failed and cancelled downloads stay in the list."
+msgstr "Gỡ một mục tải xuống khỏi danh sách Tải xuống vài giây sau khi hoàn tất. Tệp vẫn nằm trong thư mục của bạn; các mục thất bại và đã hủy vẫn ở lại danh sách."
+
+msgctxt "wizard.url.autoRemoveCompleted.label"
+msgid "Remove finished downloads"
+msgstr "Tự động gỡ các mục tải xuống đã xong"
+
+msgctxt "wizard.url.autoRetry.description"
+msgid "Automatically tries again after a network or server hiccup, waiting longer between each attempt. Downloads blocked by the site are never retried automatically."
+msgstr "Tự động thử lại sau sự cố mạng hoặc máy chủ, chờ lâu hơn trước mỗi lần thử. Các mục bị trang web chặn sẽ không bao giờ được tự động thử lại."
+
+msgctxt "wizard.url.autoRetry.label"
+msgid "Retry failed downloads"
+msgstr "Thử lại các mục tải thất bại"
+
+msgctxt "wizard.url.autoRetry.unit"
+msgid "times"
+msgstr "lần"
+
+msgctxt "wizard.url.bulkButton"
+msgid "Bulk URLs"
+msgstr "URL hàng loạt"
+
+msgctxt "wizard.url.bulkTooltip"
+msgid "Add and queue multiple URLs."
+msgstr "Thêm và xếp hàng nhiều URL."
+
+msgctxt "wizard.url.clearAria"
+msgid "Clear URL"
+msgstr "Xóa URL"
+
+msgctxt "wizard.url.clipboard.autofilledLink"
+msgid "Link added from clipboard"
+msgstr "Đã thêm liên kết từ bảng nhớ tạm"
+
+msgctxt "wizard.url.clipboard.bulkHint"
+msgid "Multiple links copied — use Bulk URLs to add them"
+msgstr "Đã sao chép nhiều liên kết — thêm chúng qua “URL hàng loạt”"
+
+msgctxt "wizard.url.clipboard.dialog.cancelButton"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "wizard.url.clipboard.noLink"
+msgid "No link in the clipboard"
+msgstr "Không có liên kết trong bộ nhớ tạm"
+
+msgctxt "wizard.url.clipboard.readFailed"
+msgid "Couldn't read the clipboard — paste the link into the field instead"
+msgstr "Không đọc được bộ nhớ tạm — hãy dán liên kết vào ô nhập thay thế"
+
+msgctxt "wizard.url.clipboard.replacedLink"
+msgid "Replaced with copied link"
+msgstr "Đã thay bằng liên kết đã sao chép"
+
+msgctxt "wizard.url.clipboard.toggle"
+msgid "Watch clipboard"
+msgstr "Theo dõi bộ nhớ tạm"
+
+msgctxt "wizard.url.clipboard.toggleDescription"
+msgid "Auto-fill the URL field when you copy a video link."
+msgstr "Tự động điền vào trường URL khi bạn sao chép một liên kết YouTube."
+
+msgctxt "wizard.url.clipboard.undo"
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgctxt "wizard.url.closeToTray.toggle"
+msgid "Hide to tray on close"
+msgstr "Ẩn xuống khay khi đóng"
+
+msgctxt "wizard.url.closeToTray.toggleDescription"
+msgid "Continue downloads in the background after closing the window."
+msgstr "Tiếp tục tải xuống trong nền sau khi đóng cửa sổ."
+
+msgctxt "wizard.url.concurrentDownloads.description"
+msgid "How many queued items download at the same time. More at once finishes a long queue sooner, but raises the chance a site limits you."
+msgstr "Bao nhiêu mục trong hàng đợi được tải cùng lúc. Nhiều hơn giúp hàng đợi dài xong sớm hơn, nhưng làm tăng khả năng trang web giới hạn bạn."
+
+msgctxt "wizard.url.concurrentDownloads.label"
+msgid "Downloads at once"
+msgstr "Tải cùng lúc"
+
+msgctxt "wizard.url.concurrentDownloads.unit"
+msgid "downloads"
+msgstr "mục"
+
+msgctxt "wizard.url.concurrentProbes.description"
+msgid "How many links Arroxy fetches details for at the same time, before they download. Fewer is gentler on sites that block busy connections. A link you open in Interactive Download always goes first."
+msgstr "Số liên kết mà Arroxy lấy chi tiết cùng lúc, trước khi tải. Ít hơn sẽ nhẹ nhàng hơn với các trang chặn kết nối bận. Liên kết bạn mở trong Tải tương tác luôn được ưu tiên."
+
+msgctxt "wizard.url.concurrentProbes.label"
+msgid "Links checked at once"
+msgstr "Số liên kết kiểm tra cùng lúc"
+
+msgctxt "wizard.url.concurrentProbes.unit"
+msgid "links"
+msgstr "liên kết"
+
+msgctxt "wizard.url.cookies.banWarning"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts whose cookies are used by download tools like Arroxy. Use a throwaway account when possible."
+msgstr "Các trang như YouTube có thể gắn cờ — và đôi khi cấm — các tài khoản có cookies được dùng bởi công cụ tải xuống như Arroxy. Hãy dùng tài khoản phụ khi có thể."
+
+msgctxt "wizard.url.cookies.browserHelp"
+msgid "Reads cookies directly from the browser. The browser must be closed for Chromium-family browsers."
+msgstr "Đọc cookies trực tiếp từ trình duyệt. Trình duyệt phải được đóng đối với các trình duyệt thuộc dòng Chromium."
+
+msgctxt "wizard.url.cookies.browserLabel"
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgctxt "wizard.url.cookies.browserPlaceholder"
+msgid "Pick a browser…"
+msgstr "Chọn trình duyệt…"
+
+msgctxt "wizard.url.cookies.choose"
+msgid "Choose…"
+msgstr "Chọn…"
+
+msgctxt "wizard.url.cookies.clear"
+msgid "Clear"
+msgstr "Xóa"
+
+msgctxt "wizard.url.cookies.enabledButNoBrowser"
+msgid "Pick a browser to use cookies"
+msgstr "Chọn một trình duyệt để dùng cookies"
+
+msgctxt "wizard.url.cookies.enabledButNoFile"
+msgid "Pick a file to use cookies"
+msgstr "Chọn một tệp để dùng cookies"
+
+msgctxt "wizard.url.cookies.exploreDescription"
+msgid "Uses your Explore sign-in only when a download needs it."
+msgstr "Chỉ dùng đăng nhập Khám phá khi một lượt tải cần đến."
+
+msgctxt "wizard.url.cookies.exploreDisabled"
+msgid "The Explore tab is off, so downloads don't use your Explore sign-in. Turn it on under Explore below."
+msgstr "Tab Khám phá đang tắt nên tải xuống không dùng đăng nhập Khám phá của bạn. Hãy bật ở mục Khám phá bên dưới."
+
+msgctxt "wizard.url.cookies.extensionChrome"
+msgid "Get cookies.txt LOCALLY (Chrome)"
+msgstr "Lấy cookies.txt TRÊN MÁY (Chrome)"
+
+msgctxt "wizard.url.cookies.extensionFirefox"
+msgid "cookies.txt (Firefox)"
+msgstr "cookies.txt (Firefox)"
+
+msgctxt "wizard.url.cookies.fileLabel"
+msgid "Cookies file"
+msgstr "Tệp Cookies"
+
+msgctxt "wizard.url.cookies.helpLink"
+msgid "How do I export cookies?"
+msgstr "Cách xuất cookies?"
+
+msgctxt "wizard.url.cookies.openExplore"
+msgid "Open Explore"
+msgstr "Mở Khám phá"
+
+msgctxt "wizard.url.cookies.placeholder"
+msgid "No file selected"
+msgstr "Chưa chọn tệp"
+
+msgctxt "wizard.url.cookies.recommended"
+msgid "Recommended"
+msgstr "Khuyên dùng"
+
+msgctxt "wizard.url.cookies.risk"
+msgid "Risk: a cookies.txt contains every logged-in session for that browser — keep it private."
+msgstr "Rủi ro: một cookies.txt chứa mọi phiên đăng nhập của trình duyệt đó — hãy giữ bí mật."
+
+msgctxt "wizard.url.cookies.sourceBrowser"
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgctxt "wizard.url.cookies.sourceExplore"
+msgid "Explore sign-in"
+msgstr "Đăng nhập Khám phá"
+
+msgctxt "wizard.url.cookies.sourceFile"
+msgid "File"
+msgstr "Tệp"
+
+msgctxt "wizard.url.cookies.sourceLabel"
+msgid "Cookies source"
+msgstr "Nguồn cookies"
+
+msgctxt "wizard.url.cookies.sourceOff"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.url.cookies.toggleDescription"
+msgid "Helps with videos your own account can watch, like your private videos."
+msgstr "Hữu ích với các video mà chính tài khoản của bạn xem được, như video riêng tư của bạn."
+
+msgctxt "wizard.url.downloadConnections.description"
+msgid "Speeds up large downloads by fetching several parts of a video at once. Higher values raise the chance a site limits you."
+msgstr "Tăng tốc các tệp tải lớn bằng cách lấy nhiều phần của video cùng lúc. Giá trị cao hơn làm tăng khả năng trang web giới hạn bạn."
+
+msgctxt "wizard.url.downloadConnections.label"
+msgid "Download connections"
+msgstr "Kết nối tải xuống"
+
+msgctxt "wizard.url.downloadConnections.unit"
+msgid "connections"
+msgstr "kết nối"
+
+msgctxt "wizard.url.downloadList.album"
+msgid "Download album…"
+msgstr "Tải album…"
+
+msgctxt "wizard.url.downloadList.liked"
+msgid "Download liked videos…"
+msgstr "Tải video đã thích…"
+
+msgctxt "wizard.url.downloadList.mix"
+msgid "Download Mix…"
+msgstr "Tải Mix…"
+
+msgctxt "wizard.url.downloadList.playlist"
+msgid "Download playlist…"
+msgstr "Tải danh sách phát…"
+
+msgctxt "wizard.url.downloadList.uploads"
+msgid "Download uploads…"
+msgstr "Tải video đã tải lên…"
+
+msgctxt "wizard.url.downloadList.watchLater"
+msgid "Download Watch later…"
+msgstr "Tải Xem sau…"
+
+msgctxt "wizard.url.features.always.audioOnly"
+msgid "Audio only"
+msgstr "Chỉ âm thanh"
+
+msgctxt "wizard.url.features.always.subtitles"
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgctxt "wizard.url.features.anySite.heading"
+msgid "2000+ sites"
+msgstr "2000+ trang web"
+
+msgctxt "wizard.url.features.anySite.musicPlaylist"
+msgid "Music playlists"
+msgstr "Danh sách phát nhạc"
+
+msgctxt "wizard.url.features.anySite.video"
+msgid "Videos"
+msgstr "Video"
+
+msgctxt "wizard.url.features.anySite.videoPlaylist"
+msgid "Video playlists"
+msgstr "Danh sách phát video"
+
+msgctxt "wizard.url.features.heading"
+msgid "What Arroxy can pull"
+msgstr "Arroxy có thể tải gì"
+
+msgctxt "wizard.url.features.youtube.channel"
+msgid "Channels"
+msgstr "Kênh"
+
+msgctxt "wizard.url.features.youtube.heading"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "wizard.url.features.youtube.music"
+msgid "Music"
+msgstr "Nhạc"
+
+msgctxt "wizard.url.features.youtube.playlist"
+msgid "Playlists"
+msgstr "Danh sách phát"
+
+msgctxt "wizard.url.features.youtube.podcast"
+msgid "Podcasts"
+msgstr "Podcast"
+
+msgctxt "wizard.url.features.youtube.short"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgctxt "wizard.url.features.youtube.video"
+msgid "Videos"
+msgstr "Video"
+
+msgctxt "wizard.url.fetchFormatsTooltip"
+msgid "Step-by-step wizard. Choose format, quality, and more."
+msgstr "Trình hướng dẫn từng bước. Chọn định dạng, chất lượng và hơn nữa."
+
+msgctxt "wizard.url.heading"
+msgid "Download from URL"
+msgstr "Tải xuống từ URL"
+
+msgctxt "wizard.url.hotkey.changeShortcut"
+msgid "Change shortcut"
+msgstr "Đổi tổ hợp phím"
+
+msgctxt "wizard.url.hotkey.conflict"
+msgid "This shortcut is taken by another app — pick another one."
+msgstr "Tổ hợp phím này đã bị ứng dụng khác dùng — hãy chọn tổ hợp khác."
+
+msgctxt "wizard.url.hotkey.globalLabel"
+msgid "Global shortcut"
+msgstr "Phím tắt toàn cục"
+
+msgctxt "wizard.url.hotkey.recording"
+msgid "Press keys…"
+msgstr "Nhấn phím…"
+
+msgctxt "wizard.url.hotkey.reset"
+msgid "Reset to default"
+msgstr "Đặt lại về mặc định"
+
+msgctxt "wizard.url.hotkey.sectionDescription"
+msgid "Download whatever link you copy, from any app, without opening Arroxy."
+msgstr "Tải xuống bất kỳ liên kết bạn sao chép, từ bất kỳ ứng dụng nào, không cần mở Arroxy."
+
+msgctxt "wizard.url.hotkey.sectionTitle"
+msgid "Global hotkey"
+msgstr "Phím tắt toàn cục"
+
+msgctxt "wizard.url.hotkey.test"
+msgid "Test"
+msgstr "Kiểm tra"
+
+msgctxt "wizard.url.hotkey.toggle"
+msgid "Enable global hotkey"
+msgstr "Bật phím tắt toàn cục"
+
+msgctxt "wizard.url.hotkey.toggleDescriptionDetail"
+msgid "Copy a video link in any app and press the shortcut: Arroxy queues it with your active profile, without switching windows. A link to a video in a playlist downloads the video."
+msgstr "Sao chép liên kết video ở bất kỳ ứng dụng nào rồi nhấn phím tắt: Arroxy sẽ xếp nó vào hàng đợi bằng hồ sơ đang dùng của bạn, không cần chuyển cửa sổ. Liên kết tới một video trong danh sách phát sẽ tải video đó."
+
+msgctxt "wizard.url.interactiveDownload"
+msgid "Interactive Download"
+msgstr "Tải tương tác"
+
+msgctxt "wizard.url.interactiveDownloadAsks"
+msgid "Interactive Download…"
+msgstr "Tải tương tác…"
+
+msgctxt "wizard.url.limitRate.activeWarning"
+msgid "Active downloads keep their current limit. Pause + Resume to apply changes."
+msgstr "Tải xuống đang chạy giữ giới hạn hiện tại. Tạm dừng + Tiếp tục để áp dụng."
+
+msgctxt "wizard.url.limitRate.custom"
+msgid "Custom…"
+msgstr "Tùy chỉnh…"
+
+msgctxt "wizard.url.limitRate.customPlaceholder"
+msgid "e.g. 750K or 1.5M"
+msgstr "vd. 750K hoặc 1.5M"
+
+msgctxt "wizard.url.limitRate.description"
+msgid "Cap bandwidth for media downloads. Request pacing below is usually the stronger rate-limit lever."
+msgstr "Giới hạn băng thông cho tải media. Nhịp yêu cầu bên dưới thường là đòn bẩy giới hạn mạnh hơn."
+
+msgctxt "wizard.url.limitRate.invalid"
+msgid "Use a number followed by K or M (e.g. 500K, 1.5M)"
+msgstr "Dùng một số theo sau bởi K hoặc M (vd. 500K, 1.5M)"
+
+msgctxt "wizard.url.limitRate.label"
+msgid "Download speed limit"
+msgstr "Giới hạn tốc độ tải"
+
+msgctxt "wizard.url.limitRate.off"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.url.mascotBusy"
+msgid "Downloading in the background… I can multitask 😎"
+msgstr "Đang tải xuống trong nền… Tôi có thể làm nhiều việc cùng lúc 😎"
+
+msgctxt "wizard.url.mascotCollection"
+msgid "Quick queues loaded items with {{profileName}}. Interactive lets you inspect or select items first."
+msgstr "Tải nhanh xếp các mục đã tải vào hàng đợi với {{profileName}}. Tải tương tác cho phép bạn xem hoặc chọn các mục trước."
+
+msgctxt "wizard.url.mascotIdle"
+msgid "Drop a link and let Arroxy pull it ✨"
+msgstr "Thả một liên kết và để Arroxy kéo về ✨"
+
+msgctxt "wizard.url.mascotSingle"
+msgid "Quick starts one download with {{profileName}}. Use Interactive for one-off changes."
+msgstr "Tải nhanh bắt đầu một lượt tải với {{profileName}}. Dùng Tải tương tác để thay đổi một lần."
+
+msgctxt "wizard.url.mascotVideoInList"
+msgid "This link names a video and the list it’s in: download just the video, or the list."
+msgstr "Liên kết này nêu cả một video lẫn danh sách chứa nó: chỉ tải video, hoặc tải danh sách."
+
+msgctxt "wizard.url.nativeAudioPreference.compatible"
+msgid "Compatible stereo"
+msgstr "Stereo tương thích"
+
+msgctxt "wizard.url.nativeAudioPreference.description"
+msgid "Stereo or surround when a profile picks native audio. A profile can override it."
+msgstr "Stereo hoặc vòm khi hồ sơ chọn âm thanh gốc. Hồ sơ có thể ghi đè."
+
+msgctxt "wizard.url.nativeAudioPreference.label"
+msgid "Native audio preference"
+msgstr "Tùy chọn âm thanh gốc"
+
+msgctxt "wizard.url.nativeAudioPreference.surround"
+msgid "Prefer surround / Dolby"
+msgstr "Ưu tiên surround / Dolby"
+
+msgctxt "wizard.url.networkPacing.description"
+msgid "Add small waits during each download so Arroxy does not hit the site too aggressively. Values are in seconds."
+msgstr "Thêm khoảng dừng nhỏ trong mỗi lần tải xuống để Arroxy không truy cập trang web quá mức. Giá trị tính bằng giây."
+
+msgctxt "wizard.url.networkPacing.fields.maxSleepInterval"
+msgid "Pause before media starts: max"
+msgstr "Dừng trước khi media bắt đầu: tối đa"
+
+msgctxt "wizard.url.networkPacing.fields.sleepInterval"
+msgid "Pause before media starts: min"
+msgstr "Dừng trước khi media bắt đầu: tối thiểu"
+
+msgctxt "wizard.url.networkPacing.fields.sleepRequests"
+msgid "Wait between metadata checks"
+msgstr "Chờ giữa các lần kiểm tra metadata"
+
+msgctxt "wizard.url.networkPacing.fields.sleepSubtitles"
+msgid "Wait before subtitle files"
+msgstr "Chờ trước tệp phụ đề"
+
+msgctxt "wizard.url.networkPacing.heading"
+msgid "Gentle downloads"
+msgstr "Tải xuống nhẹ nhàng"
+
+msgctxt "wizard.url.networkPacing.presetLabel"
+msgid "How cautious should Arroxy be?"
+msgstr "Arroxy nên thận trọng mức nào?"
+
+msgctxt "wizard.url.networkPacing.presets.balanced"
+msgid "Balanced"
+msgstr "Cân bằng"
+
+msgctxt "wizard.url.networkPacing.presets.careful"
+msgid "Careful"
+msgstr "Cẩn thận"
+
+msgctxt "wizard.url.networkPacing.presets.custom"
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgctxt "wizard.url.networkPacing.presets.off"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "wizard.url.networkPacing.summary"
+msgid "Waits: {{requests}} between checks, {{downloads}} before media starts, {{subtitles}} before subtitle files."
+msgstr "Chờ: {{requests}} giữa các lần kiểm tra, {{downloads}} trước khi media bắt đầu, {{subtitles}} trước các tệp phụ đề."
+
+msgctxt "wizard.url.networkPacing.tooltip"
+msgid "These waits happen inside each download. How many downloads run at the same time is set separately, under Downloads at once."
+msgstr "Các khoảng chờ này diễn ra bên trong mỗi lần tải. Số lượng tải chạy cùng lúc được đặt riêng, ở «Tải cùng lúc»."
+
+msgctxt "wizard.url.networkPacing.tooltips.balanced"
+msgid "Default. Adds short pauses between requests and before media starts."
+msgstr "Mặc định. Thêm các khoảng dừng ngắn giữa các yêu cầu và trước khi media bắt đầu."
+
+msgctxt "wizard.url.networkPacing.tooltips.careful"
+msgid "Adds longer pauses for large playlists or networks that frequently hit limits."
+msgstr "Thêm khoảng dừng dài hơn cho danh sách phát lớn hoặc mạng thường xuyên bị giới hạn."
+
+msgctxt "wizard.url.networkPacing.tooltips.custom"
+msgid "Tune the advanced per-download controls yourself."
+msgstr "Tự điều chỉnh các điều khiển tải xuống nâng cao."
+
+msgctxt "wizard.url.networkPacing.tooltips.off"
+msgid "Uses only the small baseline pauses Arroxy keeps for media and subtitles."
+msgstr "Chỉ sử dụng các khoảng dừng cơ bản nhỏ mà Arroxy duy trì cho media và phụ đề."
+
+msgctxt "wizard.url.networkPacing.units.seconds"
+msgid "sec"
+msgstr "giây"
+
+msgctxt "wizard.url.openedLink.added"
+msgid "Link opened in Arroxy"
+msgstr "Đã mở liên kết trong Arroxy"
+
+msgctxt "wizard.url.openedLink.replaced"
+msgid "Replaced with the link opened in Arroxy"
+msgstr "Đã thay bằng liên kết được mở trong Arroxy"
+
+msgctxt "wizard.url.pasteLink"
+msgid "Paste link"
+msgstr "Dán liên kết"
+
+msgctxt "wizard.url.placeholder"
+msgid "https://..."
+msgstr "https://www.youtube.com/watch?v=..."
+
+msgctxt "wizard.url.playlistProbeLimit.current"
+msgid "Current limit: {{count}} items"
+msgstr "Giới hạn hiện tại: {{count}} mục"
+
+msgctxt "wizard.url.playlistProbeLimit.custom"
+msgid "Custom…"
+msgstr "Tùy chỉnh…"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogCancel"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogDescription"
+msgid "Use a whole number from {{min}} to {{max}}."
+msgstr "Nhập số nguyên từ {{min}} đến {{max}}."
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogSave"
+msgid "Save limit"
+msgstr "Lưu giới hạn"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogTitle"
+msgid "Custom playlist scan limit"
+msgstr "Giới hạn quét playlist tùy chỉnh"
+
+msgctxt "wizard.url.playlistProbeLimit.customValue"
+msgid "Custom: {{count}} items"
+msgstr "Tùy chỉnh: {{count}} mục"
+
+msgctxt "wizard.url.playlistProbeLimit.description"
+msgid "Maximum entries Arroxy loads when a playlist, channel, or search result is opened."
+msgstr "Số mục tối đa Arroxy tải khi mở một playlist, kênh hoặc kết quả tìm kiếm."
+
+msgctxt "wizard.url.playlistProbeLimit.invalid"
+msgid "Use a whole number from 1 to 5000"
+msgstr "Nhập số nguyên từ 1 đến 5000"
+
+msgctxt "wizard.url.playlistProbeLimit.label"
+msgid "Playlist items to scan"
+msgstr "Số mục playlist cần quét"
+
+msgctxt "wizard.url.playlistProbeLimit.option"
+msgid "{{count}} items"
+msgstr "{{count}} mục"
+
+msgctxt "wizard.url.playlistScope.appLimit"
+msgid "Use app limit: {{count}}"
+msgstr "Dùng giới hạn của ứng dụng: {{count}}"
+
+msgctxt "wizard.url.playlistScope.apply"
+msgid "Apply"
+msgstr "Áp dụng"
+
+msgctxt "wizard.url.playlistScope.applyError"
+msgid "Could not apply that playlist scope: {{message}}"
+msgstr "Không thể áp dụng phạm vi danh sách phát đó: {{message}}"
+
+msgctxt "wizard.url.playlistScope.applyReload"
+msgid "Apply and reload"
+msgstr "Áp dụng và tải lại"
+
+msgctxt "wizard.url.playlistScope.cancel"
+msgid "Cancel"
+msgstr "Hủy"
+
+msgctxt "wizard.url.playlistScope.change"
+msgid "Change"
+msgstr "Thay đổi"
+
+msgctxt "wizard.url.playlistScope.dialogDescription"
+msgid "Choose what Arroxy loads for this playlist."
+msgstr "Chọn nội dung Arroxy tải cho danh sách phát này."
+
+msgctxt "wizard.url.playlistScope.dialogTitle"
+msgid "Playlist scope"
+msgstr "Phạm vi danh sách phát"
+
+msgctxt "wizard.url.playlistScope.emptyTitle"
+msgid "No videos in that scope"
+msgstr "Không có video trong phạm vi này"
+
+msgctxt "wizard.url.playlistScope.first"
+msgid "First"
+msgstr "Đầu tiên"
+
+msgctxt "wizard.url.playlistScope.invalid"
+msgid "Use whole item numbers from 1 to {{max}}, with the start no higher than the end."
+msgstr "Dùng số mục nguyên từ 1 đến {{max}}, với điểm bắt đầu không lớn hơn điểm kết thúc."
+
+msgctxt "wizard.url.playlistScope.itemsLabel"
+msgid "Items to load"
+msgstr "Mục cần tải"
+
+msgctxt "wizard.url.playlistScope.label"
+msgid "Playlist scope"
+msgstr "Phạm vi danh sách phát"
+
+msgctxt "wizard.url.playlistScope.range"
+msgid "Range"
+msgstr "Khoảng"
+
+msgctxt "wizard.url.playlistScope.reloading"
+msgid "Reloading..."
+msgstr "Đang tải lại..."
+
+msgctxt "wizard.url.playlistScope.reset"
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgctxt "wizard.url.playlistScope.summaryAppLimit"
+msgid "Load first items: {{count}}"
+msgstr "Tải {{count}} mục đầu tiên"
+
+msgctxt "wizard.url.playlistScope.summaryFirst"
+msgid "Load first items: {{count}}"
+msgstr "Tải {{count}} mục đầu tiên"
+
+msgctxt "wizard.url.playlistScope.summaryRange"
+msgid "Load items {{from}}-{{to}}"
+msgstr "Tải các mục {{from}}-{{to}}"
+
+msgctxt "wizard.url.playlistScope.to"
+msgid "to"
+msgstr "đến"
+
+msgctxt "wizard.url.profile.activeLabel"
+msgid "Active profile"
+msgstr "Hồ sơ đang dùng"
+
+msgctxt "wizard.url.profile.badgeBuiltIn"
+msgid "Built-in"
+msgstr "Tích hợp"
+
+msgctxt "wizard.url.profile.badgeCustom"
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgctxt "wizard.url.profile.badgeDisabled"
+msgid "Hidden"
+msgstr "Đã ẩn"
+
+msgctxt "wizard.url.profile.badgeModified"
+msgid "Modified"
+msgstr "Đã sửa"
+
+msgctxt "wizard.url.profile.builtinName.audio-only"
+msgid "Audio only"
+msgstr "Chỉ âm thanh"
+
+msgctxt "wizard.url.profile.builtinName.balanced"
+msgid "Balanced 720p"
+msgstr "Cân bằng 720p"
+
+msgctxt "wizard.url.profile.builtinName.best-1440"
+msgid "QHD 1440p"
+msgstr "QHD 1440p"
+
+msgctxt "wizard.url.profile.builtinName.best-2160"
+msgid "4K UHD 2160p"
+msgstr "4K UHD 2160p"
+
+msgctxt "wizard.url.profile.builtinName.best-quality"
+msgid "Best available"
+msgstr "Chất lượng tốt nhất"
+
+msgctxt "wizard.url.profile.builtinName.hd-1080"
+msgid "Full HD 1080p"
+msgstr "Full HD 1080p"
+
+msgctxt "wizard.url.profile.builtinName.low-144"
+msgid "Lowest 144p"
+msgstr "Chất lượng thấp nhất 144p"
+
+msgctxt "wizard.url.profile.builtinName.low-240"
+msgid "Low data 240p"
+msgstr "Ít dữ liệu 240p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-1080"
+msgid "Smart TV 1080p"
+msgstr "TV thông minh 1080p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-480"
+msgid "Smart TV 480p"
+msgstr "TV thông minh 480p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-720"
+msgid "Smart TV 720p"
+msgstr "TV thông minh 720p"
+
+msgctxt "wizard.url.profile.builtinName.small-file"
+msgid "Small file 480p"
+msgstr "Tệp nhỏ 480p"
+
+msgctxt "wizard.url.profile.builtinName.subtitles-only"
+msgid "Subtitles only"
+msgstr "Chỉ phụ đề"
+
+msgctxt "wizard.url.profile.changeGlobalDestination"
+msgid "Change global destination"
+msgstr "Đổi thư mục lưu chung"
+
+msgctxt "wizard.url.profile.destinationDetail.global"
+msgid "Using global destination"
+msgstr "Đang dùng thư mục lưu chung"
+
+msgctxt "wizard.url.profile.destinationDetail.globalSubfolder"
+msgid "Using global destination + profile subfolder"
+msgstr "Đang dùng thư mục lưu chung + thư mục con của hồ sơ"
+
+msgctxt "wizard.url.profile.destinationDetail.override"
+msgid "Using profile override"
+msgstr "Đang dùng ghi đè hồ sơ"
+
+msgctxt "wizard.url.profile.destinationDetail.overrideSubfolder"
+msgid "Using profile override + profile subfolder"
+msgstr "Đang dùng ghi đè hồ sơ + thư mục con của hồ sơ"
+
+msgctxt "wizard.url.profile.destinationEditHint"
+msgid "To change where it saves, edit the profile."
+msgstr "Để đổi nơi lưu, hãy chỉnh sửa hồ sơ."
+
+msgctxt "wizard.url.profile.destinationFallback"
+msgid "Destination"
+msgstr "Đích lưu"
+
+msgctxt "wizard.url.profile.edit"
+msgid "Edit"
+msgstr "Sửa"
+
+msgctxt "wizard.url.profile.editActive"
+msgid "Edit active profile"
+msgstr "Sửa hồ sơ đang dùng"
+
+msgctxt "wizard.url.profile.enableHint"
+msgid "Hidden profiles stay here but disappear from every profile picker."
+msgstr "Hồ sơ ẩn vẫn ở đây nhưng biến mất khỏi mọi bộ chọn."
+
+msgctxt "wizard.url.profile.enableToggleAria"
+msgid "Show profile in pickers: {{profileName}}"
+msgstr "Hiện hồ sơ trong bộ chọn: {{profileName}}"
+
+msgctxt "wizard.url.profile.lastEnabledHint"
+msgid "Keep at least one profile available."
+msgstr "Giữ ít nhất một hồ sơ khả dụng."
+
+msgctxt "wizard.url.profile.manageProfiles"
+msgid "Manage profiles"
+msgstr "Quản lý hồ sơ"
+
+msgctxt "wizard.url.profile.menuDescription"
+msgid "Change the active profile for Quick Download, Bulk URLs, and playlists."
+msgstr "Đổi hồ sơ đang dùng cho Tải nhanh, URL hàng loạt và playlist."
+
+msgctxt "wizard.url.profile.menuTitle"
+msgid "Switch profile"
+msgstr "Đổi hồ sơ"
+
+msgctxt "wizard.url.profile.movableProfile"
+msgid "movable profile"
+msgstr "hồ sơ có thể di chuyển"
+
+msgctxt "wizard.url.profile.moveCancelled"
+msgid "Move cancelled. {{profileName}} stays in position {{position}} of {{count}}."
+msgstr "Đã hủy di chuyển. Hồ sơ {{profileName}} vẫn ở vị trí {{position}} trên {{count}}."
+
+msgctxt "wizard.url.profile.moveDropped"
+msgid "Dropped {{profileName}} in position {{position}} of {{count}}."
+msgstr "Đã thả hồ sơ {{profileName}} ở vị trí {{position}} trên {{count}}."
+
+msgctxt "wizard.url.profile.moveHandleAria"
+msgid "Move {{profileName}}"
+msgstr "Di chuyển {{profileName}}"
+
+msgctxt "wizard.url.profile.moveInstructions"
+msgid "To move a profile, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "Để di chuyển một hồ sơ, nhấn Space hoặc Enter, di chuyển bằng các phím mũi tên, rồi nhấn Space hoặc Enter để thả. Nhấn Escape để hủy."
+
+msgctxt "wizard.url.profile.moveOver"
+msgid "{{profileName}} is over position {{position}} of {{count}}."
+msgstr "Hồ sơ {{profileName}} đang ở trên vị trí {{position}} trên {{count}}."
+
+msgctxt "wizard.url.profile.movePickedUp"
+msgid "Picked up {{profileName}}. It is in position {{position}} of {{count}}."
+msgstr "Đã nhấc hồ sơ {{profileName}}. Hồ sơ đang ở vị trí {{position}} trên {{count}}."
+
+msgctxt "wizard.url.profile.newProfile"
+msgid "New profile"
+msgstr "Hồ sơ mới"
+
+msgctxt "wizard.url.profile.outputMissing"
+msgid "This profile saves to a folder that isn't set. Choose a folder in the profile, or set it back to the default."
+msgstr "Hồ sơ này lưu vào một thư mục chưa được đặt. Hãy chọn thư mục trong hồ sơ, hoặc đặt lại về mặc định."
+
+msgctxt "wizard.url.profile.panelDescription"
+msgid "Create, select, edit, or remove reusable download setups."
+msgstr "Tạo, chọn, chỉnh sửa hoặc xóa các thiết lập tải xuống có thể dùng lại."
+
+msgctxt "wizard.url.profile.panelTitle"
+msgid "Download Profiles"
+msgstr "Hồ sơ tải xuống"
+
+msgctxt "wizard.url.profile.remove"
+msgid "Remove"
+msgstr "Xóa"
+
+msgctxt "wizard.url.profile.reorderHint"
+msgid "Drag a profile to move it. Every profile picker follows this order."
+msgstr "Kéo một hồ sơ để di chuyển. Mọi bộ chọn hồ sơ đều theo thứ tự này."
+
+msgctxt "wizard.url.profile.reset"
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgctxt "wizard.url.profile.savesTo"
+msgid "Saves to"
+msgstr "Lưu vào"
+
+msgctxt "wizard.url.profile.switchAria"
+msgid "Switch download profile: {{profileName}}"
+msgstr "Đổi hồ sơ tải xuống: {{profileName}}"
+
+msgctxt "wizard.url.profile.switchTitle"
+msgid "Switch download profile"
+msgstr "Đổi hồ sơ tải xuống"
+
+msgctxt "wizard.url.proxy.clear"
+msgid "Clear"
+msgstr "Xóa"
+
+msgctxt "wizard.url.proxy.description"
+msgid "Route traffic through a proxy server."
+msgstr "Định tuyến lưu lượng qua một máy chủ proxy."
+
+msgctxt "wizard.url.proxy.label"
+msgid "Proxy URL"
+msgstr "URL Proxy"
+
+msgctxt "wizard.url.proxy.placeholder"
+msgid "http://host:port"
+msgstr "http://host:port"
+
+msgctxt "wizard.url.quickDownload"
+msgid "Quick Download"
+msgstr "Tải nhanh"
+
+msgctxt "wizard.url.quickDownloadTooltip"
+msgid "Will download using: {{profileName}}"
+msgstr "Sẽ tải xuống bằng: {{profileName}}"
+
+msgctxt "wizard.url.quickFailed"
+msgid "Couldn't add this one: {{error}}"
+msgstr "Không thể thêm mục này: {{error}}"
+
+msgctxt "wizard.url.quickPrepareFailed"
+msgid "Queue item could not be prepared"
+msgstr "Không thể chuẩn bị mục hàng đợi"
+
+msgctxt "wizard.url.quickPreparing"
+msgid "Preparing"
+msgstr "Đang chuẩn bị"
+
+msgctxt "wizard.url.quickProbeFailed"
+msgid "Probe failed"
+msgstr "Thăm dò thất bại"
+
+msgctxt "wizard.url.quickSingleOnly"
+msgid "Paste a video, playlist, channel, or search URL to get started."
+msgstr "Dán URL video, danh sách phát, kênh hoặc tìm kiếm để bắt đầu."
+
+msgctxt "wizard.url.reports.toggle"
+msgid "Send anonymous heartbeat and setup reports"
+msgstr "Gửi tín hiệu ẩn danh và báo cáo thiết lập"
+
+msgctxt "wizard.url.reports.toggleDescription"
+msgid "No tracking. Once a day, an anonymous heartbeat sends the app version, install channel, OS, language, country and roughly how long ago Arroxy was installed, so we can count active and new users. When Arroxy sets up or updates its download engine or media tools, it also reports whether that worked and roughly how long it took. No IDs, URLs, video titles or filenames."
+msgstr "Không theo dõi. Mỗi ngày một lần, một tín hiệu ẩn danh gửi phiên bản ứng dụng, kênh cài đặt, hệ điều hành, ngôn ngữ, quốc gia và khoảng thời gian đã trôi qua kể từ khi cài đặt Arroxy để chúng tôi đếm số người dùng đang hoạt động và người dùng mới. Khi Arroxy thiết lập hoặc cập nhật bộ máy tải xuống hoặc công cụ đa phương tiện, nó cũng báo cáo việc đó có thành công hay không và mất khoảng bao lâu. Không có ID, URL, tiêu đề video hay tên tệp."
+
+msgctxt "wizard.url.settings.behaviorDescription"
+msgid "Global behavior that affects profile-driven downloads too."
+msgstr "Hành vi toàn cục cũng ảnh hưởng đến các tải xuống do hồ sơ điều khiển."
+
+msgctxt "wizard.url.settings.behaviorHeading"
+msgid "Download behavior"
+msgstr "Hành vi tải xuống"
+
+msgctxt "wizard.url.settings.inputHeading"
+msgid "Input"
+msgstr "Đầu vào"
+
+msgctxt "wizard.url.style.aurora.description"
+msgid "Glass panels over a moving sky. Needs graphics acceleration."
+msgstr "Các bảng kính trên bầu trời chuyển động. Cần tăng tốc đồ họa."
+
+msgctxt "wizard.url.style.aurora.label"
+msgid "Aurora"
+msgstr "Aurora"
+
+msgctxt "wizard.url.style.minimal.description"
+msgid "Solid, quiet surfaces. Runs light on any computer."
+msgstr "Bề mặt đặc, yên tĩnh. Chạy nhẹ trên mọi máy tính."
+
+msgctxt "wizard.url.style.minimal.label"
+msgid "Minimal"
+msgstr "Tối giản"
+
+msgctxt "wizard.url.style.modeDescription"
+msgid "Both styles come in light and dark."
+msgstr "Cả hai kiểu giao diện đều có bản sáng và tối."
+
+msgctxt "wizard.url.style.modeLabel"
+msgid "Style"
+msgstr "Kiểu giao diện"
+
+msgctxt "wizard.url.style.panelDescription"
+msgid "How Arroxy looks. Switch between light and dark in the footer."
+msgstr "Giao diện của Arroxy. Chuyển giữa sáng và tối ở chân trang."
+
+msgctxt "wizard.url.style.panelTitle"
+msgid "Appearance"
+msgstr "Giao diện"
+
+msgctxt "wizard.url.style.unavailableNotice"
+msgid "{{style}} needs graphics acceleration, which isn't available right now, so Arroxy is showing {{fallback}}."
+msgstr "{{style}} cần tăng tốc đồ họa, hiện không khả dụng nên Arroxy đang hiển thị {{fallback}}."
+
+msgctxt "wizard.url.tabs.profiles"
+msgid "Profiles"
+msgstr "Hồ sơ"
+
+msgctxt "wizard.url.tabs.settings"
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgctxt "wizard.url.thisVideo"
+msgid "This video"
+msgstr "Video này"
+
+msgctxt "wizard.url.thisVideoTooltip"
+msgid "Downloads just this video with {{profileName}}"
+msgstr "Chỉ tải video này với {{profileName}}"

@@ -1,0 +1,5233 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arroxy\n"
+"Report-Msgid-Bugs-To: https://github.com/antonio-orionus/Arroxy/issues\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "about.button"
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgctxt "about.githubLink"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "about.licenseLine"
+msgid "GPLv3 · by Antonio Orionus"
+msgstr "GPLv3 · โดย Antonio Orionus"
+
+msgctxt "about.openTitle"
+msgid "About Arroxy"
+msgstr "เกี่ยวกับ Arroxy"
+
+msgctxt "about.tagline"
+msgid "Fast, friendly downloader for YouTube and 2000+ other sites."
+msgstr "เครื่องมือดาวน์โหลดที่รวดเร็วและใช้งานง่ายสำหรับ YouTube และเว็บไซต์อื่นกว่า 2000 แห่ง"
+
+msgctxt "about.thirdPartyNotices"
+msgid "View third-party notices"
+msgstr "ดูประกาศของบุคคลที่สาม"
+
+msgctxt "about.websiteLink"
+msgid "Website"
+msgstr "เว็บไซต์"
+
+msgctxt "aiUpscaled.allow"
+msgid "Allow"
+msgstr "อนุญาต"
+
+msgctxt "aiUpscaled.allowedSummary"
+msgid "AI-upscaled allowed"
+msgstr "อนุญาตการอัปสเกลด้วย AI"
+
+msgctxt "aiUpscaled.description"
+msgid "YouTube offers some old videos in sizes it made with AI. Skip keeps the original streams; you can still pick an upscaled one by hand."
+msgstr "YouTube มีวิดีโอเก่าบางรายการในขนาดที่สร้างด้วย AI การข้ามจะคงสตรีมต้นฉบับไว้ และคุณยังเลือกสตรีมที่อัปสเกลเองได้"
+
+msgctxt "aiUpscaled.label"
+msgid "AI-upscaled streams"
+msgstr "สตรีมที่อัปสเกลด้วย AI"
+
+msgctxt "aiUpscaled.skip"
+msgid "Skip"
+msgstr "ข้าม"
+
+msgctxt "app.feedback"
+msgid "Feedback"
+msgstr "ข้อเสนอแนะ"
+
+msgctxt "app.feedbackNudge"
+msgid "Enjoying Arroxy? I'd love to hear from you! 💬"
+msgstr "ชอบ Arroxy ไหม? ฉันอยากฟังความคิดเห็นของคุณ! 💬"
+
+msgctxt "app.logs"
+msgid "Logs"
+msgstr "บันทึก"
+
+msgctxt "app.saveDiagnostics"
+msgid "Save diagnostics file"
+msgstr "บันทึกไฟล์การวินิจฉัย"
+
+msgctxt "app.saveDiagnosticsDescription"
+msgid "Puts your logs and app details into one file in Downloads, ready to attach to a GitHub issue. Your user folder name is removed; video links and titles stay."
+msgstr "รวมบันทึกและรายละเอียดแอปไว้ในไฟล์เดียวในโฟลเดอร์ดาวน์โหลด พร้อมแนบกับ issue บน GitHub ชื่อโฟลเดอร์ผู้ใช้ของคุณจะถูกลบออก แต่ลิงก์และชื่อวิดีโอจะยังคงอยู่"
+
+msgctxt "app.styleHint"
+msgid "New: choose Aurora or Minimal here"
+msgstr "ใหม่: เลือก Aurora หรือ มินิมอล ได้ที่นี่"
+
+msgctxt "app.theme"
+msgid "Theme"
+msgstr "ธีม"
+
+msgctxt "app.zoomIn"
+msgid "Zoom in"
+msgstr "ซูมเข้า"
+
+msgctxt "app.zoomOut"
+msgid "Zoom out"
+msgstr "ซูมออก"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr "ย้อนกลับ"
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "common.close"
+msgid "Close"
+msgstr "ปิด"
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgctxt "common.loading"
+msgid "Loading"
+msgstr "กำลังโหลด"
+
+msgctxt "common.retry"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "common.startOver"
+msgid "Start over"
+msgstr "เริ่มใหม่"
+
+msgctxt "dialogs.closeToTray.detail"
+msgid "Arroxy keeps running and finishes active downloads. Change this later in Advanced settings."
+msgstr "Arroxy จะทำงานต่อและดาวน์โหลดที่กำลังดำเนินการให้เสร็จ คุณเปลี่ยนค่านี้ภายหลังได้ในการตั้งค่าขั้นสูง"
+
+msgctxt "dialogs.closeToTray.hide"
+msgid "Hide to tray"
+msgstr "ซ่อนไว้ในถาดระบบ"
+
+msgctxt "dialogs.closeToTray.message"
+msgid "Hide Arroxy to the system tray when closing?"
+msgstr "ซ่อน Arroxy ไว้ในถาดระบบเมื่อปิดหรือไม่?"
+
+msgctxt "dialogs.closeToTray.quit"
+msgid "Quit"
+msgstr "ออก"
+
+msgctxt "dialogs.closeToTray.remember"
+msgid "Don't ask again"
+msgstr "ไม่ต้องถามอีก"
+
+msgctxt "dialogs.quitWithActiveDownloads.continueDetail"
+msgid "Your queue is kept, and downloads pick up where they stopped the next time you open Arroxy."
+msgstr "คิวของคุณจะยังอยู่ และการดาวน์โหลดจะเริ่มต่อจากจุดที่หยุดไว้เมื่อคุณเปิด Arroxy ครั้งถัดไป"
+
+msgctxt "dialogs.quitWithActiveDownloads.keep"
+msgid "Keep Downloading"
+msgstr "ดาวน์โหลดต่อ"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "dialogs.quitWithActiveDownloads.message_other"
+msgid "{{count}} downloads in progress"
+msgstr "กำลังดาวน์โหลด {{count}} รายการ"
+
+msgctxt "dialogs.quitWithActiveDownloads.quit"
+msgid "Quit"
+msgstr "ออก"
+
+msgctxt "dialogs.rendererCrashed.detail"
+msgid "The renderer process crashed ({{reason}}). Reload to try again."
+msgstr "กระบวนการเรนเดอร์ขัดข้อง ({{reason}}) โหลดใหม่เพื่อลองอีกครั้ง"
+
+msgctxt "dialogs.rendererCrashed.message"
+msgid "Arroxy encountered a problem"
+msgstr "Arroxy พบปัญหา"
+
+msgctxt "dialogs.rendererCrashed.quit"
+msgid "Quit"
+msgstr "ออก"
+
+msgctxt "dialogs.rendererCrashed.reload"
+msgid "Reload"
+msgstr "โหลดใหม่"
+
+msgctxt "donate.copied"
+msgid "Copied!"
+msgstr "คัดลอกแล้ว!"
+
+msgctxt "donate.copyAddress"
+msgid "Copy address"
+msgstr "คัดลอกที่อยู่"
+
+msgctxt "donate.description"
+msgid "Arroxy is free and open-source, with no ads or paid tier. Donations are optional and buy no influence over the roadmap."
+msgstr "Arroxy ใช้งานฟรีและเป็นโอเพนซอร์ส ไม่มีโฆษณาและไม่มีแพ็กเกจเสียเงิน การบริจาคเป็นทางเลือกและไม่มีผลต่อแผนงานของโครงการ"
+
+msgctxt "donate.footerLabel"
+msgid "Donate"
+msgstr "บริจาค"
+
+msgctxt "donate.footerTooltip"
+msgid "Support Arroxy"
+msgstr "สนับสนุน Arroxy"
+
+msgctxt "donate.qrAlt"
+msgid "{{coin}} donation address QR code"
+msgstr "คิวอาร์โค้ดที่อยู่รับบริจาค {{coin}}"
+
+msgctxt "donate.title"
+msgid "Support Arroxy"
+msgstr "สนับสนุน Arroxy"
+
+msgctxt "donate.warning"
+msgid "Crypto payments are irreversible. Send only on the network shown, and compare the whole address."
+msgstr "การชำระเงินด้วยคริปโตไม่สามารถย้อนกลับได้ ส่งเฉพาะผ่านเครือข่ายที่แสดงไว้ และตรวจสอบที่อยู่ให้ครบทั้งหมด"
+
+msgctxt "errors.noSubtitlesIn"
+msgid "This video has no subtitles in {{languages}}."
+msgstr "วิดีโอนี้ไม่มีคำบรรยายในภาษา {{languages}}"
+
+msgctxt "errors.ytdlp.ageRestricted"
+msgid "This video is age-restricted and cannot be downloaded without a signed-in account."
+msgstr "วิดีโอนี้จำกัดอายุและไม่สามารถดาวน์โหลดได้หากไม่ได้ลงชื่อเข้าใช้บัญชี"
+
+msgctxt "errors.ytdlp.botBlock"
+msgid "The site's bot protection stopped this download. Wait a while and try again, or download fewer videos at once. If it keeps failing, this may be a temporary site-side change — Arroxy updates its download engine on launch, so the fix lands automatically once it ships."
+msgstr "ระบบป้องกันบอตของเว็บไซต์หยุดการดาวน์โหลดนี้ไว้ รอสักครู่แล้วลองใหม่ หรือดาวน์โหลดครั้งละน้อยลง หากยังล้มเหลว อาจเป็นการเปลี่ยนแปลงชั่วคราวจากฝั่งเว็บไซต์ — Arroxy อัปเดตตัวช่วยดาวน์โหลดเมื่อเปิดแอป จึงได้รับการแก้ไขโดยอัตโนมัติเมื่อมีออกมา"
+
+msgctxt "errors.ytdlp.chunkTransferFailure"
+msgid "The server kept cutting the download mid-stream, and Arroxy gave up after retrying. This usually hits the largest video formats (4K HDR / high-bitrate VP9). Retry, switch network/VPN, or pick a lower-resolution format."
+msgstr "เซิร์ฟเวอร์ตัดการดาวน์โหลดกลางคันซ้ำ ๆ และ Arroxy ยอมแพ้หลังลองใหม่หลายครั้ง มักเกิดกับรูปแบบวิดีโอขนาดใหญ่ที่สุด (4K HDR / VP9 บิตเรตสูง) ลองใหม่ เปลี่ยนเครือข่าย/VPN หรือเลือกรูปแบบที่มีความละเอียดต่ำลง"
+
+msgctxt "errors.ytdlp.drmProtected"
+msgid "This video is DRM-protected. Arroxy can't remove DRM, so the file can't be downloaded."
+msgstr "วิดีโอนี้ป้องกันด้วย DRM และ Arroxy ไม่สามารถลบ DRM ได้ จึงดาวน์โหลดไฟล์ไม่ได้"
+
+msgctxt "errors.ytdlp.formatUnavailable"
+msgid "This video no longer offers the format you picked. Paste the link again and pick from the formats it offers now."
+msgstr "วิดีโอนี้ไม่มีรูปแบบที่คุณเลือกอีกต่อไปแล้ว วางลิงก์อีกครั้งแล้วเลือกจากรูปแบบที่มีให้ในตอนนี้"
+
+msgctxt "errors.ytdlp.geoBlocked"
+msgid "This video is not available in your region."
+msgstr "วิดีโอนี้ไม่พร้อมให้บริการในภูมิภาคของคุณ"
+
+msgctxt "errors.ytdlp.ipBlock"
+msgid "The site is blocking requests from this connection. Try again later."
+msgstr "เว็บไซต์กำลังบล็อกคำขอจากการเชื่อมต่อนี้ ลองใหม่ภายหลัง"
+
+msgctxt "errors.ytdlp.loginRequired"
+msgid "This video needs a signed-in account."
+msgstr "วิดีโอนี้ต้องใช้บัญชีที่เข้าสู่ระบบ"
+
+msgctxt "errors.ytdlp.missingDependency"
+msgid "Arroxy could not find FFmpeg or FFprobe. Run setup again or set an FFmpeg location, then retry the download."
+msgstr "Arroxy ไม่พบ FFmpeg หรือ FFprobe ลองตั้งค่าใหม่อีกครั้งหรือระบุตำแหน่ง FFmpeg แล้วลองดาวน์โหลดอีกครั้ง"
+
+msgctxt "errors.ytdlp.network"
+msgid "Network error. Check your connection and retry."
+msgstr "ข้อผิดพลาดของเครือข่าย ตรวจสอบการเชื่อมต่อแล้วลองใหม่"
+
+msgctxt "errors.ytdlp.noSubtitles"
+msgid "This video has no subtitles in the requested languages."
+msgstr "วิดีโอนี้ไม่มีคำบรรยายในภาษาที่ร้องขอ"
+
+msgctxt "errors.ytdlp.outOfDiskSpace"
+msgid "Not enough disk space. Free up space and retry."
+msgstr "พื้นที่ดิสก์ไม่เพียงพอ เพิ่มพื้นที่ว่างแล้วลองใหม่"
+
+msgctxt "errors.ytdlp.outputNotWritable"
+msgid "Arroxy can't write to the download folder. It may be read-only, on a locked drive, or blocked by your system's privacy settings. Choose another folder or allow access, then retry."
+msgstr "Arroxy เขียนลงโฟลเดอร์ดาวน์โหลดไม่ได้ โฟลเดอร์อาจเป็นแบบอ่านอย่างเดียว อยู่บนไดรฟ์ที่ถูกล็อก หรือถูกบล็อกโดยการตั้งค่าความเป็นส่วนตัวของระบบ เลือกโฟลเดอร์อื่นหรืออนุญาตการเข้าถึง แล้วลองใหม่"
+
+msgctxt "errors.ytdlp.parse"
+msgid "Couldn't parse the response from the site. The site may have changed how it serves videos. Arroxy updates its download engine on launch — retry in a few minutes once the fix ships."
+msgstr "แยกวิเคราะห์การตอบกลับจากเว็บไซต์ไม่ได้ เว็บไซต์อาจเปลี่ยนวิธีให้บริการวิดีโอ Arroxy อัปเดตตัวช่วยดาวน์โหลดเมื่อเปิด — ลองอีกครั้งในอีกไม่กี่นาทีหลังมีการเผยแพร่การแก้ไข"
+
+msgctxt "errors.ytdlp.postprocessFailure"
+msgid "The download finished, but post-processing (merge / mux / convert) failed. Often this is a transient ffmpeg issue — retry, and if it persists try a different format combination."
+msgstr "ดาวน์โหลดเสร็จแล้ว แต่การประมวลผลภายหลัง (รวม/mux/แปลง) ล้มเหลว มักเป็นปัญหาชั่วคราวของ ffmpeg — ลองใหม่ และหากยังเกิดขึ้นให้ลองใช้รูปแบบชุดอื่น"
+
+msgctxt "errors.ytdlp.rateLimit"
+msgid "The site is rate-limiting requests from this connection."
+msgstr "เว็บไซต์กำลังจำกัดคำขอจากการเชื่อมต่อนี้"
+
+msgctxt "errors.ytdlp.unavailable"
+msgid "This video is unavailable — it may be private, deleted, or region-locked."
+msgstr "วิดีโอนี้ไม่พร้อมใช้งาน — อาจเป็นวิดีโอส่วนตัว ถูกลบ หรือถูกจำกัดภูมิภาค"
+
+msgctxt "errors.ytdlp.unknown"
+msgid "Download failed. See the raw output below."
+msgstr "ดาวน์โหลดไม่สำเร็จ ดูผลลัพธ์ดิบด้านล่าง"
+
+msgctxt "errors.ytdlp.unsupportedUrl"
+msgid "Arroxy doesn't support this URL. Try a link from a different site."
+msgstr "Arroxy ไม่รองรับ URL นี้ ลองใช้ลิงก์จากเว็บไซต์อื่น"
+
+msgctxt "explore.error.loadBody"
+msgid "Check your connection, then try again."
+msgstr "ตรวจสอบการเชื่อมต่อของคุณ แล้วลองอีกครั้ง"
+
+msgctxt "explore.error.loadTitle"
+msgid "This page didn't load"
+msgstr "โหลดหน้านี้ไม่สำเร็จ"
+
+msgctxt "explore.error.openSettings"
+msgid "Open Settings"
+msgstr "เปิดการตั้งค่า"
+
+msgctxt "explore.error.proxyBody"
+msgid "Check the proxy in Settings, then try again."
+msgstr "ตรวจสอบพร็อกซีในการตั้งค่า แล้วลองอีกครั้ง"
+
+msgctxt "explore.error.proxyTitle"
+msgid "Explore can't connect through your proxy"
+msgstr "“สำรวจ” เชื่อมต่อผ่านพร็อกซีของคุณไม่ได้"
+
+msgctxt "explore.error.retry"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "explore.linkCallout.body"
+msgid "Right-click any video, playlist or channel link on the page to download it with your active profile, pick another profile, or open the step-by-step flow."
+msgstr "คลิกขวาที่ลิงก์วิดีโอ เพลย์ลิสต์ หรือช่องใดก็ได้ในหน้า เพื่อดาวน์โหลดด้วยโปรไฟล์ที่ใช้อยู่ เลือกโปรไฟล์อื่น หรือเปิดการดาวน์โหลดแบบโต้ตอบ"
+
+msgctxt "explore.linkCallout.title"
+msgid "Right-click a link to download it"
+msgstr "คลิกขวาที่ลิงก์เพื่อดาวน์โหลด"
+
+msgctxt "explore.linkMenu.background.album"
+msgid "Download the album in the background"
+msgstr "ดาวน์โหลดอัลบั้มในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.background.liked"
+msgid "Download your liked videos in the background"
+msgstr "ดาวน์โหลดวิดีโอที่ถูกใจของคุณในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.background.mix"
+msgid "Download the Mix in the background"
+msgstr "ดาวน์โหลดมิกซ์ในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.background.playlist"
+msgid "Download the playlist in the background"
+msgstr "ดาวน์โหลดเพลย์ลิสต์ในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.background.uploads"
+msgid "Download the uploads in the background"
+msgstr "ดาวน์โหลดวิดีโอที่อัปโหลดในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.background.watchLater"
+msgid "Download Watch later in the background"
+msgstr "ดาวน์โหลด “ดูภายหลัง” ในเบื้องหลัง"
+
+msgctxt "explore.linkMenu.copyLink"
+msgid "Copy link"
+msgstr "คัดลอกลิงก์"
+
+msgctxt "explore.linkMenu.downloadFirst"
+msgid "Download the first {{count}}"
+msgstr "ดาวน์โหลด {{count}} รายการแรก"
+
+msgctxt "explore.linkMenu.downloadThisVideo"
+msgid "Download this video · {{profileName}}"
+msgstr "ดาวน์โหลดวิดีโอนี้ · {{profileName}}"
+
+msgctxt "explore.linkMenu.downloadWith"
+msgid "Download with"
+msgstr "ดาวน์โหลดด้วย"
+
+msgctxt "explore.linkMenu.fromList.album"
+msgid "From this album"
+msgstr "จากอัลบั้มนี้"
+
+msgctxt "explore.linkMenu.fromList.liked"
+msgid "From your liked videos"
+msgstr "จากวิดีโอที่ถูกใจของคุณ"
+
+msgctxt "explore.linkMenu.fromList.mix"
+msgid "From this Mix"
+msgstr "จากมิกซ์นี้"
+
+msgctxt "explore.linkMenu.fromList.playlist"
+msgid "From this playlist"
+msgstr "จากเพลย์ลิสต์นี้"
+
+msgctxt "explore.linkMenu.fromList.uploads"
+msgid "From this channel’s uploads"
+msgstr "จากวิดีโอที่อัปโหลดของช่องนี้"
+
+msgctxt "explore.linkMenu.fromList.watchLater"
+msgid "From Watch later"
+msgstr "จาก “ดูภายหลัง”"
+
+msgctxt "explore.linkMenu.interactive"
+msgid "Interactive Download…"
+msgstr "ดาวน์โหลดแบบโต้ตอบ…"
+
+msgctxt "explore.linkMenu.thisVideoWith"
+msgid "This video with"
+msgstr "วิดีโอนี้ด้วยโปรไฟล์"
+
+msgctxt "explore.newBadge"
+msgid "New"
+msgstr "ใหม่"
+
+msgctxt "explore.notice.body"
+msgid "Find a video on YouTube or any other site and download it from here — no copying links. Sign in to a site here to download videos that need an account."
+msgstr "ค้นหาวิดีโอบน YouTube หรือเว็บไซต์อื่น ๆ แล้วดาวน์โหลดจากที่นี่ได้เลย ไม่ต้องคัดลอกลิงก์ ลงชื่อเข้าใช้เว็บไซต์ที่นี่เพื่อดาวน์โหลดวิดีโอที่ต้องใช้บัญชี"
+
+msgctxt "explore.notice.continue"
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgctxt "explore.notice.riskBody"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts used with download tools like Arroxy. Use an account you can afford to lose, not your main one."
+msgstr "เว็บไซต์อย่าง YouTube อาจติดธง — และบางครั้งแบน — บัญชีที่ใช้กับเครื่องมือดาวน์โหลดอย่าง Arroxy ควรใช้บัญชีที่คุณยอมเสียได้ ไม่ใช่บัญชีหลักของคุณ"
+
+msgctxt "explore.notice.riskTitle"
+msgid "Sign in with a secondary account"
+msgstr "ลงชื่อเข้าใช้ด้วยบัญชีสำรอง"
+
+msgctxt "explore.notice.title"
+msgid "Browse the web right inside Arroxy"
+msgstr "เรียกดูเว็บได้ในตัว Arroxy"
+
+msgctxt "explore.nudge.browser"
+msgid "Downloads use your browser's cookies, not your Explore sign-in."
+msgstr "การดาวน์โหลดใช้คุกกี้ของเบราว์เซอร์ ไม่ใช่การลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "explore.nudge.file"
+msgid "Downloads use your cookies file, not your Explore sign-in."
+msgstr "การดาวน์โหลดใช้ไฟล์คุกกี้ของคุณ ไม่ใช่การลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "explore.nudge.notNow"
+msgid "Not now"
+msgstr "ไว้ทีหลัง"
+
+msgctxt "explore.nudge.off"
+msgid "Cookies are off, so downloads don't use your Explore sign-in."
+msgstr "คุกกี้ปิดอยู่ การดาวน์โหลดจึงไม่ใช้การลงชื่อเข้าใช้ใน “สำรวจ” ของคุณ"
+
+msgctxt "explore.nudge.useExplore"
+msgid "Use Explore sign-in"
+msgstr "ใช้การลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "explore.settings.description"
+msgid "Browse YouTube or any other site inside Arroxy, and sign in for videos that need an account."
+msgstr "เรียกดู YouTube หรือเว็บไซต์อื่น ๆ ใน Arroxy และลงชื่อเข้าใช้สำหรับวิดีโอที่ต้องใช้บัญชี"
+
+msgctxt "explore.settings.idleUnload"
+msgid "Free memory while away"
+msgstr "คืนหน่วยความจำเมื่อไม่ได้ใช้งาน"
+
+msgctxt "explore.settings.idleUnloadDescription"
+msgid "After 5 minutes on another tab, closes the YouTube home or search page. Coming back reloads it, which takes a few seconds."
+msgstr "หลังจากอยู่ในแท็บอื่น 5 นาที จะปิดหน้าแรกหรือหน้าค้นหาของ YouTube เมื่อกลับมาจะโหลดใหม่ ซึ่งใช้เวลาไม่กี่วินาที"
+
+msgctxt "explore.settings.searchEngine"
+msgid "Search engine"
+msgstr "เครื่องมือค้นหา"
+
+msgctxt "explore.settings.searchEngineDescription"
+msgid "Where text typed in the address bar is searched. Links open as typed."
+msgstr "ข้อความที่พิมพ์ในแถบที่อยู่จะถูกค้นหาด้วยเครื่องมือนี้ ส่วนลิงก์จะเปิดตามที่พิมพ์"
+
+msgctxt "explore.settings.showTab"
+msgid "Show the Explore tab"
+msgstr "แสดงแท็บ “สำรวจ”"
+
+msgctxt "explore.settings.showTabDescription"
+msgid "Turning it off also stops downloads from using your Explore sign-in."
+msgstr "การปิดแท็บนี้จะทำให้การดาวน์โหลดหยุดใช้การลงชื่อเข้าใช้ใน “สำรวจ” ของคุณด้วย"
+
+msgctxt "explore.settings.signOut"
+msgid "Sign out of Explore"
+msgstr "ออกจากระบบ “สำรวจ”"
+
+msgctxt "explore.settings.signOutConfirm"
+msgid "Sign out"
+msgstr "ออกจากระบบ"
+
+msgctxt "explore.settings.signOutConfirmBody"
+msgid "This clears your sign-ins and browsing data in Explore, on every site. Downloads that need an account will fail until you sign in again."
+msgstr "การดำเนินการนี้จะล้างการลงชื่อเข้าใช้และข้อมูลการเรียกดูใน “สำรวจ” ในทุกเว็บไซต์ การดาวน์โหลดที่ต้องใช้บัญชีจะล้มเหลวจนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง"
+
+msgctxt "explore.settings.signOutConfirmTitle"
+msgid "Sign out of Explore?"
+msgstr "ออกจากระบบ “สำรวจ” ไหม"
+
+msgctxt "explore.settings.signOutDescription"
+msgid "Clears your sign-ins and browsing data in Explore, on every site."
+msgstr "ล้างการลงชื่อเข้าใช้และข้อมูลการเรียกดูใน “สำรวจ” ในทุกเว็บไซต์"
+
+msgctxt "explore.settings.title"
+msgid "Explore"
+msgstr "สำรวจ"
+
+msgctxt "explore.tabLabel"
+msgid "Explore"
+msgstr "สำรวจ"
+
+msgctxt "explore.toolbar.adBlock.accountNote"
+msgid "YouTube may push back on ad blockers for signed-in accounts."
+msgstr "YouTube อาจต่อต้านตัวบล็อกโฆษณาสำหรับบัญชีที่เข้าสู่ระบบอยู่"
+
+msgctxt "explore.toolbar.adBlock.aria"
+msgid "Ad blocker"
+msgstr "ตัวบล็อกโฆษณา"
+
+msgctxt "explore.toolbar.adBlock.off"
+msgid "Ad blocker: off — click to turn on"
+msgstr "ตัวบล็อกโฆษณา: ปิด — คลิกเพื่อเปิด"
+
+msgctxt "explore.toolbar.adBlock.on"
+msgid "Ad blocker: on — click to turn off"
+msgstr "ตัวบล็อกโฆษณา: เปิด — คลิกเพื่อปิด"
+
+msgctxt "explore.toolbar.adBlock.starting"
+msgid "Ad blocker: starting — click to turn off"
+msgstr "ตัวบล็อกโฆษณา: กำลังเริ่ม — คลิกเพื่อปิด"
+
+msgctxt "explore.toolbar.adBlock.unavailable"
+msgid "Ad blocker: unavailable, its filter lists couldn't be downloaded — click to turn off"
+msgstr "ตัวบล็อกโฆษณา: ใช้งานไม่ได้ ดาวน์โหลดรายการตัวกรองไม่สำเร็จ — คลิกเพื่อปิด"
+
+msgctxt "explore.toolbar.addressAria"
+msgid "Address"
+msgstr "ที่อยู่"
+
+msgctxt "explore.toolbar.addressPlaceholder"
+msgid "Search {{engine}} or open any site (Vimeo, Instagram…)"
+msgstr "ค้นหาใน {{engine}} หรือเปิดเว็บไซต์ใดก็ได้ (Vimeo, Instagram…)"
+
+msgctxt "explore.toolbar.aria"
+msgid "Explore browser controls"
+msgstr "ตัวควบคุมเบราว์เซอร์ของ “สำรวจ”"
+
+msgctxt "explore.toolbar.back"
+msgid "Back"
+msgstr "ย้อนกลับ"
+
+msgctxt "explore.toolbar.compactLayout"
+msgid "Compact layout"
+msgstr "เลย์เอาต์แบบกะทัดรัด"
+
+msgctxt "explore.toolbar.download"
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgctxt "explore.toolbar.downloadWithProfile"
+msgid "Download · {{profileName}}"
+msgstr "ดาวน์โหลด · {{profileName}}"
+
+msgctxt "explore.toolbar.forward"
+msgid "Forward"
+msgstr "ไปข้างหน้า"
+
+msgctxt "explore.toolbar.fullLayout"
+msgid "Show full layout"
+msgstr "แสดงเลย์เอาต์แบบเต็ม"
+
+msgctxt "explore.toolbar.grabUnavailable"
+msgid "Open a video, playlist, or channel to download it"
+msgstr "เปิดวิดีโอ เพลย์ลิสต์ หรือช่องเพื่อดาวน์โหลด"
+
+msgctxt "explore.toolbar.home"
+msgid "YouTube home"
+msgstr "หน้าแรก YouTube"
+
+msgctxt "explore.toolbar.interactiveHint"
+msgid "Interactive Download: choose format, subtitles and more…"
+msgstr "ดาวน์โหลดแบบโต้ตอบ: เลือกรูปแบบ คำบรรยาย และอื่น ๆ…"
+
+msgctxt "explore.toolbar.refusedHint"
+msgid "Explore can't open that address."
+msgstr "“สำรวจ” เปิดที่อยู่นั้นไม่ได้"
+
+msgctxt "explore.toolbar.reload"
+msgid "Reload"
+msgstr "โหลดใหม่"
+
+msgctxt "explore.toolbar.searchTooLong"
+msgid "That search is too long."
+msgstr "คำค้นหายาวเกินไป"
+
+msgctxt "explore.toolbar.thisVideo"
+msgid "This video"
+msgstr "วิดีโอนี้"
+
+msgctxt "explore.toolbar.thisVideoHint"
+msgid "Download just this video with {{profileName}}"
+msgstr "ดาวน์โหลดเฉพาะวิดีโอนี้ด้วย {{profileName}}"
+
+msgctxt "explore.toolbar.zoom.hint"
+msgid "Page zoom: {{percent}}%"
+msgstr "ซูมหน้าเว็บ: {{percent}}%"
+
+msgctxt "explore.toolbar.zoom.in"
+msgid "Zoom in"
+msgstr "ซูมเข้า"
+
+msgctxt "explore.toolbar.zoom.label"
+msgid "Page zoom"
+msgstr "ซูมหน้าเว็บ"
+
+msgctxt "explore.toolbar.zoom.out"
+msgid "Zoom out"
+msgstr "ซูมออก"
+
+msgctxt "explore.toolbar.zoom.percent"
+msgid "Zoom percent"
+msgstr "เปอร์เซ็นต์การซูม"
+
+msgctxt "explore.toolbar.zoom.reset"
+msgid "Reset zoom to 100%"
+msgstr "รีเซ็ตการซูมเป็น 100%"
+
+msgctxt "filenameTemplate.description"
+msgid "Choose how downloaded files are named. Click a token to insert it. Use / to sort downloads into folders."
+msgstr "เลือกวิธีตั้งชื่อไฟล์ที่ดาวน์โหลด คลิกโทเค็นเพื่อแทรก และใช้ / เพื่อจัดเรียงไฟล์ลงในโฟลเดอร์"
+
+msgctxt "filenameTemplate.error.empty"
+msgid "Enter a filename template."
+msgstr "ป้อนแม่แบบชื่อไฟล์"
+
+msgctxt "filenameTemplate.error.empty-segment"
+msgid "Remove the extra / — every folder needs a name."
+msgstr "ลบ / ที่เกินมา — ทุกโฟลเดอร์ต้องมีชื่อ"
+
+msgctxt "filenameTemplate.error.forbidden-char"
+msgid "Remove characters that aren't allowed in filenames: \\ : * ? \" < > |"
+msgstr "ลบอักขระที่ใช้ในชื่อไฟล์ไม่ได้: \\ : * ? \" < > |"
+
+msgctxt "filenameTemplate.error.invalid-segment"
+msgid "That folder name isn't allowed. Avoid . and .. and reserved names like CON."
+msgstr "ใช้ชื่อโฟลเดอร์นี้ไม่ได้ หลีกเลี่ยง . และ .. รวมถึงชื่อสงวนอย่าง CON"
+
+msgctxt "filenameTemplate.error.no-unique-token"
+msgid "Add {title} or {id} to the filename so each download gets its own name."
+msgstr "เพิ่ม {title} หรือ {id} ในชื่อไฟล์เพื่อให้การดาวน์โหลดแต่ละรายการมีชื่อของตัวเอง"
+
+msgctxt "filenameTemplate.error.resolution-in-dir"
+msgid "{resolution} can't name a folder — the quality isn't known until the download starts."
+msgstr "ใช้ {resolution} ตั้งชื่อโฟลเดอร์ไม่ได้ — ยังไม่ทราบคุณภาพจนกว่าจะเริ่มดาวน์โหลด"
+
+msgctxt "filenameTemplate.error.stray-brace"
+msgid "Unmatched { or } — wrap tokens like {title}."
+msgstr "{ หรือ } ไม่เข้าคู่ — ครอบโทเค็นแบบ {title}"
+
+msgctxt "filenameTemplate.error.too-long"
+msgid "Template is too long."
+msgstr "แม่แบบยาวเกินไป"
+
+msgctxt "filenameTemplate.error.unknown-token"
+msgid "Unknown token {{token}}."
+msgstr "โทเค็น {{token}} ที่ไม่รู้จัก"
+
+msgctxt "filenameTemplate.idEndingWarning"
+msgid "End the name with [{id}] so Arroxy can detect already-downloaded playlist items and generate .m3u playlists."
+msgstr "ลงท้ายชื่อด้วย [{id}] เพื่อให้ Arroxy ตรวจหารายการในเพลย์ลิสต์ที่ดาวน์โหลดไว้แล้วและสร้างเพลย์ลิสต์ .m3u ได้"
+
+msgctxt "filenameTemplate.label"
+msgid "Filename template"
+msgstr "แม่แบบชื่อไฟล์"
+
+msgctxt "filenameTemplate.m3uDisabledIdEnding"
+msgid "Unavailable because your filename template either doesn't end with [{id}] or sorts downloads into folders."
+msgstr "ใช้ไม่ได้ เนื่องจากแม่แบบชื่อไฟล์ของคุณไม่ได้ลงท้ายด้วย [{id}] หรือจัดเรียงไฟล์ดาวน์โหลดลงในโฟลเดอร์"
+
+msgctxt "filenameTemplate.previewPlaylist"
+msgid "In a playlist"
+msgstr "ในเพลย์ลิสต์"
+
+msgctxt "filenameTemplate.previewSingle"
+msgid "Single video"
+msgstr "วิดีโอเดียว"
+
+msgctxt "filenameTemplate.profileOverrideDescription"
+msgid "Leave empty to inherit the global template."
+msgstr "เว้นว่างเพื่อใช้แม่แบบส่วนกลาง"
+
+msgctxt "filenameTemplate.profileOverrideLabel"
+msgid "Filename template"
+msgstr "แม่แบบชื่อไฟล์"
+
+msgctxt "fileType.auto"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgctxt "fileType.autoValue"
+msgid "Auto (.{{ext}})"
+msgstr "อัตโนมัติ (.{{ext}})"
+
+msgctxt "fileType.description.auto"
+msgid "The picked streams decide the file type."
+msgstr "ประเภทไฟล์จะขึ้นอยู่กับสตรีมที่เลือก"
+
+msgctxt "fileType.description.mkv"
+msgid "Holds any codec. Some TVs and phones can't open it."
+msgstr "รองรับทุกโคเดก แต่ทีวีและโทรศัพท์บางรุ่นเปิดไม่ได้"
+
+msgctxt "fileType.description.mp4"
+msgid "Plays almost everywhere. VP9 in an MP4 won't play video in QuickTime."
+msgstr "เล่นได้เกือบทุกที่ แต่ VP9 ใน MP4 จะไม่เล่นภาพใน QuickTime"
+
+msgctxt "fileType.description.webm"
+msgid "Open format for browsers. Holds only VP9 or AV1 with Opus."
+msgstr "รูปแบบเปิดสำหรับเบราว์เซอร์ รองรับเฉพาะ VP9 หรือ AV1 คู่กับ Opus"
+
+msgctxt "fileType.mkv"
+msgid "MKV"
+msgstr "MKV"
+
+msgctxt "fileType.mp4"
+msgid "MP4"
+msgstr "MP4"
+
+msgctxt "fileType.mp4CaveatAv1"
+msgid "AV1 in an MP4 needs a recent Mac to play in QuickTime. H.264 plays everywhere."
+msgstr "AV1 ใน MP4 ต้องใช้ Mac รุ่นใหม่จึงจะเล่นใน QuickTime ได้ ส่วน H.264 เล่นได้ทุกที่"
+
+msgctxt "fileType.mp4CaveatVp9"
+msgid "VP9 in an MP4 won't play video in QuickTime. H.264 plays everywhere."
+msgstr "VP9 ใน MP4 จะไม่เล่นภาพใน QuickTime ส่วน H.264 เล่นได้ทุกที่"
+
+msgctxt "fileType.profileMark"
+msgid "Profile"
+msgstr "โปรไฟล์"
+
+msgctxt "fileType.smartTvNoWebm"
+msgid "WebM isn't offered with Smart TV: it can't hold H.264."
+msgstr "สมาร์ททีวีไม่มีตัวเลือก WebM เพราะ WebM รองรับ H.264 ไม่ได้"
+
+msgctxt "fileType.webm"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "fileType.webmBlocked"
+msgid "WebM can't hold {{codec}}. Choose MKV or MP4."
+msgstr "WebM รองรับ {{codec}} ไม่ได้ เลือก MKV หรือ MP4 แทน"
+
+msgctxt "formatLabel.audioFallback"
+msgid "Audio"
+msgstr "เสียง"
+
+msgctxt "formatLabel.audioOnlyDot"
+msgid "Audio only · {{audio}}"
+msgstr "เฉพาะเสียง · {{audio}}"
+
+msgctxt "formatLabel.videoDot"
+msgid "{{resolution}} · {{audio}}"
+msgstr "{{resolution}} · {{audio}}"
+
+msgctxt "hdrPreference.auto"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgctxt "hdrPreference.description"
+msgid "Auto picks HDR when this screen can show it, otherwise SDR. HDR looks washed out on regular screens."
+msgstr "อัตโนมัติจะเลือก HDR เมื่อหน้าจอนี้แสดง HDR ได้ มิฉะนั้นจะเลือก SDR โดย HDR จะดูซีดบนหน้าจอทั่วไป"
+
+msgctxt "hdrPreference.hdr"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "hdrPreference.label"
+msgid "HDR video"
+msgstr "วิดีโอ HDR"
+
+msgctxt "hdrPreference.sdr"
+msgid "SDR"
+msgstr "SDR"
+
+msgctxt "language.label"
+msgid "Language"
+msgstr "ภาษา"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.exploreSignInRetrying_other"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "เข้าสู่ระบบด้วย “สำรวจ” แล้ว — กำลังลองใหม่ {{count}} ลิงก์"
+
+msgctxt "notifications.exploreSignOutFailed"
+msgid "Could not sign out of Explore. Try again."
+msgstr "ออกจากระบบ “สำรวจ” ไม่สำเร็จ ลองอีกครั้ง"
+
+msgctxt "notifications.filenameFolderTooDeep"
+msgid "This folder is too deep for your system. The download may still fail — pick a shorter folder."
+msgstr "เส้นทางโฟลเดอร์นี้ลึกเกินไปสำหรับระบบของคุณ การดาวน์โหลดอาจยังล้มเหลว — เลือกโฟลเดอร์ที่มีเส้นทางสั้นกว่า"
+
+msgctxt "notifications.filenameTemplateCannotFit"
+msgid "This video's name can't fit every part of your template, so the default name was used."
+msgstr "ชื่อวิดีโอนี้ยาวเกินกว่าจะใส่ในทุกส่วนของแม่แบบ จึงใช้ชื่อเริ่มต้นแทน"
+
+msgctxt "notifications.folderSelectFailed"
+msgid "Could not open the folder picker."
+msgstr "เปิดตัวเลือกโฟลเดอร์ไม่ได้"
+
+msgctxt "notifications.hotkey.alreadyQueued"
+msgid "Already in the queue — no copy added"
+msgstr "อยู่ในคิวแล้ว — ไม่ได้เพิ่มสำเนา"
+
+msgctxt "notifications.hotkey.cookiesSetup"
+msgid "Finish setting up cookies in Arroxy, then try again"
+msgstr "ตั้งค่าคุกกี้ใน Arroxy ให้เสร็จ แล้วลองอีกครั้ง"
+
+msgctxt "notifications.hotkey.invalidClipboard"
+msgid "No link on your clipboard — copy one first"
+msgstr "ไม่มีลิงก์ในคลิปบอร์ด — คัดลอกลิงก์ก่อน"
+
+msgctxt "notifications.hotkey.multipleUrls"
+msgid "Multiple links copied — use Bulk URLs in Arroxy"
+msgstr "คัดลอกหลายลิงก์ — ใช้ URL แบบกลุ่มใน Arroxy"
+
+msgctxt "notifications.hotkey.needsReview"
+msgid "That link needs your choice — see Downloads in Arroxy"
+msgstr "ลิงก์นี้ต้องให้คุณเลือก — ดูที่ดาวน์โหลดใน Arroxy"
+
+msgctxt "notifications.hotkey.queued"
+msgid "Download queued from clipboard"
+msgstr "เพิ่มการดาวน์โหลดจากคลิปบอร์ดลงในคิวแล้ว"
+
+msgctxt "notifications.hotkey.submissionFailed"
+msgid "Could not add that link — try again in Arroxy"
+msgstr "เพิ่มลิงก์นั้นไม่ได้ — ลองอีกครั้งใน Arroxy"
+
+msgctxt "notifications.playlistFolderRejected"
+msgid "That folder can't be used for this playlist."
+msgstr "ใช้โฟลเดอร์นี้กับเพลย์ลิสต์นี้ไม่ได้"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.queue.skippedAlreadyQueued_other"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "ข้าม {{count}} วิดีโอที่อยู่ในคิวแล้ว"
+
+msgctxt "notifications.quickDownload.added"
+msgid "Added: {{title}}"
+msgstr "เพิ่มแล้ว: {{title}}"
+
+msgctxt "notifications.quickDownload.alreadyQueued"
+msgid "Already in the queue"
+msgstr "อยู่ในคิวแล้ว"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAdded_other"
+msgid "Added {{count}} links to Downloads"
+msgstr "เพิ่ม {{count}} ลิงก์ไปยังดาวน์โหลดแล้ว"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_other"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} รายการอยู่ในคิวแล้ว"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNoneAdded_other"
+msgid "{{count}} links couldn't be added"
+msgstr "เพิ่ม {{count}} ลิงก์ไม่ได้"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNotAdded_other"
+msgid "{{count}} couldn't be added"
+msgstr "เพิ่ม {{count}} รายการไม่ได้"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseFromList_other"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "รายการนี้มี {{count}} วิดีโอ — เลือกสิ่งที่จะดาวน์โหลด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseHowMany_other"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ วิดีโอ — เลือกจำนวน"
+
+msgctxt "notifications.quickDownload.failed"
+msgid "Couldn't prepare {{title}}"
+msgstr "เตรียม {{title}} ไม่สำเร็จ"
+
+msgctxt "notifications.quickDownload.notAdded"
+msgid "Couldn't add that link — try again"
+msgstr "เพิ่มลิงก์นั้นไม่สำเร็จ — ลองอีกครั้ง"
+
+msgctxt "notifications.quickDownload.view"
+msgid "View"
+msgstr "ดู"
+
+msgctxt "notifications.settingsSaveFailed"
+msgid "Could not save your settings."
+msgstr "บันทึกการตั้งค่าไม่ได้"
+
+msgctxt "notifications.shellActionFailed"
+msgid "Could not open that."
+msgstr "เปิดไม่ได้"
+
+msgctxt "notifications.warmupFailed"
+msgid "Setup did not finish. Some downloads may fail until it does."
+msgstr "การตั้งค่ายังไม่เสร็จ การดาวน์โหลดบางรายการอาจล้มเหลวจนกว่าจะตั้งค่าเสร็จ"
+
+msgctxt "playlistPresets.audioFormat.best"
+msgid "Audio (best)"
+msgstr "เสียง (ดีที่สุด)"
+
+msgctxt "playlistPresets.audioFormat.m4a"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "playlistPresets.audioFormat.mp3"
+msgid "MP3"
+msgstr "MP3"
+
+msgctxt "playlistPresets.audioFormat.opus"
+msgid "Opus"
+msgstr "Opus"
+
+msgctxt "playlistPresets.audioFormatBitrate"
+msgid "Audio ({{format}} {{kbps}}K)"
+msgstr "เสียง ({{format}} {{kbps}}K)"
+
+msgctxt "playlistPresets.audioFormatDesc.best"
+msgid "Native best audio, no re-encode"
+msgstr "เสียงต้นฉบับที่ดีที่สุด ไม่เข้ารหัสใหม่"
+
+msgctxt "playlistPresets.audioFormatDesc.m4a"
+msgid "Convert to M4A (AAC)"
+msgstr "แปลงเป็น M4A (AAC)"
+
+msgctxt "playlistPresets.audioFormatDesc.mp3"
+msgid "Convert to MP3"
+msgstr "แปลงเป็น MP3"
+
+msgctxt "playlistPresets.audioFormatDesc.opus"
+msgid "Convert to Opus"
+msgstr "แปลงเป็น Opus"
+
+msgctxt "playlistPresets.mp4Cap"
+msgid "H.264 above 1080p is not available on YouTube — capped to 1080p automatically"
+msgstr "H.264 ที่สูงกว่า 1080p ไม่มีใน YouTube — จำกัดไว้ที่ 1080p โดยอัตโนมัติ"
+
+msgctxt "playlistPresets.subtitles.deliveryHeading"
+msgid "Save as"
+msgstr "บันทึกเป็น"
+
+msgctxt "playlistPresets.subtitles.deliveryLoose"
+msgid "Directly in the save folder"
+msgstr "ในโฟลเดอร์บันทึกโดยตรง"
+
+msgctxt "playlistPresets.subtitles.languages"
+msgid "Languages"
+msgstr "ภาษา"
+
+msgctxt "playlistPresets.subtitles.languagesRequired"
+msgid "Choose at least one language to continue."
+msgstr "เลือกภาษาอย่างน้อยหนึ่งภาษาเพื่อดำเนินการต่อ"
+
+msgctxt "playlistPresets.subtitles.note"
+msgid "Only subtitle files are saved for each video — no video or audio is downloaded."
+msgstr "บันทึกเฉพาะไฟล์คำบรรยายของแต่ละวิดีโอ — ไม่ดาวน์โหลดวิดีโอหรือเสียง"
+
+msgctxt "playlistPresets.subtitles.source"
+msgid "Source"
+msgstr "แหล่งที่มา"
+
+msgctxt "playlistPresets.tier.1080"
+msgid "Up to 1080p"
+msgstr "สูงสุด 1080p"
+
+msgctxt "playlistPresets.tier.144"
+msgid "Up to 144p"
+msgstr "สูงสุด 144p"
+
+msgctxt "playlistPresets.tier.1440"
+msgid "Up to 1440p"
+msgstr "สูงสุด 1440p"
+
+msgctxt "playlistPresets.tier.2160"
+msgid "Up to 4K"
+msgstr "สูงสุด 4K"
+
+msgctxt "playlistPresets.tier.240"
+msgid "Up to 240p"
+msgstr "สูงสุด 240p"
+
+msgctxt "playlistPresets.tier.360"
+msgid "Up to 360p"
+msgstr "สูงสุด 360p"
+
+msgctxt "playlistPresets.tier.480"
+msgid "Up to 480p"
+msgstr "สูงสุด 480p"
+
+msgctxt "playlistPresets.tier.720"
+msgid "Up to 720p"
+msgstr "สูงสุด 720p"
+
+msgctxt "playlistPresets.tier.best"
+msgid "Best quality"
+msgstr "คุณภาพดีที่สุด"
+
+msgctxt "playlistPresets.tierDesc.1080"
+msgid "Capped at 1080p, falls back to lower per item"
+msgstr "จำกัดที่ 1080p และใช้ความละเอียดต่ำกว่าสำหรับแต่ละรายการเมื่อจำเป็น"
+
+msgctxt "playlistPresets.tierDesc.144"
+msgid "Smallest possible files"
+msgstr "ไฟล์เล็กที่สุดเท่าที่ทำได้"
+
+msgctxt "playlistPresets.tierDesc.1440"
+msgid "Capped at 2K, falls back to lower per item"
+msgstr "จำกัดที่ 2K และใช้ความละเอียดต่ำกว่าสำหรับแต่ละรายการเมื่อจำเป็น"
+
+msgctxt "playlistPresets.tierDesc.2160"
+msgid "Capped at 2160p, falls back to lower per item"
+msgstr "จำกัดที่ 2160p และใช้ความละเอียดต่ำกว่าสำหรับแต่ละรายการเมื่อจำเป็น"
+
+msgctxt "playlistPresets.tierDesc.240"
+msgid "Very small files, low quality"
+msgstr "ไฟล์เล็กมาก คุณภาพต่ำ"
+
+msgctxt "playlistPresets.tierDesc.360"
+msgid "Small files for tight bandwidth"
+msgstr "ไฟล์เล็กสำหรับแบนด์วิดท์จำกัด"
+
+msgctxt "playlistPresets.tierDesc.480"
+msgid "Low bandwidth"
+msgstr "แบนด์วิดท์ต่ำ"
+
+msgctxt "playlistPresets.tierDesc.720"
+msgid "Smaller files, broad compatibility"
+msgstr "ไฟล์เล็กลง รองรับอุปกรณ์ได้กว้าง"
+
+msgctxt "playlistPresets.tierDesc.best"
+msgid "Highest available video + audio per item"
+msgstr "วิดีโอและเสียงคุณภาพสูงสุดที่มีสำหรับแต่ละรายการ"
+
+msgctxt "playlistPresets.type.audio"
+msgid "Audio"
+msgstr "เสียง"
+
+msgctxt "playlistPresets.type.subtitles"
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "playlistPresets.type.video"
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgctxt "playlistPresets.videoFormat.best"
+msgid "Best native"
+msgstr "ต้นฉบับดีที่สุด"
+
+msgctxt "playlistPresets.videoFormat.mp4"
+msgid "Smart TV H.264 MP4"
+msgstr "H.264 MP4 สำหรับสมาร์ททีวี"
+
+msgctxt "playlistPresets.videoFormatDesc.best"
+msgid "Best available container and codecs per item"
+msgstr "คอนเทนเนอร์และโคเดกที่ดีที่สุดสำหรับแต่ละรายการ"
+
+msgctxt "playlistPresets.videoFormatDesc.mp4"
+msgid "Prefer H.264 video + AAC audio in MP4 when possible"
+msgstr "เลือกวิดีโอ H.264 + เสียง AAC ใน MP4 เมื่อเป็นไปได้"
+
+msgctxt "queue.artifact.companion"
+msgid "Companion"
+msgstr "ไฟล์ประกอบ"
+
+msgctxt "queue.artifact.description"
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgctxt "queue.artifact.media"
+msgid "Media"
+msgstr "สื่อ"
+
+msgctxt "queue.artifact.missing"
+msgid "Missing"
+msgstr "ไม่มี"
+
+msgctxt "queue.artifact.subtitle"
+msgid "Subtitle"
+msgstr "คำบรรยาย"
+
+msgctxt "queue.artifact.thumbnail"
+msgid "Thumbnail"
+msgstr "ภาพขนาดย่อ"
+
+msgctxt "queue.artifact.unknown"
+msgid "Artifact"
+msgstr "ไฟล์ผลลัพธ์"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.attentionBadge_other"
+msgid "{{count}} downloads need your attention"
+msgstr "ดาวน์โหลด {{count}} รายการต้องให้คุณดู"
+
+msgctxt "queue.autoRemoveCompleted.hint"
+msgid "Remove each download from the list a few seconds after it finishes. Files stay in your folder."
+msgstr "นำการดาวน์โหลดแต่ละรายการออกจากรายการไม่กี่วินาทีหลังเสร็จสิ้น ไฟล์ยังอยู่ในโฟลเดอร์ของคุณ"
+
+msgctxt "queue.autoRemoveCompleted.label"
+msgid "Auto-clear done"
+msgstr "ล้างอัตโนมัติเมื่อเสร็จ"
+
+msgctxt "queue.cancelAllTitle"
+msgid "Cancel all active and pending downloads"
+msgstr "ยกเลิกการดาวน์โหลดที่กำลังทำงานและรออยู่ทั้งหมด"
+
+msgctxt "queue.choice.all"
+msgid "All videos"
+msgstr "วิดีโอทั้งหมด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.cappedBody_other"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "เพลย์ลิสต์นี้มีวิดีโอมากกว่า {{count}} รายการ ดาวน์โหลดทั้งหมด เฉพาะ {{count}} รายการแรก หรือตรวจดูเพื่อเลือกก็ได้"
+
+msgctxt "queue.choice.first"
+msgid "First {{count}}"
+msgstr "{{count}} รายการแรก"
+
+msgctxt "queue.choice.list.album"
+msgid "The album"
+msgstr "อัลบั้ม"
+
+msgctxt "queue.choice.list.liked"
+msgid "Liked videos"
+msgstr "วิดีโอที่ถูกใจ"
+
+msgctxt "queue.choice.list.mix"
+msgid "The Mix"
+msgstr "มิกซ์"
+
+msgctxt "queue.choice.list.playlist"
+msgid "The playlist"
+msgstr "เพลย์ลิสต์"
+
+msgctxt "queue.choice.list.uploads"
+msgid "All the uploads"
+msgstr "วิดีโอที่อัปโหลดทั้งหมด"
+
+msgctxt "queue.choice.list.watchLater"
+msgid "Watch later"
+msgstr "“ดูภายหลัง”"
+
+msgctxt "queue.choice.pick"
+msgid "Pick from it…"
+msgstr "เลือกจากรายการนั้น…"
+
+msgctxt "queue.choice.review"
+msgid "Review"
+msgstr "ตรวจดู"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.uncappedBody_other"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "ลิงก์นี้เป็นรายการวิดีโอ {{count}} รายการ ดาวน์โหลดทั้งหมด หรือตรวจดูเพื่อเลือกก็ได้"
+
+msgctxt "queue.choice.video"
+msgid "This video"
+msgstr "วิดีโอนี้"
+
+msgctxt "queue.choice.videoOrList.album"
+msgid "This link is a video in an album. Download just the video, or the album?"
+msgstr "ลิงก์นี้เป็นวิดีโอในอัลบั้ม ดาวน์โหลดเฉพาะวิดีโอ หรือทั้งอัลบั้ม"
+
+msgctxt "queue.choice.videoOrList.liked"
+msgid "This link is a video in your liked videos. Download just the video, or all your liked videos?"
+msgstr "ลิงก์นี้เป็นวิดีโอในวิดีโอที่ถูกใจของคุณ ดาวน์โหลดเฉพาะวิดีโอ หรือวิดีโอที่ถูกใจทั้งหมด"
+
+msgctxt "queue.choice.videoOrList.mix"
+msgid "This link is a video in a Mix. Download just the video, or the Mix?"
+msgstr "ลิงก์นี้เป็นวิดีโอในมิกซ์ ดาวน์โหลดเฉพาะวิดีโอ หรือทั้งมิกซ์"
+
+msgctxt "queue.choice.videoOrList.playlist"
+msgid "This link is a video in a playlist. Download just the video, or the playlist?"
+msgstr "ลิงก์นี้เป็นวิดีโอในเพลย์ลิสต์ ดาวน์โหลดเฉพาะวิดีโอ หรือทั้งเพลย์ลิสต์"
+
+msgctxt "queue.choice.videoOrList.uploads"
+msgid "This link is a video in a channel's uploads. Download just the video, or all the uploads?"
+msgstr "ลิงก์นี้เป็นวิดีโอที่อัปโหลดของช่อง ดาวน์โหลดเฉพาะวิดีโอ หรือวิดีโอที่อัปโหลดทั้งหมด"
+
+msgctxt "queue.choice.videoOrList.watchLater"
+msgid "This link is a video in your Watch later list. Download just the video, or the whole list?"
+msgstr "ลิงก์นี้เป็นวิดีโอในรายการ “ดูภายหลัง” ของคุณ ดาวน์โหลดเฉพาะวิดีโอ หรือทั้งรายการ"
+
+msgctxt "queue.clearTitle"
+msgid "Clear completed downloads"
+msgstr "ล้างรายการดาวน์โหลดที่เสร็จแล้ว"
+
+msgctxt "queue.empty"
+msgid "Queued downloads will appear here"
+msgstr "รายการดาวน์โหลดในคิวจะแสดงที่นี่"
+
+msgctxt "queue.filterAll"
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgctxt "queue.filtersLabel"
+msgid "Queue status filters"
+msgstr "ตัวกรองสถานะคิว"
+
+msgctxt "queue.globalActionsLabel"
+msgid "All items"
+msgstr "ทุกรายการ"
+
+msgctxt "queue.header"
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgctxt "queue.item.audioKept"
+msgid "Sound not removed"
+msgstr "ไม่ได้ลบเสียง"
+
+msgctxt "queue.item.audioKeptSubtitlesFailed"
+msgid "Sound not removed · some subtitles failed"
+msgstr "ไม่ได้ลบเสียง · คำบรรยายบางรายการล้มเหลว"
+
+msgctxt "queue.item.cancel"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "queue.item.defaultError"
+msgid "Download failed"
+msgstr "ดาวน์โหลดไม่สำเร็จ"
+
+msgctxt "queue.item.openDestinationFolder"
+msgid "Open destination folder"
+msgstr "เปิดโฟลเดอร์ปลายทาง"
+
+msgctxt "queue.item.pause"
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgctxt "queue.item.pendingOnly"
+msgid "Pending only"
+msgstr "เฉพาะที่รออยู่"
+
+msgctxt "queue.item.pullNow"
+msgid "Pull now — skip the queue"
+msgstr "ดาวน์โหลดตอนนี้ — ข้ามคิว"
+
+msgctxt "queue.item.qualityLimited"
+msgid "Limited to {{height}}p"
+msgstr "จำกัดที่ {{height}}p"
+
+msgctxt "queue.item.qualityLimitedSubtitlesFailed"
+msgid "Limited to {{height}}p · some subtitles failed"
+msgstr "จำกัดที่ {{height}}p · คำบรรยายบางรายการล้มเหลว"
+
+msgctxt "queue.item.remove"
+msgid "Remove"
+msgstr "นำออก"
+
+msgctxt "queue.item.resume"
+msgid "Resume"
+msgstr "ทำต่อ"
+
+msgctxt "queue.item.retry"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "queue.item.retryingSoon"
+msgid "retrying automatically (attempt {{attempt}})"
+msgstr "กำลังลองใหม่อัตโนมัติ (ครั้งที่ {{attempt}})"
+
+msgctxt "queue.item.setLocation"
+msgid "Set location"
+msgstr "ตั้งค่าตำแหน่ง"
+
+msgctxt "queue.item.setLocationHint"
+msgid "Select pending items to set location."
+msgstr "เลือกรายการที่รออยู่เพื่อตั้งค่าตำแหน่ง"
+
+msgctxt "queue.item.statusCancelled"
+msgid "Cancelled"
+msgstr "ยกเลิกแล้ว"
+
+msgctxt "queue.item.statusDone"
+msgid "Done"
+msgstr "เสร็จแล้ว"
+
+msgctxt "queue.item.statusError"
+msgid "Error"
+msgstr "ข้อผิดพลาด"
+
+msgctxt "queue.item.statusHeld"
+msgid "Held"
+msgstr "พักไว้"
+
+msgctxt "queue.item.statusNeedsChoice"
+msgid "Needs your choice"
+msgstr "ต้องให้คุณเลือก"
+
+msgctxt "queue.item.statusPaused"
+msgid "Paused"
+msgstr "หยุดชั่วคราว"
+
+msgctxt "queue.item.statusPending"
+msgid "Waiting"
+msgstr "กำลังรอ"
+
+msgctxt "queue.item.statusProbing"
+msgid "Fetching details"
+msgstr "กำลังดึงรายละเอียด"
+
+msgctxt "queue.item.statusRunning"
+msgid "Downloading"
+msgstr "กำลังดาวน์โหลด"
+
+msgctxt "queue.item.subtitleLanguagesMissing"
+msgid "No subtitles in {{languages}}"
+msgstr "ไม่มีคำบรรยายในภาษา {{languages}}"
+
+msgctxt "queue.item.waitingForSite"
+msgid "Waits for {{site}} until {{time}}"
+msgstr "รอ {{site}} จนถึง {{time}}"
+
+msgctxt "queue.item.waitingHint"
+msgid "{{site}} is rate-limiting this connection. Arroxy fetches this link's details after {{time}}, so the limit can clear."
+msgstr "{{site}} กำลังจำกัดคำขอจากการเชื่อมต่อนี้ Arroxy จะดึงรายละเอียดของลิงก์นี้หลัง {{time}} เพื่อให้ข้อจำกัดหมดไปก่อน"
+
+msgctxt "queue.listOffer.dismiss"
+msgid "Dismiss"
+msgstr "ปิด"
+
+msgctxt "queue.listOffer.from.album"
+msgid "From an album"
+msgstr "จากอัลบั้ม"
+
+msgctxt "queue.listOffer.from.liked"
+msgid "From your liked videos"
+msgstr "จากวิดีโอที่ถูกใจของคุณ"
+
+msgctxt "queue.listOffer.from.mix"
+msgid "From a Mix"
+msgstr "จากมิกซ์"
+
+msgctxt "queue.listOffer.from.playlist"
+msgid "From a playlist"
+msgstr "จากเพลย์ลิสต์"
+
+msgctxt "queue.listOffer.from.uploads"
+msgid "From a channel's uploads"
+msgstr "จากวิดีโอที่อัปโหลดของช่อง"
+
+msgctxt "queue.listOffer.from.watchLater"
+msgid "From Watch later"
+msgstr "จาก “ดูภายหลัง”"
+
+msgctxt "queue.listOffer.get.album"
+msgid "Get the whole album"
+msgstr "รับทั้งอัลบั้ม"
+
+msgctxt "queue.listOffer.get.liked"
+msgid "Get all liked videos"
+msgstr "รับวิดีโอที่ถูกใจทั้งหมด"
+
+msgctxt "queue.listOffer.get.mix"
+msgid "Get the whole Mix"
+msgstr "รับทั้งมิกซ์"
+
+msgctxt "queue.listOffer.get.playlist"
+msgid "Get the whole playlist"
+msgstr "รับทั้งเพลย์ลิสต์"
+
+msgctxt "queue.listOffer.get.uploads"
+msgid "Get all uploads"
+msgstr "รับวิดีโอที่อัปโหลดทั้งหมด"
+
+msgctxt "queue.listOffer.get.watchLater"
+msgid "Get all of Watch later"
+msgstr "รับทุกอย่างใน “ดูภายหลัง”"
+
+msgctxt "queue.listOffer.hint"
+msgid "Adds the list as its own row. This video is left out."
+msgstr "เพิ่มรายการนี้เป็นแถวแยกต่างหาก ไม่รวมวิดีโอนี้"
+
+msgctxt "queue.pauseAllTitle"
+msgid "Pause every active download and stop new ones from starting"
+msgstr "หยุดการดาวน์โหลดที่ทำงานอยู่ทั้งหมดและไม่ให้รายการใหม่เริ่ม"
+
+msgctxt "queue.pausedBanner"
+msgid "The queue is paused — waiting items won't start until you resume it"
+msgstr "คิวหยุดชั่วคราว — รายการที่รอจะไม่เริ่มจนกว่าคุณจะทำคิวต่อ"
+
+msgctxt "queue.resumeAllTitle"
+msgid "Resume paused downloads and let the queue keep going"
+msgstr "ทำรายการดาวน์โหลดที่หยุดไว้ต่อและให้คิวดำเนินต่อไป"
+
+msgctxt "queue.resumeQueueAction"
+msgid "Resume queue"
+msgstr "ทำคิวต่อ"
+
+msgctxt "queue.selectedActionsLabel"
+msgid "Selected items"
+msgstr "รายการที่เลือก"
+
+msgctxt "queue.selectionSummary"
+msgid "{{selected}} selected · {{total}} total"
+msgstr "เลือก {{selected}} · ทั้งหมด {{total}}"
+
+msgctxt "queue.tabLabel"
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgctxt "queue.table.added"
+msgid "Added"
+msgstr "เพิ่มเมื่อ"
+
+msgctxt "queue.table.artifacts"
+msgid "Artifacts"
+msgstr "ไฟล์ผลลัพธ์"
+
+msgctxt "queue.table.columnDropped"
+msgid "Dropped the {{column}} column."
+msgstr "วางคอลัมน์ {{column}} แล้ว"
+
+msgctxt "queue.table.columnMoveCancelled"
+msgid "Moving the {{column}} column was cancelled."
+msgstr "ยกเลิกการย้ายคอลัมน์ {{column}} แล้ว"
+
+msgctxt "queue.table.columnMovedOver"
+msgid "The {{column}} column is over {{target}}."
+msgstr "คอลัมน์ {{column}} อยู่เหนือ {{target}}"
+
+msgctxt "queue.table.columnPickedUp"
+msgid "Picked up the {{column}} column."
+msgstr "หยิบคอลัมน์ {{column}} แล้ว"
+
+msgctxt "queue.table.columns"
+msgid "Columns"
+msgstr "คอลัมน์"
+
+msgctxt "queue.table.finished"
+msgid "Finished"
+msgstr "เสร็จเมื่อ"
+
+msgctxt "queue.table.format"
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgctxt "queue.table.hideArtifactsFor"
+msgid "Hide artifacts for {{title}}"
+msgstr "ซ่อนไฟล์ผลลัพธ์ของ {{title}}"
+
+msgctxt "queue.table.movableColumn"
+msgid "movable column"
+msgstr "คอลัมน์ที่ย้ายได้"
+
+msgctxt "queue.table.moveColumnInstructions"
+msgid "To move a column, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "หากต้องการย้ายคอลัมน์ ให้กด Space หรือ Enter แล้วใช้ปุ่มลูกศรเพื่อย้าย จากนั้นกด Space หรือ Enter อีกครั้งเพื่อวาง กด Esc เพื่อยกเลิก"
+
+msgctxt "queue.table.notAvailable"
+msgid "—"
+msgstr "—"
+
+msgctxt "queue.table.outputTarget"
+msgid "Output target"
+msgstr "ปลายทางผลลัพธ์"
+
+msgctxt "queue.table.progress"
+msgid "Progress"
+msgstr "ความคืบหน้า"
+
+msgctxt "queue.table.resetColumns"
+msgid "Reset columns"
+msgstr "รีเซ็ตคอลัมน์"
+
+msgctxt "queue.table.resizeColumn"
+msgid "Resize {{column}} column"
+msgstr "ปรับขนาดคอลัมน์ {{column}}"
+
+msgctxt "queue.table.showArtifactsFor"
+msgid "Show artifacts for {{title}}"
+msgstr "แสดงไฟล์ผลลัพธ์ของ {{title}}"
+
+msgctxt "queue.table.size"
+msgid "Size"
+msgstr "ขนาด"
+
+msgctxt "queue.table.sortBy"
+msgid "Sort by {{label}}"
+msgstr "เรียงตาม {{label}}"
+
+msgctxt "queue.table.status"
+msgid "Status"
+msgstr "สถานะ"
+
+msgctxt "queue.table.title"
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgctxt "queue.tabTip"
+msgid "Downloads live in the Downloads tab now — open it anytime to track progress."
+msgstr "ตอนนี้รายการดาวน์โหลดอยู่ในแท็บดาวน์โหลด — เปิดดูความคืบหน้าได้ทุกเมื่อ"
+
+msgctxt "releaseNotes.continue"
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgctxt "releaseNotes.description"
+msgid "You're running a fresh update. Here are the highlights."
+msgstr "คุณกำลังใช้เวอร์ชันที่เพิ่งอัปเดต นี่คือไฮไลต์สำคัญ"
+
+msgctxt "releaseNotes.fullNotes"
+msgid "Full release notes ↗"
+msgstr "บันทึกประจำรุ่นฉบับเต็ม ↗"
+
+msgctxt "releaseNotes.title"
+msgid "What's new in Arroxy {{version}}"
+msgstr "มีอะไรใหม่ใน Arroxy {{version}}"
+
+msgctxt "repair.actions.cancel"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "repair.actions.chooseExecutable"
+msgid "Choose executable"
+msgstr "เลือกไฟล์ปฏิบัติการ"
+
+msgctxt "repair.actions.installWithHomebrew"
+msgid "Install with Homebrew"
+msgstr "ติดตั้งด้วย Homebrew"
+
+msgctxt "repair.actions.installWithWinget"
+msgid "Install with WinGet"
+msgstr "ติดตั้งด้วย WinGet"
+
+msgctxt "repair.actions.openDependencyFolder"
+msgid "Open dependency folder"
+msgstr "เปิดโฟลเดอร์ส่วนประกอบที่ต้องใช้"
+
+msgctxt "repair.actions.resetToDefault"
+msgid "Reset to default"
+msgstr "รีเซ็ตเป็นค่าเริ่มต้น"
+
+msgctxt "repair.actions.retrySetup"
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "repair.actions.viewSetupLog"
+msgid "View setup log"
+msgstr "ดูบันทึกการตั้งค่า"
+
+msgctxt "repair.causes.badExitCode.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "ลองอีกครั้ง หากยังไม่สำเร็จ ให้เลือกสำเนาที่ใช้งานได้ด้านล่าง"
+
+msgctxt "repair.causes.badExitCode.title"
+msgid "A tool isn't working right"
+msgstr "เครื่องมือตัวหนึ่งทำงานไม่ถูกต้อง"
+
+msgctxt "repair.causes.blockedOrQuarantined.body"
+msgid "Allow Arroxy in your antivirus or SmartScreen, then try again."
+msgstr "อนุญาต Arroxy ในโปรแกรมป้องกันไวรัสหรือ SmartScreen ของคุณ แล้วลองอีกครั้ง"
+
+msgctxt "repair.causes.blockedOrQuarantined.title"
+msgid "Your antivirus blocked a tool"
+msgstr "โปรแกรมป้องกันไวรัสของคุณบล็อกเครื่องมือตัวหนึ่ง"
+
+msgctxt "repair.causes.downloadFailed.body"
+msgid "Check your internet connection, then try again."
+msgstr "ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ แล้วลองอีกครั้ง"
+
+msgctxt "repair.causes.downloadFailed.title"
+msgid "Couldn't download what Arroxy needs"
+msgstr "ดาวน์โหลดสิ่งที่ Arroxy ต้องใช้ไม่ได้"
+
+msgctxt "repair.causes.extractFailed.body"
+msgid "Try again to download it fresh."
+msgstr "ลองอีกครั้งเพื่อดาวน์โหลดใหม่"
+
+msgctxt "repair.causes.extractFailed.title"
+msgid "A download arrived damaged"
+msgstr "ไฟล์ที่ดาวน์โหลดมาเสียหาย"
+
+msgctxt "repair.causes.hashFailed.body"
+msgid "Try again to download it fresh."
+msgstr "ลองอีกครั้งเพื่อดาวน์โหลดใหม่"
+
+msgctxt "repair.causes.hashFailed.title"
+msgid "A download didn't match its checksum"
+msgstr "ไฟล์ที่ดาวน์โหลดมาไม่ตรงกับค่า checksum"
+
+msgctxt "repair.causes.pairIncomplete.body"
+msgid "Choose both below, or reset them to default."
+msgstr "เลือกทั้งสองอย่างด้านล่าง หรือรีเซ็ตเป็นค่าเริ่มต้น"
+
+msgctxt "repair.causes.pairIncomplete.title"
+msgid "FFmpeg and FFprobe have to be set together"
+msgstr "ต้องตั้งค่า FFmpeg และ FFprobe พร้อมกัน"
+
+msgctxt "repair.causes.permissionDenied.body"
+msgid "Try again. If it keeps failing, choose a copy you trust below."
+msgstr "ลองอีกครั้ง หากยังไม่สำเร็จ ให้เลือกสำเนาที่คุณไว้ใจด้านล่าง"
+
+msgctxt "repair.causes.permissionDenied.title"
+msgid "Your system won't let Arroxy run a tool"
+msgstr "ระบบของคุณไม่อนุญาตให้ Arroxy รันเครื่องมือตัวหนึ่ง"
+
+msgctxt "repair.causes.spawnFailed.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "ลองอีกครั้ง หากยังไม่สำเร็จ ให้เลือกสำเนาที่ใช้งานได้ด้านล่าง"
+
+msgctxt "repair.causes.spawnFailed.title"
+msgid "A tool is missing or won't start"
+msgstr "เครื่องมือตัวหนึ่งหายไปหรือเริ่มทำงานไม่ได้"
+
+msgctxt "repair.causes.timeout.body"
+msgid "This is often a security scan on first run. Try again."
+msgstr "มักเกิดจากการสแกนความปลอดภัยในการเปิดใช้ครั้งแรก ลองอีกครั้ง"
+
+msgctxt "repair.causes.timeout.title"
+msgid "A tool took too long to respond"
+msgstr "เครื่องมือตัวหนึ่งตอบสนองช้าเกินไป"
+
+msgctxt "repair.causes.unknown.body"
+msgid "Try again, or open the setup log for details."
+msgstr "ลองอีกครั้ง หรือเปิดบันทึกการตั้งค่าเพื่อดูรายละเอียด"
+
+msgctxt "repair.causes.unknown.title"
+msgid "Something went wrong during setup"
+msgstr "เกิดข้อผิดพลาดระหว่างการตั้งค่า"
+
+msgctxt "repair.deps.ffmpeg"
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+msgctxt "repair.deps.ffprobe"
+msgid "FFprobe"
+msgstr "FFprobe"
+
+msgctxt "repair.deps.ytDlp"
+msgid "yt-dlp"
+msgstr "yt-dlp"
+
+msgctxt "repair.groups.engine"
+msgid "Download engine"
+msgstr "ตัวช่วยดาวน์โหลด"
+
+msgctxt "repair.groups.media"
+msgid "Media tools"
+msgstr "เครื่องมือสื่อ"
+
+msgctxt "repair.installing.homebrew"
+msgid "Installing with Homebrew… This can take a few minutes."
+msgstr "กำลังติดตั้งด้วย Homebrew… อาจใช้เวลาสักครู่"
+
+msgctxt "repair.installing.winget"
+msgid "Installing with WinGet… This can take a few minutes."
+msgstr "กำลังติดตั้งด้วย WinGet… อาจใช้เวลาสักครู่"
+
+msgctxt "repair.manual.intro"
+msgid "Point Arroxy at copies you already have, or install them another way."
+msgstr "ชี้ให้ Arroxy ไปที่สำเนาที่คุณมีอยู่แล้ว หรือติดตั้งด้วยวิธีอื่น"
+
+msgctxt "repair.manual.linuxHint"
+msgid "You can also install yt-dlp and ffmpeg with your package manager, then click Try again."
+msgstr "คุณยังติดตั้ง yt-dlp และ ffmpeg ด้วยตัวจัดการแพ็กเกจของคุณได้ แล้วคลิก \"ลองอีกครั้ง\""
+
+msgctxt "repair.manual.toggle"
+msgid "Set it up manually"
+msgstr "ตั้งค่าด้วยตัวเอง"
+
+msgctxt "repair.stopped.body"
+msgid "Try again, or point Arroxy at tools you already have below."
+msgstr "ลองอีกครั้ง หรือชี้ให้ Arroxy ไปที่เครื่องมือที่คุณมีอยู่แล้วด้านล่าง"
+
+msgctxt "repair.stopped.title"
+msgid "Setup stopped"
+msgstr "การตั้งค่าหยุดลง"
+
+msgctxt "repair.title"
+msgid "Setup needs your help"
+msgstr "การตั้งค่าต้องการความช่วยเหลือจากคุณ"
+
+msgctxt "selectionOrder.editorTitle"
+msgid "How this profile picks"
+msgstr "โปรไฟล์นี้เลือกอย่างไร"
+
+msgctxt "selectionOrder.rank.aacFileType.label"
+msgid "AAC audio"
+msgstr "เสียง AAC"
+
+msgctxt "selectionOrder.rank.aacFileType.reason"
+msgid "fits MP4 players"
+msgstr "เข้ากับเครื่องเล่น MP4"
+
+msgctxt "selectionOrder.rank.aacSmartTv.label"
+msgid "AAC audio"
+msgstr "เสียง AAC"
+
+msgctxt "selectionOrder.rank.aacSmartTv.reason"
+msgid "plays everywhere"
+msgstr "เล่นได้ทุกที่"
+
+msgctxt "selectionOrder.rank.codec.label"
+msgid "AV1, then VP9, then H.264"
+msgstr "AV1 ก่อน แล้ว VP9 แล้ว H.264"
+
+msgctxt "selectionOrder.rank.codec.reason"
+msgid "sharpest at a given size"
+msgstr "คมชัดที่สุดในขนาดเท่ากัน"
+
+msgctxt "selectionOrder.rank.codecH264First.label"
+msgid "H.264, then VP9, then AV1"
+msgstr "H.264 ก่อน แล้ว VP9 แล้ว AV1"
+
+msgctxt "selectionOrder.rank.codecH264First.reason"
+msgid "this profile's codec"
+msgstr "โคเดกของโปรไฟล์นี้"
+
+msgctxt "selectionOrder.rank.codecVp9First.label"
+msgid "VP9, then H.264, then AV1"
+msgstr "VP9 ก่อน แล้ว H.264 แล้ว AV1"
+
+msgctxt "selectionOrder.rank.codecVp9First.reason"
+msgid "this profile's codec"
+msgstr "โคเดกของโปรไฟล์นี้"
+
+msgctxt "selectionOrder.rank.fps.label"
+msgid "Highest frame rate"
+msgstr "เฟรมเรตสูงสุด"
+
+msgctxt "selectionOrder.rank.fps.reason"
+msgid "smoother motion"
+msgstr "ภาพเคลื่อนไหวลื่นกว่า"
+
+msgctxt "selectionOrder.rank.h264.label"
+msgid "H.264 video"
+msgstr "วิดีโอ H.264"
+
+msgctxt "selectionOrder.rank.h264.reason"
+msgid "plays on every device"
+msgstr "เล่นได้ในทุกอุปกรณ์"
+
+msgctxt "selectionOrder.rank.hdrFirst.label"
+msgid "HDR before SDR"
+msgstr "HDR มาก่อน SDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reason"
+msgid "richer colour on HDR screens"
+msgstr "สีสดและลึกกว่าบนหน้าจอ HDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reasonScreen"
+msgid "this screen shows HDR"
+msgstr "หน้าจอนี้แสดง HDR ได้"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.label"
+msgid "SDR before HDR"
+msgstr "SDR มาก่อน HDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reason"
+msgid "looks right on any screen"
+msgstr "ดูถูกต้องบนทุกหน้าจอ"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reasonScreen"
+msgid "this screen isn't HDR"
+msgstr "หน้าจอนี้ไม่รองรับ HDR"
+
+msgctxt "selectionOrder.rank.mp4Streams.label"
+msgid "MP4 streams"
+msgstr "สตรีม MP4"
+
+msgctxt "selectionOrder.rank.mp4Streams.reason"
+msgid "ready for an MP4 file"
+msgstr "พร้อมสำหรับไฟล์ MP4"
+
+msgctxt "selectionOrder.rank.nativeCompatible.label"
+msgid "Stereo audio"
+msgstr "เสียงสเตอริโอ"
+
+msgctxt "selectionOrder.rank.nativeSource.profile"
+msgid "this profile"
+msgstr "โปรไฟล์นี้"
+
+msgctxt "selectionOrder.rank.nativeSource.settings"
+msgid "from Settings"
+msgstr "จากการตั้งค่า"
+
+msgctxt "selectionOrder.rank.nativeSurround.label"
+msgid "Surround audio when offered"
+msgstr "เสียงเซอร์ราวด์ถ้ามี"
+
+msgctxt "selectionOrder.rank.opus.label"
+msgid "Opus audio"
+msgstr "เสียง Opus"
+
+msgctxt "selectionOrder.rank.opus.reason"
+msgid "fits WebM"
+msgstr "เข้ากับ WebM"
+
+msgctxt "selectionOrder.rank.original.label"
+msgid "Original streams, not AI-upscaled ones"
+msgstr "สตรีมต้นฉบับ ไม่ใช่สตรีมที่อัปสเกลด้วย AI"
+
+msgctxt "selectionOrder.rank.original.reason"
+msgid "an upscaled copy is taller but adds no real detail"
+msgstr "สำเนาที่อัปสเกลมีความละเอียดสูงกว่า แต่ไม่ได้เพิ่มรายละเอียดจริง"
+
+msgctxt "selectionOrder.rank.protocol.label"
+msgid "Direct downloads before streamed copies"
+msgstr "ดาวน์โหลดโดยตรงก่อนสำเนาแบบสตรีม"
+
+msgctxt "selectionOrder.rank.protocol.reason"
+msgid "the same picture, downloaded faster"
+msgstr "ภาพเหมือนกัน ดาวน์โหลดเร็วกว่า"
+
+msgctxt "selectionOrder.rank.resolution.label"
+msgid "Up to {{tier}}p"
+msgstr "สูงสุด {{tier}}p"
+
+msgctxt "selectionOrder.rank.resolution.reason"
+msgid "your limit"
+msgstr "ขีดจำกัดของคุณ"
+
+msgctxt "selectionOrder.rank.resolutionBest.label"
+msgid "Highest resolution"
+msgstr "ความละเอียดสูงสุด"
+
+msgctxt "selectionOrder.rank.resolutionBest.reason"
+msgid "no limit set"
+msgstr "ไม่จำกัด"
+
+msgctxt "selectionOrder.rank.sitePreference.label"
+msgid "Streams the site does not mark down"
+msgstr "สตรีมที่เว็บไซต์ไม่ได้ลดลำดับ"
+
+msgctxt "selectionOrder.rank.sitePreference.reason"
+msgid "skips damaged, watermarked and fallback copies"
+msgstr "ข้ามสำเนาที่เสียหาย มีลายน้ำ และสำเนาสำรอง"
+
+msgctxt "selectionOrder.rank.size.label"
+msgid "Larger file"
+msgstr "ไฟล์ใหญ่กว่า"
+
+msgctxt "selectionOrder.rank.size.reason"
+msgid "more detail at the same settings"
+msgstr "รายละเอียดมากกว่าในการตั้งค่าเดียวกัน"
+
+msgctxt "selectionOrder.rank.source.label"
+msgid "Enhanced-bitrate streams first"
+msgstr "สตรีมที่มีบิตเรตที่ปรับปรุงแล้วก่อน"
+
+msgctxt "selectionOrder.rank.source.reason"
+msgid "more detail at the same resolution"
+msgstr "รายละเอียดมากกว่าในความละเอียดเท่ากัน"
+
+msgctxt "selectionOrder.summary.fileType.auto"
+msgid "file type from the streams"
+msgstr "ประเภทไฟล์ตามสตรีม"
+
+msgctxt "selectionOrder.summary.fileType.explicit"
+msgid "saves as .{{ext}}"
+msgstr "บันทึกเป็น .{{ext}}"
+
+msgctxt "selectionOrder.summary.goal.bestPicture"
+msgid "best picture"
+msgstr "ภาพดีที่สุด"
+
+msgctxt "selectionOrder.summary.goal.smartTv"
+msgid "plays on any device"
+msgstr "เล่นได้ในทุกอุปกรณ์"
+
+msgctxt "selectionOrder.whyLabel"
+msgid "Why this one?"
+msgstr "ทำไมเลือกอันนี้"
+
+msgctxt "selectionOrder.whyTitle"
+msgid "Why the profile picked this"
+msgstr "เหตุผลที่โปรไฟล์เลือกอันนี้"
+
+msgctxt "share.copied"
+msgid "Copied!"
+msgstr "คัดลอกแล้ว!"
+
+msgctxt "share.copyLink"
+msgid "Copy link"
+msgstr "คัดลอกลิงก์"
+
+msgctxt "share.defaultMessage"
+msgid ""
+"Arroxy — free, open-source video downloader for Windows, macOS & Linux. Works with YouTube, Vimeo, Twitch, and 2000+ sites.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+msgstr ""
+"Arroxy — เครื่องมือดาวน์โหลดวิดีโอฟรีและโอเพนซอร์สสำหรับ Windows, macOS และ Linux ใช้ได้กับ YouTube, Vimeo, Twitch และเว็บไซต์กว่า 2000 แห่ง\n"
+"4K · HDR · MP3 · Shorts · คำบรรยาย · SponsorBlock"
+
+msgctxt "share.description"
+msgid "Arroxy is free and open-source. Sharing helps more people discover it."
+msgstr "Arroxy ฟรีและเป็นโอเพนซอร์ส การแชร์ช่วยให้ผู้คนค้นพบแอปมากขึ้น"
+
+msgctxt "share.footerLabel"
+msgid "Share"
+msgstr "แชร์"
+
+msgctxt "share.footerTooltip"
+msgid "Share Arroxy"
+msgstr "แชร์ Arroxy"
+
+msgctxt "share.shareAction"
+msgid "Share Arroxy"
+msgstr "แชร์ Arroxy"
+
+msgctxt "share.title"
+msgid "Share Arroxy"
+msgstr "แชร์ Arroxy"
+
+msgctxt "splash.cancel"
+msgid "Having trouble? Set it up manually"
+msgstr "พบปัญหา? ตั้งค่าด้วยตนเอง"
+
+msgctxt "splash.greeting"
+msgid "Hey, welcome back!"
+msgstr "ยินดีต้อนรับกลับมา!"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "splash.setup.left.minutes_other"
+msgid "about {{count}} min left"
+msgstr "เหลืออีกประมาณ {{count}} นาที"
+
+msgctxt "splash.setup.left.underMinute"
+msgid "less than a minute left"
+msgstr "เหลือไม่ถึงหนึ่งนาที"
+
+msgctxt "splash.setup.stage.checking"
+msgid "Checking everything works"
+msgstr "กำลังตรวจสอบว่าทุกอย่างทำงานได้"
+
+msgctxt "splash.setup.stage.connecting"
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgctxt "splash.setup.stage.unpacking"
+msgid "Unpacking the media tools"
+msgstr "กำลังแตกไฟล์เครื่องมือสื่อ"
+
+msgctxt "splash.setup.stage.unpackingEngine"
+msgid "Unpacking the download engine"
+msgstr "กำลังแตกไฟล์ตัวช่วยดาวน์โหลด"
+
+msgctxt "splash.setup.title.both"
+msgid "Updating Arroxy's tools"
+msgstr "กำลังอัปเดตเครื่องมือของ Arroxy"
+
+msgctxt "splash.setup.title.engine"
+msgid "Updating the download engine"
+msgstr "กำลังอัปเดตตัวช่วยดาวน์โหลด"
+
+msgctxt "splash.setup.title.firstRun"
+msgid "First-time setup"
+msgstr "การตั้งค่าครั้งแรก"
+
+msgctxt "splash.setup.title.media"
+msgid "Updating the media tools"
+msgstr "กำลังอัปเดตเครื่องมือสื่อ"
+
+msgctxt "splash.verifyFirstCheck"
+msgid "First check of this version — this one is slow. Usually about a minute."
+msgstr "เป็นการตรวจสอบครั้งแรกของเวอร์ชันนี้ จึงค่อนข้างช้า ปกติใช้เวลาประมาณหนึ่งนาที"
+
+msgctxt "splash.verifying"
+msgid "Checking {{binary}}…"
+msgstr "กำลังตรวจสอบ {{binary}}…"
+
+msgctxt "splash.warmup"
+msgid "Preparing downloads…"
+msgstr "กำลังเตรียมการดาวน์โหลด…"
+
+msgctxt "splash.warmupFailedNoDiag"
+msgid "Setup failed. Open the setup log for details."
+msgstr "ตั้งค่าไม่สำเร็จ เปิดบันทึกการตั้งค่าเพื่อดูรายละเอียด"
+
+msgctxt "status.audioKept"
+msgid "Video saved with its sound — the audio could not be removed"
+msgstr "บันทึกวิดีโอพร้อมเสียงแล้ว — ลบเสียงไม่ได้"
+
+msgctxt "status.audioKeptSubtitlesFailed"
+msgid "Video saved with its sound — the audio could not be removed, and some subtitles could not be downloaded"
+msgstr "บันทึกวิดีโอพร้อมเสียงแล้ว — ลบเสียงไม่ได้ และดาวน์โหลดคำบรรยายบางรายการไม่ได้"
+
+msgctxt "status.cancelled"
+msgid "Download cancelled"
+msgstr "ยกเลิกการดาวน์โหลดแล้ว"
+
+msgctxt "status.complete"
+msgid "Download complete"
+msgstr "ดาวน์โหลดเสร็จแล้ว"
+
+msgctxt "status.convertingVideo"
+msgid "Converting video…"
+msgstr "กำลังแปลงวิดีโอ…"
+
+msgctxt "status.diskSpaceInsufficient"
+msgid "Not enough disk space — need {{required}}, only {{free}} available"
+msgstr "พื้นที่ดิสก์ไม่พอ — ต้องใช้ {{required}} แต่มีเพียง {{free}}"
+
+msgctxt "status.downloadingBinary"
+msgid "Downloading {{name}} binary…"
+msgstr "กำลังดาวน์โหลดไบนารี {{name}}…"
+
+msgctxt "status.downloadingMedia"
+msgid "Downloading video & audio…"
+msgstr "กำลังดาวน์โหลดวิดีโอและเสียง…"
+
+msgctxt "status.embeddingMetadata"
+msgid "Embedding metadata…"
+msgstr "กำลังฝังข้อมูลเมตา…"
+
+msgctxt "status.exploreSignedOut"
+msgid "Signed out of Explore — sign in again"
+msgstr "ออกจากระบบ “สำรวจ” แล้ว — ลงชื่อเข้าใช้อีกครั้ง"
+
+msgctxt "status.extractingAudio"
+msgid "Converting audio…"
+msgstr "กำลังแปลงเสียง…"
+
+msgctxt "status.fetchingSponsorBlock"
+msgid "Contacting SponsorBlock…"
+msgstr "กำลังติดต่อ SponsorBlock…"
+
+msgctxt "status.fetchingSubtitles"
+msgid "Fetching subtitles…"
+msgstr "กำลังดึงคำบรรยาย…"
+
+msgctxt "status.mergingFormats"
+msgid "Merging audio and video…"
+msgstr "กำลังรวมเสียงและวิดีโอ…"
+
+msgctxt "status.mintingToken"
+msgid "Preparing YouTube download…"
+msgstr "กำลังเตรียมการดาวน์โหลด YouTube…"
+
+msgctxt "status.movingFiles"
+msgid "Moving files…"
+msgstr "กำลังย้ายไฟล์…"
+
+msgctxt "status.noSubtitles"
+msgid "No subtitles in {{languages}}"
+msgstr "ไม่มีคำบรรยายในภาษา {{languages}}"
+
+msgctxt "status.outputNotWritable"
+msgid "Can't save to {{dir}} — Arroxy isn't allowed to write there"
+msgstr "บันทึกไปที่ {{dir}} ไม่ได้ — Arroxy ไม่ได้รับอนุญาตให้เขียนที่นั่น"
+
+msgctxt "status.preparingBinaries"
+msgid "Preparing binaries…"
+msgstr "กำลังเตรียมไบนารี…"
+
+msgctxt "status.qualityLimited"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download. Trying again later may help."
+msgstr "บันทึกที่ {{height}}p — YouTube ระงับคุณภาพที่สูงกว่าสำหรับการดาวน์โหลดนี้ การลองใหม่ภายหลังอาจช่วยได้"
+
+msgctxt "status.qualityLimitedSubtitlesFailed"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download, and some subtitles could not be downloaded. Trying again later may help."
+msgstr "บันทึกที่ {{height}}p — YouTube ระงับคุณภาพที่สูงกว่าสำหรับการดาวน์โหลดนี้ และดาวน์โหลดคำบรรยายบางรายการไม่ได้ การลองใหม่ภายหลังอาจช่วยได้"
+
+msgctxt "status.remintingToken"
+msgid "Preparing YouTube download again…"
+msgstr "กำลังเตรียมการดาวน์โหลด YouTube อีกครั้ง…"
+
+msgctxt "status.retryingSponsorBlock"
+msgid "SponsorBlock unavailable, retrying ({{attempt}}/{{total}})…"
+msgstr "SponsorBlock ใช้งานไม่ได้ กำลังลองใหม่ ({{attempt}}/{{total}})…"
+
+msgctxt "status.retryingTransfer"
+msgid "Connection stalled, retrying ({{attempt}}/{{total}})…"
+msgstr "การเชื่อมต่อค้าง กำลังลองใหม่ ({{attempt}}/{{total}})…"
+
+msgctxt "status.signingInWithExplore"
+msgid "Signing in with your Explore account…"
+msgstr "กำลังลงชื่อเข้าใช้ด้วยบัญชีของคุณใน “สำรวจ”…"
+
+msgctxt "status.sleepingBetweenRequests"
+msgid "Waiting {{seconds}}s to avoid rate limits…"
+msgstr "กำลังรอ {{seconds}} วินาทีเพื่อหลีกเลี่ยงการจำกัดอัตรา…"
+
+msgctxt "status.startingYtdlp"
+msgid "Starting the download engine…"
+msgstr "กำลังเริ่มตัวช่วยดาวน์โหลด…"
+
+msgctxt "status.subtitleLanguagesMissing"
+msgid "This video has no subtitles in {{languages}}. The video was saved without them."
+msgstr "วิดีโอนี้ไม่มีคำบรรยายในภาษา {{languages}} บันทึกวิดีโอโดยไม่มีคำบรรยายเหล่านั้นแล้ว"
+
+msgctxt "status.subtitleLanguagesMissingOthersSaved"
+msgid "This video has no subtitles in {{languages}}. The other languages were saved."
+msgstr "วิดีโอนี้ไม่มีคำบรรยายในภาษา {{languages}} บันทึกภาษาอื่นแล้ว"
+
+msgctxt "status.subtitlesFailed"
+msgid "Video saved — some subtitles could not be downloaded"
+msgstr "บันทึกวิดีโอแล้ว — ดาวน์โหลดคำบรรยายบางรายการไม่ได้"
+
+msgctxt "status.unknownStartupFailure"
+msgid "Unknown download startup failure"
+msgstr "ข้อผิดพลาดที่ไม่ทราบสาเหตุขณะเริ่มดาวน์โหลด"
+
+msgctxt "status.usedExtractorFallback"
+msgid "Downloaded with relaxed extractor — set up a cookies.txt for more reliable downloads"
+msgstr "ดาวน์โหลดด้วยตัวแยกข้อมูลแบบผ่อนปรน — ตั้งค่า cookies.txt เพื่อให้ดาวน์โหลดได้เสถียรขึ้น"
+
+msgctxt "status.ytdlpExitCode"
+msgid "The download engine exited with code {{code}}"
+msgstr "ตัวช่วยดาวน์โหลดจบการทำงานด้วยรหัส {{code}}"
+
+msgctxt "status.ytdlpProcessError"
+msgid "Download engine error: {{error}}"
+msgstr "ตัวช่วยดาวน์โหลดผิดพลาด: {{error}}"
+
+msgctxt "theme.dark"
+msgid "Dark mode"
+msgstr "โหมดมืด"
+
+msgctxt "theme.light"
+msgid "Light mode"
+msgstr "โหมดสว่าง"
+
+msgctxt "theme.system"
+msgid "System default"
+msgstr "ค่าเริ่มต้นของระบบ"
+
+msgctxt "titleBar.close"
+msgid "Close"
+msgstr "ปิด"
+
+msgctxt "titleBar.maximize"
+msgid "Maximize"
+msgstr "ขยายใหญ่สุด"
+
+msgctxt "titleBar.minimize"
+msgid "Minimize"
+msgstr "ย่อเล็กสุด"
+
+msgctxt "titleBar.restore"
+msgid "Restore"
+msgstr "คืนค่า"
+
+msgctxt "tray.menu.downloadFromClipboard"
+msgid "Download from clipboard"
+msgstr "ดาวน์โหลดจากคลิปบอร์ด"
+
+msgctxt "tray.menu.open"
+msgid "Open Arroxy"
+msgstr "เปิด Arroxy"
+
+msgctxt "tray.menu.quit"
+msgid "Quit Arroxy"
+msgstr "ออกจาก Arroxy"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "tray.menu.statusActive_other"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "กำลังดาวน์โหลด {{count}} รายการ · {{percent}}%"
+
+msgctxt "tray.menu.statusIdle"
+msgid "Idle"
+msgstr "ไม่ได้ใช้งาน"
+
+msgctxt "tray.tooltip"
+msgid "Arroxy"
+msgstr "Arroxy"
+
+msgctxt "update.copied"
+msgid "Copied command to clipboard"
+msgstr "คัดลอกคำสั่งไปยังคลิปบอร์ดแล้ว"
+
+msgctxt "update.copy"
+msgid "Copy command to clipboard"
+msgstr "คัดลอกคำสั่งไปยังคลิปบอร์ด"
+
+msgctxt "update.dismiss"
+msgid "Dismiss update banner"
+msgstr "ปิดแบนเนอร์อัปเดต"
+
+msgctxt "update.download"
+msgid "Download ↗"
+msgstr "ดาวน์โหลด ↗"
+
+msgctxt "update.downloadDmg"
+msgid "Download DMG ↗"
+msgstr "ดาวน์โหลด DMG ↗"
+
+msgctxt "update.downloading"
+msgid "Downloading…"
+msgstr "กำลังดาวน์โหลด…"
+
+msgctxt "update.install"
+msgid "Install & Restart"
+msgstr "ติดตั้งและเริ่มใหม่"
+
+msgctxt "update.installFailed"
+msgid "Update failed"
+msgstr "อัปเดตไม่สำเร็จ"
+
+msgctxt "update.message.generic"
+msgid "Arroxy {{version}} is available — you have {{currentVersion}}."
+msgstr "Arroxy {{version}} พร้อมใช้งานแล้ว — คุณมีเวอร์ชัน {{currentVersion}}"
+
+msgctxt "update.message.homebrew"
+msgid "Arroxy {{version}} is available — update with Homebrew."
+msgstr "Arroxy {{version}} พร้อมใช้งานแล้ว — อัปเดตด้วย Homebrew"
+
+msgctxt "update.message.macosDirect"
+msgid "Arroxy {{version}} is available — download the new DMG."
+msgstr "Arroxy {{version}} พร้อมใช้งานแล้ว — ดาวน์โหลด DMG ใหม่"
+
+msgctxt "update.message.macosDirectHomebrew"
+msgid "Arroxy {{version}} is available — download the DMG or switch to Homebrew."
+msgstr "Arroxy {{version}} พร้อมใช้งานแล้ว — ดาวน์โหลด DMG หรือเปลี่ยนไปใช้ Homebrew"
+
+msgctxt "update.message.portable"
+msgid "Arroxy {{version}} is available — download the new build."
+msgstr "Arroxy {{version}} พร้อมใช้งานแล้ว — ดาวน์โหลดบิลด์ใหม่"
+
+msgctxt "update.retry"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "update.runAndRestart"
+msgid "Run & Restart"
+msgstr "รันและเริ่มใหม่"
+
+msgctxt "update.upgrading"
+msgid "Upgrading…"
+msgstr "กำลังอัปเกรด…"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "videoCard.chapters_other"
+msgid "{{count}} chapters"
+msgstr "{{count}} บท"
+
+msgctxt "videoCard.titlePlaceholder"
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgctxt "videoCodec.auto"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgctxt "videoCodec.description"
+msgid "Which codec to take first among streams of the same height. Auto keeps yt-dlp's own order, which favours AV1, the smallest; H.264 plays on older TVs and phones."
+msgstr "เลือกโคเดกใดก่อนในบรรดาสตรีมที่มีความสูงเท่ากัน อัตโนมัติจะคงลำดับของ yt-dlp เอง ซึ่งให้ความสำคัญกับ AV1 ที่เล็กที่สุด ส่วน H.264 เล่นได้บนทีวีและโทรศัพท์รุ่นเก่า"
+
+msgctxt "videoCodec.h264"
+msgid "H.264 first"
+msgstr "H.264 ก่อน"
+
+msgctxt "videoCodec.label"
+msgid "Video codec"
+msgstr "โคเดกวิดีโอ"
+
+msgctxt "videoCodec.smartTv"
+msgid "Smart TV always takes H.264."
+msgstr "สมาร์ททีวีใช้ H.264 เสมอ"
+
+msgctxt "videoCodec.vp9"
+msgid "VP9 first"
+msgstr "VP9 ก่อน"
+
+msgctxt "wizard.bulk.acceptedCount"
+msgid "Ready"
+msgstr "พร้อม"
+
+msgctxt "wizard.bulk.description"
+msgid "Paste video, playlist, channel, search, or audio URLs. Arroxy will clean duplicates before queueing."
+msgstr "วาง URL ของวิดีโอ เพลย์ลิสต์ ช่อง การค้นหา หรือเสียง Arroxy จะลบรายการซ้ำก่อนเพิ่มลงคิว"
+
+msgctxt "wizard.bulk.emptyPreview"
+msgid "Paste one or more URLs to preview the batch."
+msgstr "วาง URL อย่างน้อยหนึ่งรายการเพื่อดูตัวอย่างชุดงาน"
+
+msgctxt "wizard.bulk.ignoredCount"
+msgid "Ignored"
+msgstr "ละเว้น"
+
+msgctxt "wizard.bulk.needsAtLeastOne"
+msgid "Add at least one supported URL to continue."
+msgstr "เพิ่ม URL ที่รองรับอย่างน้อยหนึ่งรายการเพื่อดำเนินการต่อ"
+
+msgctxt "wizard.bulk.reject.duplicate"
+msgid "Duplicate"
+msgstr "ซ้ำ"
+
+msgctxt "wizard.bulk.textareaLabel"
+msgid "URL list"
+msgstr "รายการ URL"
+
+msgctxt "wizard.bulk.textareaPlaceholder"
+msgid ""
+"https://example.com/video-1\n"
+"https://example.com/video-2\n"
+"https://example.com/video-3"
+msgstr ""
+"https://video.example/one\n"
+"https://video.example/two\n"
+"https://video.example/three"
+
+msgctxt "wizard.bulk.title"
+msgid "Bulk URLs"
+msgstr "URL แบบกลุ่ม"
+
+msgctxt "wizard.confirm.addToQueue"
+msgid "+ Queue"
+msgstr "+ คิว"
+
+msgctxt "wizard.confirm.addToQueueTooltip"
+msgid "Adds to the queue — starts when the active download finishes"
+msgstr "เพิ่มลงคิว — เริ่มเมื่อการดาวน์โหลดที่ทำงานอยู่เสร็จ"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValue_other"
+msgid "{{count}} of {{total}} videos"
+msgstr "วิดีโอ {{count}} จาก {{total}}"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueAudio_other"
+msgid "{{count}} of {{total}} tracks"
+msgstr "แทร็ก {{count}} จาก {{total}}"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueBulk_other"
+msgid "{{count}} of {{total}} URLs"
+msgstr "URL {{count}} จาก {{total}}"
+
+msgctxt "wizard.confirm.labelAudio"
+msgid "Audio"
+msgstr "เสียง"
+
+msgctxt "wizard.confirm.labelBulk"
+msgid "Batch"
+msgstr "ชุดงาน"
+
+msgctxt "wizard.confirm.labelItems"
+msgid "Items"
+msgstr "รายการ"
+
+msgctxt "wizard.confirm.labelPlaylist"
+msgid "Playlist"
+msgstr "เพลย์ลิสต์"
+
+msgctxt "wizard.confirm.labelPreset"
+msgid "Preset"
+msgstr "ค่าที่ตั้งไว้"
+
+msgctxt "wizard.confirm.labelSaveTo"
+msgid "Save to"
+msgstr "บันทึกไปยัง"
+
+msgctxt "wizard.confirm.labelSize"
+msgid "Size"
+msgstr "ขนาด"
+
+msgctxt "wizard.confirm.labelSubtitles"
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.confirm.labelVideo"
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.confirm.landIn"
+msgid "Your file will land in"
+msgstr "ไฟล์ของคุณจะอยู่ใน"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.landInMultiProfile_other"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "ไฟล์จะอยู่ในปลายทาง {{count}} แห่งด้านล่าง"
+
+msgctxt "wizard.confirm.nothingToDownload"
+msgid "The Subtitles only profile is active but no subtitle language is selected — nothing will be downloaded."
+msgstr "โปรไฟล์ “เฉพาะคำบรรยาย” ทำงานอยู่ แต่ไม่ได้เลือกภาษาคำบรรยาย — จะไม่มีอะไรถูกดาวน์โหลด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.profileBreakdownCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} รายการ"
+
+msgctxt "wizard.confirm.profileBreakdownHeading"
+msgid "Profiles in this batch"
+msgstr "โปรไฟล์ในชุดงานนี้"
+
+msgctxt "wizard.confirm.pullIt"
+msgid "Pull it! ↓"
+msgstr "ดาวน์โหลดเลย! ↓"
+
+msgctxt "wizard.confirm.pullItTooltip"
+msgid "Skips the queue — starts now, runs alongside other active downloads"
+msgstr "ข้ามคิว — เริ่มตอนนี้และทำงานพร้อมการดาวน์โหลดอื่นที่กำลังทำงาน"
+
+msgctxt "wizard.confirm.readyHeadline"
+msgid "Ready to pull it in!"
+msgstr "พร้อมดาวน์โหลดแล้ว!"
+
+msgctxt "wizard.confirm.sizeUnknown"
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgctxt "wizard.confirm.subtitleEmbedAudioOnly"
+msgid "Subtitle embed changed to sidecar — audio tracks do not support embedded subtitle streams."
+msgstr "เปลี่ยนการฝังคำบรรยายเป็นไฟล์แยก — แทร็กเสียงไม่รองรับสตรีมคำบรรยายแบบฝัง"
+
+msgctxt "wizard.confirm.subtitleEmbedForcesMkv"
+msgid "Subtitles inside the video need an MKV file, so this download saves as .mkv."
+msgstr "การฝังคำบรรยายในวิดีโอต้องใช้ไฟล์ MKV ดังนั้นการดาวน์โหลดนี้จะบันทึกเป็น .mkv"
+
+msgctxt "wizard.confirm.subtitlesNone"
+msgid "—"
+msgstr "—"
+
+msgctxt "wizard.confirm.thumbnailEmbedNotSupported"
+msgid "Thumbnail embed skipped — output container does not support it."
+msgstr "ข้ามการฝังภาพขนาดย่อ — คอนเทนเนอร์ผลลัพธ์ไม่รองรับ"
+
+msgctxt "wizard.folder.custom"
+msgid "Custom…"
+msgstr "กำหนดเอง…"
+
+msgctxt "wizard.folder.desktop"
+msgid "Desktop"
+msgstr "เดสก์ท็อป"
+
+msgctxt "wizard.folder.documents"
+msgid "Documents"
+msgstr "เอกสาร"
+
+msgctxt "wizard.folder.downloads"
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgctxt "wizard.folder.heading"
+msgid "Save to"
+msgstr "บันทึกไปยัง"
+
+msgctxt "wizard.folder.home"
+msgid "Home"
+msgstr "โฮม"
+
+msgctxt "wizard.folder.music"
+msgid "Music"
+msgstr "เพลง"
+
+msgctxt "wizard.folder.pictures"
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+msgctxt "wizard.folder.subfolder.invalid"
+msgid "Folder name has invalid characters"
+msgstr "ชื่อโฟลเดอร์มีอักขระที่ใช้ไม่ได้"
+
+msgctxt "wizard.folder.subfolder.placeholder"
+msgid "e.g. lectures"
+msgstr "เช่น การบรรยาย"
+
+msgctxt "wizard.folder.subfolder.toggle"
+msgid "Save inside subfolder"
+msgstr "บันทึกในโฟลเดอร์ย่อย"
+
+msgctxt "wizard.folder.videos"
+msgid "Movies"
+msgstr "ภาพยนตร์"
+
+msgctxt "wizard.formats.audio"
+msgid "Audio"
+msgstr "เสียง"
+
+msgctxt "wizard.formats.audioLanguage"
+msgid "Audio language"
+msgstr "ภาษาเสียง"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.formats.audioLanguageCount_other"
+msgid "{{count}} languages"
+msgstr "{{count}} ภาษา"
+
+msgctxt "wizard.formats.bitrateValue"
+msgid "Bitrate {{bitrate}}"
+msgstr "บิตเรต {{bitrate}}"
+
+msgctxt "wizard.formats.botWall.bodyDisabled"
+msgid "Cookies are configured but turned off. Enable them and retry to get the full list, or change network and retry."
+msgstr "ตั้งค่าคุกกี้ไว้แต่ปิดอยู่ เปิดใช้แล้วลองใหม่เพื่อรับรายการทั้งหมด หรือเปลี่ยนเครือข่ายแล้วลองใหม่"
+
+msgctxt "wizard.formats.botWall.bodyEnabled"
+msgid "Even with cookies, YouTube limited this probe. Try again later or switch network."
+msgstr "แม้ใช้คุกกี้ YouTube ก็จำกัดการตรวจสอบนี้ ลองใหม่ภายหลังหรือเปลี่ยนเครือข่าย"
+
+msgctxt "wizard.formats.botWall.bodyExplore"
+msgid "YouTube limited this request. Try again later or switch network."
+msgstr "YouTube จำกัดคำขอนี้ ลองใหม่ภายหลังหรือเปลี่ยนเครือข่าย"
+
+msgctxt "wizard.formats.botWall.bodyUnconfigured"
+msgid "The format list may be incomplete. Set up cookies in advanced settings, or change network and retry."
+msgstr "รายการรูปแบบอาจไม่ครบ ตั้งค่าคุกกี้ในการตั้งค่าขั้นสูง หรือเปลี่ยนเครือข่ายแล้วลองใหม่"
+
+msgctxt "wizard.formats.botWall.enableRetryCta"
+msgid "Enable cookies and retry"
+msgstr "เปิดใช้คุกกี้แล้วลองใหม่"
+
+msgctxt "wizard.formats.botWall.heading"
+msgid "Probe was limited"
+msgstr "การตรวจสอบถูกจำกัด"
+
+msgctxt "wizard.formats.botWall.retryCta"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "wizard.formats.convert.bitrate"
+msgid "Bitrate"
+msgstr "บิตเรต"
+
+msgctxt "wizard.formats.convert.bitrateCopyHint"
+msgid "A source that is already {{target}} keeps its own stream and bitrate: it is copied, not re-encoded."
+msgstr "ต้นฉบับที่เป็น {{target}} อยู่แล้วจะคงสตรีมและบิตเรตเดิมไว้ โดยคัดลอกแทนการเข้ารหัสใหม่"
+
+msgctxt "wizard.formats.convert.copyLabel"
+msgid "{{target}} {{bitrate}} kbps, no re-encode"
+msgstr "{{target}} {{bitrate}} kbps ไม่เข้ารหัสใหม่"
+
+msgctxt "wizard.formats.convert.copyLabelNoBitrate"
+msgid "{{target}}, no re-encode"
+msgstr "{{target}} ไม่เข้ารหัสใหม่"
+
+msgctxt "wizard.formats.convert.copyNote"
+msgid "{{kbps}} kbps, as the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "{{kbps}} kbps ตามต้นฉบับ: สตรีมเป็น {{target}} อยู่แล้ว จึงคัดลอกโดยไม่เข้ารหัสใหม่"
+
+msgctxt "wizard.formats.convert.copyNoteNoBitrate"
+msgid "As the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "ตามต้นฉบับ: สตรีมเป็น {{target}} อยู่แล้ว จึงคัดลอกโดยไม่เข้ารหัสใหม่"
+
+msgctxt "wizard.formats.convert.label"
+msgid "Convert"
+msgstr "แปลง"
+
+msgctxt "wizard.formats.convert.lossyLabel"
+msgid "{{target}} {{bitrate}} kbps"
+msgstr "{{target}} {{bitrate}} kbps"
+
+msgctxt "wizard.formats.convert.sourceKbps"
+msgid "Source is {{kbps}} kbps"
+msgstr "ต้นฉบับ {{kbps}} kbps"
+
+msgctxt "wizard.formats.convert.wavLabel"
+msgid "WAV (uncompressed)"
+msgstr "WAV (ไม่บีบอัด)"
+
+msgctxt "wizard.formats.cookiesError.currentModeBrowser"
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgctxt "wizard.formats.cookiesError.currentModeExplore"
+msgid "Explore sign-in"
+msgstr "การลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "wizard.formats.cookiesError.currentModeFile"
+msgid "File"
+msgstr "ไฟล์"
+
+msgctxt "wizard.formats.cookiesError.currentModeLabel"
+msgid "Cookies source"
+msgstr "แหล่งคุกกี้"
+
+msgctxt "wizard.formats.cookiesError.dpapi.docsLinkLabel"
+msgid "yt-dlp docs (issue #10927)"
+msgstr "เอกสาร yt-dlp (issue #10927)"
+
+msgctxt "wizard.formats.cookiesError.dpapi.explanation"
+msgid "Chrome 127 and newer encrypts cookies in a way other apps can't read on Windows. Try one of the workarounds below."
+msgstr "Chrome 127 ขึ้นไปเข้ารหัสคุกกี้ในแบบที่แอปอื่นอ่านไม่ได้บน Windows ลองใช้วิธีแก้ด้านล่าง"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileBody"
+msgid "Export cookies from Chrome with a browser extension, then switch this app to File mode and pick the exported file."
+msgstr "ส่งออกคุกกี้จาก Chrome ด้วยส่วนขยายเบราว์เซอร์ จากนั้นเปลี่ยนแอปเป็นโหมดไฟล์และเลือกไฟล์ที่ส่งออก"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileLabel"
+msgid "Export cookies.txt"
+msgstr "ส่งออก cookies.txt"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxBody"
+msgid "Firefox doesn't use App-Bound Encryption. Open cookies settings and pick Firefox from the browser list."
+msgstr "Firefox ไม่ใช้ App-Bound Encryption เปิดการตั้งค่าคุกกี้แล้วเลือก Firefox จากรายการเบราว์เซอร์"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxLabel"
+msgid "Switch to Firefox"
+msgstr "เปลี่ยนเป็น Firefox"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeBody"
+msgid "Add --disable-features=LockProfileCookieDatabase to Chrome's launch shortcut. Warning: this invalidates previously encrypted cookies, so you'll be signed out of every site and need to log in again."
+msgstr "เพิ่ม --disable-features=LockProfileCookieDatabase ในทางลัดเปิด Chrome คำเตือน: การทำเช่นนี้จะทำให้คุกกี้ที่เข้ารหัสไว้ก่อนหน้านี้ใช้ไม่ได้ คุณจึงจะออกจากระบบทุกเว็บไซต์และต้องลงชื่อเข้าใช้อีกครั้ง"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeLabel"
+msgid "Launch Chrome with App-Bound Encryption disabled"
+msgstr "เปิด Chrome โดยปิด App-Bound Encryption"
+
+msgctxt "wizard.formats.cookiesError.dpapi.heading"
+msgid "Chrome cookies blocked by Windows encryption"
+msgstr "คุกกี้ Chrome ถูกบล็อกโดยการเข้ารหัสของ Windows"
+
+msgctxt "wizard.formats.cookiesError.explanationBrowser"
+msgid "Cookies are read directly from the browser. If the browser is currently running, its cookie database may be locked (Chromium-family). The browser must also be signed in to YouTube. Try closing the browser, switching to a different browser, switching to File mode, or turning cookies off."
+msgstr "ระบบอ่านคุกกี้จากเบราว์เซอร์โดยตรง หากเบราว์เซอร์กำลังทำงาน ฐานข้อมูลคุกกี้อาจถูกล็อก (ตระกูล Chromium) และเบราว์เซอร์ต้องลงชื่อเข้าใช้ YouTube อยู่ด้วย ลองปิดเบราว์เซอร์ เปลี่ยนเบราว์เซอร์ เปลี่ยนเป็นโหมดไฟล์ หรือปิดคุกกี้"
+
+msgctxt "wizard.formats.cookiesError.explanationFile"
+msgid "Your cookies file might be empty, expired, or in the wrong format (Arroxy needs a Netscape cookies.txt file). Try re-exporting cookies, picking a different file, switching to Browser mode, or turning cookies off."
+msgstr "ไฟล์คุกกี้อาจว่างเปล่า หมดอายุ หรืออยู่ในรูปแบบที่ไม่ถูกต้อง (Arroxy ต้องใช้ไฟล์ Netscape cookies.txt) ลองส่งออกคุกกี้ใหม่ เลือกไฟล์อื่น เปลี่ยนเป็นโหมดเบราว์เซอร์ หรือปิดคุกกี้"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.body"
+msgid "Sign in with Explore and Arroxy will retry it."
+msgstr "เข้าสู่ระบบด้วย “สำรวจ” แล้ว Arroxy จะลองใหม่ให้"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.cta"
+msgid "Sign in with Explore"
+msgstr "เข้าสู่ระบบด้วย “สำรวจ”"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.heading"
+msgid "This video may need a YouTube account"
+msgstr "วิดีโอนี้อาจต้องใช้บัญชี YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.body"
+msgid "Arroxy already tried it signed in through Explore, so signing in again won't help. The site may be having trouble, or this account can't open it. Try again later."
+msgstr "Arroxy ลองใช้การลงชื่อเข้าใช้ใน “สำรวจ” แล้ว การลงชื่อเข้าใช้อีกครั้งจึงไม่ช่วย ไซต์อาจมีปัญหา หรือบัญชีนี้อาจเปิดไม่ได้ ลองใหม่ภายหลัง"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.heading"
+msgid "The site refused this even with your Explore sign-in"
+msgstr "ไซต์ปฏิเสธคำขอนี้ แม้จะลงชื่อเข้าใช้ใน “สำรวจ” แล้ว"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.body"
+msgid "You're signed in to Explore, but downloads aren't using that sign-in right now."
+msgstr "คุณเข้าสู่ระบบ “สำรวจ” อยู่ แต่ตอนนี้การดาวน์โหลดยังไม่ได้ใช้การเข้าสู่ระบบนั้น"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.cta"
+msgid "Use my Explore sign-in and retry"
+msgstr "ใช้การเข้าสู่ระบบ “สำรวจ” ของฉันแล้วลองใหม่"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.heading"
+msgid "This video may need a YouTube account"
+msgstr "วิดีโอนี้อาจต้องใช้บัญชี YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.body"
+msgid "If this video needs an account, Arroxy uses your Explore sign-in automatically. It may be unavailable for another reason."
+msgstr "หากวิดีโอนี้ต้องใช้บัญชี Arroxy จะใช้การลงชื่อเข้าใช้ใน “สำรวจ” ของคุณโดยอัตโนมัติ อาจใช้ไม่ได้ด้วยเหตุผลอื่น"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.heading"
+msgid "Signed in to Explore"
+msgstr "ลงชื่อเข้าใช้ใน “สำรวจ” แล้ว"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.body"
+msgid "If this video needs a YouTube account, sign in in Explore and retry. Arroxy uses that sign-in only when a download needs it."
+msgstr "หากวิดีโอนี้ต้องใช้บัญชี YouTube ให้ลงชื่อเข้าใช้ใน “สำรวจ” แล้วลองอีกครั้ง Arroxy จะใช้การลงชื่อเข้าใช้นั้นเฉพาะเมื่อการดาวน์โหลดต้องใช้"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.cta"
+msgid "Sign in in Explore"
+msgstr "ลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.heading"
+msgid "This video may need a YouTube account"
+msgstr "วิดีโอนี้อาจต้องใช้บัญชี YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.heading"
+msgid "This link may need an account on {{host}}"
+msgstr "ลิงก์นี้อาจต้องใช้บัญชีบน {{host}}"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.offerBody"
+msgid "Sign in to {{host}} with Explore, then try again."
+msgstr "เข้าสู่ระบบ {{host}} ด้วย “สำรวจ” แล้วลองอีกครั้ง"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.signInBody"
+msgid "Sign in to {{host}} in Explore, then try again. Arroxy uses that sign-in only when a download needs it."
+msgstr "ลงชื่อเข้าใช้ {{host}} ใน “สำรวจ” แล้วลองอีกครั้ง Arroxy จะใช้การลงชื่อเข้าใช้นั้นเฉพาะเมื่อการดาวน์โหลดต้องใช้"
+
+msgctxt "wizard.formats.cookiesError.heading"
+msgid "Cookies might be the cause"
+msgstr "คุกกี้อาจเป็นสาเหตุ"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.body"
+msgid "Arroxy couldn't access this video without authentication. Configure cookies in advanced settings — point them at a browser you're already signed in to, or import a cookies.txt file."
+msgstr "Arroxy เข้าถึงวิดีโอนี้ไม่ได้หากไม่มีการยืนยันตัวตน ตั้งค่าคุกกี้ในการตั้งค่าขั้นสูง — ชี้ไปยังเบราว์เซอร์ที่ลงชื่อเข้าใช้อยู่แล้ว หรือนำเข้าไฟล์ cookies.txt"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.heading"
+msgid "This site requires sign-in"
+msgstr "เว็บไซต์นี้ต้องลงชื่อเข้าใช้"
+
+msgctxt "wizard.formats.cookiesError.openSettingsCta"
+msgid "Open cookies settings"
+msgstr "เปิดการตั้งค่าคุกกี้"
+
+msgctxt "wizard.formats.cookiesError.otherCookiesCta"
+msgid "Use a cookies file or browser instead…"
+msgstr "ใช้ไฟล์คุกกี้หรือเบราว์เซอร์แทน…"
+
+msgctxt "wizard.formats.drc.description"
+msgid "Quieter loud parts and louder quiet ones, for speakers and noisy rooms."
+msgstr "ลดเสียงช่วงที่ดังและเพิ่มเสียงช่วงที่เบา สำหรับลำโพงและห้องที่มีเสียงรบกวน"
+
+msgctxt "wizard.formats.drc.label"
+msgid "Even out loudness (DRC)"
+msgstr "ปรับระดับเสียงให้สม่ำเสมอ (DRC)"
+
+msgctxt "wizard.formats.drc.tag"
+msgid "Even loudness"
+msgstr "เสียงสม่ำเสมอ"
+
+msgctxt "wizard.formats.fit.mp4Unavailable"
+msgid "Your profile is Smart TV (H.264). This video doesn't offer H.264, so the closest stream is selected."
+msgstr "โปรไฟล์ของคุณคือสมาร์ททีวี (H.264) วิดีโอนี้ไม่มี H.264 จึงเลือกสตรีมที่ใกล้เคียงที่สุดให้"
+
+msgctxt "wizard.formats.fit.noVideo"
+msgid "This link has no video, so audio is selected."
+msgstr "ลิงก์นี้ไม่มีวิดีโอ จึงเลือกเสียงให้"
+
+msgctxt "wizard.formats.fit.subtitlesMissing"
+msgid "Your profile asks for subtitles in {{languages}}. This video doesn't have them."
+msgstr "โปรไฟล์ของคุณต้องการคำบรรยายภาษา {{languages}} แต่วิดีโอนี้ไม่มี"
+
+msgctxt "wizard.formats.fit.tierAbove"
+msgid "Your profile asks for {{wanted}}p. This video has nothing that small, so {{picked}}p is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p แต่วิดีโอนี้ไม่มีความละเอียดที่ต่ำขนาดนั้น จึงเลือก {{picked}}p"
+
+msgctxt "wizard.formats.fit.tierAbovePassedOver"
+msgid "Your profile asks for {{wanted}}p. The smaller streams this video has don't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p สตรีมที่เล็กกว่าของวิดีโอนี้ไม่เข้ากับการตั้งค่าอื่นในโปรไฟล์ จึงเลือก {{picked}}p"
+
+msgctxt "wizard.formats.fit.tierBelowTakeable"
+msgid "Your profile asks for {{wanted}}p. This video has no {{wanted}}p it can take, so {{picked}}p is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p วิดีโอนี้ไม่มี {{wanted}}p ที่ใช้ได้ จึงเลือก {{picked}}p"
+
+msgctxt "wizard.formats.fit.tierPassedOverAiUpscaled"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p is AI-upscaled, so the original {{picked}}p is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p {{wanted}}p ของวิดีโอนี้เป็นภาพที่ขยายด้วย AI จึงเลือก {{picked}}p ต้นฉบับ"
+
+msgctxt "wizard.formats.fit.tierPassedOverH264"
+msgid "Your profile asks for {{wanted}}p in H.264. This video has {{wanted}}p only in other codecs, so {{picked}}p in H.264 is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p แบบ H.264 วิดีโอนี้มี {{wanted}}p เฉพาะในโคเดกอื่น จึงเลือก {{picked}}p แบบ H.264"
+
+msgctxt "wizard.formats.fit.tierPassedOverProfile"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p doesn't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "โปรไฟล์ของคุณต้องการ {{wanted}}p {{wanted}}p ของวิดีโอนี้ไม่เข้ากับการตั้งค่าอื่นในโปรไฟล์ จึงเลือก {{picked}}p"
+
+msgctxt "wizard.formats.fit.webmUnavailable"
+msgid "Your profile asks for WebM. This video's picked streams include {{codec}}, which WebM can't hold, so the file type is Auto."
+msgstr "โปรไฟล์ของคุณต้องการ WebM แต่สตรีมที่เลือกของวิดีโอนี้มี {{codec}} ซึ่ง WebM รองรับไม่ได้ ประเภทไฟล์จึงเป็นอัตโนมัติ"
+
+msgctxt "wizard.formats.footer.addToQueue"
+msgid "Add to queue without starting"
+msgstr "เพิ่มลงคิวโดยไม่เริ่ม"
+
+msgctxt "wizard.formats.footer.download"
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgctxt "wizard.formats.footer.moreActions"
+msgid "More download options"
+msgstr "ตัวเลือกดาวน์โหลดเพิ่มเติม"
+
+msgctxt "wizard.formats.footer.subtitlesRequired"
+msgid "Choose at least one subtitle language."
+msgstr "เลือกภาษาคำบรรยายอย่างน้อยหนึ่งภาษา"
+
+msgctxt "wizard.formats.keepAudio"
+msgid "Keep as-is"
+msgstr "คงไว้ตามเดิม"
+
+msgctxt "wizard.formats.keepAudioMeta"
+msgid "Built-in audio"
+msgstr "เสียงในตัว"
+
+msgctxt "wizard.formats.kind.audio"
+msgid "Audio only"
+msgstr "เฉพาะเสียง"
+
+msgctxt "wizard.formats.kind.label"
+msgid "What to download"
+msgstr "สิ่งที่จะดาวน์โหลด"
+
+msgctxt "wizard.formats.kind.subtitles"
+msgid "Subtitles only"
+msgstr "เฉพาะคำบรรยาย"
+
+msgctxt "wizard.formats.kind.video"
+msgid "Video + audio"
+msgstr "วิดีโอ + เสียง"
+
+msgctxt "wizard.formats.kind.videoOnly"
+msgid "Video, no audio"
+msgstr "วิดีโอ ไม่มีเสียง"
+
+msgctxt "wizard.formats.loadingAria"
+msgid "Loading formats"
+msgstr "กำลังโหลดรูปแบบ"
+
+msgctxt "wizard.formats.loadingHint"
+msgid "Please wait until probing finishes — playlists and searches can take a while."
+msgstr "โปรดรอให้การตรวจสอบเสร็จ — เพลย์ลิสต์และการค้นหาอาจใช้เวลาสักครู่"
+
+msgctxt "wizard.formats.marker.aiDubbed"
+msgid "AI dubbed"
+msgstr "พากย์ด้วย AI"
+
+msgctxt "wizard.formats.marker.aiUpscaled"
+msgid "AI upscaled"
+msgstr "อัปสเกลด้วย AI"
+
+msgctxt "wizard.formats.marker.audioDescription"
+msgid "Audio description"
+msgstr "เสียงบรรยายภาพ"
+
+msgctxt "wizard.formats.marker.damaged"
+msgid "Damaged"
+msgstr "เสียหาย"
+
+msgctxt "wizard.formats.marker.enhancedBitrate"
+msgid "Enhanced bitrate"
+msgstr "บิตเรตที่ปรับปรุงแล้ว"
+
+msgctxt "wizard.formats.marker.original"
+msgid "Original"
+msgstr "ต้นฉบับ"
+
+msgctxt "wizard.formats.marker.spatialAudio"
+msgid "Spatial audio"
+msgstr "เสียงรอบทิศทาง"
+
+msgctxt "wizard.formats.marker.vr"
+msgid "360° / VR"
+msgstr "360° / VR"
+
+msgctxt "wizard.formats.marker.watermarked"
+msgid "Watermarked"
+msgstr "มีลายน้ำ"
+
+msgctxt "wizard.formats.noAudio"
+msgid "No audio"
+msgstr "ไม่มีเสียง"
+
+msgctxt "wizard.formats.profile.calloutBody"
+msgid "Your active profile pre-selects the streams for you. Switch profiles from the menu, or use the pencil to tune one without leaving this download."
+msgstr "โปรไฟล์ที่ใช้อยู่จะเลือกสตรีมไว้ให้คุณล่วงหน้า สลับโปรไฟล์จากเมนู หรือใช้ไอคอนดินสอเพื่อปรับโปรไฟล์โดยไม่ต้องออกจากการดาวน์โหลดนี้"
+
+msgctxt "wizard.formats.profile.calloutTitle"
+msgid "Formats start from your profile"
+msgstr "รูปแบบเริ่มจากโปรไฟล์ของคุณ"
+
+msgctxt "wizard.formats.profile.closestTag"
+msgid "Closest to profile"
+msgstr "ใกล้เคียงโปรไฟล์ที่สุด"
+
+msgctxt "wizard.formats.profile.edit"
+msgid "Edit {{name}}"
+msgstr "แก้ไข {{name}}"
+
+msgctxt "wizard.formats.profile.keepEdits"
+msgid "Keep my changes"
+msgstr "เก็บการเปลี่ยนแปลงไว้"
+
+msgctxt "wizard.formats.profile.menuDescription"
+msgid "For this download only. Your default profile stays as it is."
+msgstr "สำหรับการดาวน์โหลดนี้เท่านั้น โปรไฟล์เริ่มต้นของคุณยังคงเหมือนเดิม"
+
+msgctxt "wizard.formats.profile.preselected"
+msgid "Pre-selected from"
+msgstr "เลือกไว้ล่วงหน้าจาก"
+
+msgctxt "wizard.formats.profile.resetAll"
+msgid "Reset all"
+msgstr "รีเซ็ตทั้งหมด"
+
+msgctxt "wizard.formats.profile.switchBody"
+msgid "You changed {{areas}} for this download. “{{profile}}” picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "คุณเปลี่ยน {{areas}} สำหรับการดาวน์โหลดนี้ ไม่ว่าแบบใด “{{profile}}” จะเลือกวิดีโอและเสียงให้ จะเก็บการเปลี่ยนแปลงอื่นไว้ หรือรีเซ็ตทุกอย่างตามโปรไฟล์"
+
+msgctxt "wizard.formats.profile.switchTitle"
+msgid "Switch profile?"
+msgstr "สลับโปรไฟล์ไหม"
+
+msgctxt "wizard.formats.profile.tag"
+msgid "Profile"
+msgstr "โปรไฟล์"
+
+msgctxt "wizard.formats.profile.updatedBody"
+msgid "You changed {{areas}} for this download. The updated profile picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "คุณเปลี่ยน {{areas}} สำหรับการดาวน์โหลดนี้ ไม่ว่าแบบใด โปรไฟล์ที่อัปเดตแล้วจะเลือกวิดีโอและเสียงให้ จะเก็บการเปลี่ยนแปลงอื่นไว้ หรือรีเซ็ตทุกอย่างตามโปรไฟล์"
+
+msgctxt "wizard.formats.profile.updatedTitle"
+msgid "Use the updated profile?"
+msgstr "ใช้โปรไฟล์ที่อัปเดตแล้วไหม"
+
+msgctxt "wizard.formats.quality.high"
+msgid "High quality"
+msgstr "คุณภาพสูง"
+
+msgctxt "wizard.formats.quality.low"
+msgid "Low quality"
+msgstr "คุณภาพต่ำ"
+
+msgctxt "wizard.formats.quality.medium"
+msgid "Medium quality"
+msgstr "คุณภาพปานกลาง"
+
+msgctxt "wizard.formats.rateLimit.heading"
+msgid "{{site}} is rate-limiting this connection"
+msgstr "{{site}} กำลังจำกัดการเชื่อมต่อนี้"
+
+msgctxt "wizard.formats.rateLimit.leadDegraded"
+msgid "The format list may be incomplete."
+msgstr "รายการรูปแบบอาจไม่ครบ"
+
+msgctxt "wizard.formats.rateLimit.leadFailed"
+msgid "{{site}} turned this request away for now."
+msgstr "{{site}} ปฏิเสธคำขอนี้ไว้ก่อน"
+
+msgctxt "wizard.formats.rateLimit.retryCta"
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgctxt "wizard.formats.rateLimit.sessionNote"
+msgid "{{site}} can keep this limit for up to an hour."
+msgstr "{{site}} อาจคงการจำกัดนี้ไว้ได้นานถึงหนึ่งชั่วโมง"
+
+msgctxt "wizard.formats.rateLimit.tryNowCta"
+msgid "Try now"
+msgstr "ลองตอนนี้"
+
+msgctxt "wizard.formats.rateLimit.waitOver"
+msgid "The wait is over, so you can try again."
+msgstr "หมดเวลารอแล้ว ลองอีกครั้งได้เลย"
+
+msgctxt "wizard.formats.rateLimit.waitUntil"
+msgid "Arroxy waits until {{time}} before asking {{site}} again, so the limit can clear."
+msgstr "Arroxy จะรอจนถึง {{time}} ก่อนส่งคำขอไปยัง {{site}} อีกครั้ง เพื่อให้การจำกัดคลายลง"
+
+msgctxt "wizard.formats.resolutionUnknown"
+msgid "Unknown resolution"
+msgstr "ไม่ทราบความละเอียด"
+
+msgctxt "wizard.formats.savesAs.label"
+msgid "Saves as"
+msgstr "บันทึกเป็น"
+
+msgctxt "wizard.formats.savesAs.reset"
+msgid "WebM can't hold {{codec}}, so the file type went back to Auto."
+msgstr "WebM รองรับ {{codec}} ไม่ได้ ประเภทไฟล์จึงกลับไปเป็นอัตโนมัติ"
+
+msgctxt "wizard.formats.savesAs.value"
+msgid "Saves as .{{ext}}"
+msgstr "จะบันทึกเป็น .{{ext}}"
+
+msgctxt "wizard.formats.sizeUnknown"
+msgid "Size unknown"
+msgstr "ไม่ทราบขนาด"
+
+msgctxt "wizard.formats.skipToConfirm"
+msgid "Skip to confirm"
+msgstr "ข้ามไปยืนยัน"
+
+msgctxt "wizard.formats.skipToConfirmTooltip"
+msgid "Uses your saved preferences for all remaining steps. To change a setting, continue step by step instead — your choice will be saved for next time."
+msgstr "ใช้การตั้งค่าที่บันทึกไว้กับขั้นตอนที่เหลือทั้งหมด หากต้องการเปลี่ยนค่า ให้ทำต่อทีละขั้น — ตัวเลือกของคุณจะถูกบันทึกไว้ใช้ครั้งหน้า"
+
+msgctxt "wizard.formats.sniffing"
+msgid "Sniffing out the best formats for you…"
+msgstr "กำลังค้นหารูปแบบที่ดีที่สุดให้คุณ…"
+
+msgctxt "wizard.formats.total"
+msgid "Total"
+msgstr "ทั้งหมด"
+
+msgctxt "wizard.formats.video"
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.formats.withAudio"
+msgid "with audio"
+msgstr "มีเสียง"
+
+msgctxt "wizard.listPrompt.backgroundHint"
+msgid "With {{profileName}}. If it has more than {{count}} videos, Downloads asks how many."
+msgstr "ด้วย {{profileName}} หากมีวิดีโอมากกว่า {{count}} รายการ ดาวน์โหลดจะถามว่าจะเอากี่รายการ"
+
+msgctxt "wizard.listPrompt.backgroundLabel"
+msgid "Download in the background"
+msgstr "ดาวน์โหลดในเบื้องหลัง"
+
+msgctxt "wizard.listPrompt.escOnly"
+msgid "Esc cancels."
+msgstr "กด Esc เพื่อยกเลิก"
+
+msgctxt "wizard.listPrompt.firstHint"
+msgid "Exactly the first {{count}}, with {{profileName}}."
+msgstr "{{count}} รายการแรกพอดี ด้วย {{profileName}}"
+
+msgctxt "wizard.listPrompt.firstLabel"
+msgid "Download the first"
+msgstr "ดาวน์โหลดรายการแรก"
+
+msgctxt "wizard.listPrompt.interactiveHint"
+msgid "Pick from the first {{count}} videos (or change the count on the next step), then set up the download."
+msgstr "เลือกจาก {{count}} วิดีโอแรก (หรือเปลี่ยนจำนวนในขั้นตอนถัดไป) แล้วตั้งค่าการดาวน์โหลด"
+
+msgctxt "wizard.listPrompt.interactiveLabel"
+msgid "Interactive download…"
+msgstr "ดาวน์โหลดแบบโต้ตอบ…"
+
+msgctxt "wizard.listPrompt.limitHint"
+msgid "How many videos to take from the list: the first option asks past it, the second takes exactly that many. The same as Settings › Playlist items to scan."
+msgstr "จำนวนวิดีโอที่จะนำมาจากรายการ ตัวเลือกแรกจะถามเมื่อเกินจำนวนนี้ ตัวเลือกที่สองจะเอาตามจำนวนนี้พอดี เป็นค่าเดียวกับการตั้งค่า › รายการเพลย์ลิสต์ที่จะตรวจสอบ"
+
+msgctxt "wizard.listPrompt.limitLabel"
+msgid "Limit"
+msgstr "จำนวนสูงสุด"
+
+msgctxt "wizard.listPrompt.mixNote"
+msgid "A Mix changes every time you open it."
+msgstr "มิกซ์จะเปลี่ยนไปทุกครั้งที่คุณเปิด"
+
+msgctxt "wizard.listPrompt.pickLoadAfter"
+msgid "to pick from."
+msgstr "รายการแรกเพื่อเลือก"
+
+msgctxt "wizard.listPrompt.pickLoadBefore"
+msgid "Load the first"
+msgstr "โหลด"
+
+msgctxt "wizard.listPrompt.pickLoadNote"
+msgid "You can change it on the next step."
+msgstr "คุณเปลี่ยนได้ในขั้นตอนถัดไป"
+
+msgctxt "wizard.listPrompt.pickTitle.album"
+msgid "Pick from this album"
+msgstr "เลือกจากอัลบั้มนี้"
+
+msgctxt "wizard.listPrompt.pickTitle.liked"
+msgid "Pick from your liked videos"
+msgstr "เลือกจากวิดีโอที่ถูกใจของคุณ"
+
+msgctxt "wizard.listPrompt.pickTitle.mix"
+msgid "Pick from this Mix"
+msgstr "เลือกจากมิกซ์นี้"
+
+msgctxt "wizard.listPrompt.pickTitle.playlist"
+msgid "Pick from this playlist"
+msgstr "เลือกจากเพลย์ลิสต์นี้"
+
+msgctxt "wizard.listPrompt.pickTitle.uploads"
+msgid "Pick from this channel’s uploads"
+msgstr "เลือกจากวิดีโอที่อัปโหลดของช่องนี้"
+
+msgctxt "wizard.listPrompt.pickTitle.watchLater"
+msgid "Pick from Watch later"
+msgstr "เลือกจาก “ดูภายหลัง”"
+
+msgctxt "wizard.listPrompt.title.album"
+msgid "Download from this album"
+msgstr "ดาวน์โหลดจากอัลบั้มนี้"
+
+msgctxt "wizard.listPrompt.title.liked"
+msgid "Download from your liked videos"
+msgstr "ดาวน์โหลดจากวิดีโอที่ถูกใจของคุณ"
+
+msgctxt "wizard.listPrompt.title.mix"
+msgid "Download from this Mix"
+msgstr "ดาวน์โหลดจากมิกซ์นี้"
+
+msgctxt "wizard.listPrompt.title.playlist"
+msgid "Download from this playlist"
+msgstr "ดาวน์โหลดจากเพลย์ลิสต์นี้"
+
+msgctxt "wizard.listPrompt.title.uploads"
+msgid "Download from this channel's uploads"
+msgstr "ดาวน์โหลดจากวิดีโอที่อัปโหลดของช่องนี้"
+
+msgctxt "wizard.listPrompt.title.watchLater"
+msgid "Download from Watch later"
+msgstr "ดาวน์โหลดจาก “ดูภายหลัง”"
+
+msgctxt "wizard.listPrompt.videoHint"
+msgid "Only the video you opened, with {{profileName}}. The list isn't loaded."
+msgstr "เฉพาะวิดีโอที่คุณเปิด ด้วย {{profileName}} จะไม่โหลดรายการ"
+
+msgctxt "wizard.listPrompt.videoLabel"
+msgid "Just this video"
+msgstr "เฉพาะวิดีโอนี้"
+
+msgctxt "wizard.listPrompt.videoPickHint"
+msgid "Set up only the video you opened. The list isn't loaded."
+msgstr "ตั้งค่าเฉพาะวิดีโอที่คุณเปิด จะไม่โหลดรายการ"
+
+msgctxt "wizard.listPrompt.withProfile"
+msgid "With {{profileName}}"
+msgstr "ใช้ {{profileName}}"
+
+msgctxt "wizard.output.embedChapters.description"
+msgid "Chapter markers navigable in any modern player."
+msgstr "เครื่องหมายบทที่เลื่อนไปมาได้ในโปรแกรมเล่นสมัยใหม่ทุกตัว"
+
+msgctxt "wizard.output.embedChapters.label"
+msgid "Embed chapters"
+msgstr "ฝังบท"
+
+msgctxt "wizard.output.embedChapters.short"
+msgid "Chapters"
+msgstr "บท"
+
+msgctxt "wizard.output.embedMetadata.description"
+msgid "Title, artist, description, and upload date written into the file."
+msgstr "เขียนชื่อ ศิลปิน คำอธิบาย และวันที่อัปโหลดลงในไฟล์"
+
+msgctxt "wizard.output.embedMetadata.label"
+msgid "Embed metadata"
+msgstr "ฝังข้อมูลเมตา"
+
+msgctxt "wizard.output.embedMetadata.short"
+msgid "Metadata"
+msgstr "ข้อมูลเมตา"
+
+msgctxt "wizard.output.embedThumbnail.description"
+msgid "Cover art inside the file. WebM video will be remuxed to MKV; skipped when subtitles are embedded."
+msgstr "ใส่ภาพปกในไฟล์ วิดีโอ WebM จะถูก remux เป็น MKV และจะข้ามเมื่อฝังคำบรรยาย"
+
+msgctxt "wizard.output.embedThumbnail.label"
+msgid "Embed thumbnail"
+msgstr "ฝังภาพขนาดย่อ"
+
+msgctxt "wizard.output.embedThumbnail.short"
+msgid "Cover art"
+msgstr "ภาพปก"
+
+msgctxt "wizard.output.writeDescription.description"
+msgid "Saves the video description as a .description text file next to the download."
+msgstr "บันทึกคำอธิบายวิดีโอเป็นไฟล์ข้อความ .description ไว้ข้างไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.output.writeDescription.label"
+msgid "Save description"
+msgstr "บันทึกคำอธิบาย"
+
+msgctxt "wizard.output.writeDescription.short"
+msgid "Description file"
+msgstr "ไฟล์คำอธิบาย"
+
+msgctxt "wizard.output.writeM3u.description"
+msgid "Save an .m3u playlist alongside the videos so they open in order in your media player."
+msgstr "บันทึกเพลย์ลิสต์ .m3u ไว้ข้างวิดีโอเพื่อให้โปรแกรมเล่นเปิดตามลำดับ"
+
+msgctxt "wizard.output.writeM3u.label"
+msgid "Generate .m3u playlist file"
+msgstr "สร้างไฟล์เพลย์ลิสต์ .m3u"
+
+msgctxt "wizard.output.writeThumbnail.description"
+msgid "Saves the thumbnail as a .jpg image file next to the download."
+msgstr "บันทึกภาพขนาดย่อเป็นไฟล์ภาพ .jpg ไว้ข้างไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.output.writeThumbnail.label"
+msgid "Save thumbnail"
+msgstr "บันทึกภาพขนาดย่อ"
+
+msgctxt "wizard.output.writeThumbnail.short"
+msgid "Thumbnail file"
+msgstr "ไฟล์ภาพขนาดย่อ"
+
+msgctxt "wizard.part.calloutBody"
+msgid "Switch to Part on the video card to pick a start and end, or a chapter, and download only that stretch."
+msgstr "สลับเป็น «บางส่วน» บนการ์ดวิดีโอ เพื่อเลือกจุดเริ่มและจุดสิ้นสุด หรือเลือกตอน แล้วดาวน์โหลดเฉพาะช่วงนั้น"
+
+msgctxt "wizard.part.calloutTitle"
+msgid "Download just part of a video"
+msgstr "ดาวน์โหลดเฉพาะบางส่วนของวิดีโอ"
+
+msgctxt "wizard.part.chapters"
+msgid "Chapters"
+msgstr "บท"
+
+msgctxt "wizard.part.chapterUntitled"
+msgid "Chapter {{number}}"
+msgstr "บทที่ {{number}}"
+
+msgctxt "wizard.part.connectionsNote"
+msgid "A part downloads through ffmpeg, so your download connections and pacing settings don't apply to it."
+msgstr "การดาวน์โหลดบางส่วนทำผ่าน ffmpeg จึงไม่ใช้การเชื่อมต่อดาวน์โหลดและการตั้งค่าจังหวะที่คุณกำหนด"
+
+msgctxt "wizard.part.downloadBlocked"
+msgid "Fix the start and end of the part first."
+msgstr "แก้จุดเริ่มและจุดสิ้นสุดของส่วนที่เลือกก่อน"
+
+msgctxt "wizard.part.end"
+msgid "End"
+msgstr "สิ้นสุด"
+
+msgctxt "wizard.part.error.endBeyondDuration"
+msgid "The video ends at {{duration}}."
+msgstr "วิดีโอจบที่ {{duration}}"
+
+msgctxt "wizard.part.error.endInvalid"
+msgid "Enter the end as h:mm:ss, m:ss or seconds."
+msgstr "ป้อนจุดสิ้นสุดเป็น h:mm:ss, m:ss หรือวินาที"
+
+msgctxt "wizard.part.error.startInvalid"
+msgid "Enter the start as h:mm:ss, m:ss or seconds."
+msgstr "ป้อนจุดเริ่มเป็น h:mm:ss, m:ss หรือวินาที"
+
+msgctxt "wizard.part.error.startNotBeforeEnd"
+msgid "The start must come before the end."
+msgstr "จุดเริ่มต้องมาก่อนจุดสิ้นสุด"
+
+msgctxt "wizard.part.exactCut.hint"
+msgid "Off: each cut lands on the nearest keyframe, which can be a few seconds from the time you typed."
+msgstr "ปิด: การตัดแต่ละจุดจะอยู่ที่คีย์เฟรมที่ใกล้ที่สุด ซึ่งอาจต่างจากเวลาที่คุณพิมพ์ไปไม่กี่วินาที"
+
+msgctxt "wizard.part.exactCut.label"
+msgid "Exact cut (re-encodes, slower)"
+msgstr "ตัดแม่นยำ (เข้ารหัสใหม่ ช้ากว่า)"
+
+msgctxt "wizard.part.length"
+msgid "{{length}} of {{duration}}"
+msgstr "{{length}} จาก {{duration}}"
+
+msgctxt "wizard.part.part"
+msgid "Part"
+msgstr "บางส่วน"
+
+msgctxt "wizard.part.rangeLabel"
+msgid "Part of the video"
+msgstr "ส่วนของวิดีโอ"
+
+msgctxt "wizard.part.start"
+msgid "Start"
+msgstr "เริ่ม"
+
+msgctxt "wizard.part.subtitlesFullLength"
+msgid "whole video"
+msgstr "ทั้งวิดีโอ"
+
+msgctxt "wizard.part.summary"
+msgid "Part {{start}}–{{end}}"
+msgstr "บางส่วน {{start}}–{{end}}"
+
+msgctxt "wizard.part.switchLabel"
+msgid "How much of the video"
+msgstr "ต้องการวิดีโอแค่ไหน"
+
+msgctxt "wizard.part.timeHint"
+msgid "h:mm:ss, m:ss or seconds"
+msgstr "h:mm:ss, m:ss หรือวินาที"
+
+msgctxt "wizard.part.totalEstimate"
+msgid "Part, estimated"
+msgstr "บางส่วน (ประมาณ)"
+
+msgctxt "wizard.part.unavailableDuration"
+msgid "This video doesn't report its length, so it can only be downloaded whole."
+msgstr "วิดีโอนี้ไม่ระบุความยาว จึงดาวน์โหลดได้เฉพาะทั้งวิดีโอ"
+
+msgctxt "wizard.part.unavailableSubtitles"
+msgid "Subtitles always cover the whole video."
+msgstr "คำบรรยายจะครอบคลุมทั้งวิดีโอเสมอ"
+
+msgctxt "wizard.part.urlStart"
+msgid "Your link starts at {{time}}"
+msgstr "ลิงก์ของคุณเริ่มที่ {{time}}"
+
+msgctxt "wizard.part.useUrlStart"
+msgid "Use as start"
+msgstr "ใช้เป็นจุดเริ่ม"
+
+msgctxt "wizard.part.whole"
+msgid "Whole video"
+msgstr "ทั้งวิดีโอ"
+
+msgctxt "wizard.part.wholeTrack"
+msgid "Whole track"
+msgstr "ทั้งแทร็ก"
+
+msgctxt "wizard.playlist.allRemovedDescription"
+msgid "Restore them to continue."
+msgstr "คืนค่ารายการเพื่อดำเนินการต่อ"
+
+msgctxt "wizard.playlist.allRemovedTitle"
+msgid "Every item was removed"
+msgstr "นำทุกรายการออกแล้ว"
+
+msgctxt "wizard.playlist.alreadyDownloaded"
+msgid "Already downloaded"
+msgstr "ดาวน์โหลดแล้ว"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedDesc_other"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "ยังมีมากกว่านี้ หากต้องการเลือกจำนวน ให้วางลิงก์ของแต่ละรายการแยกกัน"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedTitle_other"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} รายการถูกตัดที่ {{limit}} วิดีโอต่อรายการ"
+
+msgctxt "wizard.playlist.bulkHeading"
+msgid "Bulk URLs"
+msgstr "URL แบบกลุ่ม"
+
+msgctxt "wizard.playlist.bulkMetadataOptional"
+msgid "No need to wait — files queued now still get their real names when they download."
+msgstr "ไม่ต้องรอ — ไฟล์ที่เพิ่มลงคิวตอนนี้จะได้ชื่อจริงเมื่อดาวน์โหลด"
+
+msgctxt "wizard.playlist.bulkMetadataResolving"
+msgid "Fetching video details… {{done}}/{{total}}"
+msgstr "กำลังดึงรายละเอียดวิดีโอ… {{done}}/{{total}}"
+
+msgctxt "wizard.playlist.bulkRowFailed"
+msgid "Details unavailable"
+msgstr "ไม่มีรายละเอียด"
+
+msgctxt "wizard.playlist.bulkRowResolving"
+msgid "Fetching details"
+msgstr "กำลังดึงรายละเอียด"
+
+msgctxt "wizard.playlist.bulkRowWaiting"
+msgid "Waiting"
+msgstr "กำลังรอ"
+
+msgctxt "wizard.playlist.durationUnknown"
+msgid "live"
+msgstr "สด"
+
+msgctxt "wizard.playlist.heading"
+msgid "Playlist items"
+msgstr "รายการในเพลย์ลิสต์"
+
+msgctxt "wizard.playlist.headingGeneric"
+msgid "Videos to download"
+msgstr "วิดีโอที่จะดาวน์โหลด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCount_other"
+msgid "{{count}} videos"
+msgstr "วิดีโอ {{count}} รายการ"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountAudio_other"
+msgid "{{count}} tracks"
+msgstr "แทร็ก {{count}} รายการ"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountBulk_other"
+msgid "{{count}} URLs"
+msgstr "URL {{count}} รายการ"
+
+msgctxt "wizard.playlist.loadingItems"
+msgid "Fetching playlist…"
+msgstr "กำลังดึงเพลย์ลิสต์…"
+
+msgctxt "wizard.playlist.loadingItemsGeneric"
+msgid "Fetching videos…"
+msgstr "กำลังดึงวิดีโอ…"
+
+msgctxt "wizard.playlist.loadingLimitHint"
+msgid "Limited to first {{count}} items"
+msgstr "จำกัดที่ {{count}} รายการแรก"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.loadingPagesFound_other"
+msgid "{{count}} pages found"
+msgstr "พบ {{count}} หน้า"
+
+msgctxt "wizard.playlist.loadingPhaseItems"
+msgid "Collecting videos"
+msgstr "กำลังรวบรวมวิดีโอ"
+
+msgctxt "wizard.playlist.loadingPhasePages"
+msgid "Scanning channel pages"
+msgstr "กำลังตรวจสอบหน้าช่อง"
+
+msgctxt "wizard.playlist.multiProfileEntry"
+msgid "Assign profiles per item"
+msgstr "กำหนดโปรไฟล์ให้แต่ละรายการ"
+
+msgctxt "wizard.playlist.multiProfileEntryTooltip"
+msgid "Skips Quality, SponsorBlock, Output, and Save — assign a download profile per item instead"
+msgstr "ข้ามคุณภาพ SponsorBlock ผลลัพธ์ และการบันทึก — กำหนดโปรไฟล์ดาวน์โหลดให้แต่ละรายการแทน"
+
+msgctxt "wizard.playlist.nestedPlaylistBadge"
+msgid "Playlist"
+msgstr "เพลย์ลิสต์"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.nestedPlaylistHint_other"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "มี {{count}} รายการเป็นเพลย์ลิสต์ ไม่ใช่วิดีโอ — วางลิงก์ทีละรายการเพื่อดาวน์โหลด"
+
+msgctxt "wizard.playlist.noSelection"
+msgid "Select at least one video to continue"
+msgstr "เลือกวิดีโออย่างน้อยหนึ่งรายการเพื่อดำเนินการต่อ"
+
+msgctxt "wizard.playlist.probeLimitAlertDesc"
+msgid "Showing first {{count}} items. Increase the load limit to see more."
+msgstr "แสดง {{count}} รายการแรก เพิ่มขีดจำกัดการโหลดเพื่อดูเพิ่มเติม"
+
+msgctxt "wizard.playlist.probeLimitAlertTitle"
+msgid "Playlist scan is capped"
+msgstr "การตรวจสอบเพลย์ลิสต์มีขีดจำกัด"
+
+msgctxt "wizard.playlist.probeLimitAlertTitleGeneric"
+msgid "Scan is capped"
+msgstr "การตรวจสอบมีขีดจำกัด"
+
+msgctxt "wizard.playlist.rangeApply"
+msgid "Apply range"
+msgstr "ใช้ช่วง"
+
+msgctxt "wizard.playlist.rangeFrom"
+msgid "From"
+msgstr "จาก"
+
+msgctxt "wizard.playlist.rangeTo"
+msgid "To"
+msgstr "ถึง"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removedCount_other"
+msgid "{{count}} removed"
+msgstr "นำออก {{count}} รายการ"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removeFromListCount_other"
+msgid "Remove {{count}} from list"
+msgstr "นำ {{count}} รายการออกจากรายการ"
+
+msgctxt "wizard.playlist.restore"
+msgid "Restore"
+msgstr "คืนค่า"
+
+msgctxt "wizard.playlist.selectAll"
+msgid "Select all"
+msgstr "เลือกทั้งหมด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.selectedCount_other"
+msgid "{{count}} selected"
+msgstr "เลือก {{count}} รายการ"
+
+msgctxt "wizard.playlist.selectNone"
+msgid "Select none"
+msgstr "ไม่เลือกเลย"
+
+msgctxt "wizard.playlist.sortApi"
+msgid "Playlist order"
+msgstr "ลำดับเพลย์ลิสต์"
+
+msgctxt "wizard.playlist.sortFetchingDates"
+msgid "Fetching upload dates…"
+msgstr "กำลังดึงวันที่อัปโหลด…"
+
+msgctxt "wizard.playlist.sortLabel"
+msgid "Sort"
+msgstr "เรียงลำดับ"
+
+msgctxt "wizard.playlist.sortUploadAsc"
+msgid "Oldest first"
+msgstr "เก่าสุดก่อน"
+
+msgctxt "wizard.playlist.sortUploadDesc"
+msgid "Newest first"
+msgstr "ใหม่สุดก่อน"
+
+msgctxt "wizard.playlist.syncApply"
+msgid "Apply sync"
+msgstr "ใช้การซิงค์"
+
+msgctxt "wizard.playlist.syncChange"
+msgid "Change folder…"
+msgstr "เปลี่ยนโฟลเดอร์…"
+
+msgctxt "wizard.playlist.syncFoundDesc"
+msgid "{{n}} of these videos are already in {{dir}}. Sync to download only the new ones?"
+msgstr "มีวิดีโอ {{n}} รายการอยู่ใน {{dir}} แล้ว ซิงค์เพื่อดาวน์โหลดเฉพาะรายการใหม่หรือไม่?"
+
+msgctxt "wizard.playlist.syncFoundTitle"
+msgid "Already in folder"
+msgstr "อยู่ในโฟลเดอร์แล้ว"
+
+msgctxt "wizard.playlist.syncNoneDesc"
+msgid "No videos from this playlist were found in {{dir}}."
+msgstr "ไม่พบวิดีโอจากเพลย์ลิสต์นี้ใน {{dir}}"
+
+msgctxt "wizard.playlist.syncNoneDescGeneric"
+msgid "No videos from this source were found in {{dir}}."
+msgstr "ไม่พบวิดีโอจากแหล่งนี้ใน {{dir}}"
+
+msgctxt "wizard.playlist.syncNoneTitle"
+msgid "Nothing downloaded yet"
+msgstr "ยังไม่ได้ดาวน์โหลดอะไร"
+
+msgctxt "wizard.playlist.syncScanning"
+msgid "Checking folder…"
+msgstr "กำลังตรวจสอบโฟลเดอร์…"
+
+msgctxt "wizard.playlist.thumbnailAlt"
+msgid "Video thumbnail"
+msgstr "ภาพขนาดย่อของวิดีโอ"
+
+msgctxt "wizard.playlistPresets.heading"
+msgid "Pick quality for the batch"
+msgstr "เลือกคุณภาพสำหรับชุดงาน"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistPresets.itemCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} รายการ"
+
+msgctxt "wizard.playlistPresets.subhead"
+msgid "Each video resolves the chosen tier independently — heterogeneous playlists work without surprises."
+msgstr "แต่ละวิดีโอจะเลือกระดับที่กำหนดแยกกัน — เพลย์ลิสต์ที่หลากหลายจึงทำงานได้ตามคาด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.assignTrigger_other"
+msgid "Assign to {{count}} videos"
+msgstr "กำหนดให้วิดีโอ {{count}} รายการ"
+
+msgctxt "wizard.playlistProfiles.assignTriggerEmpty"
+msgid "Assign profile"
+msgstr "กำหนดโปรไฟล์"
+
+msgctxt "wizard.playlistProfiles.columnDuration"
+msgid "Duration"
+msgstr "ระยะเวลา"
+
+msgctxt "wizard.playlistProfiles.columnProfile"
+msgid "Profile"
+msgstr "โปรไฟล์"
+
+msgctxt "wizard.playlistProfiles.editProfile"
+msgid "Edit {{name}}"
+msgstr "แก้ไข {{name}}"
+
+msgctxt "wizard.playlistProfiles.empty"
+msgid "No items match this filter"
+msgstr "ไม่มีรายการตรงกับตัวกรองนี้"
+
+msgctxt "wizard.playlistProfiles.filterChip"
+msgid "{{name}} · {{count}}"
+msgstr "{{name}} · {{count}}"
+
+msgctxt "wizard.playlistProfiles.filtersLabel"
+msgid "Profile filters"
+msgstr "ตัวกรองโปรไฟล์"
+
+msgctxt "wizard.playlistProfiles.heading"
+msgid "Assign download profiles"
+msgstr "กำหนดโปรไฟล์ดาวน์โหลด"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.menuDescription_other"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "เลือกโปรไฟล์สำหรับวิดีโอ {{count}} รายการนี้"
+
+msgctxt "wizard.playlistProfiles.selectedSummary"
+msgid "{{selected}} of {{total}} selected"
+msgstr "เลือก {{selected}} จาก {{total}}"
+
+msgctxt "wizard.profileEditor.action.changeGlobalShort"
+msgid "Change global"
+msgstr "เปลี่ยนค่าทั่วไป"
+
+msgctxt "wizard.profileEditor.action.chooseFolder"
+msgid "Choose destination folder"
+msgstr "เลือกโฟลเดอร์ปลายทาง"
+
+msgctxt "wizard.profileEditor.action.chooseIcon"
+msgid "Choose profile icon"
+msgstr "เลือกไอคอนโปรไฟล์"
+
+msgctxt "wizard.profileEditor.action.removeLanguage"
+msgid "Remove {{code}}"
+msgstr "นำ {{code}} ออก"
+
+msgctxt "wizard.profileEditor.action.reset"
+msgid "Reset profile"
+msgstr "รีเซ็ตโปรไฟล์"
+
+msgctxt "wizard.profileEditor.action.resetDisabledHint"
+msgid "This profile already uses built-in settings"
+msgstr "โปรไฟล์นี้ใช้การตั้งค่าที่มีในตัวอยู่แล้ว"
+
+msgctxt "wizard.profileEditor.action.resetHint"
+msgid "Restore the built-in profile settings"
+msgstr "คืนค่าการตั้งค่าโปรไฟล์ที่มีในตัว"
+
+msgctxt "wizard.profileEditor.action.save"
+msgid "Save profile"
+msgstr "บันทึกโปรไฟล์"
+
+msgctxt "wizard.profileEditor.action.setOverride"
+msgid "Set profile override"
+msgstr "ตั้งค่าการแทนที่โปรไฟล์"
+
+msgctxt "wizard.profileEditor.action.setOverrideShort"
+msgid "Set override"
+msgstr "ตั้งค่าการแทนที่"
+
+msgctxt "wizard.profileEditor.action.useGlobalDefault"
+msgid "Use global default"
+msgstr "ใช้ค่าเริ่มต้นส่วนกลาง"
+
+msgctxt "wizard.profileEditor.action.useLanguageCode"
+msgid "Use language code “{{code}}”"
+msgstr "ใช้รหัสภาษา “{{code}}”"
+
+msgctxt "wizard.profileEditor.advanced"
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+msgctxt "wizard.profileEditor.appSetting"
+msgid "Use app setting ({{value}})"
+msgstr "ใช้การตั้งค่าของแอป ({{value}})"
+
+msgctxt "wizard.profileEditor.audioFormat.best"
+msgid "Best"
+msgstr "ดีที่สุด"
+
+msgctxt "wizard.profileEditor.audioFormat.wav"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "wizard.profileEditor.audioQuality.128"
+msgid "Up to 128K"
+msgstr "สูงสุด 128K"
+
+msgctxt "wizard.profileEditor.audioQuality.192"
+msgid "Up to 192K"
+msgstr "สูงสุด 192K"
+
+msgctxt "wizard.profileEditor.audioQuality.320"
+msgid "Up to 320K"
+msgstr "สูงสุด 320K"
+
+msgctxt "wizard.profileEditor.audioQuality.best"
+msgid "Best quality"
+msgstr "คุณภาพดีที่สุด"
+
+msgctxt "wizard.profileEditor.defaultName"
+msgid "New profile"
+msgstr "โปรไฟล์ใหม่"
+
+msgctxt "wizard.profileEditor.destination.defaultFolder"
+msgid "Default downloads folder"
+msgstr "โฟลเดอร์ดาวน์โหลดเริ่มต้น"
+
+msgctxt "wizard.profileEditor.destination.defaultFolderWithSubfolder"
+msgid "Default downloads folder / {{subfolder}}"
+msgstr "โฟลเดอร์ดาวน์โหลดเริ่มต้น / {{subfolder}}"
+
+msgctxt "wizard.profileEditor.destination.global"
+msgid "Global destination"
+msgstr "ปลายทางส่วนกลาง"
+
+msgctxt "wizard.profileEditor.destination.globalActive"
+msgid "Active"
+msgstr "ใช้งานอยู่"
+
+msgctxt "wizard.profileEditor.destination.globalInherited"
+msgid "Inherited"
+msgstr "สืบทอดมา"
+
+msgctxt "wizard.profileEditor.destination.override"
+msgid "Profile override"
+msgstr "การแทนที่โปรไฟล์"
+
+msgctxt "wizard.profileEditor.destination.overrideChoosing"
+msgid "Choose folder"
+msgstr "เลือกโฟลเดอร์"
+
+msgctxt "wizard.profileEditor.destination.overrideNone"
+msgid "No override set"
+msgstr "ไม่มีการแทนที่"
+
+msgctxt "wizard.profileEditor.destination.overrideNoneNote"
+msgid "No override set. This profile uses the global destination above."
+msgstr "ยังไม่ได้ตั้งค่าการแทนที่ โปรไฟล์นี้ใช้ปลายทางส่วนกลางด้านบน"
+
+msgctxt "wizard.profileEditor.destination.overrideSet"
+msgid "Overrides global"
+msgstr "แทนที่ส่วนกลาง"
+
+msgctxt "wizard.profileEditor.destination.overrideSetNote"
+msgid "This profile saves to its own root before the subfolder is added."
+msgstr "โปรไฟล์นี้บันทึกไปยังโฟลเดอร์รากของตัวเองก่อนที่จะเพิ่มโฟลเดอร์ย่อย"
+
+msgctxt "wizard.profileEditor.destination.resolved"
+msgid "Resolved destination"
+msgstr "ปลายทางที่ใช้จริง"
+
+msgctxt "wizard.profileEditor.dialogDescription"
+msgid "One reusable setup for Quick Download, Bulk URLs, and playlists."
+msgstr "การตั้งค่าเดียวที่ใช้ซ้ำได้สำหรับดาวน์โหลดด่วน URL แบบกลุ่ม และเพลย์ลิสต์"
+
+msgctxt "wizard.profileEditor.dialogTitle"
+msgid "Download Profile"
+msgstr "โปรไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.profileEditor.error.changeGlobalDestination"
+msgid "Could not change global destination."
+msgstr "เปลี่ยนปลายทางส่วนกลางไม่ได้"
+
+msgctxt "wizard.profileEditor.error.folderPicker"
+msgid "Could not open folder picker. Enter a path manually."
+msgstr "เปิดตัวเลือกโฟลเดอร์ไม่ได้ โปรดป้อนเส้นทางด้วยตนเอง"
+
+msgctxt "wizard.profileEditor.error.reset"
+msgid "Could not reset profile settings."
+msgstr "รีเซ็ตการตั้งค่าโปรไฟล์ไม่ได้"
+
+msgctxt "wizard.profileEditor.error.save"
+msgid "Could not save profile settings."
+msgstr "บันทึกการตั้งค่าโปรไฟล์ไม่ได้"
+
+msgctxt "wizard.profileEditor.field.delivery"
+msgid "Delivery"
+msgstr "การส่งมอบ"
+
+msgctxt "wizard.profileEditor.field.fileType"
+msgid "File type"
+msgstr "ประเภทไฟล์"
+
+msgctxt "wizard.profileEditor.field.goal"
+msgid "Optimize for"
+msgstr "ปรับให้เหมาะกับ"
+
+msgctxt "wizard.profileEditor.field.icon"
+msgid "Profile icon"
+msgstr "ไอคอนโปรไฟล์"
+
+msgctxt "wizard.profileEditor.field.languages"
+msgid "Languages"
+msgstr "ภาษา"
+
+msgctxt "wizard.profileEditor.field.name"
+msgid "Profile name"
+msgstr "ชื่อโปรไฟล์"
+
+msgctxt "wizard.profileEditor.field.nameAndIcon"
+msgid "Profile name and icon"
+msgstr "ชื่อและไอคอนโปรไฟล์"
+
+msgctxt "wizard.profileEditor.field.nativeAudio"
+msgid "Native audio"
+msgstr "เสียงต้นฉบับ"
+
+msgctxt "wizard.profileEditor.field.overridePath"
+msgid "Profile override path"
+msgstr "เส้นทางแทนที่ของโปรไฟล์"
+
+msgctxt "wizard.profileEditor.field.quality"
+msgid "Quality"
+msgstr "คุณภาพ"
+
+msgctxt "wizard.profileEditor.field.resolution"
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+msgctxt "wizard.profileEditor.field.source"
+msgid "Source"
+msgstr "แหล่งที่มา"
+
+msgctxt "wizard.profileEditor.field.subfolderName"
+msgid "Subfolder name"
+msgstr "ชื่อโฟลเดอร์ย่อย"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloads"
+msgid "Subtitle downloads"
+msgstr "ดาวน์โหลดคำบรรยาย"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloadsDescription"
+msgid "Profiles request language codes; availability is resolved for each URL."
+msgstr "โปรไฟล์จะขอรหัสภาษา ส่วนจะมีให้หรือไม่จะตรวจสอบแยกตามแต่ละ URL"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.description"
+msgid "Sharpest at a given size. Older TVs, QuickTime and some editors can't play it."
+msgstr "คมชัดที่สุดในขนาดเท่ากัน ทีวีรุ่นเก่า QuickTime และโปรแกรมตัดต่อบางตัวเล่นไม่ได้"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.name"
+msgid "Best picture"
+msgstr "ภาพดีที่สุด"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.tag"
+msgid "AV1 · VP9"
+msgstr "AV1 · VP9"
+
+msgctxt "wizard.profileEditor.goal.smartTv.description"
+msgid "Plays on TVs, phones, WhatsApp, QuickTime and video editors. YouTube offers H.264 only up to 1080p."
+msgstr "เล่นได้บนทีวี โทรศัพท์ WhatsApp QuickTime และโปรแกรมตัดต่อวิดีโอ YouTube มี H.264 ถึง 1080p เท่านั้น"
+
+msgctxt "wizard.profileEditor.goal.smartTv.name"
+msgid "Smart TV"
+msgstr "สมาร์ททีวี"
+
+msgctxt "wizard.profileEditor.goal.smartTv.tag"
+msgid "MP4 · H.264"
+msgstr "MP4 · H.264"
+
+msgctxt "wizard.profileEditor.icon.archive"
+msgid "Archive"
+msgstr "ไฟล์เก็บถาวร"
+
+msgctxt "wizard.profileEditor.icon.audio"
+msgid "Audio"
+msgstr "เสียง"
+
+msgctxt "wizard.profileEditor.icon.captions"
+msgid "Captions"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.profileEditor.icon.classes"
+msgid "Classes"
+msgstr "ชั้นเรียน"
+
+msgctxt "wizard.profileEditor.icon.clip"
+msgid "Clip"
+msgstr "คลิป"
+
+msgctxt "wizard.profileEditor.icon.controls"
+msgid "Controls"
+msgstr "การควบคุม"
+
+msgctxt "wizard.profileEditor.icon.download"
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgctxt "wizard.profileEditor.icon.music"
+msgid "Music"
+msgstr "เพลง"
+
+msgctxt "wizard.profileEditor.icon.podcast"
+msgid "Podcast"
+msgstr "พอดแคสต์"
+
+msgctxt "wizard.profileEditor.icon.video"
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.profileEditor.mediaMode.audioOnly.description"
+msgid "Music or podcasts"
+msgstr "เพลงหรือพอดแคสต์"
+
+msgctxt "wizard.profileEditor.mediaMode.subtitlesOnly.description"
+msgid "Caption files only"
+msgstr "เฉพาะไฟล์คำบรรยาย"
+
+msgctxt "wizard.profileEditor.mediaMode.videoAudio.description"
+msgid "Normal video files"
+msgstr "ไฟล์วิดีโอปกติ"
+
+msgctxt "wizard.profileEditor.mediaMode.videoOnly.description"
+msgid "Silent video only"
+msgstr "เฉพาะวิดีโอไม่มีเสียง"
+
+msgctxt "wizard.profileEditor.note.autoCaptionsSrt"
+msgid "Auto-captions will be saved as SRT instead of ASS."
+msgstr "คำบรรยายอัตโนมัติจะบันทึกเป็น SRT แทน ASS"
+
+msgctxt "wizard.profileEditor.note.noLanguageMatches"
+msgid "No matching languages"
+msgstr "ไม่พบภาษาที่ตรงกัน"
+
+msgctxt "wizard.profileEditor.note.noSubtitles"
+msgid "No subtitle files or embedded subtitle tracks will be requested for this profile."
+msgstr "โปรไฟล์นี้จะไม่ขอไฟล์คำบรรยายหรือแทร็กคำบรรยายแบบฝัง"
+
+msgctxt "wizard.profileEditor.note.searchLanguages"
+msgid "Search by language name or code"
+msgstr "ค้นหาด้วยชื่อหรือรหัสภาษา"
+
+msgctxt "wizard.profileEditor.note.skippedForOutputType"
+msgid "Skipped for this output type."
+msgstr "ข้ามสำหรับผลลัพธ์ประเภทนี้"
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequired"
+msgid "Choose at least one language."
+msgstr "เลือกภาษาอย่างน้อยหนึ่งภาษา"
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequiredOrOff"
+msgid "Choose at least one language, or turn subtitle downloads off."
+msgstr "เลือกภาษาอย่างน้อยหนึ่งภาษา หรือปิดการดาวน์โหลดคำบรรยาย"
+
+msgctxt "wizard.profileEditor.note.subtitlesOnly"
+msgid "This profile queues subtitle files only. Video, audio, SponsorBlock, and media conversion are skipped."
+msgstr "โปรไฟล์นี้เพิ่มเฉพาะไฟล์คำบรรยายลงคิว โดยข้ามวิดีโอ เสียง SponsorBlock และการแปลงสื่อ"
+
+msgctxt "wizard.profileEditor.panel.advanced.description"
+msgid "Profiles inherit the global destination unless you set a profile override."
+msgstr "โปรไฟล์จะใช้ปลายทางส่วนกลาง เว้นแต่คุณจะตั้งค่าปลายทางแทนที่ของโปรไฟล์"
+
+msgctxt "wizard.profileEditor.panel.advanced.title"
+msgid "Advanced options"
+msgstr "ตัวเลือกขั้นสูง"
+
+msgctxt "wizard.profileEditor.panel.downloadType.description"
+msgid "Choose the primary way you want to download."
+msgstr "เลือกวิธีหลักที่ต้องการดาวน์โหลด"
+
+msgctxt "wizard.profileEditor.panel.downloadType.title"
+msgid "Download type"
+msgstr "ประเภทการดาวน์โหลด"
+
+msgctxt "wizard.profileEditor.panel.identity.description"
+msgid "Name and icon shown in Quick Download, Bulk URLs, and profile lists."
+msgstr "ชื่อและไอคอนที่แสดงในดาวน์โหลดด่วน URL แบบกลุ่ม และรายการโปรไฟล์"
+
+msgctxt "wizard.profileEditor.panel.identity.title"
+msgid "Profile identity"
+msgstr "ข้อมูลโปรไฟล์"
+
+#. Plural form "other" for th: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_other"
+msgid "{{count}} enabled"
+msgstr "เปิดอยู่ {{count}} รายการ"
+
+msgctxt "wizard.profileEditor.panel.output.title"
+msgid "Output options"
+msgstr "ตัวเลือกผลลัพธ์"
+
+msgctxt "wizard.profileEditor.panel.sponsorBlock.title"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.profileEditor.placeholder.folder"
+msgid "Choose a folder for this profile"
+msgstr "เลือกโฟลเดอร์สำหรับโปรไฟล์นี้"
+
+msgctxt "wizard.profileEditor.skipped"
+msgid "Skipped"
+msgstr "ข้าม"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "ทำเครื่องหมายช่วงสปอนเซอร์เป็นบท (ไม่แก้ไขวิดีโอ)"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "ไม่ใช้ SponsorBlock — วิดีโอเล่นตามที่อัปโหลดมา"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "ตัดช่วงสปอนเซอร์ออกจากวิดีโอด้วย FFmpeg"
+
+msgctxt "wizard.profileEditor.subtitleFormat.ass"
+msgid "ASS"
+msgstr "ASS"
+
+msgctxt "wizard.profileEditor.subtitleFormat.srt"
+msgid "SRT"
+msgstr "SRT"
+
+msgctxt "wizard.profileEditor.subtitleFormat.vtt"
+msgid "VTT"
+msgstr "VTT"
+
+msgctxt "wizard.profileEditor.subtitleSource.autoOnly"
+msgid "Auto-generated only"
+msgstr "เฉพาะที่สร้างอัตโนมัติ"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualAndAuto"
+msgid "Manual and auto"
+msgstr "คำบรรยายที่ทำเองและอัตโนมัติ"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualFirst"
+msgid "Manual first, then auto"
+msgstr "คำบรรยายที่ทำเองก่อน แล้วจึงอัตโนมัติ"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualOnly"
+msgid "Manual only"
+msgstr "เฉพาะที่ทำเอง"
+
+msgctxt "wizard.profileSwitchRow.helpAria"
+msgid "{{label}} help"
+msgstr "ความช่วยเหลือสำหรับ {{label}}"
+
+msgctxt "wizard.review.areas.extras"
+msgid "extras"
+msgstr "ส่วนเสริม"
+
+msgctxt "wizard.review.areas.fileName"
+msgid "file name"
+msgstr "ชื่อไฟล์"
+
+msgctxt "wizard.review.areas.format"
+msgid "format"
+msgstr "รูปแบบ"
+
+msgctxt "wizard.review.areas.saveTo"
+msgid "folder"
+msgstr "โฟลเดอร์"
+
+msgctxt "wizard.review.areas.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.areas.subtitles"
+msgid "subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.review.callout.body"
+msgid "Subtitles, SponsorBlock, extras like the thumbnail, folder and file name used to be separate steps. Click a row to change it."
+msgstr "คำบรรยาย SponsorBlock ส่วนเสริมอย่างภาพขนาดย่อ โฟลเดอร์ และชื่อไฟล์ เคยเป็นขั้นตอนแยกกัน คลิกแถวเพื่อเปลี่ยน"
+
+msgctxt "wizard.review.callout.title"
+msgid "All the other settings are on this page now"
+msgstr "ตอนนี้การตั้งค่าอื่นทั้งหมดอยู่ในหน้านี้แล้ว"
+
+msgctxt "wizard.review.changed"
+msgid "Changed from {{profile}}: {{areas}}. Applies to this download only."
+msgstr "เปลี่ยนจาก {{profile}}: {{areas}} ใช้กับการดาวน์โหลดนี้เท่านั้น"
+
+msgctxt "wizard.review.changedFrom"
+msgid "Changed from {{profile}}:"
+msgstr "เปลี่ยนจาก {{profile}}:"
+
+msgctxt "wizard.review.changeFormat"
+msgid "Change format"
+msgstr "เปลี่ยนรูปแบบ"
+
+msgctxt "wizard.review.nextTime.action"
+msgid "Save as profile"
+msgstr "บันทึกเป็นโปรไฟล์"
+
+msgctxt "wizard.review.nextTime.defaultName"
+msgid "{{profile}} (edited)"
+msgstr "{{profile}} (แก้ไขแล้ว)"
+
+msgctxt "wizard.review.nextTime.title"
+msgid "This download used edited settings. Use them next time?"
+msgstr "การดาวน์โหลดนี้ใช้การตั้งค่าที่แก้ไข ใช้ในครั้งหน้าด้วยไหม"
+
+msgctxt "wizard.review.reset"
+msgid "Undo changes, back to “{{profile}}”"
+msgstr "เลิกทำการเปลี่ยนแปลง กลับไปใช้ “{{profile}}”"
+
+msgctxt "wizard.review.rows.extras"
+msgid "Extras"
+msgstr "ส่วนเสริม"
+
+msgctxt "wizard.review.rows.fileName"
+msgid "File name"
+msgstr "ชื่อไฟล์"
+
+msgctxt "wizard.review.rows.saveTo"
+msgid "Save to"
+msgstr "บันทึกไปยัง"
+
+msgctxt "wizard.review.rows.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.rows.subtitles"
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.review.rowsHeading"
+msgid "Everything else"
+msgstr "อื่น ๆ ทั้งหมด"
+
+msgctxt "wizard.review.save.action"
+msgid "Save profile"
+msgstr "บันทึกโปรไฟล์"
+
+msgctxt "wizard.review.save.description"
+msgid "Keeps these settings as a profile you can pick next time. Your Quick Download profile stays the same."
+msgstr "บันทึกการตั้งค่าเหล่านี้เป็นโปรไฟล์ที่เลือกใช้ได้ในครั้งหน้า โปรไฟล์ดาวน์โหลดด่วนจะไม่เปลี่ยนแปลง"
+
+msgctxt "wizard.review.save.failed"
+msgid "Couldn't save the profile."
+msgstr "บันทึกโปรไฟล์ไม่สำเร็จ"
+
+msgctxt "wizard.review.save.nameLabel"
+msgid "Profile name"
+msgstr "ชื่อโปรไฟล์"
+
+msgctxt "wizard.review.save.saved"
+msgid "Saved as profile “{{name}}”"
+msgstr "บันทึกเป็นโปรไฟล์ “{{name}}” แล้ว"
+
+msgctxt "wizard.review.save.title"
+msgid "Save as profile"
+msgstr "บันทึกเป็นโปรไฟล์"
+
+msgctxt "wizard.review.saveAsProfile"
+msgid "Save as a new profile"
+msgstr "บันทึกเป็นโปรไฟล์ใหม่"
+
+msgctxt "wizard.review.update.action"
+msgid "Update profile"
+msgstr "อัปเดตโปรไฟล์"
+
+msgctxt "wizard.review.update.builtinNote"
+msgid "This is a built-in profile. You can restore its original settings in the Profiles tab."
+msgstr "นี่คือโปรไฟล์ที่มีในตัว คุณคืนค่าการตั้งค่าเดิมได้ในแท็บโปรไฟล์"
+
+msgctxt "wizard.review.update.description"
+msgid "From now on, every download with this profile uses the new settings."
+msgstr "จากนี้ไป ทุกการดาวน์โหลดที่ใช้โปรไฟล์นี้จะใช้การตั้งค่าใหม่"
+
+msgctxt "wizard.review.update.rows.format"
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgctxt "wizard.review.update.title"
+msgid "Update “{{profile}}”?"
+msgstr "อัปเดต “{{profile}}” ไหม"
+
+msgctxt "wizard.review.update.updated"
+msgid "Updated profile “{{name}}”"
+msgstr "อัปเดตโปรไฟล์ “{{name}}” แล้ว"
+
+msgctxt "wizard.review.updateProfile"
+msgid "Update “{{profile}}” with these changes"
+msgstr "อัปเดต “{{profile}}” ด้วยการเปลี่ยนแปลงเหล่านี้"
+
+msgctxt "wizard.review.value.extrasNone"
+msgid "None"
+msgstr "ไม่มี"
+
+msgctxt "wizard.review.value.sponsorBlockOff"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.review.value.subtitlesOff"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.sponsorblock.cat.filler"
+msgid "Filler"
+msgstr "เนื้อหาเติมเวลา"
+
+msgctxt "wizard.sponsorblock.cat.intro"
+msgid "Intro"
+msgstr "อินโทร"
+
+msgctxt "wizard.sponsorblock.cat.music_offtopic"
+msgid "Music off-topic"
+msgstr "เพลงนอกประเด็น"
+
+msgctxt "wizard.sponsorblock.cat.outro"
+msgid "Outro"
+msgstr "เอาต์โทร"
+
+msgctxt "wizard.sponsorblock.cat.preview"
+msgid "Preview"
+msgstr "ตัวอย่าง"
+
+msgctxt "wizard.sponsorblock.cat.selfpromo"
+msgid "Self-promo"
+msgstr "โปรโมตตนเอง"
+
+msgctxt "wizard.sponsorblock.cat.sponsor"
+msgid "Sponsor"
+msgstr "สปอนเซอร์"
+
+msgctxt "wizard.sponsorblock.categoriesHeading"
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+msgctxt "wizard.sponsorblock.mode.mark"
+msgid "Mark as chapters"
+msgstr "ทำเครื่องหมายเป็นบท"
+
+msgctxt "wizard.sponsorblock.mode.off"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.sponsorblock.mode.remove"
+msgid "Remove segments"
+msgstr "ลบช่วง"
+
+msgctxt "wizard.sponsorblock.modeHeading"
+msgid "Sponsor filtering"
+msgstr "การกรองสปอนเซอร์"
+
+msgctxt "wizard.sponsorblock.modeHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "ทำเครื่องหมายช่วงสปอนเซอร์เป็นบท (ไม่แก้ไขวิดีโอ)"
+
+msgctxt "wizard.sponsorblock.modeHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "ไม่ใช้ SponsorBlock — วิดีโอเล่นตามที่อัปโหลดมา"
+
+msgctxt "wizard.sponsorblock.modeHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "ตัดช่วงสปอนเซอร์ออกจากวิดีโอด้วย FFmpeg"
+
+msgctxt "wizard.steps.confirm"
+msgid "Confirm"
+msgstr "ยืนยัน"
+
+msgctxt "wizard.steps.folder"
+msgid "Save"
+msgstr "บันทึก"
+
+msgctxt "wizard.steps.formats"
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgctxt "wizard.steps.output"
+msgid "Output"
+msgstr "ผลลัพธ์"
+
+msgctxt "wizard.steps.playlistItems"
+msgid "Playlist"
+msgstr "เพลย์ลิสต์"
+
+msgctxt "wizard.steps.playlistItemsGeneric"
+msgid "Videos"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.steps.playlistPresets"
+msgid "Quality"
+msgstr "คุณภาพ"
+
+msgctxt "wizard.steps.playlistProfiles"
+msgid "Profiles"
+msgstr "โปรไฟล์"
+
+msgctxt "wizard.steps.review"
+msgid "Review"
+msgstr "ตรวจดู"
+
+msgctxt "wizard.steps.sponsorblock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.steps.subtitles"
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.steps.url"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "wizard.subtitles.autoAssNote"
+msgid "Auto-captions will be saved as SRT instead of ASS — for YouTube videos they're cleaned of rolling-cue duplication, which our ASS converter can't replicate yet."
+msgstr "คำบรรยายอัตโนมัติจะบันทึกเป็น SRT แทน ASS — สำหรับวิดีโอ YouTube ระบบจะลบข้อความซ้ำจากคำบรรยายแบบเลื่อน ซึ่งตัวแปลง ASS ของเรายังทำซ้ำไม่ได้"
+
+msgctxt "wizard.subtitles.autoBadge"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgctxt "wizard.subtitles.clearAll"
+msgid "Clear all"
+msgstr "ล้างทั้งหมด"
+
+msgctxt "wizard.subtitles.embedNote"
+msgid "Embed mode saves output as .mkv so subtitle tracks embed reliably."
+msgstr "โหมดฝังจะบันทึกผลลัพธ์เป็น .mkv เพื่อฝังแทร็กคำบรรยายได้อย่างเสถียร"
+
+msgctxt "wizard.subtitles.format.heading"
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgctxt "wizard.subtitles.noLanguages"
+msgid "No subtitles available for this video"
+msgstr "ไม่มีคำบรรยายสำหรับวิดีโอนี้"
+
+msgctxt "wizard.subtitles.noMatches"
+msgid "No languages match"
+msgstr "ไม่มีภาษาที่ตรงกัน"
+
+msgctxt "wizard.subtitles.noSelected"
+msgid "No subtitles selected"
+msgstr "ไม่ได้เลือกคำบรรยาย"
+
+msgctxt "wizard.subtitles.removeLanguage"
+msgid "Remove {{name}}"
+msgstr "นำ {{name}} ออก"
+
+msgctxt "wizard.subtitles.saveMode.embed"
+msgid "Embed into video"
+msgstr "ฝังในวิดีโอ"
+
+msgctxt "wizard.subtitles.saveMode.heading"
+msgid "Save as"
+msgstr "บันทึกเป็น"
+
+msgctxt "wizard.subtitles.saveMode.sidecar"
+msgid "Next to video"
+msgstr "ข้างวิดีโอ"
+
+msgctxt "wizard.subtitles.saveMode.sidecarNoVideo"
+msgid "In the download folder"
+msgstr "ในโฟลเดอร์ดาวน์โหลด"
+
+msgctxt "wizard.subtitles.saveMode.subfolder"
+msgid "subtitles/ subfolder"
+msgstr "โฟลเดอร์ย่อย subtitles/"
+
+msgctxt "wizard.subtitles.searchPlaceholder"
+msgid "Search languages…"
+msgstr "ค้นหาภาษา…"
+
+msgctxt "wizard.subtitles.sectionAuto"
+msgid "Auto-generated"
+msgstr "สร้างอัตโนมัติ"
+
+msgctxt "wizard.subtitles.sectionManual"
+msgid "Manual"
+msgstr "ทำเอง"
+
+msgctxt "wizard.tabsNavAria"
+msgid "Download profile navigation"
+msgstr "การนำทางโปรไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.url.advanced"
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+msgctxt "wizard.url.autoRemoveCompleted.description"
+msgid "Takes a download off the Downloads list a few seconds after it finishes. The files stay in your folder; failed and cancelled downloads stay in the list."
+msgstr "นำการดาวน์โหลดออกจากรายการดาวน์โหลดไม่กี่วินาทีหลังเสร็จสิ้น ไฟล์ยังอยู่ในโฟลเดอร์ของคุณ ส่วนการดาวน์โหลดที่ล้มเหลวและที่ยกเลิกจะอยู่ในรายการต่อ"
+
+msgctxt "wizard.url.autoRemoveCompleted.label"
+msgid "Remove finished downloads"
+msgstr "ลบการดาวน์โหลดที่เสร็จแล้วอัตโนมัติ"
+
+msgctxt "wizard.url.autoRetry.description"
+msgid "Automatically tries again after a network or server hiccup, waiting longer between each attempt. Downloads blocked by the site are never retried automatically."
+msgstr "ลองใหม่อัตโนมัติหลังเครือข่ายหรือเซิร์ฟเวอร์สะดุด โดยรอนานขึ้นระหว่างแต่ละครั้ง การดาวน์โหลดที่เว็บไซต์บล็อกจะไม่ถูกลองใหม่อัตโนมัติ"
+
+msgctxt "wizard.url.autoRetry.label"
+msgid "Retry failed downloads"
+msgstr "ลองดาวน์โหลดที่ล้มเหลวใหม่"
+
+msgctxt "wizard.url.autoRetry.unit"
+msgid "times"
+msgstr "ครั้ง"
+
+msgctxt "wizard.url.bulkButton"
+msgid "Bulk URLs"
+msgstr "URL แบบกลุ่ม"
+
+msgctxt "wizard.url.bulkTooltip"
+msgid "Add and queue multiple URLs."
+msgstr "เพิ่ม URL หลายรายการลงคิว"
+
+msgctxt "wizard.url.clearAria"
+msgid "Clear URL"
+msgstr "ล้าง URL"
+
+msgctxt "wizard.url.clipboard.autofilledLink"
+msgid "Link added from clipboard"
+msgstr "เพิ่มลิงก์จากคลิปบอร์ดแล้ว"
+
+msgctxt "wizard.url.clipboard.bulkHint"
+msgid "Multiple links copied — use Bulk URLs to add them"
+msgstr "คัดลอกหลายลิงก์ — ใช้ URL แบบกลุ่มเพื่อเพิ่มลิงก์เหล่านั้น"
+
+msgctxt "wizard.url.clipboard.dialog.cancelButton"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "wizard.url.clipboard.noLink"
+msgid "No link in the clipboard"
+msgstr "ไม่มีลิงก์ในคลิปบอร์ด"
+
+msgctxt "wizard.url.clipboard.readFailed"
+msgid "Couldn't read the clipboard — paste the link into the field instead"
+msgstr "อ่านคลิปบอร์ดไม่ได้ — วางลิงก์ลงในช่องแทน"
+
+msgctxt "wizard.url.clipboard.replacedLink"
+msgid "Replaced with copied link"
+msgstr "แทนที่ด้วยลิงก์ที่คัดลอกแล้ว"
+
+msgctxt "wizard.url.clipboard.toggle"
+msgid "Watch clipboard"
+msgstr "เฝ้าดูคลิปบอร์ด"
+
+msgctxt "wizard.url.clipboard.toggleDescription"
+msgid "Auto-fill the URL field when you copy a video link."
+msgstr "กรอกช่อง URL อัตโนมัติเมื่อคุณคัดลอกลิงก์วิดีโอ"
+
+msgctxt "wizard.url.clipboard.undo"
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgctxt "wizard.url.closeToTray.toggle"
+msgid "Hide to tray on close"
+msgstr "ซ่อนไว้ในถาดระบบเมื่อปิด"
+
+msgctxt "wizard.url.closeToTray.toggleDescription"
+msgid "Continue downloads in the background after closing the window."
+msgstr "ดาวน์โหลดต่อในเบื้องหลังหลังปิดหน้าต่าง"
+
+msgctxt "wizard.url.concurrentDownloads.description"
+msgid "How many queued items download at the same time. More at once finishes a long queue sooner, but raises the chance a site limits you."
+msgstr "จำนวนรายการในคิวที่ดาวน์โหลดพร้อมกัน การดาวน์โหลดพร้อมกันมากขึ้นช่วยให้คิวยาวเสร็จเร็ว แต่เพิ่มโอกาสที่เว็บไซต์จะจำกัดคุณ"
+
+msgctxt "wizard.url.concurrentDownloads.label"
+msgid "Downloads at once"
+msgstr "ดาวน์โหลดพร้อมกัน"
+
+msgctxt "wizard.url.concurrentDownloads.unit"
+msgid "downloads"
+msgstr "ดาวน์โหลด"
+
+msgctxt "wizard.url.concurrentProbes.description"
+msgid "How many links Arroxy fetches details for at the same time, before they download. Fewer is gentler on sites that block busy connections. A link you open in Interactive Download always goes first."
+msgstr "จำนวนลิงก์ที่ Arroxy ดึงรายละเอียดพร้อมกันก่อนดาวน์โหลด ยิ่งน้อยยิ่งเบามือกับเว็บไซต์ที่บล็อกการเชื่อมต่อหนาแน่น ลิงก์ที่คุณเปิดในการดาวน์โหลดแบบโต้ตอบจะถูกทำก่อนเสมอ"
+
+msgctxt "wizard.url.concurrentProbes.label"
+msgid "Links checked at once"
+msgstr "ลิงก์ที่ตรวจสอบพร้อมกัน"
+
+msgctxt "wizard.url.concurrentProbes.unit"
+msgid "links"
+msgstr "ลิงก์"
+
+msgctxt "wizard.url.cookies.banWarning"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts whose cookies are used by download tools like Arroxy. Use a throwaway account when possible."
+msgstr "เว็บไซต์อย่าง YouTube อาจทำเครื่องหมาย — และบางครั้งแบน — บัญชีที่คุกกี้ถูกใช้โดยเครื่องมือดาวน์โหลดอย่าง Arroxy หากทำได้ให้ใช้บัญชีสำรอง"
+
+msgctxt "wizard.url.cookies.browserHelp"
+msgid "Reads cookies directly from the browser. The browser must be closed for Chromium-family browsers."
+msgstr "อ่านคุกกี้โดยตรงจากเบราว์เซอร์ ต้องปิดเบราว์เซอร์ตระกูล Chromium"
+
+msgctxt "wizard.url.cookies.browserLabel"
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgctxt "wizard.url.cookies.browserPlaceholder"
+msgid "Pick a browser…"
+msgstr "เลือกเบราว์เซอร์…"
+
+msgctxt "wizard.url.cookies.choose"
+msgid "Choose…"
+msgstr "เลือก…"
+
+msgctxt "wizard.url.cookies.clear"
+msgid "Clear"
+msgstr "ล้าง"
+
+msgctxt "wizard.url.cookies.enabledButNoBrowser"
+msgid "Pick a browser to use cookies"
+msgstr "เลือกเบราว์เซอร์ที่จะใช้คุกกี้"
+
+msgctxt "wizard.url.cookies.enabledButNoFile"
+msgid "Pick a file to use cookies"
+msgstr "เลือกไฟล์ที่จะใช้คุกกี้"
+
+msgctxt "wizard.url.cookies.exploreDescription"
+msgid "Uses your Explore sign-in only when a download needs it."
+msgstr "ใช้การลงชื่อเข้าใช้ใน “สำรวจ” เฉพาะเมื่อการดาวน์โหลดต้องใช้"
+
+msgctxt "wizard.url.cookies.exploreDisabled"
+msgid "The Explore tab is off, so downloads don't use your Explore sign-in. Turn it on under Explore below."
+msgstr "แท็บ “สำรวจ” ปิดอยู่ การดาวน์โหลดจึงไม่ใช้การลงชื่อเข้าใช้ใน “สำรวจ” ของคุณ เปิดได้ที่ส่วน “สำรวจ” ด้านล่าง"
+
+msgctxt "wizard.url.cookies.extensionChrome"
+msgid "Get cookies.txt LOCALLY (Chrome)"
+msgstr "รับ cookies.txt ในเครื่อง (Chrome)"
+
+msgctxt "wizard.url.cookies.extensionFirefox"
+msgid "cookies.txt (Firefox)"
+msgstr "cookies.txt (Firefox)"
+
+msgctxt "wizard.url.cookies.fileLabel"
+msgid "Cookies file"
+msgstr "ไฟล์คุกกี้"
+
+msgctxt "wizard.url.cookies.helpLink"
+msgid "How do I export cookies?"
+msgstr "ส่งออกคุกกี้อย่างไร?"
+
+msgctxt "wizard.url.cookies.openExplore"
+msgid "Open Explore"
+msgstr "เปิด “สำรวจ”"
+
+msgctxt "wizard.url.cookies.placeholder"
+msgid "No file selected"
+msgstr "ไม่ได้เลือกไฟล์"
+
+msgctxt "wizard.url.cookies.recommended"
+msgid "Recommended"
+msgstr "แนะนำ"
+
+msgctxt "wizard.url.cookies.risk"
+msgid "Risk: a cookies.txt contains every logged-in session for that browser — keep it private."
+msgstr "ความเสี่ยง: cookies.txt มีเซสชันที่ลงชื่อเข้าใช้ทั้งหมดของเบราว์เซอร์นั้น — เก็บเป็นความลับ"
+
+msgctxt "wizard.url.cookies.sourceBrowser"
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgctxt "wizard.url.cookies.sourceExplore"
+msgid "Explore sign-in"
+msgstr "การลงชื่อเข้าใช้ใน “สำรวจ”"
+
+msgctxt "wizard.url.cookies.sourceFile"
+msgid "File"
+msgstr "ไฟล์"
+
+msgctxt "wizard.url.cookies.sourceLabel"
+msgid "Cookies source"
+msgstr "แหล่งคุกกี้"
+
+msgctxt "wizard.url.cookies.sourceOff"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.url.cookies.toggleDescription"
+msgid "Helps with videos your own account can watch, like your private videos."
+msgstr "ช่วยกับวิดีโอที่บัญชีของคุณเองดูได้ เช่น วิดีโอส่วนตัวของคุณ"
+
+msgctxt "wizard.url.downloadConnections.description"
+msgid "Speeds up large downloads by fetching several parts of a video at once. Higher values raise the chance a site limits you."
+msgstr "เร่งการดาวน์โหลดขนาดใหญ่โดยดึงหลายส่วนของวิดีโอพร้อมกัน ค่าที่สูงขึ้นเพิ่มโอกาสที่เว็บไซต์จะจำกัดคุณ"
+
+msgctxt "wizard.url.downloadConnections.label"
+msgid "Download connections"
+msgstr "การเชื่อมต่อดาวน์โหลด"
+
+msgctxt "wizard.url.downloadConnections.unit"
+msgid "connections"
+msgstr "การเชื่อมต่อ"
+
+msgctxt "wizard.url.downloadList.album"
+msgid "Download album…"
+msgstr "ดาวน์โหลดอัลบั้ม…"
+
+msgctxt "wizard.url.downloadList.liked"
+msgid "Download liked videos…"
+msgstr "ดาวน์โหลดวิดีโอที่ถูกใจ…"
+
+msgctxt "wizard.url.downloadList.mix"
+msgid "Download Mix…"
+msgstr "ดาวน์โหลดมิกซ์…"
+
+msgctxt "wizard.url.downloadList.playlist"
+msgid "Download playlist…"
+msgstr "ดาวน์โหลดเพลย์ลิสต์…"
+
+msgctxt "wizard.url.downloadList.uploads"
+msgid "Download uploads…"
+msgstr "ดาวน์โหลดวิดีโอที่อัปโหลด…"
+
+msgctxt "wizard.url.downloadList.watchLater"
+msgid "Download Watch later…"
+msgstr "ดาวน์โหลด “ดูภายหลัง”…"
+
+msgctxt "wizard.url.features.always.audioOnly"
+msgid "Audio only"
+msgstr "เฉพาะเสียง"
+
+msgctxt "wizard.url.features.always.subtitles"
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "wizard.url.features.anySite.heading"
+msgid "2000+ sites"
+msgstr "เว็บไซต์กว่า 2000 แห่ง"
+
+msgctxt "wizard.url.features.anySite.musicPlaylist"
+msgid "Music playlists"
+msgstr "เพลย์ลิสต์เพลง"
+
+msgctxt "wizard.url.features.anySite.video"
+msgid "Videos"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.url.features.anySite.videoPlaylist"
+msgid "Video playlists"
+msgstr "เพลย์ลิสต์วิดีโอ"
+
+msgctxt "wizard.url.features.heading"
+msgid "What Arroxy can pull"
+msgstr "สิ่งที่ Arroxy ดาวน์โหลดได้"
+
+msgctxt "wizard.url.features.youtube.channel"
+msgid "Channels"
+msgstr "ช่อง"
+
+msgctxt "wizard.url.features.youtube.heading"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "wizard.url.features.youtube.music"
+msgid "Music"
+msgstr "เพลง"
+
+msgctxt "wizard.url.features.youtube.playlist"
+msgid "Playlists"
+msgstr "เพลย์ลิสต์"
+
+msgctxt "wizard.url.features.youtube.podcast"
+msgid "Podcasts"
+msgstr "พอดแคสต์"
+
+msgctxt "wizard.url.features.youtube.short"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgctxt "wizard.url.features.youtube.video"
+msgid "Videos"
+msgstr "วิดีโอ"
+
+msgctxt "wizard.url.fetchFormatsTooltip"
+msgid "Step-by-step wizard. Choose format, quality, and more."
+msgstr "ตัวช่วยทีละขั้น เลือกรูปแบบ คุณภาพ และอื่น ๆ"
+
+msgctxt "wizard.url.heading"
+msgid "Download from URL"
+msgstr "ดาวน์โหลดจาก URL"
+
+msgctxt "wizard.url.hotkey.changeShortcut"
+msgid "Change shortcut"
+msgstr "เปลี่ยนแป้นลัด"
+
+msgctxt "wizard.url.hotkey.conflict"
+msgid "This shortcut is taken by another app — pick another one."
+msgstr "แป้นลัดนี้ถูกแอปอื่นใช้แล้ว — เลือกแป้นลัดอื่น"
+
+msgctxt "wizard.url.hotkey.globalLabel"
+msgid "Global shortcut"
+msgstr "แป้นลัดส่วนกลาง"
+
+msgctxt "wizard.url.hotkey.recording"
+msgid "Press keys…"
+msgstr "กดปุ่ม…"
+
+msgctxt "wizard.url.hotkey.reset"
+msgid "Reset to default"
+msgstr "รีเซ็ตเป็นค่าเริ่มต้น"
+
+msgctxt "wizard.url.hotkey.sectionDescription"
+msgid "Download whatever link you copy, from any app, without opening Arroxy."
+msgstr "ดาวน์โหลดลิงก์ที่คัดลอกจากแอปใดก็ได้โดยไม่ต้องเปิด Arroxy"
+
+msgctxt "wizard.url.hotkey.sectionTitle"
+msgid "Global hotkey"
+msgstr "แป้นลัดส่วนกลาง"
+
+msgctxt "wizard.url.hotkey.test"
+msgid "Test"
+msgstr "ทดสอบ"
+
+msgctxt "wizard.url.hotkey.toggle"
+msgid "Enable global hotkey"
+msgstr "เปิดใช้แป้นลัดส่วนกลาง"
+
+msgctxt "wizard.url.hotkey.toggleDescriptionDetail"
+msgid "Copy a video link in any app and press the shortcut: Arroxy queues it with your active profile, without switching windows. A link to a video in a playlist downloads the video."
+msgstr "คัดลอกลิงก์วิดีโอในแอปใดก็ได้แล้วกดแป้นลัด Arroxy จะเพิ่มลงคิวด้วยโปรไฟล์ที่ใช้อยู่ โดยไม่ต้องสลับหน้าต่าง ลิงก์ของวิดีโอในเพลย์ลิสต์จะดาวน์โหลดเฉพาะวิดีโอนั้น"
+
+msgctxt "wizard.url.interactiveDownload"
+msgid "Interactive Download"
+msgstr "ดาวน์โหลดแบบโต้ตอบ"
+
+msgctxt "wizard.url.interactiveDownloadAsks"
+msgid "Interactive Download…"
+msgstr "ดาวน์โหลดแบบโต้ตอบ…"
+
+msgctxt "wizard.url.limitRate.activeWarning"
+msgid "Active downloads keep their current limit. Pause + Resume to apply changes."
+msgstr "การดาวน์โหลดที่ทำงานอยู่จะใช้ขีดจำกัดเดิม หยุดชั่วคราวแล้วทำต่อเพื่อใช้การเปลี่ยนแปลง"
+
+msgctxt "wizard.url.limitRate.custom"
+msgid "Custom…"
+msgstr "กำหนดเอง…"
+
+msgctxt "wizard.url.limitRate.customPlaceholder"
+msgid "e.g. 750K or 1.5M"
+msgstr "เช่น 750K หรือ 1.5M"
+
+msgctxt "wizard.url.limitRate.description"
+msgid "Cap bandwidth for media downloads. Request pacing below is usually the stronger rate-limit lever."
+msgstr "จำกัดแบนด์วิดท์สำหรับการดาวน์โหลดสื่อ โดยทั่วไปการเว้นจังหวะคำขอด้านล่างช่วยเลี่ยงการจำกัดอัตราได้มากกว่า"
+
+msgctxt "wizard.url.limitRate.invalid"
+msgid "Use a number followed by K or M (e.g. 500K, 1.5M)"
+msgstr "ใช้ตัวเลขตามด้วย K หรือ M (เช่น 500K, 1.5M)"
+
+msgctxt "wizard.url.limitRate.label"
+msgid "Download speed limit"
+msgstr "ขีดจำกัดความเร็วดาวน์โหลด"
+
+msgctxt "wizard.url.limitRate.off"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.url.mascotBusy"
+msgid "Downloading in the background… I can multitask 😎"
+msgstr "กำลังดาวน์โหลดในเบื้องหลัง… ฉันทำหลายอย่างพร้อมกันได้ 😎"
+
+msgctxt "wizard.url.mascotCollection"
+msgid "Quick queues loaded items with {{profileName}}. Interactive lets you inspect or select items first."
+msgstr "ดาวน์โหลดด่วนจะนำรายการที่โหลดแล้วเข้าคิวด้วย {{profileName}} ส่วนดาวน์โหลดแบบโต้ตอบให้คุณตรวจดูหรือเลือกรายการก่อน"
+
+msgctxt "wizard.url.mascotIdle"
+msgid "Drop a link and let Arroxy pull it ✨"
+msgstr "ใส่ลิงก์แล้วปล่อยให้ Arroxy ดาวน์โหลด ✨"
+
+msgctxt "wizard.url.mascotSingle"
+msgid "Quick starts one download with {{profileName}}. Use Interactive for one-off changes."
+msgstr "ดาวน์โหลดด่วนจะเริ่มดาวน์โหลดหนึ่งรายการด้วย {{profileName}} ใช้ดาวน์โหลดแบบโต้ตอบหากต้องการปรับเฉพาะครั้ง"
+
+msgctxt "wizard.url.mascotVideoInList"
+msgid "This link names a video and the list it’s in: download just the video, or the list."
+msgstr "ลิงก์นี้ระบุทั้งวิดีโอและรายการที่วิดีโออยู่ ดาวน์โหลดเฉพาะวิดีโอ หรือทั้งรายการ"
+
+msgctxt "wizard.url.nativeAudioPreference.compatible"
+msgid "Compatible stereo"
+msgstr "สเตอริโอที่รองรับกว้าง"
+
+msgctxt "wizard.url.nativeAudioPreference.description"
+msgid "Stereo or surround when a profile picks native audio. A profile can override it."
+msgstr "สเตอริโอหรือเซอร์ราวด์เมื่อโปรไฟล์เลือกเสียงต้นฉบับ โปรไฟล์สามารถกำหนดเองได้"
+
+msgctxt "wizard.url.nativeAudioPreference.label"
+msgid "Native audio preference"
+msgstr "การตั้งค่าเสียงต้นฉบับ"
+
+msgctxt "wizard.url.nativeAudioPreference.surround"
+msgid "Prefer surround / Dolby"
+msgstr "เลือกเสียงรอบทิศทาง / Dolby"
+
+msgctxt "wizard.url.networkPacing.description"
+msgid "Add small waits during each download so Arroxy does not hit the site too aggressively. Values are in seconds."
+msgstr "เพิ่มช่วงรอสั้น ๆ ระหว่างแต่ละการดาวน์โหลด เพื่อไม่ให้ Arroxy เข้าถึงเว็บไซต์ถี่เกินไป ค่าเป็นวินาที"
+
+msgctxt "wizard.url.networkPacing.fields.maxSleepInterval"
+msgid "Pause before media starts: max"
+msgstr "พักก่อนเริ่มสื่อ: สูงสุด"
+
+msgctxt "wizard.url.networkPacing.fields.sleepInterval"
+msgid "Pause before media starts: min"
+msgstr "พักก่อนเริ่มสื่อ: ต่ำสุด"
+
+msgctxt "wizard.url.networkPacing.fields.sleepRequests"
+msgid "Wait between metadata checks"
+msgstr "รอระหว่างการตรวจสอบข้อมูลเมตา"
+
+msgctxt "wizard.url.networkPacing.fields.sleepSubtitles"
+msgid "Wait before subtitle files"
+msgstr "รอก่อนไฟล์คำบรรยาย"
+
+msgctxt "wizard.url.networkPacing.heading"
+msgid "Gentle downloads"
+msgstr "ดาวน์โหลดแบบนุ่มนวล"
+
+msgctxt "wizard.url.networkPacing.presetLabel"
+msgid "How cautious should Arroxy be?"
+msgstr "ให้ Arroxy ระมัดระวังแค่ไหน?"
+
+msgctxt "wizard.url.networkPacing.presets.balanced"
+msgid "Balanced"
+msgstr "สมดุล"
+
+msgctxt "wizard.url.networkPacing.presets.careful"
+msgid "Careful"
+msgstr "ระมัดระวัง"
+
+msgctxt "wizard.url.networkPacing.presets.custom"
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgctxt "wizard.url.networkPacing.presets.off"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "wizard.url.networkPacing.summary"
+msgid "Waits: {{requests}} between checks, {{downloads}} before media starts, {{subtitles}} before subtitle files."
+msgstr "ช่วงรอ: {{requests}} ระหว่างการตรวจสอบ, {{downloads}} ก่อนเริ่มสื่อ, {{subtitles}} ก่อนไฟล์คำบรรยาย"
+
+msgctxt "wizard.url.networkPacing.tooltip"
+msgid "These waits happen inside each download. How many downloads run at the same time is set separately, under Downloads at once."
+msgstr "ช่วงรอเหล่านี้เกิดขึ้นภายในการดาวน์โหลดแต่ละรายการ จำนวนการดาวน์โหลดพร้อมกันตั้งค่าแยกในดาวน์โหลดพร้อมกัน"
+
+msgctxt "wizard.url.networkPacing.tooltips.balanced"
+msgid "Default. Adds short pauses between requests and before media starts."
+msgstr "ค่าเริ่มต้น เพิ่มช่วงพักสั้น ๆ ระหว่างคำขอและก่อนเริ่มสื่อ"
+
+msgctxt "wizard.url.networkPacing.tooltips.careful"
+msgid "Adds longer pauses for large playlists or networks that frequently hit limits."
+msgstr "เพิ่มช่วงพักนานขึ้นสำหรับเพลย์ลิสต์ขนาดใหญ่หรือเครือข่ายที่มักถูกจำกัด"
+
+msgctxt "wizard.url.networkPacing.tooltips.custom"
+msgid "Tune the advanced per-download controls yourself."
+msgstr "ปรับการควบคุมขั้นสูงต่อการดาวน์โหลดด้วยตนเอง"
+
+msgctxt "wizard.url.networkPacing.tooltips.off"
+msgid "Uses only the small baseline pauses Arroxy keeps for media and subtitles."
+msgstr "ใช้เฉพาะช่วงพักพื้นฐานสั้น ๆ ที่ Arroxy ใช้กับสื่อและคำบรรยาย"
+
+msgctxt "wizard.url.networkPacing.units.seconds"
+msgid "sec"
+msgstr "วินาที"
+
+msgctxt "wizard.url.openedLink.added"
+msgid "Link opened in Arroxy"
+msgstr "เปิดลิงก์ใน Arroxy แล้ว"
+
+msgctxt "wizard.url.openedLink.replaced"
+msgid "Replaced with the link opened in Arroxy"
+msgstr "แทนที่ด้วยลิงก์ที่เปิดใน Arroxy แล้ว"
+
+msgctxt "wizard.url.pasteLink"
+msgid "Paste link"
+msgstr "วางลิงก์"
+
+msgctxt "wizard.url.placeholder"
+msgid "https://..."
+msgstr "https://..."
+
+msgctxt "wizard.url.playlistProbeLimit.current"
+msgid "Current limit: {{count}} items"
+msgstr "ขีดจำกัดปัจจุบัน: {{count}} รายการ"
+
+msgctxt "wizard.url.playlistProbeLimit.custom"
+msgid "Custom…"
+msgstr "กำหนดเอง…"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogCancel"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogDescription"
+msgid "Use a whole number from {{min}} to {{max}}."
+msgstr "ใช้จำนวนเต็มตั้งแต่ {{min}} ถึง {{max}}"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogSave"
+msgid "Save limit"
+msgstr "บันทึกขีดจำกัด"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogTitle"
+msgid "Custom playlist scan limit"
+msgstr "ขีดจำกัดการตรวจสอบเพลย์ลิสต์แบบกำหนดเอง"
+
+msgctxt "wizard.url.playlistProbeLimit.customValue"
+msgid "Custom: {{count}} items"
+msgstr "กำหนดเอง: {{count}} รายการ"
+
+msgctxt "wizard.url.playlistProbeLimit.description"
+msgid "Maximum entries Arroxy loads when a playlist, channel, or search result is opened."
+msgstr "จำนวนรายการสูงสุดที่ Arroxy โหลดเมื่อเปิดเพลย์ลิสต์ ช่อง หรือผลการค้นหา"
+
+msgctxt "wizard.url.playlistProbeLimit.invalid"
+msgid "Use a whole number from 1 to 5000"
+msgstr "ใช้จำนวนเต็มตั้งแต่ 1 ถึง 5000"
+
+msgctxt "wizard.url.playlistProbeLimit.label"
+msgid "Playlist items to scan"
+msgstr "รายการเพลย์ลิสต์ที่จะตรวจสอบ"
+
+msgctxt "wizard.url.playlistProbeLimit.option"
+msgid "{{count}} items"
+msgstr "{{count}} รายการ"
+
+msgctxt "wizard.url.playlistScope.appLimit"
+msgid "Use app limit: {{count}}"
+msgstr "ใช้ขีดจำกัดของแอป: {{count}}"
+
+msgctxt "wizard.url.playlistScope.apply"
+msgid "Apply"
+msgstr "นำไปใช้"
+
+msgctxt "wizard.url.playlistScope.applyError"
+msgid "Could not apply that playlist scope: {{message}}"
+msgstr "ไม่สามารถใช้ขอบเขตเพลย์ลิสต์นั้นได้: {{message}}"
+
+msgctxt "wizard.url.playlistScope.applyReload"
+msgid "Apply and reload"
+msgstr "นำไปใช้และโหลดใหม่"
+
+msgctxt "wizard.url.playlistScope.cancel"
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgctxt "wizard.url.playlistScope.change"
+msgid "Change"
+msgstr "เปลี่ยน"
+
+msgctxt "wizard.url.playlistScope.dialogDescription"
+msgid "Choose what Arroxy loads for this playlist."
+msgstr "เลือกสิ่งที่ Arroxy จะโหลดสำหรับเพลย์ลิสต์นี้"
+
+msgctxt "wizard.url.playlistScope.dialogTitle"
+msgid "Playlist scope"
+msgstr "ขอบเขตเพลย์ลิสต์"
+
+msgctxt "wizard.url.playlistScope.emptyTitle"
+msgid "No videos in that scope"
+msgstr "ไม่มีวิดีโอในขอบเขตนี้"
+
+msgctxt "wizard.url.playlistScope.first"
+msgid "First"
+msgstr "รายการแรก"
+
+msgctxt "wizard.url.playlistScope.invalid"
+msgid "Use whole item numbers from 1 to {{max}}, with the start no higher than the end."
+msgstr "ใช้ตัวเลขจำนวนเต็มของรายการตั้งแต่ 1 ถึง {{max}} โดยจุดเริ่มต้นต้องไม่มากกว่าจุดสิ้นสุด"
+
+msgctxt "wizard.url.playlistScope.itemsLabel"
+msgid "Items to load"
+msgstr "รายการที่จะโหลด"
+
+msgctxt "wizard.url.playlistScope.label"
+msgid "Playlist scope"
+msgstr "ขอบเขตเพลย์ลิสต์"
+
+msgctxt "wizard.url.playlistScope.range"
+msgid "Range"
+msgstr "ช่วง"
+
+msgctxt "wizard.url.playlistScope.reloading"
+msgid "Reloading..."
+msgstr "กำลังโหลดใหม่..."
+
+msgctxt "wizard.url.playlistScope.reset"
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgctxt "wizard.url.playlistScope.summaryAppLimit"
+msgid "Load first items: {{count}}"
+msgstr "โหลด {{count}} รายการแรก"
+
+msgctxt "wizard.url.playlistScope.summaryFirst"
+msgid "Load first items: {{count}}"
+msgstr "โหลด {{count}} รายการแรก"
+
+msgctxt "wizard.url.playlistScope.summaryRange"
+msgid "Load items {{from}}-{{to}}"
+msgstr "โหลดรายการที่ {{from}}-{{to}}"
+
+msgctxt "wizard.url.playlistScope.to"
+msgid "to"
+msgstr "ถึง"
+
+msgctxt "wizard.url.profile.activeLabel"
+msgid "Active profile"
+msgstr "โปรไฟล์ที่ใช้อยู่"
+
+msgctxt "wizard.url.profile.badgeBuiltIn"
+msgid "Built-in"
+msgstr "มีในตัว"
+
+msgctxt "wizard.url.profile.badgeCustom"
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgctxt "wizard.url.profile.badgeDisabled"
+msgid "Hidden"
+msgstr "ซ่อนอยู่"
+
+msgctxt "wizard.url.profile.badgeModified"
+msgid "Modified"
+msgstr "แก้ไขแล้ว"
+
+msgctxt "wizard.url.profile.builtinName.audio-only"
+msgid "Audio only"
+msgstr "เฉพาะเสียง"
+
+msgctxt "wizard.url.profile.builtinName.balanced"
+msgid "Balanced 720p"
+msgstr "สมดุล 720p"
+
+msgctxt "wizard.url.profile.builtinName.best-1440"
+msgid "QHD 1440p"
+msgstr "QHD 1440p"
+
+msgctxt "wizard.url.profile.builtinName.best-2160"
+msgid "4K UHD 2160p"
+msgstr "4K UHD 2160p"
+
+msgctxt "wizard.url.profile.builtinName.best-quality"
+msgid "Best available"
+msgstr "คุณภาพดีที่สุด"
+
+msgctxt "wizard.url.profile.builtinName.hd-1080"
+msgid "Full HD 1080p"
+msgstr "Full HD 1080p"
+
+msgctxt "wizard.url.profile.builtinName.low-144"
+msgid "Lowest 144p"
+msgstr "คุณภาพต่ำสุด 144p"
+
+msgctxt "wizard.url.profile.builtinName.low-240"
+msgid "Low data 240p"
+msgstr "ประหยัดข้อมูล 240p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-1080"
+msgid "Smart TV 1080p"
+msgstr "สมาร์ททีวี 1080p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-480"
+msgid "Smart TV 480p"
+msgstr "สมาร์ททีวี 480p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-720"
+msgid "Smart TV 720p"
+msgstr "สมาร์ททีวี 720p"
+
+msgctxt "wizard.url.profile.builtinName.small-file"
+msgid "Small file 480p"
+msgstr "ไฟล์เล็ก 480p"
+
+msgctxt "wizard.url.profile.builtinName.subtitles-only"
+msgid "Subtitles only"
+msgstr "เฉพาะคำบรรยาย"
+
+msgctxt "wizard.url.profile.changeGlobalDestination"
+msgid "Change global destination"
+msgstr "เปลี่ยนปลายทางส่วนกลาง"
+
+msgctxt "wizard.url.profile.destinationDetail.global"
+msgid "Using global destination"
+msgstr "ใช้ปลายทางส่วนกลาง"
+
+msgctxt "wizard.url.profile.destinationDetail.globalSubfolder"
+msgid "Using global destination + profile subfolder"
+msgstr "ใช้ปลายทางส่วนกลาง + โฟลเดอร์ย่อยของโปรไฟล์"
+
+msgctxt "wizard.url.profile.destinationDetail.override"
+msgid "Using profile override"
+msgstr "ใช้การแทนที่ของโปรไฟล์"
+
+msgctxt "wizard.url.profile.destinationDetail.overrideSubfolder"
+msgid "Using profile override + profile subfolder"
+msgstr "ใช้การแทนที่ของโปรไฟล์ + โฟลเดอร์ย่อยของโปรไฟล์"
+
+msgctxt "wizard.url.profile.destinationEditHint"
+msgid "To change where it saves, edit the profile."
+msgstr "หากต้องการเปลี่ยนที่บันทึก ให้แก้ไขโปรไฟล์"
+
+msgctxt "wizard.url.profile.destinationFallback"
+msgid "Destination"
+msgstr "ปลายทาง"
+
+msgctxt "wizard.url.profile.edit"
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgctxt "wizard.url.profile.editActive"
+msgid "Edit active profile"
+msgstr "แก้ไขโปรไฟล์ที่ใช้อยู่"
+
+msgctxt "wizard.url.profile.enableHint"
+msgid "Hidden profiles stay here but disappear from every profile picker."
+msgstr "โปรไฟล์ที่ซ่อนจะยังอยู่ที่นี่ แต่ไม่แสดงในตัวเลือกโปรไฟล์ทั้งหมด"
+
+msgctxt "wizard.url.profile.enableToggleAria"
+msgid "Show profile in pickers: {{profileName}}"
+msgstr "แสดงโปรไฟล์ในตัวเลือก: {{profileName}}"
+
+msgctxt "wizard.url.profile.lastEnabledHint"
+msgid "Keep at least one profile available."
+msgstr "ต้องมีโปรไฟล์พร้อมใช้งานอย่างน้อยหนึ่งรายการ"
+
+msgctxt "wizard.url.profile.manageProfiles"
+msgid "Manage profiles"
+msgstr "จัดการโปรไฟล์"
+
+msgctxt "wizard.url.profile.menuDescription"
+msgid "Change the active profile for Quick Download, Bulk URLs, and playlists."
+msgstr "เปลี่ยนโปรไฟล์ที่ใช้อยู่สำหรับดาวน์โหลดด่วน URL แบบกลุ่ม และเพลย์ลิสต์"
+
+msgctxt "wizard.url.profile.menuTitle"
+msgid "Switch profile"
+msgstr "สลับโปรไฟล์"
+
+msgctxt "wizard.url.profile.movableProfile"
+msgid "movable profile"
+msgstr "โปรไฟล์ที่ย้ายได้"
+
+msgctxt "wizard.url.profile.moveCancelled"
+msgid "Move cancelled. {{profileName}} stays in position {{position}} of {{count}}."
+msgstr "ยกเลิกการย้ายแล้ว โปรไฟล์ {{profileName}} ยังอยู่ในตำแหน่งที่ {{position}} จาก {{count}}"
+
+msgctxt "wizard.url.profile.moveDropped"
+msgid "Dropped {{profileName}} in position {{position}} of {{count}}."
+msgstr "วางโปรไฟล์ {{profileName}} ในตำแหน่งที่ {{position}} จาก {{count}} แล้ว"
+
+msgctxt "wizard.url.profile.moveHandleAria"
+msgid "Move {{profileName}}"
+msgstr "ย้าย {{profileName}}"
+
+msgctxt "wizard.url.profile.moveInstructions"
+msgid "To move a profile, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "หากต้องการย้ายโปรไฟล์ ให้กด Space หรือ Enter แล้วใช้ปุ่มลูกศรเพื่อย้าย จากนั้นกด Space หรือ Enter อีกครั้งเพื่อวาง กด Esc เพื่อยกเลิก"
+
+msgctxt "wizard.url.profile.moveOver"
+msgid "{{profileName}} is over position {{position}} of {{count}}."
+msgstr "โปรไฟล์ {{profileName}} อยู่เหนือตำแหน่งที่ {{position}} จาก {{count}}"
+
+msgctxt "wizard.url.profile.movePickedUp"
+msgid "Picked up {{profileName}}. It is in position {{position}} of {{count}}."
+msgstr "หยิบโปรไฟล์ {{profileName}} แล้ว อยู่ในตำแหน่งที่ {{position}} จาก {{count}}"
+
+msgctxt "wizard.url.profile.newProfile"
+msgid "New profile"
+msgstr "โปรไฟล์ใหม่"
+
+msgctxt "wizard.url.profile.outputMissing"
+msgid "This profile saves to a folder that isn't set. Choose a folder in the profile, or set it back to the default."
+msgstr "โปรไฟล์นี้บันทึกไปยังโฟลเดอร์ที่ยังไม่ได้ตั้งค่า เลือกโฟลเดอร์ในโปรไฟล์ หรือตั้งกลับเป็นค่าเริ่มต้น"
+
+msgctxt "wizard.url.profile.panelDescription"
+msgid "Create, select, edit, or remove reusable download setups."
+msgstr "สร้าง เลือก แก้ไข หรือลบการตั้งค่าดาวน์โหลดที่ใช้ซ้ำได้"
+
+msgctxt "wizard.url.profile.panelTitle"
+msgid "Download Profiles"
+msgstr "โปรไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.url.profile.remove"
+msgid "Remove"
+msgstr "นำออก"
+
+msgctxt "wizard.url.profile.reorderHint"
+msgid "Drag a profile to move it. Every profile picker follows this order."
+msgstr "ลากโปรไฟล์เพื่อย้าย ตัวเลือกโปรไฟล์ทุกแห่งจะเรียงตามลำดับนี้"
+
+msgctxt "wizard.url.profile.reset"
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgctxt "wizard.url.profile.savesTo"
+msgid "Saves to"
+msgstr "บันทึกไปยัง"
+
+msgctxt "wizard.url.profile.switchAria"
+msgid "Switch download profile: {{profileName}}"
+msgstr "สลับโปรไฟล์ดาวน์โหลด: {{profileName}}"
+
+msgctxt "wizard.url.profile.switchTitle"
+msgid "Switch download profile"
+msgstr "สลับโปรไฟล์ดาวน์โหลด"
+
+msgctxt "wizard.url.proxy.clear"
+msgid "Clear"
+msgstr "ล้าง"
+
+msgctxt "wizard.url.proxy.description"
+msgid "Route traffic through a proxy server."
+msgstr "ส่งทราฟฟิกผ่านเซิร์ฟเวอร์พร็อกซี"
+
+msgctxt "wizard.url.proxy.label"
+msgid "Proxy URL"
+msgstr "URL พร็อกซี"
+
+msgctxt "wizard.url.proxy.placeholder"
+msgid "http://host:port"
+msgstr "http://host:port"
+
+msgctxt "wizard.url.quickDownload"
+msgid "Quick Download"
+msgstr "ดาวน์โหลดด่วน"
+
+msgctxt "wizard.url.quickDownloadTooltip"
+msgid "Will download using: {{profileName}}"
+msgstr "จะดาวน์โหลดโดยใช้: {{profileName}}"
+
+msgctxt "wizard.url.quickFailed"
+msgid "Couldn't add this one: {{error}}"
+msgstr "เพิ่มรายการนี้ไม่ได้: {{error}}"
+
+msgctxt "wizard.url.quickPrepareFailed"
+msgid "Queue item could not be prepared"
+msgstr "เตรียมรายการในคิวไม่ได้"
+
+msgctxt "wizard.url.quickPreparing"
+msgid "Preparing"
+msgstr "กำลังเตรียม"
+
+msgctxt "wizard.url.quickProbeFailed"
+msgid "Probe failed"
+msgstr "ตรวจสอบไม่สำเร็จ"
+
+msgctxt "wizard.url.quickSingleOnly"
+msgid "Paste a video, playlist, channel, or search URL to get started."
+msgstr "วาง URL ของวิดีโอ เพลย์ลิสต์ ช่อง หรือการค้นหาเพื่อเริ่มต้น"
+
+msgctxt "wizard.url.reports.toggle"
+msgid "Send anonymous heartbeat and setup reports"
+msgstr "ส่งสัญญาณแบบไม่ระบุตัวตนและรายงานการตั้งค่า"
+
+msgctxt "wizard.url.reports.toggleDescription"
+msgid "No tracking. Once a day, an anonymous heartbeat sends the app version, install channel, OS, language, country and roughly how long ago Arroxy was installed, so we can count active and new users. When Arroxy sets up or updates its download engine or media tools, it also reports whether that worked and roughly how long it took. No IDs, URLs, video titles or filenames."
+msgstr "ไม่มีการติดตาม วันละครั้ง สัญญาณแบบไม่ระบุตัวตนจะส่งเวอร์ชันแอป ช่องทางการติดตั้ง ระบบปฏิบัติการ ภาษา ประเทศ และระยะเวลาโดยประมาณนับตั้งแต่ติดตั้ง Arroxy เพื่อให้เรานับจำนวนผู้ใช้ที่ใช้งานอยู่และผู้ใช้ใหม่ได้ เมื่อ Arroxy ตั้งค่าหรืออัปเดตตัวช่วยดาวน์โหลดหรือเครื่องมือสื่อ ก็จะรายงานด้วยว่าสำเร็จหรือไม่ และใช้เวลาโดยประมาณเท่าใด โดยไม่มี ID URL ชื่อวิดีโอ หรือชื่อไฟล์"
+
+msgctxt "wizard.url.settings.behaviorDescription"
+msgid "Global behavior that affects profile-driven downloads too."
+msgstr "การทำงานส่วนกลางที่มีผลต่อการดาวน์โหลดผ่านโปรไฟล์ด้วย"
+
+msgctxt "wizard.url.settings.behaviorHeading"
+msgid "Download behavior"
+msgstr "การทำงานของการดาวน์โหลด"
+
+msgctxt "wizard.url.settings.inputHeading"
+msgid "Input"
+msgstr "ข้อมูลเข้า"
+
+msgctxt "wizard.url.style.aurora.description"
+msgid "Glass panels over a moving sky. Needs graphics acceleration."
+msgstr "แผงกระจกเหนือท้องฟ้าที่เคลื่อนไหว ต้องใช้การเร่งความเร็วกราฟิก"
+
+msgctxt "wizard.url.style.aurora.label"
+msgid "Aurora"
+msgstr "Aurora"
+
+msgctxt "wizard.url.style.minimal.description"
+msgid "Solid, quiet surfaces. Runs light on any computer."
+msgstr "พื้นผิวเรียบสงบ ทำงานเบาบนคอมพิวเตอร์ทุกเครื่อง"
+
+msgctxt "wizard.url.style.minimal.label"
+msgid "Minimal"
+msgstr "มินิมอล"
+
+msgctxt "wizard.url.style.modeDescription"
+msgid "Both styles come in light and dark."
+msgstr "ทั้งสองสไตล์มีให้เลือกทั้งโหมดสว่างและโหมดมืด"
+
+msgctxt "wizard.url.style.modeLabel"
+msgid "Style"
+msgstr "สไตล์"
+
+msgctxt "wizard.url.style.panelDescription"
+msgid "How Arroxy looks. Switch between light and dark in the footer."
+msgstr "หน้าตาของ Arroxy สลับระหว่างโหมดสว่างและโหมดมืดได้ที่ส่วนท้าย"
+
+msgctxt "wizard.url.style.panelTitle"
+msgid "Appearance"
+msgstr "รูปลักษณ์"
+
+msgctxt "wizard.url.style.unavailableNotice"
+msgid "{{style}} needs graphics acceleration, which isn't available right now, so Arroxy is showing {{fallback}}."
+msgstr "{{style}} ต้องใช้การเร่งความเร็วกราฟิก ซึ่งตอนนี้ยังใช้ไม่ได้ Arroxy จึงแสดง {{fallback}} แทน"
+
+msgctxt "wizard.url.tabs.profiles"
+msgid "Profiles"
+msgstr "โปรไฟล์"
+
+msgctxt "wizard.url.tabs.settings"
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgctxt "wizard.url.thisVideo"
+msgid "This video"
+msgstr "วิดีโอนี้"
+
+msgctxt "wizard.url.thisVideoTooltip"
+msgid "Downloads just this video with {{profileName}}"
+msgstr "ดาวน์โหลดเฉพาะวิดีโอนี้ด้วย {{profileName}}"

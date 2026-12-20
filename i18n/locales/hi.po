@@ -1,0 +1,5408 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arroxy\n"
+"Report-Msgid-Bugs-To: https://github.com/antonio-orionus/Arroxy/issues\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "about.button"
+msgid "About"
+msgstr "जानकारी"
+
+msgctxt "about.githubLink"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "about.licenseLine"
+msgid "GPLv3 · by Antonio Orionus"
+msgstr "GPLv3 · Antonio Orionus द्वारा"
+
+msgctxt "about.openTitle"
+msgid "About Arroxy"
+msgstr "Arroxy के बारे में"
+
+msgctxt "about.tagline"
+msgid "Fast, friendly downloader for YouTube and 2000+ other sites."
+msgstr "YouTube और 2000+ अन्य साइटों के लिए तेज़ और सरल डाउनलोडर।"
+
+msgctxt "about.thirdPartyNotices"
+msgid "View third-party notices"
+msgstr "तृतीय-पक्ष सूचनाएँ देखें"
+
+msgctxt "about.websiteLink"
+msgid "Website"
+msgstr "वेबसाइट"
+
+msgctxt "aiUpscaled.allow"
+msgid "Allow"
+msgstr "अनुमति दें"
+
+msgctxt "aiUpscaled.allowedSummary"
+msgid "AI-upscaled allowed"
+msgstr "AI-अपस्केल अनुमत"
+
+msgctxt "aiUpscaled.description"
+msgid "YouTube offers some old videos in sizes it made with AI. Skip keeps the original streams; you can still pick an upscaled one by hand."
+msgstr "YouTube कुछ पुराने वीडियो ऐसे साइज़ में देता है जो उसने AI से बनाए हैं। “छोड़ें” मूल स्ट्रीम रखता है; आप फिर भी कोई अपस्केल की गई स्ट्रीम ख़ुद चुन सकते हैं।"
+
+msgctxt "aiUpscaled.label"
+msgid "AI-upscaled streams"
+msgstr "AI से अपस्केल की गई स्ट्रीम"
+
+msgctxt "aiUpscaled.skip"
+msgid "Skip"
+msgstr "छोड़ें"
+
+msgctxt "app.feedback"
+msgid "Feedback"
+msgstr "प्रतिक्रिया"
+
+msgctxt "app.feedbackNudge"
+msgid "Enjoying Arroxy? I'd love to hear from you! 💬"
+msgstr "Arroxy पसंद आ रहा है? आपकी राय सुनने को बेताब हूँ! 💬"
+
+msgctxt "app.logs"
+msgid "Logs"
+msgstr "लॉग"
+
+msgctxt "app.saveDiagnostics"
+msgid "Save diagnostics file"
+msgstr "डायग्नोस्टिक फ़ाइल सहेजें"
+
+msgctxt "app.saveDiagnosticsDescription"
+msgid "Puts your logs and app details into one file in Downloads, ready to attach to a GitHub issue. Your user folder name is removed; video links and titles stay."
+msgstr "आपके लॉग और ऐप की जानकारी को Downloads फ़ोल्डर में एक फ़ाइल में रखता है, जिसे सीधे GitHub issue में जोड़ा जा सकता है। आपके यूज़र फ़ोल्डर का नाम हटा दिया जाता है; वीडियो लिंक और शीर्षक बने रहते हैं।"
+
+msgctxt "app.styleHint"
+msgid "New: choose Aurora or Minimal here"
+msgstr "नया: यहाँ से ऑरोरा या मिनिमल चुनें"
+
+msgctxt "app.theme"
+msgid "Theme"
+msgstr "थीम"
+
+msgctxt "app.zoomIn"
+msgid "Zoom in"
+msgstr "ज़ूम इन"
+
+msgctxt "app.zoomOut"
+msgid "Zoom out"
+msgstr "ज़ूम आउट"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr "वापस"
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "common.close"
+msgid "Close"
+msgstr "बंद करें"
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgctxt "common.loading"
+msgid "Loading"
+msgstr "लोड हो रहा है…"
+
+msgctxt "common.retry"
+msgid "Retry"
+msgstr "फिर से कोशिश करें"
+
+msgctxt "common.startOver"
+msgid "Start over"
+msgstr "फिर से शुरू करें"
+
+msgctxt "dialogs.closeToTray.detail"
+msgid "Arroxy keeps running and finishes active downloads. Change this later in Advanced settings."
+msgstr "Arroxy चलता रहेगा और सक्रिय डाउनलोड पूरे करेगा। उन्नत सेटिंग में बदलें।"
+
+msgctxt "dialogs.closeToTray.hide"
+msgid "Hide to tray"
+msgstr "ट्रे में छिपाएं"
+
+msgctxt "dialogs.closeToTray.message"
+msgid "Hide Arroxy to the system tray when closing?"
+msgstr "बंद करने पर Arroxy को सिस्टम ट्रे में छिपाएं?"
+
+msgctxt "dialogs.closeToTray.quit"
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+msgctxt "dialogs.closeToTray.remember"
+msgid "Don't ask again"
+msgstr "दोबारा न पूछें"
+
+msgctxt "dialogs.quitWithActiveDownloads.continueDetail"
+msgid "Your queue is kept, and downloads pick up where they stopped the next time you open Arroxy."
+msgstr "आपकी कतार सुरक्षित रहेगी, और अगली बार Arroxy खोलने पर डाउनलोड वहीं से आगे बढ़ेंगे जहाँ रुके थे।"
+
+msgctxt "dialogs.quitWithActiveDownloads.keep"
+msgid "Keep Downloading"
+msgstr "डाउनलोड जारी रखें"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "dialogs.quitWithActiveDownloads.message_one"
+msgid "{{count}} download in progress"
+msgstr "{{count}} डाउनलोड चल रही है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "dialogs.quitWithActiveDownloads.message_other"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}} डाउनलोड चल रही हैं"
+
+msgctxt "dialogs.quitWithActiveDownloads.quit"
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+msgctxt "dialogs.rendererCrashed.detail"
+msgid "The renderer process crashed ({{reason}}). Reload to try again."
+msgstr "रेंडरर प्रक्रिया क्रैश हो गई ({{reason}})। पुनः प्रयास करने के लिए रीलोड करें।"
+
+msgctxt "dialogs.rendererCrashed.message"
+msgid "Arroxy encountered a problem"
+msgstr "Arroxy में एक समस्या आई"
+
+msgctxt "dialogs.rendererCrashed.quit"
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+msgctxt "dialogs.rendererCrashed.reload"
+msgid "Reload"
+msgstr "रीलोड करें"
+
+msgctxt "donate.copied"
+msgid "Copied!"
+msgstr "कॉपी किया!"
+
+msgctxt "donate.copyAddress"
+msgid "Copy address"
+msgstr "पता कॉपी करें"
+
+msgctxt "donate.description"
+msgid "Arroxy is free and open-source, with no ads or paid tier. Donations are optional and buy no influence over the roadmap."
+msgstr "Arroxy मुफ़्त और ओपन-सोर्स है, इसमें न विज्ञापन हैं और न कोई पेड प्लान। दान वैकल्पिक है और रोडमैप पर कोई प्रभाव नहीं देता।"
+
+msgctxt "donate.footerLabel"
+msgid "Donate"
+msgstr "दान करें"
+
+msgctxt "donate.footerTooltip"
+msgid "Support Arroxy"
+msgstr "Arroxy का समर्थन करें"
+
+msgctxt "donate.qrAlt"
+msgid "{{coin}} donation address QR code"
+msgstr "{{coin}} दान पते का QR कोड"
+
+msgctxt "donate.title"
+msgid "Support Arroxy"
+msgstr "Arroxy का समर्थन करें"
+
+msgctxt "donate.warning"
+msgid "Crypto payments are irreversible. Send only on the network shown, and compare the whole address."
+msgstr "क्रिप्टो भुगतान वापस नहीं हो सकते। केवल दिखाए गए नेटवर्क पर भेजें और पूरा पता मिलाकर देखें।"
+
+msgctxt "errors.noSubtitlesIn"
+msgid "This video has no subtitles in {{languages}}."
+msgstr "इस वीडियो में {{languages}} में उपशीर्षक नहीं हैं।"
+
+msgctxt "errors.ytdlp.ageRestricted"
+msgid "This video is age-restricted and cannot be downloaded without a signed-in account."
+msgstr "इस वीडियो पर आयु प्रतिबंध है — साइन-इन खाते के बिना डाउनलोड नहीं हो सकता।"
+
+msgctxt "errors.ytdlp.botBlock"
+msgid "The site's bot protection stopped this download. Wait a while and try again, or download fewer videos at once. If it keeps failing, this may be a temporary site-side change — Arroxy updates its download engine on launch, so the fix lands automatically once it ships."
+msgstr "साइट की बॉट सुरक्षा ने इस डाउनलोड को रोक दिया। कुछ देर रुककर फिर कोशिश करें, या एक साथ कम वीडियो डाउनलोड करें। अगर यह बार-बार विफल हो, तो यह साइट की ओर से हुआ कोई अस्थायी बदलाव हो सकता है — Arroxy लॉन्च होने पर अपना डाउनलोड इंजन अपडेट करता है, इसलिए समाधान आने पर अपने-आप पहुँच जाएगा।"
+
+msgctxt "errors.ytdlp.chunkTransferFailure"
+msgid "The server kept cutting the download mid-stream, and Arroxy gave up after retrying. This usually hits the largest video formats (4K HDR / high-bitrate VP9). Retry, switch network/VPN, or pick a lower-resolution format."
+msgstr "सर्वर बार-बार डाउनलोड बीच में काट रहा था और Arroxy बार-बार कोशिश के बाद हार मान गया। यह आमतौर पर सबसे बड़े वीडियो फॉर्मेट (4K HDR / हाई-बिटरेट VP9) पर होता है। फिर से कोशिश करें, नेटवर्क/VPN बदलें, या कम रिज़ॉल्यूशन का फॉर्मेट चुनें।"
+
+msgctxt "errors.ytdlp.drmProtected"
+msgid "This video is DRM-protected. Arroxy can't remove DRM, so the file can't be downloaded."
+msgstr "यह वीडियो DRM-सुरक्षित है। Arroxy DRM हटा नहीं सकता, इसलिए फ़ाइल डाउनलोड नहीं हो सकती।"
+
+msgctxt "errors.ytdlp.formatUnavailable"
+msgid "This video no longer offers the format you picked. Paste the link again and pick from the formats it offers now."
+msgstr "यह वीडियो अब आपका चुना हुआ फ़ॉर्मेट उपलब्ध नहीं कराता। लिंक को फिर से पेस्ट करें और अब उपलब्ध फ़ॉर्मेट में से चुनें।"
+
+msgctxt "errors.ytdlp.geoBlocked"
+msgid "This video is not available in your region."
+msgstr "यह वीडियो आपके क्षेत्र में उपलब्ध नहीं है।"
+
+msgctxt "errors.ytdlp.ipBlock"
+msgid "The site is blocking requests from this connection. Try again later."
+msgstr "साइट इस कनेक्शन से आने वाले अनुरोधों को रोक रही है। बाद में फिर कोशिश करें।"
+
+msgctxt "errors.ytdlp.loginRequired"
+msgid "This video needs a signed-in account."
+msgstr "इस वीडियो के लिए साइन इन किया हुआ अकाउंट चाहिए।"
+
+msgctxt "errors.ytdlp.missingDependency"
+msgid "Arroxy could not find FFmpeg or FFprobe. Run setup again or set an FFmpeg location, then retry the download."
+msgstr "Arroxy को FFmpeg या FFprobe नहीं मिला। सेटअप फिर से चलाएँ या FFmpeg की जगह चुनें, फिर डाउनलोड दोबारा करें।"
+
+msgctxt "errors.ytdlp.network"
+msgid "Network error. Check your connection and retry."
+msgstr "नेटवर्क त्रुटि। अपना कनेक्शन जाँचें और पुनः प्रयास करें।"
+
+msgctxt "errors.ytdlp.noSubtitles"
+msgid "This video has no subtitles in the requested languages."
+msgstr "इस वीडियो में अनुरोधित भाषाओं में उपशीर्षक नहीं हैं।"
+
+msgctxt "errors.ytdlp.outOfDiskSpace"
+msgid "Not enough disk space. Free up space and retry."
+msgstr "डिस्क में पर्याप्त जगह नहीं है। जगह खाली करें और पुनः प्रयास करें।"
+
+msgctxt "errors.ytdlp.outputNotWritable"
+msgid "Arroxy can't write to the download folder. It may be read-only, on a locked drive, or blocked by your system's privacy settings. Choose another folder or allow access, then retry."
+msgstr "Arroxy डाउनलोड फ़ोल्डर में नहीं लिख पा रहा है। हो सकता है वह केवल-पठनीय हो, किसी लॉक ड्राइव पर हो, या आपके सिस्टम की गोपनीयता सेटिंग्स ने उसे रोका हो। कोई दूसरा फ़ोल्डर चुनें या पहुँच की अनुमति दें, फिर पुनः प्रयास करें।"
+
+msgctxt "errors.ytdlp.parse"
+msgid "Couldn't parse the response from the site. The site may have changed how it serves videos. Arroxy updates its download engine on launch — retry in a few minutes once the fix ships."
+msgstr "साइट से मिले रिस्पॉन्स को पार्स नहीं किया जा सका। हो सकता है साइट ने वीडियो परोसने का तरीका बदल दिया हो। Arroxy लॉन्च होने पर अपना डाउनलोड इंजन अपडेट करता है — कुछ मिनटों में फिक्स आने पर पुनः प्रयास करें।"
+
+msgctxt "errors.ytdlp.postprocessFailure"
+msgid "The download finished, but post-processing (merge / mux / convert) failed. Often this is a transient ffmpeg issue — retry, and if it persists try a different format combination."
+msgstr "डाउनलोड पूरा हो गया, लेकिन post-processing (merge / mux / convert) विफल रहा। अक्सर यह एक अस्थायी ffmpeg समस्या होती है — फिर से कोशिश करें, और अगर समस्या बनी रहे तो कोई दूसरा फॉर्मेट कॉम्बिनेशन आज़माएँ।"
+
+msgctxt "errors.ytdlp.rateLimit"
+msgid "The site is rate-limiting requests from this connection."
+msgstr "साइट इस कनेक्शन से आने वाले अनुरोधों को सीमित कर रही है।"
+
+msgctxt "errors.ytdlp.unavailable"
+msgid "This video is unavailable — it may be private, deleted, or region-locked."
+msgstr "यह वीडियो उपलब्ध नहीं — हो सकता है यह निजी, हटाया गया या क्षेत्र-प्रतिबंधित हो।"
+
+msgctxt "errors.ytdlp.unknown"
+msgid "Download failed. See the raw output below."
+msgstr "डाउनलोड विफल। नीचे raw output देखें।"
+
+msgctxt "errors.ytdlp.unsupportedUrl"
+msgid "Arroxy doesn't support this URL. Try a link from a different site."
+msgstr "Arroxy इस URL को सपोर्ट नहीं करता। किसी दूसरी साइट का लिंक आज़माएँ।"
+
+msgctxt "explore.error.loadBody"
+msgid "Check your connection, then try again."
+msgstr "अपना कनेक्शन जाँचें, फिर दोबारा कोशिश करें।"
+
+msgctxt "explore.error.loadTitle"
+msgid "This page didn't load"
+msgstr "यह पेज लोड नहीं हुआ"
+
+msgctxt "explore.error.openSettings"
+msgid "Open Settings"
+msgstr "सेटिंग्स खोलें"
+
+msgctxt "explore.error.proxyBody"
+msgid "Check the proxy in Settings, then try again."
+msgstr "सेटिंग्स में प्रॉक्सी जाँचें, फिर दोबारा कोशिश करें।"
+
+msgctxt "explore.error.proxyTitle"
+msgid "Explore can't connect through your proxy"
+msgstr "एक्सप्लोर आपके प्रॉक्सी से कनेक्ट नहीं हो पा रहा"
+
+msgctxt "explore.error.retry"
+msgid "Retry"
+msgstr "फिर से कोशिश करें"
+
+msgctxt "explore.linkCallout.body"
+msgid "Right-click any video, playlist or channel link on the page to download it with your active profile, pick another profile, or open the step-by-step flow."
+msgstr "पेज पर किसी भी वीडियो, प्लेलिस्ट या चैनल के लिंक पर राइट-क्लिक करें और सक्रिय प्रोफ़ाइल से डाउनलोड करें, कोई दूसरी प्रोफ़ाइल चुनें या इंटरैक्टिव डाउनलोड खोलें।"
+
+msgctxt "explore.linkCallout.title"
+msgid "Right-click a link to download it"
+msgstr "डाउनलोड करने के लिए लिंक पर राइट-क्लिक करें"
+
+msgctxt "explore.linkMenu.background.album"
+msgid "Download the album in the background"
+msgstr "एल्बम को बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.background.liked"
+msgid "Download your liked videos in the background"
+msgstr "अपने पसंद किए गए वीडियो बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.background.mix"
+msgid "Download the Mix in the background"
+msgstr "मिक्स को बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.background.playlist"
+msgid "Download the playlist in the background"
+msgstr "प्लेलिस्ट को बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.background.uploads"
+msgid "Download the uploads in the background"
+msgstr "अपलोड को बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.background.watchLater"
+msgid "Download Watch later in the background"
+msgstr "“बाद में देखें” को बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "explore.linkMenu.copyLink"
+msgid "Copy link"
+msgstr "लिंक कॉपी करें"
+
+msgctxt "explore.linkMenu.downloadFirst"
+msgid "Download the first {{count}}"
+msgstr "पहले {{count}} डाउनलोड करें"
+
+msgctxt "explore.linkMenu.downloadThisVideo"
+msgid "Download this video · {{profileName}}"
+msgstr "यह वीडियो डाउनलोड करें · {{profileName}}"
+
+msgctxt "explore.linkMenu.downloadWith"
+msgid "Download with"
+msgstr "प्रोफ़ाइल से डाउनलोड"
+
+msgctxt "explore.linkMenu.fromList.album"
+msgid "From this album"
+msgstr "इस एल्बम से"
+
+msgctxt "explore.linkMenu.fromList.liked"
+msgid "From your liked videos"
+msgstr "आपके पसंद किए गए वीडियो से"
+
+msgctxt "explore.linkMenu.fromList.mix"
+msgid "From this Mix"
+msgstr "इस मिक्स से"
+
+msgctxt "explore.linkMenu.fromList.playlist"
+msgid "From this playlist"
+msgstr "इस प्लेलिस्ट से"
+
+msgctxt "explore.linkMenu.fromList.uploads"
+msgid "From this channel’s uploads"
+msgstr "इस चैनल के अपलोड से"
+
+msgctxt "explore.linkMenu.fromList.watchLater"
+msgid "From Watch later"
+msgstr "“बाद में देखें” से"
+
+msgctxt "explore.linkMenu.interactive"
+msgid "Interactive Download…"
+msgstr "इंटरैक्टिव डाउनलोड…"
+
+msgctxt "explore.linkMenu.thisVideoWith"
+msgid "This video with"
+msgstr "यह वीडियो, प्रोफ़ाइल के साथ"
+
+msgctxt "explore.newBadge"
+msgid "New"
+msgstr "नया"
+
+msgctxt "explore.notice.body"
+msgid "Find a video on YouTube or any other site and download it from here — no copying links. Sign in to a site here to download videos that need an account."
+msgstr "YouTube या किसी भी दूसरी साइट पर कोई वीडियो ढूँढें और यहीं से डाउनलोड करें — लिंक कॉपी करने की ज़रूरत नहीं। जिन वीडियो के लिए अकाउंट चाहिए, उन्हें डाउनलोड करने के लिए यहाँ किसी साइट में साइन इन करें।"
+
+msgctxt "explore.notice.continue"
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgctxt "explore.notice.riskBody"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts used with download tools like Arroxy. Use an account you can afford to lose, not your main one."
+msgstr "YouTube जैसी साइटें, Arroxy जैसे डाउनलोड टूल के साथ इस्तेमाल होने वाले अकाउंट को फ़्लैग — और कभी-कभी बैन — कर सकती हैं। ऐसा अकाउंट इस्तेमाल करें जिसे खोने से आपको फ़र्क़ न पड़े, अपना मुख्य अकाउंट नहीं।"
+
+msgctxt "explore.notice.riskTitle"
+msgid "Sign in with a secondary account"
+msgstr "दूसरे अकाउंट से साइन इन करें"
+
+msgctxt "explore.notice.title"
+msgid "Browse the web right inside Arroxy"
+msgstr "वेब ब्राउज़ करें, सीधे Arroxy के अंदर"
+
+msgctxt "explore.nudge.browser"
+msgid "Downloads use your browser's cookies, not your Explore sign-in."
+msgstr "डाउनलोड आपके ब्राउज़र की कुकी का उपयोग करते हैं, एक्सप्लोर साइन-इन का नहीं।"
+
+msgctxt "explore.nudge.file"
+msgid "Downloads use your cookies file, not your Explore sign-in."
+msgstr "डाउनलोड आपकी कुकी फ़ाइल का उपयोग करते हैं, एक्सप्लोर साइन-इन का नहीं।"
+
+msgctxt "explore.nudge.notNow"
+msgid "Not now"
+msgstr "अभी नहीं"
+
+msgctxt "explore.nudge.off"
+msgid "Cookies are off, so downloads don't use your Explore sign-in."
+msgstr "कुकी बंद हैं, इसलिए डाउनलोड आपके एक्सप्लोर साइन-इन का उपयोग नहीं करते।"
+
+msgctxt "explore.nudge.useExplore"
+msgid "Use Explore sign-in"
+msgstr "एक्सप्लोर साइन-इन उपयोग करें"
+
+msgctxt "explore.settings.description"
+msgid "Browse YouTube or any other site inside Arroxy, and sign in for videos that need an account."
+msgstr "Arroxy के अंदर YouTube या किसी भी दूसरी साइट को ब्राउज़ करें और जिन वीडियो के लिए अकाउंट चाहिए उनके लिए साइन इन करें।"
+
+msgctxt "explore.settings.idleUnload"
+msgid "Free memory while away"
+msgstr "दूर रहने पर मेमोरी खाली करें"
+
+msgctxt "explore.settings.idleUnloadDescription"
+msgid "After 5 minutes on another tab, closes the YouTube home or search page. Coming back reloads it, which takes a few seconds."
+msgstr "दूसरे टैब पर 5 मिनट बाद YouTube का होम या खोज पेज बंद कर देता है। वापस आने पर यह फिर से लोड होता है, जिसमें कुछ सेकंड लगते हैं।"
+
+msgctxt "explore.settings.searchEngine"
+msgid "Search engine"
+msgstr "सर्च इंजन"
+
+msgctxt "explore.settings.searchEngineDescription"
+msgid "Where text typed in the address bar is searched. Links open as typed."
+msgstr "पता बार में टाइप किया गया टेक्स्ट कहाँ खोजा जाए। लिंक वैसे ही खुलते हैं जैसे टाइप किए गए हों।"
+
+msgctxt "explore.settings.showTab"
+msgid "Show the Explore tab"
+msgstr "एक्सप्लोर टैब दिखाएँ"
+
+msgctxt "explore.settings.showTabDescription"
+msgid "Turning it off also stops downloads from using your Explore sign-in."
+msgstr "इसे बंद करने पर डाउनलोड भी आपके एक्सप्लोर साइन-इन का उपयोग करना बंद कर देते हैं।"
+
+msgctxt "explore.settings.signOut"
+msgid "Sign out of Explore"
+msgstr "एक्सप्लोर से साइन आउट करें"
+
+msgctxt "explore.settings.signOutConfirm"
+msgid "Sign out"
+msgstr "साइन आउट"
+
+msgctxt "explore.settings.signOutConfirmBody"
+msgid "This clears your sign-ins and browsing data in Explore, on every site. Downloads that need an account will fail until you sign in again."
+msgstr "इससे एक्सप्लोर में सभी साइटों पर आपके साइन-इन और ब्राउज़िंग डेटा साफ़ हो जाएँगे। जिन डाउनलोड के लिए अकाउंट चाहिए, वे दोबारा साइन इन करने तक विफल रहेंगे।"
+
+msgctxt "explore.settings.signOutConfirmTitle"
+msgid "Sign out of Explore?"
+msgstr "एक्सप्लोर से साइन आउट करें?"
+
+msgctxt "explore.settings.signOutDescription"
+msgid "Clears your sign-ins and browsing data in Explore, on every site."
+msgstr "एक्सप्लोर में सभी साइटों पर आपके साइन-इन और ब्राउज़िंग डेटा साफ़ करता है।"
+
+msgctxt "explore.settings.title"
+msgid "Explore"
+msgstr "एक्सप्लोर"
+
+msgctxt "explore.tabLabel"
+msgid "Explore"
+msgstr "एक्सप्लोर"
+
+msgctxt "explore.toolbar.adBlock.accountNote"
+msgid "YouTube may push back on ad blockers for signed-in accounts."
+msgstr "साइन इन किए हुए अकाउंट के लिए YouTube ऐड ब्लॉकर का विरोध कर सकता है।"
+
+msgctxt "explore.toolbar.adBlock.aria"
+msgid "Ad blocker"
+msgstr "ऐड ब्लॉकर"
+
+msgctxt "explore.toolbar.adBlock.off"
+msgid "Ad blocker: off — click to turn on"
+msgstr "ऐड ब्लॉकर: बंद — चालू करने के लिए क्लिक करें"
+
+msgctxt "explore.toolbar.adBlock.on"
+msgid "Ad blocker: on — click to turn off"
+msgstr "ऐड ब्लॉकर: चालू — बंद करने के लिए क्लिक करें"
+
+msgctxt "explore.toolbar.adBlock.starting"
+msgid "Ad blocker: starting — click to turn off"
+msgstr "ऐड ब्लॉकर: शुरू हो रहा है — बंद करने के लिए क्लिक करें"
+
+msgctxt "explore.toolbar.adBlock.unavailable"
+msgid "Ad blocker: unavailable, its filter lists couldn't be downloaded — click to turn off"
+msgstr "ऐड ब्लॉकर: उपलब्ध नहीं, इसकी फ़िल्टर सूचियाँ डाउनलोड नहीं हो सकीं — बंद करने के लिए क्लिक करें"
+
+msgctxt "explore.toolbar.addressAria"
+msgid "Address"
+msgstr "पता"
+
+msgctxt "explore.toolbar.addressPlaceholder"
+msgid "Search {{engine}} or open any site (Vimeo, Instagram…)"
+msgstr "{{engine}} पर खोजें या कोई भी साइट खोलें (Vimeo, Instagram…)"
+
+msgctxt "explore.toolbar.aria"
+msgid "Explore browser controls"
+msgstr "एक्सप्लोर ब्राउज़र नियंत्रण"
+
+msgctxt "explore.toolbar.back"
+msgid "Back"
+msgstr "वापस"
+
+msgctxt "explore.toolbar.compactLayout"
+msgid "Compact layout"
+msgstr "कॉम्पैक्ट लेआउट"
+
+msgctxt "explore.toolbar.download"
+msgid "Download"
+msgstr "डाउनलोड"
+
+msgctxt "explore.toolbar.downloadWithProfile"
+msgid "Download · {{profileName}}"
+msgstr "डाउनलोड · {{profileName}}"
+
+msgctxt "explore.toolbar.forward"
+msgid "Forward"
+msgstr "आगे"
+
+msgctxt "explore.toolbar.fullLayout"
+msgid "Show full layout"
+msgstr "पूरा लेआउट दिखाएँ"
+
+msgctxt "explore.toolbar.grabUnavailable"
+msgid "Open a video, playlist, or channel to download it"
+msgstr "डाउनलोड करने के लिए कोई वीडियो, प्लेलिस्ट या चैनल खोलें"
+
+msgctxt "explore.toolbar.home"
+msgid "YouTube home"
+msgstr "YouTube होम"
+
+msgctxt "explore.toolbar.interactiveHint"
+msgid "Interactive Download: choose format, subtitles and more…"
+msgstr "इंटरैक्टिव डाउनलोड: फ़ॉर्मैट, उपशीर्षक वगैरह चुनें…"
+
+msgctxt "explore.toolbar.refusedHint"
+msgid "Explore can't open that address."
+msgstr "एक्सप्लोर उस पते को नहीं खोल सकता।"
+
+msgctxt "explore.toolbar.reload"
+msgid "Reload"
+msgstr "रीलोड करें"
+
+msgctxt "explore.toolbar.searchTooLong"
+msgid "That search is too long."
+msgstr "वह खोज बहुत लंबी है।"
+
+msgctxt "explore.toolbar.thisVideo"
+msgid "This video"
+msgstr "यह वीडियो"
+
+msgctxt "explore.toolbar.thisVideoHint"
+msgid "Download just this video with {{profileName}}"
+msgstr "केवल यह वीडियो {{profileName}} के साथ डाउनलोड करें"
+
+msgctxt "explore.toolbar.zoom.hint"
+msgid "Page zoom: {{percent}}%"
+msgstr "पेज ज़ूम: {{percent}}%"
+
+msgctxt "explore.toolbar.zoom.in"
+msgid "Zoom in"
+msgstr "ज़ूम इन"
+
+msgctxt "explore.toolbar.zoom.label"
+msgid "Page zoom"
+msgstr "पेज ज़ूम"
+
+msgctxt "explore.toolbar.zoom.out"
+msgid "Zoom out"
+msgstr "ज़ूम आउट"
+
+msgctxt "explore.toolbar.zoom.percent"
+msgid "Zoom percent"
+msgstr "ज़ूम प्रतिशत"
+
+msgctxt "explore.toolbar.zoom.reset"
+msgid "Reset zoom to 100%"
+msgstr "ज़ूम को 100% पर रीसेट करें"
+
+msgctxt "filenameTemplate.description"
+msgid "Choose how downloaded files are named. Click a token to insert it. Use / to sort downloads into folders."
+msgstr "चुनें कि डाउनलोड की गई फ़ाइलों के नाम कैसे रखे जाएँ। जोड़ने के लिए किसी टोकन पर क्लिक करें। डाउनलोड को फ़ोल्डरों में बाँटने के लिए / का उपयोग करें।"
+
+msgctxt "filenameTemplate.error.empty"
+msgid "Enter a filename template."
+msgstr "फ़ाइल नाम टेम्पलेट दर्ज करें।"
+
+msgctxt "filenameTemplate.error.empty-segment"
+msgid "Remove the extra / — every folder needs a name."
+msgstr "अतिरिक्त / हटाएँ — हर फ़ोल्डर का एक नाम होना चाहिए।"
+
+msgctxt "filenameTemplate.error.forbidden-char"
+msgid "Remove characters that aren't allowed in filenames: \\ : * ? \" < > |"
+msgstr "फ़ाइल नामों में अनुमति न रखने वाले वर्ण हटाएँ: \\ : * ? \" < > |"
+
+msgctxt "filenameTemplate.error.invalid-segment"
+msgid "That folder name isn't allowed. Avoid . and .. and reserved names like CON."
+msgstr "यह फ़ोल्डर नाम अनुमत नहीं है। . और .. तथा CON जैसे आरक्षित नामों से बचें।"
+
+msgctxt "filenameTemplate.error.no-unique-token"
+msgid "Add {title} or {id} to the filename so each download gets its own name."
+msgstr "फ़ाइल नाम में {title} या {id} जोड़ें ताकि हर डाउनलोड का अपना नाम हो।"
+
+msgctxt "filenameTemplate.error.resolution-in-dir"
+msgid "{resolution} can't name a folder — the quality isn't known until the download starts."
+msgstr "{resolution} किसी फ़ोल्डर का नाम नहीं बन सकता — गुणवत्ता डाउनलोड शुरू होने पर ही पता चलती है।"
+
+msgctxt "filenameTemplate.error.stray-brace"
+msgid "Unmatched { or } — wrap tokens like {title}."
+msgstr "बिना जोड़ी की { या } — टोकन {title} की तरह लिखें।"
+
+msgctxt "filenameTemplate.error.too-long"
+msgid "Template is too long."
+msgstr "टेम्पलेट बहुत लंबा है।"
+
+msgctxt "filenameTemplate.error.unknown-token"
+msgid "Unknown token {{token}}."
+msgstr "अज्ञात टोकन {{token}}।"
+
+msgctxt "filenameTemplate.idEndingWarning"
+msgid "End the name with [{id}] so Arroxy can detect already-downloaded playlist items and generate .m3u playlists."
+msgstr "नाम का अंत [{id}] पर करें, ताकि Arroxy पहले से डाउनलोड किए गए प्लेलिस्ट आइटम पहचान सके और .m3u प्लेलिस्ट बना सके।"
+
+msgctxt "filenameTemplate.label"
+msgid "Filename template"
+msgstr "फ़ाइल नाम टेम्पलेट"
+
+msgctxt "filenameTemplate.m3uDisabledIdEnding"
+msgid "Unavailable because your filename template either doesn't end with [{id}] or sorts downloads into folders."
+msgstr "उपलब्ध नहीं है, क्योंकि आपके फ़ाइल नाम टेम्पलेट का अंत [{id}] पर नहीं होता या वह डाउनलोड को फ़ोल्डरों में बाँटता है।"
+
+msgctxt "filenameTemplate.previewPlaylist"
+msgid "In a playlist"
+msgstr "प्लेलिस्ट में"
+
+msgctxt "filenameTemplate.previewSingle"
+msgid "Single video"
+msgstr "एकल वीडियो"
+
+msgctxt "filenameTemplate.profileOverrideDescription"
+msgid "Leave empty to inherit the global template."
+msgstr "वैश्विक टेम्पलेट अपनाने के लिए इसे खाली छोड़ें।"
+
+msgctxt "filenameTemplate.profileOverrideLabel"
+msgid "Filename template"
+msgstr "फ़ाइल नाम टेम्पलेट"
+
+msgctxt "fileType.auto"
+msgid "Auto"
+msgstr "स्वतः"
+
+msgctxt "fileType.autoValue"
+msgid "Auto (.{{ext}})"
+msgstr "स्वतः (.{{ext}})"
+
+msgctxt "fileType.description.auto"
+msgid "The picked streams decide the file type."
+msgstr "चुनी गई स्ट्रीम तय करती हैं कि फ़ाइल किस प्रकार की होगी।"
+
+msgctxt "fileType.description.mkv"
+msgid "Holds any codec. Some TVs and phones can't open it."
+msgstr "कोई भी कोडेक रख सकता है। कुछ टीवी और फ़ोन इसे नहीं खोल पाते।"
+
+msgctxt "fileType.description.mp4"
+msgid "Plays almost everywhere. VP9 in an MP4 won't play video in QuickTime."
+msgstr "लगभग हर जगह चलता है। MP4 में VP9 QuickTime में वीडियो नहीं चलाएगा।"
+
+msgctxt "fileType.description.webm"
+msgid "Open format for browsers. Holds only VP9 or AV1 with Opus."
+msgstr "ब्राउज़र के लिए खुला फ़ॉर्मैट। इसमें Opus के साथ केवल VP9 या AV1 रह सकता है।"
+
+msgctxt "fileType.mkv"
+msgid "MKV"
+msgstr "MKV"
+
+msgctxt "fileType.mp4"
+msgid "MP4"
+msgstr "MP4"
+
+msgctxt "fileType.mp4CaveatAv1"
+msgid "AV1 in an MP4 needs a recent Mac to play in QuickTime. H.264 plays everywhere."
+msgstr "MP4 में AV1 को QuickTime में चलाने के लिए नया Mac चाहिए। H.264 हर जगह चलता है।"
+
+msgctxt "fileType.mp4CaveatVp9"
+msgid "VP9 in an MP4 won't play video in QuickTime. H.264 plays everywhere."
+msgstr "MP4 में VP9 QuickTime में वीडियो नहीं चलाएगा। H.264 हर जगह चलता है।"
+
+msgctxt "fileType.profileMark"
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgctxt "fileType.smartTvNoWebm"
+msgid "WebM isn't offered with Smart TV: it can't hold H.264."
+msgstr "स्मार्ट TV के साथ WebM उपलब्ध नहीं है: इसमें H.264 नहीं रह सकता।"
+
+msgctxt "fileType.webm"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "fileType.webmBlocked"
+msgid "WebM can't hold {{codec}}. Choose MKV or MP4."
+msgstr "WebM में {{codec}} नहीं रह सकता। MKV या MP4 चुनें।"
+
+msgctxt "formatLabel.audioFallback"
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgctxt "formatLabel.audioOnlyDot"
+msgid "Audio only · {{audio}}"
+msgstr "केवल ऑडियो · {{audio}}"
+
+msgctxt "formatLabel.videoDot"
+msgid "{{resolution}} · {{audio}}"
+msgstr "{{resolution}} · {{audio}}"
+
+msgctxt "hdrPreference.auto"
+msgid "Auto"
+msgstr "स्वतः"
+
+msgctxt "hdrPreference.description"
+msgid "Auto picks HDR when this screen can show it, otherwise SDR. HDR looks washed out on regular screens."
+msgstr "स्वतः विकल्प तब HDR चुनता है जब यह स्क्रीन उसे दिखा सके, वरना SDR। सामान्य स्क्रीन पर HDR फीका दिखता है।"
+
+msgctxt "hdrPreference.hdr"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "hdrPreference.label"
+msgid "HDR video"
+msgstr "HDR वीडियो"
+
+msgctxt "hdrPreference.sdr"
+msgid "SDR"
+msgstr "SDR"
+
+msgctxt "language.label"
+msgid "Language"
+msgstr "भाषा"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.exploreSignInRetrying_one"
+msgid "Signed in with Explore — retrying 1 link"
+msgstr "एक्सप्लोर से साइन इन हो गया — 1 लिंक फिर आज़माया जा रहा है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.exploreSignInRetrying_other"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "एक्सप्लोर से साइन इन हो गया — {{count}} लिंक फिर आज़माए जा रहे हैं"
+
+msgctxt "notifications.exploreSignOutFailed"
+msgid "Could not sign out of Explore. Try again."
+msgstr "एक्सप्लोर से साइन आउट नहीं हो सका। फिर से कोशिश करें।"
+
+msgctxt "notifications.filenameFolderTooDeep"
+msgid "This folder is too deep for your system. The download may still fail — pick a shorter folder."
+msgstr "यह फ़ोल्डर आपके सिस्टम के लिए बहुत गहरा है। डाउनलोड फिर भी विफल हो सकता है — छोटा फ़ोल्डर चुनें।"
+
+msgctxt "notifications.filenameTemplateCannotFit"
+msgid "This video's name can't fit every part of your template, so the default name was used."
+msgstr "इस वीडियो का नाम आपके टेम्पलेट के हर हिस्से में नहीं समाता, इसलिए डिफ़ॉल्ट नाम उपयोग किया गया।"
+
+msgctxt "notifications.folderSelectFailed"
+msgid "Could not open the folder picker."
+msgstr "फ़ोल्डर चयनकर्ता नहीं खोला जा सका।"
+
+msgctxt "notifications.hotkey.alreadyQueued"
+msgid "Already in the queue — no copy added"
+msgstr "पहले से कतार में है — कोई कॉपी नहीं जोड़ी गई"
+
+msgctxt "notifications.hotkey.cookiesSetup"
+msgid "Finish setting up cookies in Arroxy, then try again"
+msgstr "Arroxy में कुकी सेटअप पूरा करें, फिर दोबारा कोशिश करें"
+
+msgctxt "notifications.hotkey.invalidClipboard"
+msgid "No link on your clipboard — copy one first"
+msgstr "क्लिपबोर्ड में कोई लिंक नहीं है — पहले एक कॉपी करें"
+
+msgctxt "notifications.hotkey.multipleUrls"
+msgid "Multiple links copied — use Bulk URLs in Arroxy"
+msgstr "कई लिंक कॉपी हो गए हैं — Arroxy में “बल्क URLs” का उपयोग करें"
+
+msgctxt "notifications.hotkey.needsReview"
+msgid "That link needs your choice — see Downloads in Arroxy"
+msgstr "इस लिंक के लिए आपका चुनाव चाहिए — Arroxy में डाउनलोड देखें"
+
+msgctxt "notifications.hotkey.queued"
+msgid "Download queued from clipboard"
+msgstr "क्लिपबोर्ड से डाउनलोड जोड़ा गया"
+
+msgctxt "notifications.hotkey.submissionFailed"
+msgid "Could not add that link — try again in Arroxy"
+msgstr "वह लिंक जोड़ा नहीं जा सका — Arroxy में फिर से कोशिश करें"
+
+msgctxt "notifications.playlistFolderRejected"
+msgid "That folder can't be used for this playlist."
+msgstr "यह फ़ोल्डर इस प्लेलिस्ट के लिए उपयोग नहीं किया जा सकता।"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.queue.skippedAlreadyQueued_one"
+msgid "{{count}} video is already in the queue — skipped"
+msgstr "{{count}} वीडियो पहले से कतार में है — छोड़ दिया गया"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.queue.skippedAlreadyQueued_other"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "{{count}} वीडियो पहले से कतार में हैं — छोड़ दिए गए"
+
+msgctxt "notifications.quickDownload.added"
+msgid "Added: {{title}}"
+msgstr "जोड़ा गया: {{title}}"
+
+msgctxt "notifications.quickDownload.alreadyQueued"
+msgid "Already in the queue"
+msgstr "पहले से कतार में है"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.batchAdded_one"
+msgid "Added {{count}} link to Downloads"
+msgstr "डाउनलोड में {{count}} लिंक जोड़ा गया"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.batchAdded_other"
+msgid "Added {{count}} links to Downloads"
+msgstr "डाउनलोड में {{count}} लिंक जोड़े गए"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_one"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} पहले से कतार में है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_other"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} पहले से कतार में हैं"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.batchNoneAdded_one"
+msgid "{{count}} link couldn't be added"
+msgstr "{{count}} लिंक जोड़ा नहीं जा सका"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.batchNoneAdded_other"
+msgid "{{count}} links couldn't be added"
+msgstr "{{count}} लिंक जोड़े नहीं जा सके"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.batchNotAdded_one"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} जोड़ा नहीं जा सका"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.batchNotAdded_other"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} जोड़े नहीं जा सके"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.chooseFromList_one"
+msgid "{{count}} video in this list — choose what to download"
+msgstr "इस सूची में {{count}} वीडियो — चुनें कि क्या डाउनलोड करना है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.chooseFromList_other"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "इस सूची में {{count}} वीडियो — चुनें कि क्या डाउनलोड करना है"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "notifications.quickDownload.chooseHowMany_one"
+msgid "{{count}}+ video — choose how many"
+msgstr "{{count}}+ वीडियो — कितने लेने हैं, चुनें"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "notifications.quickDownload.chooseHowMany_other"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ वीडियो — कितने लेने हैं, चुनें"
+
+msgctxt "notifications.quickDownload.failed"
+msgid "Couldn't prepare {{title}}"
+msgstr "{{title}} तैयार नहीं हो सका"
+
+msgctxt "notifications.quickDownload.notAdded"
+msgid "Couldn't add that link — try again"
+msgstr "वह लिंक नहीं जोड़ा जा सका — फिर कोशिश करें"
+
+msgctxt "notifications.quickDownload.view"
+msgid "View"
+msgstr "देखें"
+
+msgctxt "notifications.settingsSaveFailed"
+msgid "Could not save your settings."
+msgstr "आपकी सेटिंग्स सहेजी नहीं जा सकीं।"
+
+msgctxt "notifications.shellActionFailed"
+msgid "Could not open that."
+msgstr "उसे खोला नहीं जा सका।"
+
+msgctxt "notifications.warmupFailed"
+msgid "Setup did not finish. Some downloads may fail until it does."
+msgstr "सेटअप पूरा नहीं हुआ। पूरा होने तक कुछ डाउनलोड विफल हो सकते हैं।"
+
+msgctxt "playlistPresets.audioFormat.best"
+msgid "Audio (best)"
+msgstr "ऑडियो (सर्वश्रेष्ठ)"
+
+msgctxt "playlistPresets.audioFormat.m4a"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "playlistPresets.audioFormat.mp3"
+msgid "MP3"
+msgstr "MP3"
+
+msgctxt "playlistPresets.audioFormat.opus"
+msgid "Opus"
+msgstr "Opus"
+
+msgctxt "playlistPresets.audioFormatBitrate"
+msgid "Audio ({{format}} {{kbps}}K)"
+msgstr "ऑडियो ({{format}} {{kbps}}K)"
+
+msgctxt "playlistPresets.audioFormatDesc.best"
+msgid "Native best audio, no re-encode"
+msgstr "सर्वश्रेष्ठ मूल ऑडियो, फिर से encode नहीं"
+
+msgctxt "playlistPresets.audioFormatDesc.m4a"
+msgid "Convert to M4A (AAC)"
+msgstr "M4A (AAC) में बदलें"
+
+msgctxt "playlistPresets.audioFormatDesc.mp3"
+msgid "Convert to MP3"
+msgstr "MP3 में बदलें"
+
+msgctxt "playlistPresets.audioFormatDesc.opus"
+msgid "Convert to Opus"
+msgstr "Opus में बदलें"
+
+msgctxt "playlistPresets.mp4Cap"
+msgid "H.264 above 1080p is not available on YouTube — capped to 1080p automatically"
+msgstr "YouTube पर 1080p से ऊपर H.264 उपलब्ध नहीं है — अपने-आप 1080p तक सीमित"
+
+msgctxt "playlistPresets.subtitles.deliveryHeading"
+msgid "Save as"
+msgstr "इस रूप में सहेजें"
+
+msgctxt "playlistPresets.subtitles.deliveryLoose"
+msgid "Directly in the save folder"
+msgstr "सीधे सहेजने वाले फ़ोल्डर में"
+
+msgctxt "playlistPresets.subtitles.languages"
+msgid "Languages"
+msgstr "भाषाएँ"
+
+msgctxt "playlistPresets.subtitles.languagesRequired"
+msgid "Choose at least one language to continue."
+msgstr "जारी रखने के लिए कम से कम एक भाषा चुनें।"
+
+msgctxt "playlistPresets.subtitles.note"
+msgid "Only subtitle files are saved for each video — no video or audio is downloaded."
+msgstr "हर वीडियो के लिए केवल उपशीर्षक फ़ाइलें सहेजी जाती हैं — कोई वीडियो या ऑडियो डाउनलोड नहीं होता।"
+
+msgctxt "playlistPresets.subtitles.source"
+msgid "Source"
+msgstr "स्रोत"
+
+msgctxt "playlistPresets.tier.1080"
+msgid "Up to 1080p"
+msgstr "1080p तक"
+
+msgctxt "playlistPresets.tier.144"
+msgid "Up to 144p"
+msgstr "144p तक"
+
+msgctxt "playlistPresets.tier.1440"
+msgid "Up to 1440p"
+msgstr "1440p तक"
+
+msgctxt "playlistPresets.tier.2160"
+msgid "Up to 4K"
+msgstr "4K तक"
+
+msgctxt "playlistPresets.tier.240"
+msgid "Up to 240p"
+msgstr "240p तक"
+
+msgctxt "playlistPresets.tier.360"
+msgid "Up to 360p"
+msgstr "360p तक"
+
+msgctxt "playlistPresets.tier.480"
+msgid "Up to 480p"
+msgstr "480p तक"
+
+msgctxt "playlistPresets.tier.720"
+msgid "Up to 720p"
+msgstr "720p तक"
+
+msgctxt "playlistPresets.tier.best"
+msgid "Best quality"
+msgstr "सर्वश्रेष्ठ गुणवत्ता"
+
+msgctxt "playlistPresets.tierDesc.1080"
+msgid "Capped at 1080p, falls back to lower per item"
+msgstr "1080p तक सीमित, हर आइटम पर ज़रूरत हो तो कम"
+
+msgctxt "playlistPresets.tierDesc.144"
+msgid "Smallest possible files"
+msgstr "सबसे छोटी संभावित फ़ाइलें"
+
+msgctxt "playlistPresets.tierDesc.1440"
+msgid "Capped at 2K, falls back to lower per item"
+msgstr "2K तक सीमित, हर आइटम पर ज़रूरत हो तो कम"
+
+msgctxt "playlistPresets.tierDesc.2160"
+msgid "Capped at 2160p, falls back to lower per item"
+msgstr "2160p तक सीमित, हर आइटम पर ज़रूरत हो तो कम"
+
+msgctxt "playlistPresets.tierDesc.240"
+msgid "Very small files, low quality"
+msgstr "बहुत छोटी फ़ाइलें, कम गुणवत्ता"
+
+msgctxt "playlistPresets.tierDesc.360"
+msgid "Small files for tight bandwidth"
+msgstr "कम बैंडविड्थ के लिए छोटी फ़ाइलें"
+
+msgctxt "playlistPresets.tierDesc.480"
+msgid "Low bandwidth"
+msgstr "कम बैंडविड्थ"
+
+msgctxt "playlistPresets.tierDesc.720"
+msgid "Smaller files, broad compatibility"
+msgstr "छोटी फ़ाइलें, व्यापक संगतता"
+
+msgctxt "playlistPresets.tierDesc.best"
+msgid "Highest available video + audio per item"
+msgstr "हर आइटम के लिए सर्वश्रेष्ठ वीडियो + ऑडियो"
+
+msgctxt "playlistPresets.type.audio"
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgctxt "playlistPresets.type.subtitles"
+msgid "Subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "playlistPresets.type.video"
+msgid "Video"
+msgstr "वीडियो"
+
+msgctxt "playlistPresets.videoFormat.best"
+msgid "Best native"
+msgstr "सर्वश्रेष्ठ मूल (Native)"
+
+msgctxt "playlistPresets.videoFormat.mp4"
+msgid "Smart TV H.264 MP4"
+msgstr "स्मार्ट TV H.264 MP4"
+
+msgctxt "playlistPresets.videoFormatDesc.best"
+msgid "Best available container and codecs per item"
+msgstr "हर आइटम के लिए उपलब्ध उच्चतम कोडेक"
+
+msgctxt "playlistPresets.videoFormatDesc.mp4"
+msgid "Prefer H.264 video + AAC audio in MP4 when possible"
+msgstr "H.264 + AAC प्राथमिक, MP4 कंटेनर · सर्वोत्तम प्रयास"
+
+msgctxt "queue.artifact.companion"
+msgid "Companion"
+msgstr "सहायक फ़ाइल"
+
+msgctxt "queue.artifact.description"
+msgid "Description"
+msgstr "विवरण"
+
+msgctxt "queue.artifact.media"
+msgid "Media"
+msgstr "मीडिया"
+
+msgctxt "queue.artifact.missing"
+msgid "Missing"
+msgstr "गुम"
+
+msgctxt "queue.artifact.subtitle"
+msgid "Subtitle"
+msgstr "उपशीर्षक"
+
+msgctxt "queue.artifact.thumbnail"
+msgid "Thumbnail"
+msgstr "थंबनेल"
+
+msgctxt "queue.artifact.unknown"
+msgid "Artifact"
+msgstr "फ़ाइल"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "queue.attentionBadge_one"
+msgid "{{count}} download needs your attention"
+msgstr "{{count}} डाउनलोड को आपके ध्यान की ज़रूरत है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "queue.attentionBadge_other"
+msgid "{{count}} downloads need your attention"
+msgstr "{{count}} डाउनलोड को आपके ध्यान की ज़रूरत है"
+
+msgctxt "queue.autoRemoveCompleted.hint"
+msgid "Remove each download from the list a few seconds after it finishes. Files stay in your folder."
+msgstr "हर डाउनलोड को पूरी होने के कुछ सेकंड बाद सूची से हटा देता है। फ़ाइलें आपके फ़ोल्डर में रहती हैं।"
+
+msgctxt "queue.autoRemoveCompleted.label"
+msgid "Auto-clear done"
+msgstr "पूरी होने पर साफ़ करें"
+
+msgctxt "queue.cancelAllTitle"
+msgid "Cancel all active and pending downloads"
+msgstr "सभी सक्रिय और प्रतीक्षारत डाउनलोड रद्द करें"
+
+msgctxt "queue.choice.all"
+msgid "All videos"
+msgstr "सभी वीडियो"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "queue.choice.cappedBody_one"
+msgid "More than {{count}} video in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "इस प्लेलिस्ट में {{count}} से ज़्यादा वीडियो हैं। सभी डाउनलोड करें, पहले {{count}}, या समीक्षा में चुनें।"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "queue.choice.cappedBody_other"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "इस प्लेलिस्ट में {{count}} से ज़्यादा वीडियो हैं। सभी डाउनलोड करें, पहले {{count}}, या समीक्षा में चुनें।"
+
+msgctxt "queue.choice.first"
+msgid "First {{count}}"
+msgstr "पहले {{count}}"
+
+msgctxt "queue.choice.list.album"
+msgid "The album"
+msgstr "एल्बम"
+
+msgctxt "queue.choice.list.liked"
+msgid "Liked videos"
+msgstr "पसंद किए गए वीडियो"
+
+msgctxt "queue.choice.list.mix"
+msgid "The Mix"
+msgstr "मिक्स"
+
+msgctxt "queue.choice.list.playlist"
+msgid "The playlist"
+msgstr "प्लेलिस्ट"
+
+msgctxt "queue.choice.list.uploads"
+msgid "All the uploads"
+msgstr "सारे अपलोड"
+
+msgctxt "queue.choice.list.watchLater"
+msgid "Watch later"
+msgstr "“बाद में देखें”"
+
+msgctxt "queue.choice.pick"
+msgid "Pick from it…"
+msgstr "उसमें से चुनें…"
+
+msgctxt "queue.choice.review"
+msgid "Review"
+msgstr "समीक्षा"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "queue.choice.uncappedBody_one"
+msgid "This link is a list of {{count}} video. Download it, or pick in a review."
+msgstr "यह लिंक {{count}} वीडियो की सूची है। इसे डाउनलोड करें, या समीक्षा में चुनें।"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "queue.choice.uncappedBody_other"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "यह लिंक {{count}} वीडियो की सूची है। सभी डाउनलोड करें, या समीक्षा में चुनें।"
+
+msgctxt "queue.choice.video"
+msgid "This video"
+msgstr "यह वीडियो"
+
+msgctxt "queue.choice.videoOrList.album"
+msgid "This link is a video in an album. Download just the video, or the album?"
+msgstr "यह लिंक किसी एल्बम के एक वीडियो का है। केवल वीडियो डाउनलोड करें, या पूरा एल्बम?"
+
+msgctxt "queue.choice.videoOrList.liked"
+msgid "This link is a video in your liked videos. Download just the video, or all your liked videos?"
+msgstr "यह लिंक आपके पसंद किए गए वीडियो में से एक का है। केवल वीडियो डाउनलोड करें, या आपके सारे पसंद किए गए वीडियो?"
+
+msgctxt "queue.choice.videoOrList.mix"
+msgid "This link is a video in a Mix. Download just the video, or the Mix?"
+msgstr "यह लिंक किसी मिक्स के एक वीडियो का है। केवल वीडियो डाउनलोड करें, या पूरा मिक्स?"
+
+msgctxt "queue.choice.videoOrList.playlist"
+msgid "This link is a video in a playlist. Download just the video, or the playlist?"
+msgstr "यह लिंक किसी प्लेलिस्ट के एक वीडियो का है। केवल वीडियो डाउनलोड करें, या पूरी प्लेलिस्ट?"
+
+msgctxt "queue.choice.videoOrList.uploads"
+msgid "This link is a video in a channel's uploads. Download just the video, or all the uploads?"
+msgstr "यह लिंक किसी चैनल के अपलोड में से एक वीडियो का है। केवल वीडियो डाउनलोड करें, या सारे अपलोड?"
+
+msgctxt "queue.choice.videoOrList.watchLater"
+msgid "This link is a video in your Watch later list. Download just the video, or the whole list?"
+msgstr "यह लिंक आपकी “बाद में देखें” सूची के एक वीडियो का है। केवल वीडियो डाउनलोड करें, या पूरी सूची?"
+
+msgctxt "queue.clearTitle"
+msgid "Clear completed downloads"
+msgstr "पूरी हुई डाउनलोड हटाएँ"
+
+msgctxt "queue.empty"
+msgid "Queued downloads will appear here"
+msgstr "कतार में जोड़े गए डाउनलोड यहाँ दिखाई देंगे"
+
+msgctxt "queue.filterAll"
+msgid "All"
+msgstr "सभी"
+
+msgctxt "queue.filtersLabel"
+msgid "Queue status filters"
+msgstr "क्यू स्थिति फ़िल्टर"
+
+msgctxt "queue.globalActionsLabel"
+msgid "All items"
+msgstr "सभी आइटम"
+
+msgctxt "queue.header"
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgctxt "queue.item.audioKept"
+msgid "Sound not removed"
+msgstr "आवाज़ नहीं हटाई गई"
+
+msgctxt "queue.item.audioKeptSubtitlesFailed"
+msgid "Sound not removed · some subtitles failed"
+msgstr "आवाज़ नहीं हटाई गई · कुछ सबटाइटल विफल"
+
+msgctxt "queue.item.cancel"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "queue.item.defaultError"
+msgid "Download failed"
+msgstr "डाउनलोड विफल"
+
+msgctxt "queue.item.openDestinationFolder"
+msgid "Open destination folder"
+msgstr "गंतव्य फ़ोल्डर खोलें"
+
+msgctxt "queue.item.pause"
+msgid "Pause"
+msgstr "रोकें"
+
+msgctxt "queue.item.pendingOnly"
+msgid "Pending only"
+msgstr "केवल लंबित"
+
+msgctxt "queue.item.pullNow"
+msgid "Pull now — skip the queue"
+msgstr "अभी डाउनलोड — क्यू छोड़ें"
+
+msgctxt "queue.item.qualityLimited"
+msgid "Limited to {{height}}p"
+msgstr "{{height}}p तक सीमित"
+
+msgctxt "queue.item.qualityLimitedSubtitlesFailed"
+msgid "Limited to {{height}}p · some subtitles failed"
+msgstr "{{height}}p तक सीमित · कुछ सबटाइटल विफल"
+
+msgctxt "queue.item.remove"
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgctxt "queue.item.resume"
+msgid "Resume"
+msgstr "फिर से शुरू"
+
+msgctxt "queue.item.retry"
+msgid "Retry"
+msgstr "फिर से कोशिश करें"
+
+msgctxt "queue.item.retryingSoon"
+msgid "retrying automatically (attempt {{attempt}})"
+msgstr "अपने आप दोबारा कोशिश हो रही है (प्रयास {{attempt}})"
+
+msgctxt "queue.item.setLocation"
+msgid "Set location"
+msgstr "स्थान सेट करें"
+
+msgctxt "queue.item.setLocationHint"
+msgid "Select pending items to set location."
+msgstr "स्थान सेट करने के लिए लंबित आइटम चुनें।"
+
+msgctxt "queue.item.statusCancelled"
+msgid "Cancelled"
+msgstr "रद्द"
+
+msgctxt "queue.item.statusDone"
+msgid "Done"
+msgstr "पूरा"
+
+msgctxt "queue.item.statusError"
+msgid "Error"
+msgstr "त्रुटि"
+
+msgctxt "queue.item.statusHeld"
+msgid "Held"
+msgstr "रोका गया"
+
+msgctxt "queue.item.statusNeedsChoice"
+msgid "Needs your choice"
+msgstr "आपका चुनाव चाहिए"
+
+msgctxt "queue.item.statusPaused"
+msgid "Paused"
+msgstr "रुका हुआ"
+
+msgctxt "queue.item.statusPending"
+msgid "Waiting"
+msgstr "प्रतीक्षा में"
+
+msgctxt "queue.item.statusProbing"
+msgid "Fetching details"
+msgstr "विवरण लाए जा रहे हैं"
+
+msgctxt "queue.item.statusRunning"
+msgid "Downloading"
+msgstr "डाउनलोड हो रहा है"
+
+msgctxt "queue.item.subtitleLanguagesMissing"
+msgid "No subtitles in {{languages}}"
+msgstr "{{languages}} में उपशीर्षक नहीं"
+
+msgctxt "queue.item.waitingForSite"
+msgid "Waits for {{site}} until {{time}}"
+msgstr "{{time}} तक {{site}} के लिए रुका है"
+
+msgctxt "queue.item.waitingHint"
+msgid "{{site}} is rate-limiting this connection. Arroxy fetches this link's details after {{time}}, so the limit can clear."
+msgstr "{{site}} इस कनेक्शन के अनुरोधों को सीमित कर रहा है। सीमा हटने का मौका देने के लिए Arroxy इस लिंक का ब्योरा {{time}} के बाद लाएगा।"
+
+msgctxt "queue.listOffer.dismiss"
+msgid "Dismiss"
+msgstr "बंद करें"
+
+msgctxt "queue.listOffer.from.album"
+msgid "From an album"
+msgstr "किसी एल्बम से"
+
+msgctxt "queue.listOffer.from.liked"
+msgid "From your liked videos"
+msgstr "आपके पसंद किए गए वीडियो से"
+
+msgctxt "queue.listOffer.from.mix"
+msgid "From a Mix"
+msgstr "किसी मिक्स से"
+
+msgctxt "queue.listOffer.from.playlist"
+msgid "From a playlist"
+msgstr "किसी प्लेलिस्ट से"
+
+msgctxt "queue.listOffer.from.uploads"
+msgid "From a channel's uploads"
+msgstr "किसी चैनल के अपलोड से"
+
+msgctxt "queue.listOffer.from.watchLater"
+msgid "From Watch later"
+msgstr "“बाद में देखें” से"
+
+msgctxt "queue.listOffer.get.album"
+msgid "Get the whole album"
+msgstr "पूरा एल्बम लें"
+
+msgctxt "queue.listOffer.get.liked"
+msgid "Get all liked videos"
+msgstr "सारे पसंद किए गए वीडियो लें"
+
+msgctxt "queue.listOffer.get.mix"
+msgid "Get the whole Mix"
+msgstr "पूरा मिक्स लें"
+
+msgctxt "queue.listOffer.get.playlist"
+msgid "Get the whole playlist"
+msgstr "पूरी प्लेलिस्ट लें"
+
+msgctxt "queue.listOffer.get.uploads"
+msgid "Get all uploads"
+msgstr "सारे अपलोड लें"
+
+msgctxt "queue.listOffer.get.watchLater"
+msgid "Get all of Watch later"
+msgstr "“बाद में देखें” का सब कुछ लें"
+
+msgctxt "queue.listOffer.hint"
+msgid "Adds the list as its own row. This video is left out."
+msgstr "सूची एक अलग एंट्री के रूप में जुड़ती है। यह वीडियो उसमें शामिल नहीं होता।"
+
+msgctxt "queue.pauseAllTitle"
+msgid "Pause every active download and stop new ones from starting"
+msgstr "सभी सक्रिय डाउनलोड रोकें"
+
+msgctxt "queue.pausedBanner"
+msgid "The queue is paused — waiting items won't start until you resume it"
+msgstr "क्यू रोका गया है — प्रतीक्षारत आइटम क्यू फिर से शुरू होने तक शुरू नहीं होंगे"
+
+msgctxt "queue.resumeAllTitle"
+msgid "Resume paused downloads and let the queue keep going"
+msgstr "रुके हुए डाउनलोड फिर शुरू करें और क्यू को चलने दें"
+
+msgctxt "queue.resumeQueueAction"
+msgid "Resume queue"
+msgstr "क्यू फिर से शुरू करें"
+
+msgctxt "queue.selectedActionsLabel"
+msgid "Selected items"
+msgstr "चयनित आइटम"
+
+msgctxt "queue.selectionSummary"
+msgid "{{selected}} selected · {{total}} total"
+msgstr "{{selected}} चयनित · कुल {{total}}"
+
+msgctxt "queue.tabLabel"
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgctxt "queue.table.added"
+msgid "Added"
+msgstr "जोड़ा गया"
+
+msgctxt "queue.table.artifacts"
+msgid "Artifacts"
+msgstr "आउटपुट फ़ाइलें"
+
+msgctxt "queue.table.columnDropped"
+msgid "Dropped the {{column}} column."
+msgstr "{{column}} कॉलम छोड़ा गया।"
+
+msgctxt "queue.table.columnMoveCancelled"
+msgid "Moving the {{column}} column was cancelled."
+msgstr "{{column}} कॉलम को ले जाना रद्द किया गया।"
+
+msgctxt "queue.table.columnMovedOver"
+msgid "The {{column}} column is over {{target}}."
+msgstr "{{column}} कॉलम {{target}} के ऊपर है।"
+
+msgctxt "queue.table.columnPickedUp"
+msgid "Picked up the {{column}} column."
+msgstr "{{column}} कॉलम उठाया गया।"
+
+msgctxt "queue.table.columns"
+msgid "Columns"
+msgstr "कॉलम"
+
+msgctxt "queue.table.finished"
+msgid "Finished"
+msgstr "समाप्त"
+
+msgctxt "queue.table.format"
+msgid "Format"
+msgstr "फ़ॉर्मैट"
+
+msgctxt "queue.table.hideArtifactsFor"
+msgid "Hide artifacts for {{title}}"
+msgstr "{{title}} की फ़ाइलें छिपाएँ"
+
+msgctxt "queue.table.movableColumn"
+msgid "movable column"
+msgstr "स्थानांतरित करने योग्य कॉलम"
+
+msgctxt "queue.table.moveColumnInstructions"
+msgid "To move a column, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "कॉलम को ले जाने के लिए Space या Enter दबाएँ, तीर कुंजियों से उसे ले जाएँ, फिर छोड़ने के लिए Space या Enter दबाएँ। रद्द करने के लिए Escape दबाएँ।"
+
+msgctxt "queue.table.notAvailable"
+msgid "—"
+msgstr "—"
+
+msgctxt "queue.table.outputTarget"
+msgid "Output target"
+msgstr "आउटपुट लक्ष्य"
+
+msgctxt "queue.table.progress"
+msgid "Progress"
+msgstr "प्रगति"
+
+msgctxt "queue.table.resetColumns"
+msgid "Reset columns"
+msgstr "कॉलम रीसेट करें"
+
+msgctxt "queue.table.resizeColumn"
+msgid "Resize {{column}} column"
+msgstr "{{column}} कॉलम का आकार बदलें"
+
+msgctxt "queue.table.showArtifactsFor"
+msgid "Show artifacts for {{title}}"
+msgstr "{{title}} की फ़ाइलें दिखाएँ"
+
+msgctxt "queue.table.size"
+msgid "Size"
+msgstr "साइज़"
+
+msgctxt "queue.table.sortBy"
+msgid "Sort by {{label}}"
+msgstr "{{label}} के अनुसार क्रमबद्ध करें"
+
+msgctxt "queue.table.status"
+msgid "Status"
+msgstr "स्थिति"
+
+msgctxt "queue.table.title"
+msgid "Title"
+msgstr "शीर्षक"
+
+msgctxt "queue.tabTip"
+msgid "Downloads live in the Downloads tab now — open it anytime to track progress."
+msgstr "डाउनलोड अब डाउनलोड टैब में हैं — प्रगति देखने के लिए इसे कभी भी खोलें।"
+
+msgctxt "releaseNotes.continue"
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgctxt "releaseNotes.description"
+msgid "You're running a fresh update. Here are the highlights."
+msgstr "आप नया अपडेट चला रहे हैं। ये मुख्य बदलाव हैं।"
+
+msgctxt "releaseNotes.fullNotes"
+msgid "Full release notes ↗"
+msgstr "पूरे रिलीज़ नोट्स ↗"
+
+msgctxt "releaseNotes.title"
+msgid "What's new in Arroxy {{version}}"
+msgstr "Arroxy {{version}} में नया क्या है"
+
+msgctxt "repair.actions.cancel"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "repair.actions.chooseExecutable"
+msgid "Choose executable"
+msgstr "एक्ज़ीक्यूटेबल चुनें"
+
+msgctxt "repair.actions.installWithHomebrew"
+msgid "Install with Homebrew"
+msgstr "Homebrew से इंस्टॉल करें"
+
+msgctxt "repair.actions.installWithWinget"
+msgid "Install with WinGet"
+msgstr "WinGet से इंस्टॉल करें"
+
+msgctxt "repair.actions.openDependencyFolder"
+msgid "Open dependency folder"
+msgstr "डिपेंडेंसी फ़ोल्डर खोलें"
+
+msgctxt "repair.actions.resetToDefault"
+msgid "Reset to default"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
+
+msgctxt "repair.actions.retrySetup"
+msgid "Try again"
+msgstr "फिर से कोशिश करें"
+
+msgctxt "repair.actions.viewSetupLog"
+msgid "View setup log"
+msgstr "सेटअप लॉग देखें"
+
+msgctxt "repair.causes.badExitCode.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "फिर से कोशिश करें। अगर फिर भी न चले, तो नीचे से कोई सही चलने वाली कॉपी चुनें।"
+
+msgctxt "repair.causes.badExitCode.title"
+msgid "A tool isn't working right"
+msgstr "कोई टूल ठीक से काम नहीं कर रहा"
+
+msgctxt "repair.causes.blockedOrQuarantined.body"
+msgid "Allow Arroxy in your antivirus or SmartScreen, then try again."
+msgstr "अपने एंटीवायरस या SmartScreen में Arroxy को अनुमति दें, फिर फिर से कोशिश करें।"
+
+msgctxt "repair.causes.blockedOrQuarantined.title"
+msgid "Your antivirus blocked a tool"
+msgstr "आपके एंटीवायरस ने एक टूल को ब्लॉक कर दिया"
+
+msgctxt "repair.causes.downloadFailed.body"
+msgid "Check your internet connection, then try again."
+msgstr "अपना इंटरनेट कनेक्शन जाँचें, फिर फिर से कोशिश करें।"
+
+msgctxt "repair.causes.downloadFailed.title"
+msgid "Couldn't download what Arroxy needs"
+msgstr "Arroxy को ज़रूरी चीज़ें डाउनलोड नहीं हो सकीं"
+
+msgctxt "repair.causes.extractFailed.body"
+msgid "Try again to download it fresh."
+msgstr "इसे नए सिरे से डाउनलोड करने के लिए फिर से कोशिश करें।"
+
+msgctxt "repair.causes.extractFailed.title"
+msgid "A download arrived damaged"
+msgstr "एक डाउनलोड खराब हालत में पहुँचा"
+
+msgctxt "repair.causes.hashFailed.body"
+msgid "Try again to download it fresh."
+msgstr "इसे नए सिरे से डाउनलोड करने के लिए फिर से कोशिश करें।"
+
+msgctxt "repair.causes.hashFailed.title"
+msgid "A download didn't match its checksum"
+msgstr "एक डाउनलोड अपने चेकसम से मेल नहीं खाया"
+
+msgctxt "repair.causes.pairIncomplete.body"
+msgid "Choose both below, or reset them to default."
+msgstr "नीचे दोनों चुनें, या उन्हें डिफ़ॉल्ट पर रीसेट करें।"
+
+msgctxt "repair.causes.pairIncomplete.title"
+msgid "FFmpeg and FFprobe have to be set together"
+msgstr "FFmpeg और FFprobe को साथ में सेट करना ज़रूरी है"
+
+msgctxt "repair.causes.permissionDenied.body"
+msgid "Try again. If it keeps failing, choose a copy you trust below."
+msgstr "फिर से कोशिश करें। अगर फिर भी न चले, तो नीचे से अपनी भरोसेमंद कॉपी चुनें।"
+
+msgctxt "repair.causes.permissionDenied.title"
+msgid "Your system won't let Arroxy run a tool"
+msgstr "आपका सिस्टम Arroxy को एक टूल चलाने नहीं दे रहा"
+
+msgctxt "repair.causes.spawnFailed.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "फिर से कोशिश करें। अगर फिर भी न चले, तो नीचे से कोई सही चलने वाली कॉपी चुनें।"
+
+msgctxt "repair.causes.spawnFailed.title"
+msgid "A tool is missing or won't start"
+msgstr "कोई टूल मौजूद नहीं है या शुरू नहीं हो रहा"
+
+msgctxt "repair.causes.timeout.body"
+msgid "This is often a security scan on first run. Try again."
+msgstr "पहली बार चलाने पर अक्सर सुरक्षा स्कैन की वजह से ऐसा होता है। फिर से कोशिश करें।"
+
+msgctxt "repair.causes.timeout.title"
+msgid "A tool took too long to respond"
+msgstr "एक टूल ने जवाब देने में बहुत देर लगा दी"
+
+msgctxt "repair.causes.unknown.body"
+msgid "Try again, or open the setup log for details."
+msgstr "फिर से कोशिश करें, या विवरण के लिए सेटअप लॉग खोलें।"
+
+msgctxt "repair.causes.unknown.title"
+msgid "Something went wrong during setup"
+msgstr "सेटअप के दौरान कुछ गड़बड़ हो गई"
+
+msgctxt "repair.deps.ffmpeg"
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+msgctxt "repair.deps.ffprobe"
+msgid "FFprobe"
+msgstr "FFprobe"
+
+msgctxt "repair.deps.ytDlp"
+msgid "yt-dlp"
+msgstr "yt-dlp"
+
+msgctxt "repair.groups.engine"
+msgid "Download engine"
+msgstr "डाउनलोड इंजन"
+
+msgctxt "repair.groups.media"
+msgid "Media tools"
+msgstr "मीडिया टूल"
+
+msgctxt "repair.installing.homebrew"
+msgid "Installing with Homebrew… This can take a few minutes."
+msgstr "Homebrew से इंस्टॉल हो रहा है… इसमें कुछ मिनट लग सकते हैं।"
+
+msgctxt "repair.installing.winget"
+msgid "Installing with WinGet… This can take a few minutes."
+msgstr "WinGet से इंस्टॉल हो रहा है… इसमें कुछ मिनट लग सकते हैं।"
+
+msgctxt "repair.manual.intro"
+msgid "Point Arroxy at copies you already have, or install them another way."
+msgstr "Arroxy को अपनी पहले से मौजूद कॉपी की जगह बताएँ, या उन्हें किसी और तरीके से इंस्टॉल करें।"
+
+msgctxt "repair.manual.linuxHint"
+msgid "You can also install yt-dlp and ffmpeg with your package manager, then click Try again."
+msgstr "आप अपने पैकेज मैनेजर से yt-dlp और ffmpeg भी इंस्टॉल कर सकते हैं, फिर \"फिर से कोशिश करें\" पर क्लिक करें।"
+
+msgctxt "repair.manual.toggle"
+msgid "Set it up manually"
+msgstr "खुद सेटअप करें"
+
+msgctxt "repair.stopped.body"
+msgid "Try again, or point Arroxy at tools you already have below."
+msgstr "फिर से कोशिश करें, या नीचे अपने पास पहले से मौजूद टूल की जगह बताएँ।"
+
+msgctxt "repair.stopped.title"
+msgid "Setup stopped"
+msgstr "सेटअप रुक गया"
+
+msgctxt "repair.title"
+msgid "Setup needs your help"
+msgstr "सेटअप को आपकी मदद चाहिए"
+
+msgctxt "selectionOrder.editorTitle"
+msgid "How this profile picks"
+msgstr "यह प्रोफ़ाइल कैसे चुनती है"
+
+msgctxt "selectionOrder.rank.aacFileType.label"
+msgid "AAC audio"
+msgstr "ऑडियो AAC"
+
+msgctxt "selectionOrder.rank.aacFileType.reason"
+msgid "fits MP4 players"
+msgstr "MP4 प्लेयर के लिए सही"
+
+msgctxt "selectionOrder.rank.aacSmartTv.label"
+msgid "AAC audio"
+msgstr "ऑडियो AAC"
+
+msgctxt "selectionOrder.rank.aacSmartTv.reason"
+msgid "plays everywhere"
+msgstr "हर जगह चलता है"
+
+msgctxt "selectionOrder.rank.codec.label"
+msgid "AV1, then VP9, then H.264"
+msgstr "AV1, फिर VP9, फिर H.264"
+
+msgctxt "selectionOrder.rank.codec.reason"
+msgid "sharpest at a given size"
+msgstr "समान आकार पर सबसे साफ़"
+
+msgctxt "selectionOrder.rank.codecH264First.label"
+msgid "H.264, then VP9, then AV1"
+msgstr "H.264, फिर VP9, फिर AV1"
+
+msgctxt "selectionOrder.rank.codecH264First.reason"
+msgid "this profile's codec"
+msgstr "इस प्रोफ़ाइल का कोडेक"
+
+msgctxt "selectionOrder.rank.codecVp9First.label"
+msgid "VP9, then H.264, then AV1"
+msgstr "VP9, फिर H.264, फिर AV1"
+
+msgctxt "selectionOrder.rank.codecVp9First.reason"
+msgid "this profile's codec"
+msgstr "इस प्रोफ़ाइल का कोडेक"
+
+msgctxt "selectionOrder.rank.fps.label"
+msgid "Highest frame rate"
+msgstr "सबसे ऊँचा फ़्रेम रेट"
+
+msgctxt "selectionOrder.rank.fps.reason"
+msgid "smoother motion"
+msgstr "ज़्यादा सहज मोशन"
+
+msgctxt "selectionOrder.rank.h264.label"
+msgid "H.264 video"
+msgstr "वीडियो H.264"
+
+msgctxt "selectionOrder.rank.h264.reason"
+msgid "plays on every device"
+msgstr "हर डिवाइस पर चलता है"
+
+msgctxt "selectionOrder.rank.hdrFirst.label"
+msgid "HDR before SDR"
+msgstr "SDR से पहले HDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reason"
+msgid "richer colour on HDR screens"
+msgstr "HDR स्क्रीन पर गहरे रंग"
+
+msgctxt "selectionOrder.rank.hdrFirst.reasonScreen"
+msgid "this screen shows HDR"
+msgstr "यह स्क्रीन HDR दिखा सकती है"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.label"
+msgid "SDR before HDR"
+msgstr "HDR से पहले SDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reason"
+msgid "looks right on any screen"
+msgstr "किसी भी स्क्रीन पर सही दिखता है"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reasonScreen"
+msgid "this screen isn't HDR"
+msgstr "यह स्क्रीन HDR नहीं है"
+
+msgctxt "selectionOrder.rank.mp4Streams.label"
+msgid "MP4 streams"
+msgstr "MP4 स्ट्रीम"
+
+msgctxt "selectionOrder.rank.mp4Streams.reason"
+msgid "ready for an MP4 file"
+msgstr "MP4 फ़ाइल के लिए तैयार"
+
+msgctxt "selectionOrder.rank.nativeCompatible.label"
+msgid "Stereo audio"
+msgstr "स्टीरियो ऑडियो"
+
+msgctxt "selectionOrder.rank.nativeSource.profile"
+msgid "this profile"
+msgstr "यह प्रोफ़ाइल"
+
+msgctxt "selectionOrder.rank.nativeSource.settings"
+msgid "from Settings"
+msgstr "सेटिंग्स से"
+
+msgctxt "selectionOrder.rank.nativeSurround.label"
+msgid "Surround audio when offered"
+msgstr "उपलब्ध होने पर सराउंड ऑडियो"
+
+msgctxt "selectionOrder.rank.opus.label"
+msgid "Opus audio"
+msgstr "ऑडियो Opus"
+
+msgctxt "selectionOrder.rank.opus.reason"
+msgid "fits WebM"
+msgstr "WebM में फ़िट"
+
+msgctxt "selectionOrder.rank.original.label"
+msgid "Original streams, not AI-upscaled ones"
+msgstr "मूल स्ट्रीम, AI से अपस्केल की गई नहीं"
+
+msgctxt "selectionOrder.rank.original.reason"
+msgid "an upscaled copy is taller but adds no real detail"
+msgstr "अपस्केल कॉपी ऊँची होती है पर असली विवरण नहीं जोड़ती"
+
+msgctxt "selectionOrder.rank.protocol.label"
+msgid "Direct downloads before streamed copies"
+msgstr "सीधे डाउनलोड स्ट्रीम की गई कॉपी से पहले"
+
+msgctxt "selectionOrder.rank.protocol.reason"
+msgid "the same picture, downloaded faster"
+msgstr "वही तस्वीर, तेज़ डाउनलोड"
+
+msgctxt "selectionOrder.rank.resolution.label"
+msgid "Up to {{tier}}p"
+msgstr "{{tier}}p तक"
+
+msgctxt "selectionOrder.rank.resolution.reason"
+msgid "your limit"
+msgstr "आपकी सीमा"
+
+msgctxt "selectionOrder.rank.resolutionBest.label"
+msgid "Highest resolution"
+msgstr "सबसे ऊँचा रिज़ॉल्यूशन"
+
+msgctxt "selectionOrder.rank.resolutionBest.reason"
+msgid "no limit set"
+msgstr "कोई सीमा तय नहीं"
+
+msgctxt "selectionOrder.rank.sitePreference.label"
+msgid "Streams the site does not mark down"
+msgstr "वे स्ट्रीम जिन्हें साइट नीचे नहीं रखती"
+
+msgctxt "selectionOrder.rank.sitePreference.reason"
+msgid "skips damaged, watermarked and fallback copies"
+msgstr "ख़राब, वॉटरमार्क वाली और फ़ॉलबैक कॉपी छोड़ता है"
+
+msgctxt "selectionOrder.rank.size.label"
+msgid "Larger file"
+msgstr "बड़ी फ़ाइल"
+
+msgctxt "selectionOrder.rank.size.reason"
+msgid "more detail at the same settings"
+msgstr "समान सेटिंग्स पर ज़्यादा विवरण"
+
+msgctxt "selectionOrder.rank.source.label"
+msgid "Enhanced-bitrate streams first"
+msgstr "बेहतर बिटरेट वाली स्ट्रीम पहले"
+
+msgctxt "selectionOrder.rank.source.reason"
+msgid "more detail at the same resolution"
+msgstr "समान रिज़ॉल्यूशन पर ज़्यादा विवरण"
+
+msgctxt "selectionOrder.summary.fileType.auto"
+msgid "file type from the streams"
+msgstr "स्ट्रीम के हिसाब से फ़ाइल प्रकार"
+
+msgctxt "selectionOrder.summary.fileType.explicit"
+msgid "saves as .{{ext}}"
+msgstr ".{{ext}} में सेव होता है"
+
+msgctxt "selectionOrder.summary.goal.bestPicture"
+msgid "best picture"
+msgstr "सबसे साफ़ तस्वीर"
+
+msgctxt "selectionOrder.summary.goal.smartTv"
+msgid "plays on any device"
+msgstr "किसी भी डिवाइस पर चलता है"
+
+msgctxt "selectionOrder.whyLabel"
+msgid "Why this one?"
+msgstr "यही क्यों?"
+
+msgctxt "selectionOrder.whyTitle"
+msgid "Why the profile picked this"
+msgstr "प्रोफ़ाइल ने इसे क्यों चुना"
+
+msgctxt "share.copied"
+msgid "Copied!"
+msgstr "कॉपी किया!"
+
+msgctxt "share.copyLink"
+msgid "Copy link"
+msgstr "लिंक कॉपी करें"
+
+msgctxt "share.defaultMessage"
+msgid ""
+"Arroxy — free, open-source video downloader for Windows, macOS & Linux. Works with YouTube, Vimeo, Twitch, and 2000+ sites.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+msgstr ""
+"Arroxy — Windows, macOS और Linux के लिए मुफ़्त ओपन-सोर्स वीडियो डाउनलोडर। YouTube, Vimeo, Twitch और 2000+ साइटों के साथ काम करता है।\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+
+msgctxt "share.description"
+msgid "Arroxy is free and open-source. Sharing helps more people discover it."
+msgstr "Arroxy मुफ़्त और ओपन-सोर्स है। शेयर करने से और लोग इसे खोज सकते हैं।"
+
+msgctxt "share.footerLabel"
+msgid "Share"
+msgstr "साझा करें"
+
+msgctxt "share.footerTooltip"
+msgid "Share Arroxy"
+msgstr "Arroxy साझा करें"
+
+msgctxt "share.shareAction"
+msgid "Share Arroxy"
+msgstr "Arroxy साझा करें"
+
+msgctxt "share.title"
+msgid "Share Arroxy"
+msgstr "Arroxy शेयर करें"
+
+msgctxt "splash.cancel"
+msgid "Having trouble? Set it up manually"
+msgstr "समस्या हो रही है? इसे मैन्युअली सेट करें"
+
+msgctxt "splash.greeting"
+msgid "Hey, welcome back!"
+msgstr "अरे, फिर से स्वागत है!"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "splash.setup.left.minutes_one"
+msgid "about {{count}} min left"
+msgstr "लगभग {{count}} मिनट बाकी"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "splash.setup.left.minutes_other"
+msgid "about {{count}} min left"
+msgstr "लगभग {{count}} मिनट बाकी"
+
+msgctxt "splash.setup.left.underMinute"
+msgid "less than a minute left"
+msgstr "एक मिनट से कम बाकी"
+
+msgctxt "splash.setup.stage.checking"
+msgid "Checking everything works"
+msgstr "जाँच हो रही है कि सब कुछ ठीक चल रहा है"
+
+msgctxt "splash.setup.stage.connecting"
+msgid "Connecting…"
+msgstr "कनेक्ट हो रहा है…"
+
+msgctxt "splash.setup.stage.unpacking"
+msgid "Unpacking the media tools"
+msgstr "मीडिया टूल खोले जा रहे हैं"
+
+msgctxt "splash.setup.stage.unpackingEngine"
+msgid "Unpacking the download engine"
+msgstr "डाउनलोड इंजन खोला जा रहा है"
+
+msgctxt "splash.setup.title.both"
+msgid "Updating Arroxy's tools"
+msgstr "Arroxy के टूल अपडेट हो रहे हैं"
+
+msgctxt "splash.setup.title.engine"
+msgid "Updating the download engine"
+msgstr "डाउनलोड इंजन अपडेट हो रहा है"
+
+msgctxt "splash.setup.title.firstRun"
+msgid "First-time setup"
+msgstr "पहली बार का सेटअप"
+
+msgctxt "splash.setup.title.media"
+msgid "Updating the media tools"
+msgstr "मीडिया टूल अपडेट हो रहे हैं"
+
+msgctxt "splash.verifyFirstCheck"
+msgid "First check of this version — this one is slow. Usually about a minute."
+msgstr "इस संस्करण की पहली जाँच — यह धीमी है। आमतौर पर लगभग एक मिनट।"
+
+msgctxt "splash.verifying"
+msgid "Checking {{binary}}…"
+msgstr "{{binary}} की जाँच हो रही है…"
+
+msgctxt "splash.warmup"
+msgid "Preparing downloads…"
+msgstr "डाउनलोड तैयार किए जा रहे हैं…"
+
+msgctxt "splash.warmupFailedNoDiag"
+msgid "Setup failed. Open the setup log for details."
+msgstr "सेटअप विफल हो गया। विवरण के लिए सेटअप लॉग खोलें।"
+
+msgctxt "status.audioKept"
+msgid "Video saved with its sound — the audio could not be removed"
+msgstr "वीडियो आवाज़ के साथ सहेजा गया — ऑडियो हटाया नहीं जा सका"
+
+msgctxt "status.audioKeptSubtitlesFailed"
+msgid "Video saved with its sound — the audio could not be removed, and some subtitles could not be downloaded"
+msgstr "वीडियो आवाज़ के साथ सहेजा गया — ऑडियो हटाया नहीं जा सका, और कुछ सबटाइटल डाउनलोड नहीं हो सके"
+
+msgctxt "status.cancelled"
+msgid "Download cancelled"
+msgstr "डाउनलोड रद्द कर दिया"
+
+msgctxt "status.complete"
+msgid "Download complete"
+msgstr "डाउनलोड पूरा"
+
+msgctxt "status.convertingVideo"
+msgid "Converting video…"
+msgstr "वीडियो कनवर्ट हो रहा है…"
+
+msgctxt "status.diskSpaceInsufficient"
+msgid "Not enough disk space — need {{required}}, only {{free}} available"
+msgstr "पर्याप्त डिस्क स्थान नहीं है — {{required}} चाहिए, केवल {{free}} उपलब्ध है"
+
+msgctxt "status.downloadingBinary"
+msgid "Downloading {{name}} binary…"
+msgstr "{{name}} बाइनरी डाउनलोड हो रही है…"
+
+msgctxt "status.downloadingMedia"
+msgid "Downloading video & audio…"
+msgstr "वीडियो और ऑडियो डाउनलोड हो रहा है…"
+
+msgctxt "status.embeddingMetadata"
+msgid "Embedding metadata…"
+msgstr "मेटाडेटा एम्बेड हो रहा है…"
+
+msgctxt "status.exploreSignedOut"
+msgid "Signed out of Explore — sign in again"
+msgstr "एक्सप्लोर से साइन आउट हो गए — फिर से साइन इन करें"
+
+msgctxt "status.extractingAudio"
+msgid "Converting audio…"
+msgstr "ऑडियो कनवर्ट हो रहा है…"
+
+msgctxt "status.fetchingSponsorBlock"
+msgid "Contacting SponsorBlock…"
+msgstr "SponsorBlock से संपर्क हो रहा है…"
+
+msgctxt "status.fetchingSubtitles"
+msgid "Fetching subtitles…"
+msgstr "सबटाइटल लाए जा रहे हैं…"
+
+msgctxt "status.mergingFormats"
+msgid "Merging audio and video…"
+msgstr "ऑडियो और वीडियो मर्ज हो रहा है…"
+
+msgctxt "status.mintingToken"
+msgid "Preparing YouTube download…"
+msgstr "YouTube डाउनलोड तैयार किया जा रहा है…"
+
+msgctxt "status.movingFiles"
+msgid "Moving files…"
+msgstr "फ़ाइलें ले जाई जा रही हैं…"
+
+msgctxt "status.noSubtitles"
+msgid "No subtitles in {{languages}}"
+msgstr "{{languages}} में उपशीर्षक नहीं"
+
+msgctxt "status.outputNotWritable"
+msgid "Can't save to {{dir}} — Arroxy isn't allowed to write there"
+msgstr "{{dir}} में सहेजा नहीं जा सकता — Arroxy को वहाँ लिखने की अनुमति नहीं है"
+
+msgctxt "status.preparingBinaries"
+msgid "Preparing binaries…"
+msgstr "बाइनरी तैयार हो रही हैं…"
+
+msgctxt "status.qualityLimited"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download. Trying again later may help."
+msgstr "{{height}}p में सहेजा गया — YouTube ने इस डाउनलोड के लिए ऊँची क्वालिटी रोक दी। बाद में फिर कोशिश करना मदद कर सकता है।"
+
+msgctxt "status.qualityLimitedSubtitlesFailed"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download, and some subtitles could not be downloaded. Trying again later may help."
+msgstr "{{height}}p में सहेजा गया — YouTube ने इस डाउनलोड के लिए ऊँची क्वालिटी रोक दी, और कुछ सबटाइटल डाउनलोड नहीं हो सके। बाद में फिर कोशिश करना मदद कर सकता है।"
+
+msgctxt "status.remintingToken"
+msgid "Preparing YouTube download again…"
+msgstr "YouTube डाउनलोड फिर से तैयार किया जा रहा है…"
+
+msgctxt "status.retryingSponsorBlock"
+msgid "SponsorBlock unavailable, retrying ({{attempt}}/{{total}})…"
+msgstr "SponsorBlock अनुपलब्ध है, पुनः प्रयास ({{attempt}}/{{total}})…"
+
+msgctxt "status.retryingTransfer"
+msgid "Connection stalled, retrying ({{attempt}}/{{total}})…"
+msgstr "कनेक्शन अटका, पुनः प्रयास ({{attempt}}/{{total}})…"
+
+msgctxt "status.signingInWithExplore"
+msgid "Signing in with your Explore account…"
+msgstr "आपके एक्सप्लोर खाते से साइन इन हो रहा है…"
+
+msgctxt "status.sleepingBetweenRequests"
+msgid "Waiting {{seconds}}s to avoid rate limits…"
+msgstr "सीमाओं से बचने के लिए {{seconds}}s प्रतीक्षा कर रहे हैं…"
+
+msgctxt "status.startingYtdlp"
+msgid "Starting the download engine…"
+msgstr "डाउनलोड इंजन शुरू हो रहा है…"
+
+msgctxt "status.subtitleLanguagesMissing"
+msgid "This video has no subtitles in {{languages}}. The video was saved without them."
+msgstr "इस वीडियो में {{languages}} में उपशीर्षक नहीं हैं। वीडियो उनके बिना सहेजा गया।"
+
+msgctxt "status.subtitleLanguagesMissingOthersSaved"
+msgid "This video has no subtitles in {{languages}}. The other languages were saved."
+msgstr "इस वीडियो में {{languages}} में उपशीर्षक नहीं हैं। अन्य भाषाएँ सहेजी गईं।"
+
+msgctxt "status.subtitlesFailed"
+msgid "Video saved — some subtitles could not be downloaded"
+msgstr "वीडियो सहेजा गया — कुछ सबटाइटल डाउनलोड नहीं हो सके"
+
+msgctxt "status.unknownStartupFailure"
+msgid "Unknown download startup failure"
+msgstr "डाउनलोड शुरू करने में अज्ञात त्रुटि"
+
+msgctxt "status.usedExtractorFallback"
+msgid "Downloaded with relaxed extractor — set up a cookies.txt for more reliable downloads"
+msgstr "सरलीकृत एक्सट्रैक्टर के साथ डाउनलोड हुआ — अधिक भरोसेमंद डाउनलोड के लिए cookies.txt सेट करें"
+
+msgctxt "status.ytdlpExitCode"
+msgid "The download engine exited with code {{code}}"
+msgstr "डाउनलोड इंजन कोड {{code}} के साथ बंद हो गया"
+
+msgctxt "status.ytdlpProcessError"
+msgid "Download engine error: {{error}}"
+msgstr "डाउनलोड इंजन में त्रुटि: {{error}}"
+
+msgctxt "theme.dark"
+msgid "Dark mode"
+msgstr "डार्क मोड"
+
+msgctxt "theme.light"
+msgid "Light mode"
+msgstr "लाइट मोड"
+
+msgctxt "theme.system"
+msgid "System default"
+msgstr "सिस्टम डिफ़ॉल्ट"
+
+msgctxt "titleBar.close"
+msgid "Close"
+msgstr "बंद करें"
+
+msgctxt "titleBar.maximize"
+msgid "Maximize"
+msgstr "बड़ा करें"
+
+msgctxt "titleBar.minimize"
+msgid "Minimize"
+msgstr "छोटा करें"
+
+msgctxt "titleBar.restore"
+msgid "Restore"
+msgstr "पुनर्स्थापित करें"
+
+msgctxt "tray.menu.downloadFromClipboard"
+msgid "Download from clipboard"
+msgstr "क्लिपबोर्ड से डाउनलोड करें"
+
+msgctxt "tray.menu.open"
+msgid "Open Arroxy"
+msgstr "Arroxy खोलें"
+
+msgctxt "tray.menu.quit"
+msgid "Quit Arroxy"
+msgstr "Arroxy बंद करें"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "tray.menu.statusActive_one"
+msgid "1 downloading · {{percent}}%"
+msgstr "1 डाउनलोड हो रहा है · {{percent}}%"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "tray.menu.statusActive_other"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}} डाउनलोड हो रहे हैं · {{percent}}%"
+
+msgctxt "tray.menu.statusIdle"
+msgid "Idle"
+msgstr "निष्क्रिय"
+
+msgctxt "tray.tooltip"
+msgid "Arroxy"
+msgstr "Arroxy"
+
+msgctxt "update.copied"
+msgid "Copied command to clipboard"
+msgstr "कमांड क्लिपबोर्ड पर कॉपी हो गई"
+
+msgctxt "update.copy"
+msgid "Copy command to clipboard"
+msgstr "कमांड क्लिपबोर्ड पर कॉपी करें"
+
+msgctxt "update.dismiss"
+msgid "Dismiss update banner"
+msgstr "अपडेट सूचना बंद करें"
+
+msgctxt "update.download"
+msgid "Download ↗"
+msgstr "डाउनलोड ↗"
+
+msgctxt "update.downloadDmg"
+msgid "Download DMG ↗"
+msgstr "DMG डाउनलोड करें ↗"
+
+msgctxt "update.downloading"
+msgid "Downloading…"
+msgstr "डाउनलोड हो रहा है…"
+
+msgctxt "update.install"
+msgid "Install & Restart"
+msgstr "इंस्टॉल करके पुनः शुरू करें"
+
+msgctxt "update.installFailed"
+msgid "Update failed"
+msgstr "अपडेट विफल"
+
+msgctxt "update.message.generic"
+msgid "Arroxy {{version}} is available — you have {{currentVersion}}."
+msgstr "Arroxy {{version}} उपलब्ध है — आपके पास {{currentVersion}} है।"
+
+msgctxt "update.message.homebrew"
+msgid "Arroxy {{version}} is available — update with Homebrew."
+msgstr "Arroxy {{version}} उपलब्ध है — Homebrew से अपडेट करें।"
+
+msgctxt "update.message.macosDirect"
+msgid "Arroxy {{version}} is available — download the new DMG."
+msgstr "Arroxy {{version}} उपलब्ध है — नया DMG डाउनलोड करें।"
+
+msgctxt "update.message.macosDirectHomebrew"
+msgid "Arroxy {{version}} is available — download the DMG or switch to Homebrew."
+msgstr "Arroxy {{version}} उपलब्ध है — DMG डाउनलोड करें या Homebrew पर स्विच करें।"
+
+msgctxt "update.message.portable"
+msgid "Arroxy {{version}} is available — download the new build."
+msgstr "Arroxy {{version}} उपलब्ध है — नया build डाउनलोड करें।"
+
+msgctxt "update.retry"
+msgid "Retry"
+msgstr "पुनः प्रयास"
+
+msgctxt "update.runAndRestart"
+msgid "Run & Restart"
+msgstr "चलाएँ और पुनः शुरू करें"
+
+msgctxt "update.upgrading"
+msgid "Upgrading…"
+msgstr "अपग्रेड हो रहा है…"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "videoCard.chapters_one"
+msgid "{{count}} chapter"
+msgstr "{{count}} चैप्टर"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "videoCard.chapters_other"
+msgid "{{count}} chapters"
+msgstr "{{count}} चैप्टर"
+
+msgctxt "videoCard.titlePlaceholder"
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgctxt "videoCodec.auto"
+msgid "Auto"
+msgstr "स्वतः"
+
+msgctxt "videoCodec.description"
+msgid "Which codec to take first among streams of the same height. Auto keeps yt-dlp's own order, which favours AV1, the smallest; H.264 plays on older TVs and phones."
+msgstr "समान ऊँचाई वाली स्ट्रीम में कौन-सा कोडेक पहले लिया जाए। स्वतः yt-dlp का अपना क्रम रखता है, जो AV1 को प्राथमिकता देता है, जो सबसे छोटा है; H.264 पुराने टीवी और फ़ोन पर चलता है।"
+
+msgctxt "videoCodec.h264"
+msgid "H.264 first"
+msgstr "पहले H.264"
+
+msgctxt "videoCodec.label"
+msgid "Video codec"
+msgstr "वीडियो कोडेक"
+
+msgctxt "videoCodec.smartTv"
+msgid "Smart TV always takes H.264."
+msgstr "स्मार्ट TV हमेशा H.264 लेता है।"
+
+msgctxt "videoCodec.vp9"
+msgid "VP9 first"
+msgstr "पहले VP9"
+
+msgctxt "wizard.bulk.acceptedCount"
+msgid "Ready"
+msgstr "तैयार"
+
+msgctxt "wizard.bulk.description"
+msgid "Paste video, playlist, channel, search, or audio URLs. Arroxy will clean duplicates before queueing."
+msgstr "वीडियो, प्लेलिस्ट, चैनल, खोज या ऑडियो URLs पेस्ट करें। Arroxy कतार में जोड़ने से पहले डुप्लिकेट साफ करेगा।"
+
+msgctxt "wizard.bulk.emptyPreview"
+msgid "Paste one or more URLs to preview the batch."
+msgstr "बैच देखने के लिए एक या अधिक URLs पेस्ट करें।"
+
+msgctxt "wizard.bulk.ignoredCount"
+msgid "Ignored"
+msgstr "नज़रअंदाज़"
+
+msgctxt "wizard.bulk.needsAtLeastOne"
+msgid "Add at least one supported URL to continue."
+msgstr "जारी रखने के लिए कम से कम एक समर्थित URL जोड़ें।"
+
+msgctxt "wizard.bulk.reject.duplicate"
+msgid "Duplicate"
+msgstr "डुप्लिकेट"
+
+msgctxt "wizard.bulk.textareaLabel"
+msgid "URL list"
+msgstr "URL सूची"
+
+msgctxt "wizard.bulk.textareaPlaceholder"
+msgid ""
+"https://example.com/video-1\n"
+"https://example.com/video-2\n"
+"https://example.com/video-3"
+msgstr ""
+"https://video.example/one\n"
+"https://video.example/two\n"
+"https://video.example/three"
+
+msgctxt "wizard.bulk.title"
+msgid "Bulk URLs"
+msgstr "बल्क URLs"
+
+msgctxt "wizard.confirm.addToQueue"
+msgid "+ Queue"
+msgstr "+ क़तार"
+
+msgctxt "wizard.confirm.addToQueueTooltip"
+msgid "Adds to the queue — starts when the active download finishes"
+msgstr "दूसरी डाउनलोड पूरी होने पर शुरू होगा — पूरी बैंडविड्थ मिलेगी"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.confirm.itemsValue_one"
+msgid "{{count}} of {{total}} video"
+msgstr "{{total}} में से {{count}} वीडियो"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.confirm.itemsValue_other"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{total}} में से {{count}} वीडियो"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.confirm.itemsValueAudio_one"
+msgid "{{count}} of {{total}} track"
+msgstr "{{total}} में से {{count}} ट्रैक"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.confirm.itemsValueAudio_other"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{total}} में से {{count}} ट्रैक"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.confirm.itemsValueBulk_one"
+msgid "{{count}} of {{total}} URL"
+msgstr "{{total}} URL में से {{count}}"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.confirm.itemsValueBulk_other"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{total}} URLs में से {{count}}"
+
+msgctxt "wizard.confirm.labelAudio"
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgctxt "wizard.confirm.labelBulk"
+msgid "Batch"
+msgstr "बल्क URLs"
+
+msgctxt "wizard.confirm.labelItems"
+msgid "Items"
+msgstr "आइटम"
+
+msgctxt "wizard.confirm.labelPlaylist"
+msgid "Playlist"
+msgstr "प्लेलिस्ट"
+
+msgctxt "wizard.confirm.labelPreset"
+msgid "Preset"
+msgstr "प्रीसेट"
+
+msgctxt "wizard.confirm.labelSaveTo"
+msgid "Save to"
+msgstr "स्थान"
+
+msgctxt "wizard.confirm.labelSize"
+msgid "Size"
+msgstr "साइज़"
+
+msgctxt "wizard.confirm.labelSubtitles"
+msgid "Subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "wizard.confirm.labelVideo"
+msgid "Video"
+msgstr "वीडियो"
+
+msgctxt "wizard.confirm.landIn"
+msgid "Your file will land in"
+msgstr "फ़ाइल यहाँ सेव होगी"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.confirm.landInMultiProfile_one"
+msgid "It'll land in the destination below"
+msgstr "यह नीचे दिए गए गंतव्य में सेव होगी"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.confirm.landInMultiProfile_other"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "ये नीचे दिए गए {{count}} गंतव्यों में सेव होंगी"
+
+msgctxt "wizard.confirm.nothingToDownload"
+msgid "The Subtitles only profile is active but no subtitle language is selected — nothing will be downloaded."
+msgstr "केवल उपशीर्षक प्रोफ़ाइल सक्रिय है, लेकिन कोई उपशीर्षक भाषा नहीं चुनी गई — कुछ भी डाउनलोड नहीं होगा।"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.confirm.profileBreakdownCount_one"
+msgid "{{count}} item"
+msgstr "{{count}} आइटम"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.confirm.profileBreakdownCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} आइटम"
+
+msgctxt "wizard.confirm.profileBreakdownHeading"
+msgid "Profiles in this batch"
+msgstr "इस बैच में प्रोफ़ाइलें"
+
+msgctxt "wizard.confirm.pullIt"
+msgid "Pull it! ↓"
+msgstr "खींच लो! ↓"
+
+msgctxt "wizard.confirm.pullItTooltip"
+msgid "Skips the queue — starts now, runs alongside other active downloads"
+msgstr "तुरंत शुरू — बाक़ी सक्रिय डाउनलोड के साथ-साथ चलेगा"
+
+msgctxt "wizard.confirm.readyHeadline"
+msgid "Ready to pull it in!"
+msgstr "डाउनलोड के लिए तैयार!"
+
+msgctxt "wizard.confirm.sizeUnknown"
+msgid "Unknown"
+msgstr "अज्ञात"
+
+msgctxt "wizard.confirm.subtitleEmbedAudioOnly"
+msgid "Subtitle embed changed to sidecar — audio tracks do not support embedded subtitle streams."
+msgstr "उपशीर्षक embed को sidecar में बदल दिया गया — ऑडियो ट्रैक embedded उपशीर्षक स्ट्रीम को सपोर्ट नहीं करते।"
+
+msgctxt "wizard.confirm.subtitleEmbedForcesMkv"
+msgid "Subtitles inside the video need an MKV file, so this download saves as .mkv."
+msgstr "वीडियो के अंदर उपशीर्षक के लिए MKV फ़ाइल चाहिए, इसलिए यह डाउनलोड .mkv में सेव होगा।"
+
+msgctxt "wizard.confirm.subtitlesNone"
+msgid "—"
+msgstr "—"
+
+msgctxt "wizard.confirm.thumbnailEmbedNotSupported"
+msgid "Thumbnail embed skipped — output container does not support it."
+msgstr "Thumbnail embed छोड़ दिया गया — आउटपुट container इसे सपोर्ट नहीं करता।"
+
+msgctxt "wizard.folder.custom"
+msgid "Custom…"
+msgstr "कस्टम…"
+
+msgctxt "wizard.folder.desktop"
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+msgctxt "wizard.folder.documents"
+msgid "Documents"
+msgstr "दस्तावेज़"
+
+msgctxt "wizard.folder.downloads"
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgctxt "wizard.folder.heading"
+msgid "Save to"
+msgstr "यहाँ सेव करें"
+
+msgctxt "wizard.folder.home"
+msgid "Home"
+msgstr "होम फ़ोल्डर"
+
+msgctxt "wizard.folder.music"
+msgid "Music"
+msgstr "संगीत"
+
+msgctxt "wizard.folder.pictures"
+msgid "Pictures"
+msgstr "चित्र"
+
+msgctxt "wizard.folder.subfolder.invalid"
+msgid "Folder name has invalid characters"
+msgstr "फ़ोल्डर नाम में अमान्य अक्षर हैं"
+
+msgctxt "wizard.folder.subfolder.placeholder"
+msgid "e.g. lectures"
+msgstr "जैसे लेक्चर"
+
+msgctxt "wizard.folder.subfolder.toggle"
+msgid "Save inside subfolder"
+msgstr "सबफ़ोल्डर में सहेजें"
+
+msgctxt "wizard.folder.videos"
+msgid "Movies"
+msgstr "मूवीज़"
+
+msgctxt "wizard.formats.audio"
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgctxt "wizard.formats.audioLanguage"
+msgid "Audio language"
+msgstr "ऑडियो की भाषा"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.formats.audioLanguageCount_one"
+msgid "{{count}} language"
+msgstr "{{count}} भाषा"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.formats.audioLanguageCount_other"
+msgid "{{count}} languages"
+msgstr "{{count}} भाषाएँ"
+
+msgctxt "wizard.formats.bitrateValue"
+msgid "Bitrate {{bitrate}}"
+msgstr "बिटरेट {{bitrate}}"
+
+msgctxt "wizard.formats.botWall.bodyDisabled"
+msgid "Cookies are configured but turned off. Enable them and retry to get the full list, or change network and retry."
+msgstr "कुकी कॉन्फ़िगर हैं लेकिन बंद हैं। पूरी सूची पाने के लिए उन्हें चालू करके पुनः प्रयास करें, या नेटवर्क बदलकर पुनः प्रयास करें।"
+
+msgctxt "wizard.formats.botWall.bodyEnabled"
+msgid "Even with cookies, YouTube limited this probe. Try again later or switch network."
+msgstr "कुकी के साथ भी YouTube ने इस जाँच को सीमित किया। बाद में पुनः प्रयास करें या नेटवर्क बदलें।"
+
+msgctxt "wizard.formats.botWall.bodyExplore"
+msgid "YouTube limited this request. Try again later or switch network."
+msgstr "YouTube ने इस अनुरोध को सीमित कर दिया। बाद में फिर कोशिश करें या नेटवर्क बदलें।"
+
+msgctxt "wizard.formats.botWall.bodyUnconfigured"
+msgid "The format list may be incomplete. Set up cookies in advanced settings, or change network and retry."
+msgstr "फ़ॉर्मेट सूची अधूरी हो सकती है। उन्नत सेटिंग्स में कुकी सेट करें, या नेटवर्क बदलकर पुनः प्रयास करें।"
+
+msgctxt "wizard.formats.botWall.enableRetryCta"
+msgid "Enable cookies and retry"
+msgstr "कुकी चालू करके पुनः प्रयास करें"
+
+msgctxt "wizard.formats.botWall.heading"
+msgid "Probe was limited"
+msgstr "YouTube ने इस जाँच को सीमित किया"
+
+msgctxt "wizard.formats.botWall.retryCta"
+msgid "Retry"
+msgstr "पुनः प्रयास"
+
+msgctxt "wizard.formats.convert.bitrate"
+msgid "Bitrate"
+msgstr "बिटरेट"
+
+msgctxt "wizard.formats.convert.bitrateCopyHint"
+msgid "A source that is already {{target}} keeps its own stream and bitrate: it is copied, not re-encoded."
+msgstr "जो स्रोत पहले से {{target}} है, वह अपनी स्ट्रीम और बिटरेट रखता है: उसे कॉपी किया जाता है, फिर से encode नहीं किया जाता।"
+
+msgctxt "wizard.formats.convert.copyLabel"
+msgid "{{target}} {{bitrate}} kbps, no re-encode"
+msgstr "{{target}} {{bitrate}} kbps, फिर से encode नहीं"
+
+msgctxt "wizard.formats.convert.copyLabelNoBitrate"
+msgid "{{target}}, no re-encode"
+msgstr "{{target}}, फिर से encode नहीं"
+
+msgctxt "wizard.formats.convert.copyNote"
+msgid "{{kbps}} kbps, as the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "{{kbps}} kbps, जैसा स्रोत में है: स्ट्रीम पहले से {{target}} है, इसलिए इसे कॉपी किया जाता है, फिर से encode नहीं किया जाता"
+
+msgctxt "wizard.formats.convert.copyNoteNoBitrate"
+msgid "As the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "जैसा स्रोत में है: स्ट्रीम पहले से {{target}} है, इसलिए इसे कॉपी किया जाता है, फिर से encode नहीं किया जाता"
+
+msgctxt "wizard.formats.convert.label"
+msgid "Convert"
+msgstr "कनवर्ट करें"
+
+msgctxt "wizard.formats.convert.lossyLabel"
+msgid "{{target}} {{bitrate}} kbps"
+msgstr "{{target}} {{bitrate}} kbps"
+
+msgctxt "wizard.formats.convert.sourceKbps"
+msgid "Source is {{kbps}} kbps"
+msgstr "स्रोत {{kbps}} kbps है"
+
+msgctxt "wizard.formats.convert.wavLabel"
+msgid "WAV (uncompressed)"
+msgstr "WAV (असंपीड़ित)"
+
+msgctxt "wizard.formats.cookiesError.currentModeBrowser"
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgctxt "wizard.formats.cookiesError.currentModeExplore"
+msgid "Explore sign-in"
+msgstr "एक्सप्लोर साइन-इन"
+
+msgctxt "wizard.formats.cookiesError.currentModeFile"
+msgid "File"
+msgstr "फ़ाइल"
+
+msgctxt "wizard.formats.cookiesError.currentModeLabel"
+msgid "Cookies source"
+msgstr "कुकी स्रोत"
+
+msgctxt "wizard.formats.cookiesError.dpapi.docsLinkLabel"
+msgid "yt-dlp docs (issue #10927)"
+msgstr "yt-dlp दस्तावेज़ (समस्या #10927)"
+
+msgctxt "wizard.formats.cookiesError.dpapi.explanation"
+msgid "Chrome 127 and newer encrypts cookies in a way other apps can't read on Windows. Try one of the workarounds below."
+msgstr "Chrome 127 और उसके बाद के वर्शन कुकी को इस तरह एन्क्रिप्ट करते हैं कि Windows पर दूसरे ऐप उन्हें नहीं पढ़ सकते। नीचे दिए गए किसी एक समाधान को आज़माएँ।"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileBody"
+msgid "Export cookies from Chrome with a browser extension, then switch this app to File mode and pick the exported file."
+msgstr "Chrome से किसी ब्राउज़र एक्सटेंशन के ज़रिए कुकी एक्सपोर्ट करें, फिर इस ऐप को File मोड पर स्विच करें और एक्सपोर्ट की गई फ़ाइल चुनें।"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileLabel"
+msgid "Export cookies.txt"
+msgstr "cookies.txt एक्सपोर्ट करें"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxBody"
+msgid "Firefox doesn't use App-Bound Encryption. Open cookies settings and pick Firefox from the browser list."
+msgstr "Firefox, App-Bound Encryption का उपयोग नहीं करता। कुकी सेटिंग्स खोलें और ब्राउज़र सूची से Firefox चुनें।"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxLabel"
+msgid "Switch to Firefox"
+msgstr "Firefox पर स्विच करें"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeBody"
+msgid "Add --disable-features=LockProfileCookieDatabase to Chrome's launch shortcut. Warning: this invalidates previously encrypted cookies, so you'll be signed out of every site and need to log in again."
+msgstr "Chrome के लॉन्च शॉर्टकट में --disable-features=LockProfileCookieDatabase जोड़ें। चेतावनी: इससे पहले से एन्क्रिप्टेड कुकी अमान्य हो जाएंगी, इसलिए आप हर साइट से साइन आउट हो जाएंगे और फिर से लॉग इन करना होगा।"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeLabel"
+msgid "Launch Chrome with App-Bound Encryption disabled"
+msgstr "App-Bound Encryption बंद करके Chrome लॉन्च करें"
+
+msgctxt "wizard.formats.cookiesError.dpapi.heading"
+msgid "Chrome cookies blocked by Windows encryption"
+msgstr "Chrome कुकी Windows एन्क्रिप्शन से ब्लॉक हैं"
+
+msgctxt "wizard.formats.cookiesError.explanationBrowser"
+msgid "Cookies are read directly from the browser. If the browser is currently running, its cookie database may be locked (Chromium-family). The browser must also be signed in to YouTube. Try closing the browser, switching to a different browser, switching to File mode, or turning cookies off."
+msgstr "कुकी सीधे ब्राउज़र से पढ़ी जाती हैं। अगर ब्राउज़र अभी चल रहा है, तो उसका कुकी डेटाबेस लॉक हो सकता है (Chromium परिवार)। ब्राउज़र में YouTube पर लॉग इन भी होना ज़रूरी है। ब्राउज़र बंद करके देखें, कोई दूसरा ब्राउज़र आज़माएँ, फ़ाइल मोड पर जाएँ, या कुकी बंद कर दें।"
+
+msgctxt "wizard.formats.cookiesError.explanationFile"
+msgid "Your cookies file might be empty, expired, or in the wrong format (Arroxy needs a Netscape cookies.txt file). Try re-exporting cookies, picking a different file, switching to Browser mode, or turning cookies off."
+msgstr "आपकी कुकी फ़ाइल खाली, एक्सपायर्ड या गलत फ़ॉर्मेट में हो सकती है (Arroxy को Netscape cookies.txt फ़ाइल चाहिए)। कुकी फिर से एक्सपोर्ट करें, कोई अलग फ़ाइल चुनें, ब्राउज़र मोड पर जाएँ, या कुकी बंद कर दें।"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.body"
+msgid "Sign in with Explore and Arroxy will retry it."
+msgstr "एक्सप्लोर से साइन इन करें, Arroxy इसे फिर आज़माएगा।"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.cta"
+msgid "Sign in with Explore"
+msgstr "एक्सप्लोर से साइन इन करें"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.heading"
+msgid "This video may need a YouTube account"
+msgstr "इस वीडियो के लिए YouTube अकाउंट चाहिए हो सकता है"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.body"
+msgid "Arroxy already tried it signed in through Explore, so signing in again won't help. The site may be having trouble, or this account can't open it. Try again later."
+msgstr "Arroxy ने एक्सप्लोर के ज़रिए साइन इन करके पहले ही कोशिश कर ली है, इसलिए दोबारा साइन इन करने से कोई फ़ायदा नहीं होगा। हो सकता है साइट में दिक्कत हो, या यह अकाउंट इसे न खोल सके। बाद में फिर कोशिश करें।"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.heading"
+msgid "The site refused this even with your Explore sign-in"
+msgstr "एक्सप्लोर में साइन इन होने पर भी साइट ने इसे अस्वीकार कर दिया"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.body"
+msgid "You're signed in to Explore, but downloads aren't using that sign-in right now."
+msgstr "आप एक्सप्लोर में साइन इन हैं, लेकिन डाउनलोड अभी उस साइन-इन का इस्तेमाल नहीं कर रहे हैं।"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.cta"
+msgid "Use my Explore sign-in and retry"
+msgstr "मेरा एक्सप्लोर साइन-इन इस्तेमाल करें और फिर आज़माएँ"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.heading"
+msgid "This video may need a YouTube account"
+msgstr "इस वीडियो के लिए YouTube अकाउंट चाहिए हो सकता है"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.body"
+msgid "If this video needs an account, Arroxy uses your Explore sign-in automatically. It may be unavailable for another reason."
+msgstr "अगर इस वीडियो के लिए अकाउंट चाहिए, तो Arroxy अपने-आप आपके एक्सप्लोर साइन-इन का उपयोग करता है। यह किसी और कारण से भी अनुपलब्ध हो सकता है।"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.heading"
+msgid "Signed in to Explore"
+msgstr "एक्सप्लोर में साइन इन हैं"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.body"
+msgid "If this video needs a YouTube account, sign in in Explore and retry. Arroxy uses that sign-in only when a download needs it."
+msgstr "अगर इस वीडियो के लिए YouTube अकाउंट चाहिए, तो एक्सप्लोर में साइन इन करें और फिर से कोशिश करें। Arroxy उस साइन-इन का उपयोग तभी करता है जब किसी डाउनलोड को उसकी ज़रूरत हो।"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.cta"
+msgid "Sign in in Explore"
+msgstr "एक्सप्लोर में साइन इन करें"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.heading"
+msgid "This video may need a YouTube account"
+msgstr "इस वीडियो के लिए YouTube अकाउंट चाहिए हो सकता है"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.heading"
+msgid "This link may need an account on {{host}}"
+msgstr "इस लिंक के लिए {{host}} अकाउंट चाहिए हो सकता है"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.offerBody"
+msgid "Sign in to {{host}} with Explore, then try again."
+msgstr "एक्सप्लोर से {{host}} पर साइन इन करें और फिर से कोशिश करें।"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.signInBody"
+msgid "Sign in to {{host}} in Explore, then try again. Arroxy uses that sign-in only when a download needs it."
+msgstr "एक्सप्लोर में {{host}} पर साइन इन करें और फिर से कोशिश करें। Arroxy उस साइन-इन का उपयोग तभी करता है जब किसी डाउनलोड को उसकी ज़रूरत हो।"
+
+msgctxt "wizard.formats.cookiesError.heading"
+msgid "Cookies might be the cause"
+msgstr "कुकी इसकी वजह हो सकती है"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.body"
+msgid "Arroxy couldn't access this video without authentication. Configure cookies in advanced settings — point them at a browser you're already signed in to, or import a cookies.txt file."
+msgstr "Arroxy प्रमाणीकरण के बिना इस वीडियो तक नहीं पहुँच सका। उन्नत सेटिंग्स में कुकी कॉन्फ़िगर करें — किसी ऐसे ब्राउज़र पर पॉइंट करें जिसमें आप पहले से साइन इन हैं, या cookies.txt फ़ाइल इम्पोर्ट करें।"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.heading"
+msgid "This site requires sign-in"
+msgstr "इस साइट के लिए साइन-इन ज़रूरी है"
+
+msgctxt "wizard.formats.cookiesError.openSettingsCta"
+msgid "Open cookies settings"
+msgstr "कुकी सेटिंग्स खोलें"
+
+msgctxt "wizard.formats.cookiesError.otherCookiesCta"
+msgid "Use a cookies file or browser instead…"
+msgstr "इसके बजाय कुकी फ़ाइल या ब्राउज़र इस्तेमाल करें…"
+
+msgctxt "wizard.formats.drc.description"
+msgid "Quieter loud parts and louder quiet ones, for speakers and noisy rooms."
+msgstr "तेज़ हिस्सों को धीमा और धीमे हिस्सों को तेज़ करता है, स्पीकर और शोर वाली जगहों के लिए।"
+
+msgctxt "wizard.formats.drc.label"
+msgid "Even out loudness (DRC)"
+msgstr "आवाज़ बराबर करें (DRC)"
+
+msgctxt "wizard.formats.drc.tag"
+msgid "Even loudness"
+msgstr "बराबर आवाज़"
+
+msgctxt "wizard.formats.fit.mp4Unavailable"
+msgid "Your profile is Smart TV (H.264). This video doesn't offer H.264, so the closest stream is selected."
+msgstr "आपकी प्रोफ़ाइल स्मार्ट TV (H.264) है। यह वीडियो H.264 नहीं देता, इसलिए सबसे नज़दीकी स्ट्रीम चुनी गई है।"
+
+msgctxt "wizard.formats.fit.noVideo"
+msgid "This link has no video, so audio is selected."
+msgstr "इस लिंक में वीडियो नहीं है, इसलिए ऑडियो चुना गया है।"
+
+msgctxt "wizard.formats.fit.subtitlesMissing"
+msgid "Your profile asks for subtitles in {{languages}}. This video doesn't have them."
+msgstr "आपकी प्रोफ़ाइल {{languages}} में उपशीर्षक माँगती है। इस वीडियो में वे नहीं हैं।"
+
+msgctxt "wizard.formats.fit.tierAbove"
+msgid "Your profile asks for {{wanted}}p. This video has nothing that small, so {{picked}}p is selected."
+msgstr "आपकी प्रोफ़ाइल {{wanted}}p माँगती है। इस वीडियो में इतनी कम क्वालिटी नहीं है, इसलिए {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.tierAbovePassedOver"
+msgid "Your profile asks for {{wanted}}p. The smaller streams this video has don't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "आपकी प्रोफ़ाइल {{wanted}}p माँगती है। इस वीडियो की छोटी स्ट्रीम आपकी प्रोफ़ाइल की बाकी शर्तों से मेल नहीं खातीं, इसलिए {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.tierBelowTakeable"
+msgid "Your profile asks for {{wanted}}p. This video has no {{wanted}}p it can take, so {{picked}}p is selected."
+msgstr "आपकी प्रोफ़ाइल {{wanted}}p माँगती है। इस वीडियो में लेने लायक कोई {{wanted}}p नहीं है, इसलिए {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.tierPassedOverAiUpscaled"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p is AI-upscaled, so the original {{picked}}p is selected."
+msgstr "आपकी प्रोफ़ाइल {{wanted}}p माँगती है। इस वीडियो का {{wanted}}p AI से अपस्केल किया हुआ है, इसलिए मूल {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.tierPassedOverH264"
+msgid "Your profile asks for {{wanted}}p in H.264. This video has {{wanted}}p only in other codecs, so {{picked}}p in H.264 is selected."
+msgstr "आपकी प्रोफ़ाइल H.264 में {{wanted}}p माँगती है। इस वीडियो में {{wanted}}p केवल दूसरे कोडेक में है, इसलिए H.264 में {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.tierPassedOverProfile"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p doesn't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "आपकी प्रोफ़ाइल {{wanted}}p माँगती है। इस वीडियो का {{wanted}}p आपकी प्रोफ़ाइल की बाकी शर्तों से मेल नहीं खाता, इसलिए {{picked}}p चुना गया है।"
+
+msgctxt "wizard.formats.fit.webmUnavailable"
+msgid "Your profile asks for WebM. This video's picked streams include {{codec}}, which WebM can't hold, so the file type is Auto."
+msgstr "आपकी प्रोफ़ाइल WebM माँगती है। इस वीडियो की चुनी स्ट्रीम में {{codec}} है, जिसे WebM नहीं रख सकता, इसलिए फ़ाइल प्रकार स्वतः है।"
+
+msgctxt "wizard.formats.footer.addToQueue"
+msgid "Add to queue without starting"
+msgstr "शुरू किए बिना कतार में जोड़ें"
+
+msgctxt "wizard.formats.footer.download"
+msgid "Download"
+msgstr "डाउनलोड"
+
+msgctxt "wizard.formats.footer.moreActions"
+msgid "More download options"
+msgstr "और डाउनलोड विकल्प"
+
+msgctxt "wizard.formats.footer.subtitlesRequired"
+msgid "Choose at least one subtitle language."
+msgstr "कम से कम एक उपशीर्षक भाषा चुनें।"
+
+msgctxt "wizard.formats.keepAudio"
+msgid "Keep as-is"
+msgstr "जैसा है वैसा रखें"
+
+msgctxt "wizard.formats.keepAudioMeta"
+msgid "Built-in audio"
+msgstr "बिल्ट-इन ऑडियो"
+
+msgctxt "wizard.formats.kind.audio"
+msgid "Audio only"
+msgstr "केवल ऑडियो"
+
+msgctxt "wizard.formats.kind.label"
+msgid "What to download"
+msgstr "क्या डाउनलोड करें"
+
+msgctxt "wizard.formats.kind.subtitles"
+msgid "Subtitles only"
+msgstr "केवल उपशीर्षक"
+
+msgctxt "wizard.formats.kind.video"
+msgid "Video + audio"
+msgstr "वीडियो + ऑडियो"
+
+msgctxt "wizard.formats.kind.videoOnly"
+msgid "Video, no audio"
+msgstr "वीडियो, बिना ऑडियो"
+
+msgctxt "wizard.formats.loadingAria"
+msgid "Loading formats"
+msgstr "फ़ॉर्मेट लोड हो रहे हैं"
+
+msgctxt "wizard.formats.loadingHint"
+msgid "Please wait until probing finishes — playlists and searches can take a while."
+msgstr "कृपया प्रतीक्षा करें जब तक जाँच पूरी न हो जाए — playlist और खोज में थोड़ा अधिक समय लग सकता है।"
+
+msgctxt "wizard.formats.marker.aiDubbed"
+msgid "AI dubbed"
+msgstr "AI डब"
+
+msgctxt "wizard.formats.marker.aiUpscaled"
+msgid "AI upscaled"
+msgstr "AI अपस्केल"
+
+msgctxt "wizard.formats.marker.audioDescription"
+msgid "Audio description"
+msgstr "ऑडियो विवरण"
+
+msgctxt "wizard.formats.marker.damaged"
+msgid "Damaged"
+msgstr "ख़राब"
+
+msgctxt "wizard.formats.marker.enhancedBitrate"
+msgid "Enhanced bitrate"
+msgstr "बेहतर बिटरेट"
+
+msgctxt "wizard.formats.marker.original"
+msgid "Original"
+msgstr "मूल"
+
+msgctxt "wizard.formats.marker.spatialAudio"
+msgid "Spatial audio"
+msgstr "स्पेशियल ऑडियो"
+
+msgctxt "wizard.formats.marker.vr"
+msgid "360° / VR"
+msgstr "360° / VR"
+
+msgctxt "wizard.formats.marker.watermarked"
+msgid "Watermarked"
+msgstr "वॉटरमार्क वाला"
+
+msgctxt "wizard.formats.noAudio"
+msgid "No audio"
+msgstr "ऑडियो नहीं"
+
+msgctxt "wizard.formats.profile.calloutBody"
+msgid "Your active profile pre-selects the streams for you. Switch profiles from the menu, or use the pencil to tune one without leaving this download."
+msgstr "आपकी सक्रिय प्रोफ़ाइल आपके लिए स्ट्रीम पहले से चुन देती है। मेन्यू से प्रोफ़ाइल बदलें, या इस डाउनलोड से बाहर गए बिना पेंसिल से किसी प्रोफ़ाइल को ठीक करें।"
+
+msgctxt "wizard.formats.profile.calloutTitle"
+msgid "Formats start from your profile"
+msgstr "फ़ॉर्मैट आपकी प्रोफ़ाइल से शुरू होते हैं"
+
+msgctxt "wizard.formats.profile.closestTag"
+msgid "Closest to profile"
+msgstr "प्रोफ़ाइल के सबसे नज़दीक"
+
+msgctxt "wizard.formats.profile.edit"
+msgid "Edit {{name}}"
+msgstr "{{name}} संपादित करें"
+
+msgctxt "wizard.formats.profile.keepEdits"
+msgid "Keep my changes"
+msgstr "मेरे बदलाव रखें"
+
+msgctxt "wizard.formats.profile.menuDescription"
+msgid "For this download only. Your default profile stays as it is."
+msgstr "सिर्फ़ इस डाउनलोड के लिए। आपकी डिफ़ॉल्ट प्रोफ़ाइल जैसी है वैसी ही रहेगी।"
+
+msgctxt "wizard.formats.profile.preselected"
+msgid "Pre-selected from"
+msgstr "पहले से चुना गया"
+
+msgctxt "wizard.formats.profile.resetAll"
+msgid "Reset all"
+msgstr "सब रीसेट करें"
+
+msgctxt "wizard.formats.profile.switchBody"
+msgid "You changed {{areas}} for this download. “{{profile}}” picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "आपने इस डाउनलोड के लिए {{areas}} बदले। “{{profile}}” हर हाल में वीडियो और ऑडियो चुनती है। अपने बाकी बदलाव रखें, या सब कुछ प्रोफ़ाइल पर रीसेट करें?"
+
+msgctxt "wizard.formats.profile.switchTitle"
+msgid "Switch profile?"
+msgstr "प्रोफ़ाइल बदलें?"
+
+msgctxt "wizard.formats.profile.tag"
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgctxt "wizard.formats.profile.updatedBody"
+msgid "You changed {{areas}} for this download. The updated profile picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "आपने इस डाउनलोड के लिए {{areas}} बदले। अपडेट की गई प्रोफ़ाइल हर हाल में वीडियो और ऑडियो चुनती है। अपने बाकी बदलाव रखें, या सब कुछ प्रोफ़ाइल पर रीसेट करें?"
+
+msgctxt "wizard.formats.profile.updatedTitle"
+msgid "Use the updated profile?"
+msgstr "अपडेट की गई प्रोफ़ाइल इस्तेमाल करें?"
+
+msgctxt "wizard.formats.quality.high"
+msgid "High quality"
+msgstr "उच्च गुणवत्ता"
+
+msgctxt "wizard.formats.quality.low"
+msgid "Low quality"
+msgstr "कम गुणवत्ता"
+
+msgctxt "wizard.formats.quality.medium"
+msgid "Medium quality"
+msgstr "मध्यम गुणवत्ता"
+
+msgctxt "wizard.formats.rateLimit.heading"
+msgid "{{site}} is rate-limiting this connection"
+msgstr "{{site}} इस कनेक्शन के अनुरोध सीमित कर रहा है"
+
+msgctxt "wizard.formats.rateLimit.leadDegraded"
+msgid "The format list may be incomplete."
+msgstr "फ़ॉर्मैट की सूची अधूरी हो सकती है।"
+
+msgctxt "wizard.formats.rateLimit.leadFailed"
+msgid "{{site}} turned this request away for now."
+msgstr "{{site}} ने फ़िलहाल यह अनुरोध लौटा दिया।"
+
+msgctxt "wizard.formats.rateLimit.retryCta"
+msgid "Retry"
+msgstr "पुनः प्रयास"
+
+msgctxt "wizard.formats.rateLimit.sessionNote"
+msgid "{{site}} can keep this limit for up to an hour."
+msgstr "{{site}} यह सीमा एक घंटे तक रख सकता है।"
+
+msgctxt "wizard.formats.rateLimit.tryNowCta"
+msgid "Try now"
+msgstr "अभी आज़माएँ"
+
+msgctxt "wizard.formats.rateLimit.waitOver"
+msgid "The wait is over, so you can try again."
+msgstr "इंतज़ार ख़त्म हो गया, अब आप फिर से कोशिश कर सकते हैं।"
+
+msgctxt "wizard.formats.rateLimit.waitUntil"
+msgid "Arroxy waits until {{time}} before asking {{site}} again, so the limit can clear."
+msgstr "सीमा हटने के लिए Arroxy {{site}} से दोबारा पूछने से पहले {{time}} तक रुकता है।"
+
+msgctxt "wizard.formats.resolutionUnknown"
+msgid "Unknown resolution"
+msgstr "रिज़ॉल्यूशन अज्ञात"
+
+msgctxt "wizard.formats.savesAs.label"
+msgid "Saves as"
+msgstr "इस रूप में सेव करें"
+
+msgctxt "wizard.formats.savesAs.reset"
+msgid "WebM can't hold {{codec}}, so the file type went back to Auto."
+msgstr "WebM में {{codec}} नहीं रह सकता, इसलिए फ़ाइल प्रकार वापस स्वतः हो गया।"
+
+msgctxt "wizard.formats.savesAs.value"
+msgid "Saves as .{{ext}}"
+msgstr ".{{ext}} के रूप में सेव होता है"
+
+msgctxt "wizard.formats.sizeUnknown"
+msgid "Size unknown"
+msgstr "साइज़ अज्ञात"
+
+msgctxt "wizard.formats.skipToConfirm"
+msgid "Skip to confirm"
+msgstr "सीधे पुष्टि पर जाएँ"
+
+msgctxt "wizard.formats.skipToConfirmTooltip"
+msgid "Uses your saved preferences for all remaining steps. To change a setting, continue step by step instead — your choice will be saved for next time."
+msgstr "सभी शेष चरणों के लिए आपकी सहेजी गई प्राथमिकताओं का उपयोग करता है। कोई सेटिंग बदलने के लिए, इसके बजाय चरण दर चरण आगे बढ़ें — आपकी पसंद अगली बार के लिए सहेजी जाएगी।"
+
+msgctxt "wizard.formats.sniffing"
+msgid "Sniffing out the best formats for you…"
+msgstr "आपके लिए बेहतरीन फ़ॉर्मेट ढूँढ रहा हूँ…"
+
+msgctxt "wizard.formats.total"
+msgid "Total"
+msgstr "कुल"
+
+msgctxt "wizard.formats.video"
+msgid "Video"
+msgstr "वीडियो"
+
+msgctxt "wizard.formats.withAudio"
+msgid "with audio"
+msgstr "ऑडियो के साथ"
+
+msgctxt "wizard.listPrompt.backgroundHint"
+msgid "With {{profileName}}. If it has more than {{count}} videos, Downloads asks how many."
+msgstr "{{profileName}} के साथ। अगर इसमें {{count}} से ज़्यादा वीडियो हैं, तो डाउनलोड पूछेगा कि कितने लेने हैं।"
+
+msgctxt "wizard.listPrompt.backgroundLabel"
+msgid "Download in the background"
+msgstr "बैकग्राउंड में डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.escOnly"
+msgid "Esc cancels."
+msgstr "Esc दबाने पर रद्द हो जाता है।"
+
+msgctxt "wizard.listPrompt.firstHint"
+msgid "Exactly the first {{count}}, with {{profileName}}."
+msgstr "ठीक पहले {{count}}, {{profileName}} के साथ।"
+
+msgctxt "wizard.listPrompt.firstLabel"
+msgid "Download the first"
+msgstr "डाउनलोड करें: पहले"
+
+msgctxt "wizard.listPrompt.interactiveHint"
+msgid "Pick from the first {{count}} videos (or change the count on the next step), then set up the download."
+msgstr "पहले {{count}} वीडियो में से चुनें (या अगले चरण में संख्या बदलें), फिर डाउनलोड सेट करें।"
+
+msgctxt "wizard.listPrompt.interactiveLabel"
+msgid "Interactive download…"
+msgstr "इंटरैक्टिव डाउनलोड…"
+
+msgctxt "wizard.listPrompt.limitHint"
+msgid "How many videos to take from the list: the first option asks past it, the second takes exactly that many. The same as Settings › Playlist items to scan."
+msgstr "सूची से कितने वीडियो लेने हैं: पहला विकल्प इस सीमा के आगे पूछता है, दूसरा ठीक उतने ही लेता है। यह सेटिंग्स › स्कैन करने वाले प्लेलिस्ट आइटम जैसी ही है।"
+
+msgctxt "wizard.listPrompt.limitLabel"
+msgid "Limit"
+msgstr "सीमा"
+
+msgctxt "wizard.listPrompt.mixNote"
+msgid "A Mix changes every time you open it."
+msgstr "मिक्स हर बार खोलने पर बदलता है।"
+
+msgctxt "wizard.listPrompt.pickLoadAfter"
+msgid "to pick from."
+msgstr "लोड करें, जिनमें से चुनना है।"
+
+msgctxt "wizard.listPrompt.pickLoadBefore"
+msgid "Load the first"
+msgstr "पहले"
+
+msgctxt "wizard.listPrompt.pickLoadNote"
+msgid "You can change it on the next step."
+msgstr "आप इसे अगले चरण में बदल सकते हैं।"
+
+msgctxt "wizard.listPrompt.pickTitle.album"
+msgid "Pick from this album"
+msgstr "इस एल्बम में से चुनें"
+
+msgctxt "wizard.listPrompt.pickTitle.liked"
+msgid "Pick from your liked videos"
+msgstr "आपके पसंद किए गए वीडियो में से चुनें"
+
+msgctxt "wizard.listPrompt.pickTitle.mix"
+msgid "Pick from this Mix"
+msgstr "इस मिक्स में से चुनें"
+
+msgctxt "wizard.listPrompt.pickTitle.playlist"
+msgid "Pick from this playlist"
+msgstr "इस प्लेलिस्ट में से चुनें"
+
+msgctxt "wizard.listPrompt.pickTitle.uploads"
+msgid "Pick from this channel’s uploads"
+msgstr "इस चैनल के अपलोड में से चुनें"
+
+msgctxt "wizard.listPrompt.pickTitle.watchLater"
+msgid "Pick from Watch later"
+msgstr "“बाद में देखें” में से चुनें"
+
+msgctxt "wizard.listPrompt.title.album"
+msgid "Download from this album"
+msgstr "इस एल्बम से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.title.liked"
+msgid "Download from your liked videos"
+msgstr "अपने पसंद किए गए वीडियो से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.title.mix"
+msgid "Download from this Mix"
+msgstr "इस मिक्स से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.title.playlist"
+msgid "Download from this playlist"
+msgstr "इस प्लेलिस्ट से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.title.uploads"
+msgid "Download from this channel's uploads"
+msgstr "इस चैनल के अपलोड से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.title.watchLater"
+msgid "Download from Watch later"
+msgstr "“बाद में देखें” से डाउनलोड करें"
+
+msgctxt "wizard.listPrompt.videoHint"
+msgid "Only the video you opened, with {{profileName}}. The list isn't loaded."
+msgstr "केवल वह वीडियो जो आपने खोला है, {{profileName}} के साथ। सूची लोड नहीं होती।"
+
+msgctxt "wizard.listPrompt.videoLabel"
+msgid "Just this video"
+msgstr "केवल यह वीडियो"
+
+msgctxt "wizard.listPrompt.videoPickHint"
+msgid "Set up only the video you opened. The list isn't loaded."
+msgstr "केवल वही वीडियो सेट करें जो आपने खोला है। सूची लोड नहीं होती।"
+
+msgctxt "wizard.listPrompt.withProfile"
+msgid "With {{profileName}}"
+msgstr "{{profileName}} के साथ"
+
+msgctxt "wizard.output.embedChapters.description"
+msgid "Chapter markers navigable in any modern player."
+msgstr "किसी भी आधुनिक प्लेयर में नेविगेट करने योग्य चैप्टर मार्कर।"
+
+msgctxt "wizard.output.embedChapters.label"
+msgid "Embed chapters"
+msgstr "चैप्टर एम्बेड करें"
+
+msgctxt "wizard.output.embedChapters.short"
+msgid "Chapters"
+msgstr "चैप्टर"
+
+msgctxt "wizard.output.embedMetadata.description"
+msgid "Title, artist, description, and upload date written into the file."
+msgstr "शीर्षक, कलाकार, विवरण और अपलोड तिथि फ़ाइल में लिखे जाते हैं।"
+
+msgctxt "wizard.output.embedMetadata.label"
+msgid "Embed metadata"
+msgstr "मेटाडेटा एम्बेड करें"
+
+msgctxt "wizard.output.embedMetadata.short"
+msgid "Metadata"
+msgstr "मेटाडेटा"
+
+msgctxt "wizard.output.embedThumbnail.description"
+msgid "Cover art inside the file. WebM video will be remuxed to MKV; skipped when subtitles are embedded."
+msgstr "फ़ाइल के अंदर कवर आर्ट। WebM वीडियो को MKV में रीमक्स किया जाएगा; सबटाइटल एम्बेड होने पर छोड़ा जाता है।"
+
+msgctxt "wizard.output.embedThumbnail.label"
+msgid "Embed thumbnail"
+msgstr "थंबनेल एम्बेड करें"
+
+msgctxt "wizard.output.embedThumbnail.short"
+msgid "Cover art"
+msgstr "कवर आर्ट"
+
+msgctxt "wizard.output.writeDescription.description"
+msgid "Saves the video description as a .description text file next to the download."
+msgstr "वीडियो का विवरण डाउनलोड के पास .description टेक्स्ट फ़ाइल के रूप में सहेजता है।"
+
+msgctxt "wizard.output.writeDescription.label"
+msgid "Save description"
+msgstr "विवरण सहेजें"
+
+msgctxt "wizard.output.writeDescription.short"
+msgid "Description file"
+msgstr "विवरण फ़ाइल"
+
+msgctxt "wizard.output.writeM3u.description"
+msgid "Save an .m3u playlist alongside the videos so they open in order in your media player."
+msgstr "वीडियो के साथ .m3u प्लेलिस्ट सेव करता है ताकि वे मीडिया प्लेयर में क्रम से खुलें।"
+
+msgctxt "wizard.output.writeM3u.label"
+msgid "Generate .m3u playlist file"
+msgstr ".m3u प्लेलिस्ट फ़ाइल बनाएँ"
+
+msgctxt "wizard.output.writeThumbnail.description"
+msgid "Saves the thumbnail as a .jpg image file next to the download."
+msgstr "थंबनेल को डाउनलोड के पास .jpg छवि फ़ाइल के रूप में सहेजता है।"
+
+msgctxt "wizard.output.writeThumbnail.label"
+msgid "Save thumbnail"
+msgstr "थंबनेल सहेजें"
+
+msgctxt "wizard.output.writeThumbnail.short"
+msgid "Thumbnail file"
+msgstr "थंबनेल फ़ाइल"
+
+msgctxt "wizard.part.calloutBody"
+msgid "Switch to Part on the video card to pick a start and end, or a chapter, and download only that stretch."
+msgstr "वीडियो कार्ड पर «हिस्सा» चुनें, शुरुआत और अंत या कोई चैप्टर तय करें, और सिर्फ़ उतना ही डाउनलोड करें।"
+
+msgctxt "wizard.part.calloutTitle"
+msgid "Download just part of a video"
+msgstr "वीडियो का सिर्फ़ एक हिस्सा डाउनलोड करें"
+
+msgctxt "wizard.part.chapters"
+msgid "Chapters"
+msgstr "चैप्टर"
+
+msgctxt "wizard.part.chapterUntitled"
+msgid "Chapter {{number}}"
+msgstr "चैप्टर {{number}}"
+
+msgctxt "wizard.part.connectionsNote"
+msgid "A part downloads through ffmpeg, so your download connections and pacing settings don't apply to it."
+msgstr "हिस्सा ffmpeg के ज़रिए डाउनलोड होता है, इसलिए आपके डाउनलोड कनेक्शन और गति की सेटिंग उस पर लागू नहीं होतीं।"
+
+msgctxt "wizard.part.downloadBlocked"
+msgid "Fix the start and end of the part first."
+msgstr "पहले हिस्से का शुरू और अंत ठीक करें।"
+
+msgctxt "wizard.part.end"
+msgid "End"
+msgstr "अंत"
+
+msgctxt "wizard.part.error.endBeyondDuration"
+msgid "The video ends at {{duration}}."
+msgstr "वीडियो {{duration}} पर समाप्त होता है।"
+
+msgctxt "wizard.part.error.endInvalid"
+msgid "Enter the end as h:mm:ss, m:ss or seconds."
+msgstr "अंत का समय h:mm:ss, m:ss या सेकंड में दर्ज करें।"
+
+msgctxt "wizard.part.error.startInvalid"
+msgid "Enter the start as h:mm:ss, m:ss or seconds."
+msgstr "शुरू का समय h:mm:ss, m:ss या सेकंड में दर्ज करें।"
+
+msgctxt "wizard.part.error.startNotBeforeEnd"
+msgid "The start must come before the end."
+msgstr "शुरू का समय अंत से पहले होना चाहिए।"
+
+msgctxt "wizard.part.exactCut.hint"
+msgid "Off: each cut lands on the nearest keyframe, which can be a few seconds from the time you typed."
+msgstr "बंद: हर कट सबसे नज़दीकी कीफ़्रेम पर होता है, जो आपके डाले समय से कुछ सेकंड दूर हो सकता है।"
+
+msgctxt "wizard.part.exactCut.label"
+msgid "Exact cut (re-encodes, slower)"
+msgstr "सटीक कट (दोबारा एन्कोड होता है, धीमा)"
+
+msgctxt "wizard.part.length"
+msgid "{{length}} of {{duration}}"
+msgstr "{{duration}} में से {{length}}"
+
+msgctxt "wizard.part.part"
+msgid "Part"
+msgstr "हिस्सा"
+
+msgctxt "wizard.part.rangeLabel"
+msgid "Part of the video"
+msgstr "वीडियो का हिस्सा"
+
+msgctxt "wizard.part.start"
+msgid "Start"
+msgstr "शुरू"
+
+msgctxt "wizard.part.subtitlesFullLength"
+msgid "whole video"
+msgstr "पूरा वीडियो"
+
+msgctxt "wizard.part.summary"
+msgid "Part {{start}}–{{end}}"
+msgstr "हिस्सा {{start}}–{{end}}"
+
+msgctxt "wizard.part.switchLabel"
+msgid "How much of the video"
+msgstr "वीडियो का कितना हिस्सा"
+
+msgctxt "wizard.part.timeHint"
+msgid "h:mm:ss, m:ss or seconds"
+msgstr "h:mm:ss, m:ss या सेकंड"
+
+msgctxt "wizard.part.totalEstimate"
+msgid "Part, estimated"
+msgstr "हिस्सा, अनुमानित"
+
+msgctxt "wizard.part.unavailableDuration"
+msgid "This video doesn't report its length, so it can only be downloaded whole."
+msgstr "यह वीडियो अपनी लंबाई नहीं बताता, इसलिए इसे केवल पूरा डाउनलोड किया जा सकता है।"
+
+msgctxt "wizard.part.unavailableSubtitles"
+msgid "Subtitles always cover the whole video."
+msgstr "उपशीर्षक हमेशा पूरे वीडियो को कवर करते हैं।"
+
+msgctxt "wizard.part.urlStart"
+msgid "Your link starts at {{time}}"
+msgstr "आपका लिंक {{time}} से शुरू होता है"
+
+msgctxt "wizard.part.useUrlStart"
+msgid "Use as start"
+msgstr "शुरुआत के रूप में उपयोग करें"
+
+msgctxt "wizard.part.whole"
+msgid "Whole video"
+msgstr "पूरा वीडियो"
+
+msgctxt "wizard.part.wholeTrack"
+msgid "Whole track"
+msgstr "पूरा ट्रैक"
+
+msgctxt "wizard.playlist.allRemovedDescription"
+msgid "Restore them to continue."
+msgstr "जारी रखने के लिए उन्हें पुनर्स्थापित करें।"
+
+msgctxt "wizard.playlist.allRemovedTitle"
+msgid "Every item was removed"
+msgstr "सभी आइटम हटा दिए गए"
+
+msgctxt "wizard.playlist.alreadyDownloaded"
+msgid "Already downloaded"
+msgstr "पहले से डाउनलोड किया गया"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.bulkCappedDesc_one"
+msgid "It has more. To choose how many, paste its link on its own."
+msgstr "इसमें और भी हैं। कितने लेने हैं, यह चुनने के लिए इसका लिंक अकेले पेस्ट करें।"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.bulkCappedDesc_other"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "इनमें और भी हैं। कितने लेने हैं, यह चुनने के लिए हर लिंक अकेले पेस्ट करें।"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.bulkCappedTitle_one"
+msgid "“{{title}}” is cut at {{limit}} videos"
+msgstr "“{{title}}” {{limit}} वीडियो पर कट गई है"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.bulkCappedTitle_other"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} सूचियाँ हर एक {{limit}} वीडियो पर कट गई हैं"
+
+msgctxt "wizard.playlist.bulkHeading"
+msgid "Bulk URLs"
+msgstr "बल्क URLs"
+
+msgctxt "wizard.playlist.bulkMetadataOptional"
+msgid "No need to wait — files queued now still get their real names when they download."
+msgstr "इंतज़ार करने की ज़रूरत नहीं — अभी कतार में लगाई गई फ़ाइलों को डाउनलोड के समय उनके असली नाम मिलेंगे।"
+
+msgctxt "wizard.playlist.bulkMetadataResolving"
+msgid "Fetching video details… {{done}}/{{total}}"
+msgstr "वीडियो विवरण लाए जा रहे हैं… {{done}}/{{total}}"
+
+msgctxt "wizard.playlist.bulkRowFailed"
+msgid "Details unavailable"
+msgstr "विवरण उपलब्ध नहीं"
+
+msgctxt "wizard.playlist.bulkRowResolving"
+msgid "Fetching details"
+msgstr "विवरण लाए जा रहे हैं"
+
+msgctxt "wizard.playlist.bulkRowWaiting"
+msgid "Waiting"
+msgstr "प्रतीक्षा में"
+
+msgctxt "wizard.playlist.durationUnknown"
+msgid "live"
+msgstr "लाइव"
+
+msgctxt "wizard.playlist.heading"
+msgid "Playlist items"
+msgstr "Playlist आइटम"
+
+msgctxt "wizard.playlist.headingGeneric"
+msgid "Videos to download"
+msgstr "डाउनलोड करने वाले वीडियो"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.itemCount_one"
+msgid "{{count}} video"
+msgstr "{{count}} वीडियो"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.itemCount_other"
+msgid "{{count}} videos"
+msgstr "{{count}} वीडियो"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.itemCountAudio_one"
+msgid "{{count}} track"
+msgstr "{{count}} ट्रैक"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.itemCountAudio_other"
+msgid "{{count}} tracks"
+msgstr "{{count}} ट्रैक"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.itemCountBulk_one"
+msgid "{{count}} URL"
+msgstr "{{count}} लिंक"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.itemCountBulk_other"
+msgid "{{count}} URLs"
+msgstr "{{count}} लिंक"
+
+msgctxt "wizard.playlist.loadingItems"
+msgid "Fetching playlist…"
+msgstr "Playlist लाया जा रहा है…"
+
+msgctxt "wizard.playlist.loadingItemsGeneric"
+msgid "Fetching videos…"
+msgstr "वीडियो लाए जा रहे हैं…"
+
+msgctxt "wizard.playlist.loadingLimitHint"
+msgid "Limited to first {{count}} items"
+msgstr "पहले {{count}} आइटम तक सीमित"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.loadingPagesFound_one"
+msgid "{{count}} page found"
+msgstr "{{count}} पेज मिला"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.loadingPagesFound_other"
+msgid "{{count}} pages found"
+msgstr "{{count}} पेज मिले"
+
+msgctxt "wizard.playlist.loadingPhaseItems"
+msgid "Collecting videos"
+msgstr "वीडियो इकट्ठा किए जा रहे हैं"
+
+msgctxt "wizard.playlist.loadingPhasePages"
+msgid "Scanning channel pages"
+msgstr "चैनल पेज स्कैन किए जा रहे हैं"
+
+msgctxt "wizard.playlist.multiProfileEntry"
+msgid "Assign profiles per item"
+msgstr "प्रति आइटम प्रोफ़ाइल असाइन करें"
+
+msgctxt "wizard.playlist.multiProfileEntryTooltip"
+msgid "Skips Quality, SponsorBlock, Output, and Save — assign a download profile per item instead"
+msgstr "गुणवत्ता, SponsorBlock, आउटपुट और सेव को छोड़ देता है — इसके बजाय प्रति आइटम एक डाउनलोड प्रोफ़ाइल असाइन करें"
+
+msgctxt "wizard.playlist.nestedPlaylistBadge"
+msgid "Playlist"
+msgstr "प्लेलिस्ट"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.nestedPlaylistHint_one"
+msgid "{{count}} of these is a playlist, not a video — paste its link on its own to download it."
+msgstr "इनमें से {{count}} प्लेलिस्ट है, वीडियो नहीं — इसे डाउनलोड करने के लिए इसका लिंक अलग से पेस्ट करें।"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.nestedPlaylistHint_other"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "इनमें से {{count}} प्लेलिस्ट हैं, वीडियो नहीं — इन्हें डाउनलोड करने के लिए इनके लिंक एक-एक करके पेस्ट करें।"
+
+msgctxt "wizard.playlist.noSelection"
+msgid "Select at least one video to continue"
+msgstr "जारी रखने के लिए कम से कम एक वीडियो चुनें"
+
+msgctxt "wizard.playlist.probeLimitAlertDesc"
+msgid "Showing first {{count}} items. Increase the load limit to see more."
+msgstr "Arroxy को {{count}} से अधिक आइटम मिले, इसलिए वर्तमान स्कैन सीमा बाकी को छुपा रही है।"
+
+msgctxt "wizard.playlist.probeLimitAlertTitle"
+msgid "Playlist scan is capped"
+msgstr "प्लेलिस्ट स्कैन सीमित है"
+
+msgctxt "wizard.playlist.probeLimitAlertTitleGeneric"
+msgid "Scan is capped"
+msgstr "स्कैन की सीमा तय है"
+
+msgctxt "wizard.playlist.rangeApply"
+msgid "Apply range"
+msgstr "रेंज लागू करें"
+
+msgctxt "wizard.playlist.rangeFrom"
+msgid "From"
+msgstr "से"
+
+msgctxt "wizard.playlist.rangeTo"
+msgid "To"
+msgstr "तक"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.removedCount_one"
+msgid "{{count}} removed"
+msgstr "{{count}} हटाए गए"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.removedCount_other"
+msgid "{{count}} removed"
+msgstr "{{count}} हटाए गए"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.removeFromListCount_one"
+msgid "Remove {{count}} from list"
+msgstr "सूची से {{count}} हटाएँ"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.removeFromListCount_other"
+msgid "Remove {{count}} from list"
+msgstr "सूची से {{count}} हटाएँ"
+
+msgctxt "wizard.playlist.restore"
+msgid "Restore"
+msgstr "पुनर्स्थापित करें"
+
+msgctxt "wizard.playlist.selectAll"
+msgid "Select all"
+msgstr "सभी चुनें"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlist.selectedCount_one"
+msgid "{{count}} selected"
+msgstr "{{count}} चुना गया"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlist.selectedCount_other"
+msgid "{{count}} selected"
+msgstr "{{count}} चुने गए"
+
+msgctxt "wizard.playlist.selectNone"
+msgid "Select none"
+msgstr "कोई नहीं चुनें"
+
+msgctxt "wizard.playlist.sortApi"
+msgid "Playlist order"
+msgstr "प्लेलिस्ट क्रम"
+
+msgctxt "wizard.playlist.sortFetchingDates"
+msgid "Fetching upload dates…"
+msgstr "अपलोड तिथियाँ लाई जा रही हैं…"
+
+msgctxt "wizard.playlist.sortLabel"
+msgid "Sort"
+msgstr "क्रमबद्ध करें"
+
+msgctxt "wizard.playlist.sortUploadAsc"
+msgid "Oldest first"
+msgstr "सबसे पुराना पहले"
+
+msgctxt "wizard.playlist.sortUploadDesc"
+msgid "Newest first"
+msgstr "सबसे नया पहले"
+
+msgctxt "wizard.playlist.syncApply"
+msgid "Apply sync"
+msgstr "सिंक लागू करें"
+
+msgctxt "wizard.playlist.syncChange"
+msgid "Change folder…"
+msgstr "फ़ोल्डर बदलें…"
+
+msgctxt "wizard.playlist.syncFoundDesc"
+msgid "{{n}} of these videos are already in {{dir}}. Sync to download only the new ones?"
+msgstr "इन वीडियो में से {{n}} पहले से {{dir}} में हैं। केवल नए वीडियो डाउनलोड करने के लिए सिंक करें?"
+
+msgctxt "wizard.playlist.syncFoundTitle"
+msgid "Already in folder"
+msgstr "पहले से फ़ोल्डर में"
+
+msgctxt "wizard.playlist.syncNoneDesc"
+msgid "No videos from this playlist were found in {{dir}}."
+msgstr "इस प्लेलिस्ट के कोई वीडियो {{dir}} में नहीं मिले।"
+
+msgctxt "wizard.playlist.syncNoneDescGeneric"
+msgid "No videos from this source were found in {{dir}}."
+msgstr "{{dir}} में इस स्रोत के कोई वीडियो नहीं मिले।"
+
+msgctxt "wizard.playlist.syncNoneTitle"
+msgid "Nothing downloaded yet"
+msgstr "अभी तक कुछ डाउनलोड नहीं हुआ"
+
+msgctxt "wizard.playlist.syncScanning"
+msgid "Checking folder…"
+msgstr "फ़ोल्डर जाँचा जा रहा है…"
+
+msgctxt "wizard.playlist.thumbnailAlt"
+msgid "Video thumbnail"
+msgstr "वीडियो थंबनेल"
+
+msgctxt "wizard.playlistPresets.heading"
+msgid "Pick quality for the batch"
+msgstr "बैच के लिए गुणवत्ता चुनें"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlistPresets.itemCount_one"
+msgid "{{count}} item"
+msgstr "{{count}} आइटम"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlistPresets.itemCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} आइटम"
+
+msgctxt "wizard.playlistPresets.subhead"
+msgid "Each video resolves the chosen tier independently — heterogeneous playlists work without surprises."
+msgstr "हर वीडियो चुनी गई श्रेणी के अनुसार स्वतंत्र रूप से रेज़ॉल्व होता है — मिश्रित Playlist बिना किसी परेशानी के काम करती है।"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlistProfiles.assignTrigger_one"
+msgid "Assign to {{count}} video"
+msgstr "{{count}} वीडियो को असाइन करें"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlistProfiles.assignTrigger_other"
+msgid "Assign to {{count}} videos"
+msgstr "{{count}} वीडियो को असाइन करें"
+
+msgctxt "wizard.playlistProfiles.assignTriggerEmpty"
+msgid "Assign profile"
+msgstr "प्रोफ़ाइल असाइन करें"
+
+msgctxt "wizard.playlistProfiles.columnDuration"
+msgid "Duration"
+msgstr "अवधि"
+
+msgctxt "wizard.playlistProfiles.columnProfile"
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgctxt "wizard.playlistProfiles.editProfile"
+msgid "Edit {{name}}"
+msgstr "{{name}} संपादित करें"
+
+msgctxt "wizard.playlistProfiles.empty"
+msgid "No items match this filter"
+msgstr "इस फ़िल्टर से कोई आइटम मेल नहीं खाता"
+
+msgctxt "wizard.playlistProfiles.filterChip"
+msgid "{{name}} · {{count}}"
+msgstr "{{name}} · {{count}}"
+
+msgctxt "wizard.playlistProfiles.filtersLabel"
+msgid "Profile filters"
+msgstr "प्रोफ़ाइल फ़िल्टर"
+
+msgctxt "wizard.playlistProfiles.heading"
+msgid "Assign download profiles"
+msgstr "डाउनलोड प्रोफ़ाइल असाइन करें"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.playlistProfiles.menuDescription_one"
+msgid "Pick the profile for this video."
+msgstr "इस वीडियो के लिए प्रोफ़ाइल चुनें।"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.playlistProfiles.menuDescription_other"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "इन {{count}} वीडियो के लिए प्रोफ़ाइल चुनें।"
+
+msgctxt "wizard.playlistProfiles.selectedSummary"
+msgid "{{selected}} of {{total}} selected"
+msgstr "{{total}} में से {{selected}} चयनित"
+
+msgctxt "wizard.profileEditor.action.changeGlobalShort"
+msgid "Change global"
+msgstr "वैश्विक बदलें"
+
+msgctxt "wizard.profileEditor.action.chooseFolder"
+msgid "Choose destination folder"
+msgstr "गंतव्य फ़ोल्डर चुनें"
+
+msgctxt "wizard.profileEditor.action.chooseIcon"
+msgid "Choose profile icon"
+msgstr "प्रोफ़ाइल आइकन चुनें"
+
+msgctxt "wizard.profileEditor.action.removeLanguage"
+msgid "Remove {{code}}"
+msgstr "{{code}} हटाएँ"
+
+msgctxt "wizard.profileEditor.action.reset"
+msgid "Reset profile"
+msgstr "प्रोफ़ाइल रीसेट करें"
+
+msgctxt "wizard.profileEditor.action.resetDisabledHint"
+msgid "This profile already uses built-in settings"
+msgstr "यह प्रोफ़ाइल पहले से बिल्ट-इन सेटिंग्स का उपयोग कर रही है"
+
+msgctxt "wizard.profileEditor.action.resetHint"
+msgid "Restore the built-in profile settings"
+msgstr "बिल्ट-इन प्रोफ़ाइल सेटिंग्स बहाल करें"
+
+msgctxt "wizard.profileEditor.action.save"
+msgid "Save profile"
+msgstr "प्रोफ़ाइल सहेजें"
+
+msgctxt "wizard.profileEditor.action.setOverride"
+msgid "Set profile override"
+msgstr "प्रोफ़ाइल ओवरराइड सेट करें"
+
+msgctxt "wizard.profileEditor.action.setOverrideShort"
+msgid "Set override"
+msgstr "ओवरराइड सेट करें"
+
+msgctxt "wizard.profileEditor.action.useGlobalDefault"
+msgid "Use global default"
+msgstr "वैश्विक डिफ़ॉल्ट उपयोग करें"
+
+msgctxt "wizard.profileEditor.action.useLanguageCode"
+msgid "Use language code “{{code}}”"
+msgstr "“{{code}}” भाषा कोड का उपयोग करें"
+
+msgctxt "wizard.profileEditor.advanced"
+msgid "Advanced"
+msgstr "उन्नत"
+
+msgctxt "wizard.profileEditor.appSetting"
+msgid "Use app setting ({{value}})"
+msgstr "ऐप सेटिंग इस्तेमाल करें ({{value}})"
+
+msgctxt "wizard.profileEditor.audioFormat.best"
+msgid "Best"
+msgstr "सर्वोत्तम"
+
+msgctxt "wizard.profileEditor.audioFormat.wav"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "wizard.profileEditor.audioQuality.128"
+msgid "Up to 128K"
+msgstr "128K तक"
+
+msgctxt "wizard.profileEditor.audioQuality.192"
+msgid "Up to 192K"
+msgstr "192K तक"
+
+msgctxt "wizard.profileEditor.audioQuality.320"
+msgid "Up to 320K"
+msgstr "320K तक"
+
+msgctxt "wizard.profileEditor.audioQuality.best"
+msgid "Best quality"
+msgstr "सर्वोत्तम गुणवत्ता"
+
+msgctxt "wizard.profileEditor.defaultName"
+msgid "New profile"
+msgstr "नई प्रोफ़ाइल"
+
+msgctxt "wizard.profileEditor.destination.defaultFolder"
+msgid "Default downloads folder"
+msgstr "डिफ़ॉल्ट डाउनलोड फ़ोल्डर"
+
+msgctxt "wizard.profileEditor.destination.defaultFolderWithSubfolder"
+msgid "Default downloads folder / {{subfolder}}"
+msgstr "डिफ़ॉल्ट डाउनलोड फ़ोल्डर / {{subfolder}}"
+
+msgctxt "wizard.profileEditor.destination.global"
+msgid "Global destination"
+msgstr "वैश्विक गंतव्य"
+
+msgctxt "wizard.profileEditor.destination.globalActive"
+msgid "Active"
+msgstr "सक्रिय"
+
+msgctxt "wizard.profileEditor.destination.globalInherited"
+msgid "Inherited"
+msgstr "विरासत में मिला"
+
+msgctxt "wizard.profileEditor.destination.override"
+msgid "Profile override"
+msgstr "प्रोफ़ाइल ओवरराइड"
+
+msgctxt "wizard.profileEditor.destination.overrideChoosing"
+msgid "Choose folder"
+msgstr "फ़ोल्डर चुनें"
+
+msgctxt "wizard.profileEditor.destination.overrideNone"
+msgid "No override set"
+msgstr "कोई ओवरराइड नहीं"
+
+msgctxt "wizard.profileEditor.destination.overrideNoneNote"
+msgid "No override set. This profile uses the global destination above."
+msgstr "कोई ओवरराइड सेट नहीं है। यह प्रोफ़ाइल ऊपर दिए गए वैश्विक गंतव्य का उपयोग करती है।"
+
+msgctxt "wizard.profileEditor.destination.overrideSet"
+msgid "Overrides global"
+msgstr "वैश्विक को ओवरराइड करता है"
+
+msgctxt "wizard.profileEditor.destination.overrideSetNote"
+msgid "This profile saves to its own root before the subfolder is added."
+msgstr "यह प्रोफ़ाइल सबफ़ोल्डर जोड़ने से पहले अपने रूट में सहेजती है।"
+
+msgctxt "wizard.profileEditor.destination.resolved"
+msgid "Resolved destination"
+msgstr "अंतिम गंतव्य"
+
+msgctxt "wizard.profileEditor.dialogDescription"
+msgid "One reusable setup for Quick Download, Bulk URLs, and playlists."
+msgstr "क्विक डाउनलोड, बल्क URL और प्लेलिस्ट के लिए एक पुन: प्रयोज्य सेटअप।"
+
+msgctxt "wizard.profileEditor.dialogTitle"
+msgid "Download Profile"
+msgstr "डाउनलोड प्रोफ़ाइल"
+
+msgctxt "wizard.profileEditor.error.changeGlobalDestination"
+msgid "Could not change global destination."
+msgstr "वैश्विक गंतव्य नहीं बदला जा सका।"
+
+msgctxt "wizard.profileEditor.error.folderPicker"
+msgid "Could not open folder picker. Enter a path manually."
+msgstr "फ़ोल्डर चयनकर्ता नहीं खोला जा सका। पथ मैन्युअल रूप से दर्ज करें।"
+
+msgctxt "wizard.profileEditor.error.reset"
+msgid "Could not reset profile settings."
+msgstr "प्रोफ़ाइल सेटिंग्स रीसेट नहीं हो सकीं।"
+
+msgctxt "wizard.profileEditor.error.save"
+msgid "Could not save profile settings."
+msgstr "प्रोफ़ाइल सेटिंग्स सहेजी नहीं जा सकीं।"
+
+msgctxt "wizard.profileEditor.field.delivery"
+msgid "Delivery"
+msgstr "सहेजने का तरीका"
+
+msgctxt "wizard.profileEditor.field.fileType"
+msgid "File type"
+msgstr "फ़ाइल प्रकार"
+
+msgctxt "wizard.profileEditor.field.goal"
+msgid "Optimize for"
+msgstr "इसके लिए ऑप्टिमाइज़ करें"
+
+msgctxt "wizard.profileEditor.field.icon"
+msgid "Profile icon"
+msgstr "प्रोफ़ाइल आइकन"
+
+msgctxt "wizard.profileEditor.field.languages"
+msgid "Languages"
+msgstr "भाषाएँ"
+
+msgctxt "wizard.profileEditor.field.name"
+msgid "Profile name"
+msgstr "प्रोफ़ाइल नाम"
+
+msgctxt "wizard.profileEditor.field.nameAndIcon"
+msgid "Profile name and icon"
+msgstr "प्रोफ़ाइल नाम और आइकन"
+
+msgctxt "wizard.profileEditor.field.nativeAudio"
+msgid "Native audio"
+msgstr "नेटिव ऑडियो"
+
+msgctxt "wizard.profileEditor.field.overridePath"
+msgid "Profile override path"
+msgstr "प्रोफ़ाइल ओवरराइड पथ"
+
+msgctxt "wizard.profileEditor.field.quality"
+msgid "Quality"
+msgstr "गुणवत्ता"
+
+msgctxt "wizard.profileEditor.field.resolution"
+msgid "Resolution"
+msgstr "रिज़ॉल्यूशन"
+
+msgctxt "wizard.profileEditor.field.source"
+msgid "Source"
+msgstr "स्रोत"
+
+msgctxt "wizard.profileEditor.field.subfolderName"
+msgid "Subfolder name"
+msgstr "सबफ़ोल्डर नाम"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloads"
+msgid "Subtitle downloads"
+msgstr "उपशीर्षक डाउनलोड"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloadsDescription"
+msgid "Profiles request language codes; availability is resolved for each URL."
+msgstr "प्रोफ़ाइल भाषा कोड माँगती हैं; उपलब्धता हर URL के लिए अलग से तय होती है।"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.description"
+msgid "Sharpest at a given size. Older TVs, QuickTime and some editors can't play it."
+msgstr "समान आकार पर सबसे साफ़। पुराने टीवी, QuickTime और कुछ एडिटर इसे नहीं चला पाते।"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.name"
+msgid "Best picture"
+msgstr "सबसे साफ़ तस्वीर"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.tag"
+msgid "AV1 · VP9"
+msgstr "AV1 · VP9"
+
+msgctxt "wizard.profileEditor.goal.smartTv.description"
+msgid "Plays on TVs, phones, WhatsApp, QuickTime and video editors. YouTube offers H.264 only up to 1080p."
+msgstr "टीवी, फ़ोन, WhatsApp, QuickTime और वीडियो एडिटर पर चलता है। YouTube H.264 केवल 1080p तक देता है।"
+
+msgctxt "wizard.profileEditor.goal.smartTv.name"
+msgid "Smart TV"
+msgstr "स्मार्ट TV"
+
+msgctxt "wizard.profileEditor.goal.smartTv.tag"
+msgid "MP4 · H.264"
+msgstr "MP4 · H.264"
+
+msgctxt "wizard.profileEditor.icon.archive"
+msgid "Archive"
+msgstr "संग्रह"
+
+msgctxt "wizard.profileEditor.icon.audio"
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgctxt "wizard.profileEditor.icon.captions"
+msgid "Captions"
+msgstr "कैप्शन"
+
+msgctxt "wizard.profileEditor.icon.classes"
+msgid "Classes"
+msgstr "कक्षाएँ"
+
+msgctxt "wizard.profileEditor.icon.clip"
+msgid "Clip"
+msgstr "क्लिप"
+
+msgctxt "wizard.profileEditor.icon.controls"
+msgid "Controls"
+msgstr "नियंत्रण"
+
+msgctxt "wizard.profileEditor.icon.download"
+msgid "Download"
+msgstr "डाउनलोड"
+
+msgctxt "wizard.profileEditor.icon.music"
+msgid "Music"
+msgstr "संगीत"
+
+msgctxt "wizard.profileEditor.icon.podcast"
+msgid "Podcast"
+msgstr "पॉडकास्ट"
+
+msgctxt "wizard.profileEditor.icon.video"
+msgid "Video"
+msgstr "वीडियो"
+
+msgctxt "wizard.profileEditor.mediaMode.audioOnly.description"
+msgid "Music or podcasts"
+msgstr "संगीत या पॉडकास्ट"
+
+msgctxt "wizard.profileEditor.mediaMode.subtitlesOnly.description"
+msgid "Caption files only"
+msgstr "केवल कैप्शन फ़ाइलें"
+
+msgctxt "wizard.profileEditor.mediaMode.videoAudio.description"
+msgid "Normal video files"
+msgstr "सामान्य वीडियो फ़ाइलें"
+
+msgctxt "wizard.profileEditor.mediaMode.videoOnly.description"
+msgid "Silent video only"
+msgstr "केवल मूक वीडियो"
+
+msgctxt "wizard.profileEditor.note.autoCaptionsSrt"
+msgid "Auto-captions will be saved as SRT instead of ASS."
+msgstr "स्वतः कैप्शन ASS के बजाय SRT के रूप में सहेजे जाएँगे।"
+
+msgctxt "wizard.profileEditor.note.noLanguageMatches"
+msgid "No matching languages"
+msgstr "कोई मेल खाती भाषा नहीं"
+
+msgctxt "wizard.profileEditor.note.noSubtitles"
+msgid "No subtitle files or embedded subtitle tracks will be requested for this profile."
+msgstr "इस प्रोफ़ाइल के लिए कोई उपशीर्षक फ़ाइल या एम्बेडेड उपशीर्षक ट्रैक नहीं माँगा जाएगा।"
+
+msgctxt "wizard.profileEditor.note.searchLanguages"
+msgid "Search by language name or code"
+msgstr "भाषा के नाम या कोड से खोजें"
+
+msgctxt "wizard.profileEditor.note.skippedForOutputType"
+msgid "Skipped for this output type."
+msgstr "इस आउटपुट प्रकार के लिए छोड़ा गया।"
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequired"
+msgid "Choose at least one language."
+msgstr "कम से कम एक भाषा चुनें।"
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequiredOrOff"
+msgid "Choose at least one language, or turn subtitle downloads off."
+msgstr "कम से कम एक भाषा चुनें, या उपशीर्षक डाउनलोड बंद कर दें।"
+
+msgctxt "wizard.profileEditor.note.subtitlesOnly"
+msgid "This profile queues subtitle files only. Video, audio, SponsorBlock, and media conversion are skipped."
+msgstr "यह प्रोफ़ाइल केवल उपशीर्षक फ़ाइलें कतार में जोड़ती है। वीडियो, ऑडियो, SponsorBlock और मीडिया रूपांतरण छोड़ दिए जाते हैं।"
+
+msgctxt "wizard.profileEditor.panel.advanced.description"
+msgid "Profiles inherit the global destination unless you set a profile override."
+msgstr "जब तक आप प्रोफ़ाइल ओवरराइड सेट नहीं करते, प्रोफ़ाइलें वैश्विक गंतव्य ही अपनाती हैं।"
+
+msgctxt "wizard.profileEditor.panel.advanced.title"
+msgid "Advanced options"
+msgstr "उन्नत विकल्प"
+
+msgctxt "wizard.profileEditor.panel.downloadType.description"
+msgid "Choose the primary way you want to download."
+msgstr "चुनें कि आप मुख्य रूप से किस तरह डाउनलोड करना चाहते हैं।"
+
+msgctxt "wizard.profileEditor.panel.downloadType.title"
+msgid "Download type"
+msgstr "डाउनलोड प्रकार"
+
+msgctxt "wizard.profileEditor.panel.identity.description"
+msgid "Name and icon shown in Quick Download, Bulk URLs, and profile lists."
+msgstr "क्विक डाउनलोड, बल्क URL और प्रोफ़ाइल सूचियों में दिखने वाला नाम और आइकन।"
+
+msgctxt "wizard.profileEditor.panel.identity.title"
+msgid "Profile identity"
+msgstr "प्रोफ़ाइल पहचान"
+
+#. Plural form "one" for hi: used for counts like 0, 1.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_one"
+msgid "{{count}} enabled"
+msgstr "{{count}} चालू"
+
+#. Plural form "other" for hi: used for counts like 2, 3, 4, 5, 6, 7.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_other"
+msgid "{{count}} enabled"
+msgstr "{{count}} चालू"
+
+msgctxt "wizard.profileEditor.panel.output.title"
+msgid "Output options"
+msgstr "आउटपुट विकल्प"
+
+msgctxt "wizard.profileEditor.panel.sponsorBlock.title"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.profileEditor.placeholder.folder"
+msgid "Choose a folder for this profile"
+msgstr "इस प्रोफ़ाइल के लिए फ़ोल्डर चुनें"
+
+msgctxt "wizard.profileEditor.skipped"
+msgid "Skipped"
+msgstr "छोड़ा गया"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "प्रायोजित खंडों को अध्यायों के रूप में चिह्नित करता है (फ़ाइल नहीं बदलती)।"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "SponsorBlock नहीं — वीडियो जैसा अपलोड हुआ वैसा ही चलेगा।"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "FFmpeg से वीडियो में से प्रायोजित खंड काट देता है।"
+
+msgctxt "wizard.profileEditor.subtitleFormat.ass"
+msgid "ASS"
+msgstr "ASS"
+
+msgctxt "wizard.profileEditor.subtitleFormat.srt"
+msgid "SRT"
+msgstr "SRT"
+
+msgctxt "wizard.profileEditor.subtitleFormat.vtt"
+msgid "VTT"
+msgstr "VTT"
+
+msgctxt "wizard.profileEditor.subtitleSource.autoOnly"
+msgid "Auto-generated only"
+msgstr "केवल स्वतः निर्मित"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualAndAuto"
+msgid "Manual and auto"
+msgstr "मैनुअल और स्वतः"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualFirst"
+msgid "Manual first, then auto"
+msgstr "पहले मैनुअल, फिर स्वतः"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualOnly"
+msgid "Manual only"
+msgstr "केवल मैनुअल"
+
+msgctxt "wizard.profileSwitchRow.helpAria"
+msgid "{{label}} help"
+msgstr "{{label}} सहायता"
+
+msgctxt "wizard.review.areas.extras"
+msgid "extras"
+msgstr "अतिरिक्त"
+
+msgctxt "wizard.review.areas.fileName"
+msgid "file name"
+msgstr "फ़ाइल नाम"
+
+msgctxt "wizard.review.areas.format"
+msgid "format"
+msgstr "फ़ॉर्मैट"
+
+msgctxt "wizard.review.areas.saveTo"
+msgid "folder"
+msgstr "फ़ोल्डर"
+
+msgctxt "wizard.review.areas.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.areas.subtitles"
+msgid "subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "wizard.review.callout.body"
+msgid "Subtitles, SponsorBlock, extras like the thumbnail, folder and file name used to be separate steps. Click a row to change it."
+msgstr "उपशीर्षक, SponsorBlock, थंबनेल जैसे अतिरिक्त, फ़ोल्डर और फ़ाइल नाम पहले अलग-अलग चरण थे। बदलने के लिए किसी पंक्ति पर क्लिक करें।"
+
+msgctxt "wizard.review.callout.title"
+msgid "All the other settings are on this page now"
+msgstr "बाकी सभी सेटिंग्स अब इसी पेज पर हैं"
+
+msgctxt "wizard.review.changed"
+msgid "Changed from {{profile}}: {{areas}}. Applies to this download only."
+msgstr "{{profile}} से बदला गया: {{areas}}। यह केवल इसी डाउनलोड पर लागू होता है।"
+
+msgctxt "wizard.review.changedFrom"
+msgid "Changed from {{profile}}:"
+msgstr "{{profile}} से बदला गया:"
+
+msgctxt "wizard.review.changeFormat"
+msgid "Change format"
+msgstr "फ़ॉर्मैट बदलें"
+
+msgctxt "wizard.review.nextTime.action"
+msgid "Save as profile"
+msgstr "प्रोफ़ाइल के रूप में सहेजें"
+
+msgctxt "wizard.review.nextTime.defaultName"
+msgid "{{profile}} (edited)"
+msgstr "{{profile}} (संपादित)"
+
+msgctxt "wizard.review.nextTime.title"
+msgid "This download used edited settings. Use them next time?"
+msgstr "इस डाउनलोड में बदली हुई सेटिंग इस्तेमाल हुईं। अगली बार भी इस्तेमाल करें?"
+
+msgctxt "wizard.review.reset"
+msgid "Undo changes, back to “{{profile}}”"
+msgstr "बदलाव पूर्ववत करें, “{{profile}}” पर वापस जाएँ"
+
+msgctxt "wizard.review.rows.extras"
+msgid "Extras"
+msgstr "अतिरिक्त"
+
+msgctxt "wizard.review.rows.fileName"
+msgid "File name"
+msgstr "फ़ाइल नाम"
+
+msgctxt "wizard.review.rows.saveTo"
+msgid "Save to"
+msgstr "स्थान"
+
+msgctxt "wizard.review.rows.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.rows.subtitles"
+msgid "Subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "wizard.review.rowsHeading"
+msgid "Everything else"
+msgstr "बाकी सब"
+
+msgctxt "wizard.review.save.action"
+msgid "Save profile"
+msgstr "प्रोफ़ाइल सहेजें"
+
+msgctxt "wizard.review.save.description"
+msgid "Keeps these settings as a profile you can pick next time. Your Quick Download profile stays the same."
+msgstr "इन सेटिंग को प्रोफ़ाइल के रूप में सहेजता है, जिसे आप अगली बार चुन सकते हैं। आपकी क्विक डाउनलोड प्रोफ़ाइल वैसी ही रहती है।"
+
+msgctxt "wizard.review.save.failed"
+msgid "Couldn't save the profile."
+msgstr "प्रोफ़ाइल सहेजी नहीं जा सकी।"
+
+msgctxt "wizard.review.save.nameLabel"
+msgid "Profile name"
+msgstr "प्रोफ़ाइल नाम"
+
+msgctxt "wizard.review.save.saved"
+msgid "Saved as profile “{{name}}”"
+msgstr "प्रोफ़ाइल “{{name}}” के रूप में सहेजी गई"
+
+msgctxt "wizard.review.save.title"
+msgid "Save as profile"
+msgstr "प्रोफ़ाइल के रूप में सहेजें"
+
+msgctxt "wizard.review.saveAsProfile"
+msgid "Save as a new profile"
+msgstr "नई प्रोफ़ाइल के रूप में सहेजें"
+
+msgctxt "wizard.review.update.action"
+msgid "Update profile"
+msgstr "प्रोफ़ाइल अपडेट करें"
+
+msgctxt "wizard.review.update.builtinNote"
+msgid "This is a built-in profile. You can restore its original settings in the Profiles tab."
+msgstr "यह एक बिल्ट-इन प्रोफ़ाइल है। आप इसकी मूल सेटिंग्स “प्रोफ़ाइल” टैब में वापस ला सकते हैं।"
+
+msgctxt "wizard.review.update.description"
+msgid "From now on, every download with this profile uses the new settings."
+msgstr "अब से, इस प्रोफ़ाइल वाला हर डाउनलोड नई सेटिंग्स इस्तेमाल करेगा।"
+
+msgctxt "wizard.review.update.rows.format"
+msgid "Format"
+msgstr "फ़ॉर्मैट"
+
+msgctxt "wizard.review.update.title"
+msgid "Update “{{profile}}”?"
+msgstr "“{{profile}}” अपडेट करें?"
+
+msgctxt "wizard.review.update.updated"
+msgid "Updated profile “{{name}}”"
+msgstr "प्रोफ़ाइल “{{name}}” अपडेट की गई"
+
+msgctxt "wizard.review.updateProfile"
+msgid "Update “{{profile}}” with these changes"
+msgstr "“{{profile}}” को इन बदलावों से अपडेट करें"
+
+msgctxt "wizard.review.value.extrasNone"
+msgid "None"
+msgstr "कोई नहीं"
+
+msgctxt "wizard.review.value.sponsorBlockOff"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.review.value.subtitlesOff"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.sponsorblock.cat.filler"
+msgid "Filler"
+msgstr "भराव"
+
+msgctxt "wizard.sponsorblock.cat.intro"
+msgid "Intro"
+msgstr "परिचय"
+
+msgctxt "wizard.sponsorblock.cat.music_offtopic"
+msgid "Music off-topic"
+msgstr "संगीत (विषयांतर)"
+
+msgctxt "wizard.sponsorblock.cat.outro"
+msgid "Outro"
+msgstr "समापन"
+
+msgctxt "wizard.sponsorblock.cat.preview"
+msgid "Preview"
+msgstr "पूर्वावलोकन"
+
+msgctxt "wizard.sponsorblock.cat.selfpromo"
+msgid "Self-promo"
+msgstr "स्वयं-प्रचार"
+
+msgctxt "wizard.sponsorblock.cat.sponsor"
+msgid "Sponsor"
+msgstr "स्पॉन्सर"
+
+msgctxt "wizard.sponsorblock.categoriesHeading"
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+msgctxt "wizard.sponsorblock.mode.mark"
+msgid "Mark as chapters"
+msgstr "अध्याय के रूप में चिह्नित करें"
+
+msgctxt "wizard.sponsorblock.mode.off"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.sponsorblock.mode.remove"
+msgid "Remove segments"
+msgstr "खंड हटाएं"
+
+msgctxt "wizard.sponsorblock.modeHeading"
+msgid "Sponsor filtering"
+msgstr "स्पॉन्सर फ़िल्टरिंग"
+
+msgctxt "wizard.sponsorblock.modeHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "स्पॉन्सर खंडों को अध्याय के रूप में चिह्नित करता है (गैर-विनाशकारी)।"
+
+msgctxt "wizard.sponsorblock.modeHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "कोई SponsorBlock नहीं — वीडियो जैसे अपलोड हुआ वैसे चलेगा।"
+
+msgctxt "wizard.sponsorblock.modeHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "FFmpeg का उपयोग करके स्पॉन्सर खंड हटाता है।"
+
+msgctxt "wizard.steps.confirm"
+msgid "Confirm"
+msgstr "पुष्टि करें"
+
+msgctxt "wizard.steps.folder"
+msgid "Save"
+msgstr "सेव करें"
+
+msgctxt "wizard.steps.formats"
+msgid "Format"
+msgstr "फ़ॉर्मेट"
+
+msgctxt "wizard.steps.output"
+msgid "Output"
+msgstr "आउटपुट"
+
+msgctxt "wizard.steps.playlistItems"
+msgid "Playlist"
+msgstr "प्लेलिस्ट"
+
+msgctxt "wizard.steps.playlistItemsGeneric"
+msgid "Videos"
+msgstr "वीडियो"
+
+msgctxt "wizard.steps.playlistPresets"
+msgid "Quality"
+msgstr "गुणवत्ता"
+
+msgctxt "wizard.steps.playlistProfiles"
+msgid "Profiles"
+msgstr "प्रोफ़ाइल"
+
+msgctxt "wizard.steps.review"
+msgid "Review"
+msgstr "समीक्षा"
+
+msgctxt "wizard.steps.sponsorblock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.steps.subtitles"
+msgid "Subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "wizard.steps.url"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "wizard.subtitles.autoAssNote"
+msgid "Auto-captions will be saved as SRT instead of ASS — for YouTube videos they're cleaned of rolling-cue duplication, which our ASS converter can't replicate yet."
+msgstr "स्वतः-जनित उपशीर्षक ASS के बजाय SRT के रूप में सहेजे जाएंगे — उन्हें हमेशा YouTube के रोलिंग-क्यू डुप्लिकेशन से साफ़ किया जाता है, जिसे हमारा ASS कन्वर्टर अभी तक दोहरा नहीं सकता।"
+
+msgctxt "wizard.subtitles.autoBadge"
+msgid "Auto"
+msgstr "स्वतः"
+
+msgctxt "wizard.subtitles.clearAll"
+msgid "Clear all"
+msgstr "सभी हटाएँ"
+
+msgctxt "wizard.subtitles.embedNote"
+msgid "Embed mode saves output as .mkv so subtitle tracks embed reliably."
+msgstr "एम्बेड मोड आउटपुट को .mkv के रूप में सहेजता है ताकि उपशीर्षक ट्रैक विश्वसनीय रूप से एम्बेड हों।"
+
+msgctxt "wizard.subtitles.format.heading"
+msgid "Format"
+msgstr "फॉर्मेट"
+
+msgctxt "wizard.subtitles.noLanguages"
+msgid "No subtitles available for this video"
+msgstr "इस वीडियो के लिए कोई उपशीर्षक उपलब्ध नहीं है"
+
+msgctxt "wizard.subtitles.noMatches"
+msgid "No languages match"
+msgstr "कोई भाषा नहीं मिली"
+
+msgctxt "wizard.subtitles.noSelected"
+msgid "No subtitles selected"
+msgstr "कोई उपशीर्षक नहीं चुना"
+
+msgctxt "wizard.subtitles.removeLanguage"
+msgid "Remove {{name}}"
+msgstr "{{name}} हटाएँ"
+
+msgctxt "wizard.subtitles.saveMode.embed"
+msgid "Embed into video"
+msgstr "वीडियो में एम्बेड करें"
+
+msgctxt "wizard.subtitles.saveMode.heading"
+msgid "Save as"
+msgstr "इस रूप में सहेजें"
+
+msgctxt "wizard.subtitles.saveMode.sidecar"
+msgid "Next to video"
+msgstr "वीडियो के साथ"
+
+msgctxt "wizard.subtitles.saveMode.sidecarNoVideo"
+msgid "In the download folder"
+msgstr "डाउनलोड फ़ोल्डर में"
+
+msgctxt "wizard.subtitles.saveMode.subfolder"
+msgid "subtitles/ subfolder"
+msgstr "subtitles/ सबफ़ोल्डर"
+
+msgctxt "wizard.subtitles.searchPlaceholder"
+msgid "Search languages…"
+msgstr "भाषाएँ खोजें…"
+
+msgctxt "wizard.subtitles.sectionAuto"
+msgid "Auto-generated"
+msgstr "स्वतः-जनित"
+
+msgctxt "wizard.subtitles.sectionManual"
+msgid "Manual"
+msgstr "मैनुअल"
+
+msgctxt "wizard.tabsNavAria"
+msgid "Download profile navigation"
+msgstr "डाउनलोड प्रोफ़ाइल नेविगेशन"
+
+msgctxt "wizard.url.advanced"
+msgid "Advanced"
+msgstr "उन्नत"
+
+msgctxt "wizard.url.autoRemoveCompleted.description"
+msgid "Takes a download off the Downloads list a few seconds after it finishes. The files stay in your folder; failed and cancelled downloads stay in the list."
+msgstr "डाउनलोड पूरी होने के कुछ सेकंड बाद उसे डाउनलोड सूची से हटा देता है। फ़ाइलें आपके फ़ोल्डर में रहती हैं; विफल और रद्द की गई डाउनलोड सूची में बनी रहती हैं।"
+
+msgctxt "wizard.url.autoRemoveCompleted.label"
+msgid "Remove finished downloads"
+msgstr "पूरी हुई डाउनलोड अपने-आप हटाएँ"
+
+msgctxt "wizard.url.autoRetry.description"
+msgid "Automatically tries again after a network or server hiccup, waiting longer between each attempt. Downloads blocked by the site are never retried automatically."
+msgstr "नेटवर्क या सर्वर की गड़बड़ी के बाद अपने आप दोबारा कोशिश करता है, हर प्रयास के बीच ज़्यादा इंतज़ार करते हुए। साइट द्वारा ब्लॉक किए गए डाउनलोड कभी भी अपने आप दोबारा नहीं आज़माए जाते।"
+
+msgctxt "wizard.url.autoRetry.label"
+msgid "Retry failed downloads"
+msgstr "विफल डाउनलोड दोबारा आज़माएँ"
+
+msgctxt "wizard.url.autoRetry.unit"
+msgid "times"
+msgstr "बार"
+
+msgctxt "wizard.url.bulkButton"
+msgid "Bulk URLs"
+msgstr "बल्क URLs"
+
+msgctxt "wizard.url.bulkTooltip"
+msgid "Add and queue multiple URLs."
+msgstr "कई URLs जोड़ें और कतार में डालें।"
+
+msgctxt "wizard.url.clearAria"
+msgid "Clear URL"
+msgstr "URL हटाएँ"
+
+msgctxt "wizard.url.clipboard.autofilledLink"
+msgid "Link added from clipboard"
+msgstr "क्लिपबोर्ड से लिंक जोड़ा गया"
+
+msgctxt "wizard.url.clipboard.bulkHint"
+msgid "Multiple links copied — use Bulk URLs to add them"
+msgstr "कई लिंक कॉपी हो गए हैं — जोड़ने के लिए “बल्क URLs” का उपयोग करें"
+
+msgctxt "wizard.url.clipboard.dialog.cancelButton"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "wizard.url.clipboard.noLink"
+msgid "No link in the clipboard"
+msgstr "क्लिपबोर्ड में कोई लिंक नहीं है"
+
+msgctxt "wizard.url.clipboard.readFailed"
+msgid "Couldn't read the clipboard — paste the link into the field instead"
+msgstr "क्लिपबोर्ड पढ़ा नहीं जा सका — इसके बजाय लिंक को फ़ील्ड में पेस्ट करें"
+
+msgctxt "wizard.url.clipboard.replacedLink"
+msgid "Replaced with copied link"
+msgstr "कॉपी किए गए लिंक से बदला गया"
+
+msgctxt "wizard.url.clipboard.toggle"
+msgid "Watch clipboard"
+msgstr "क्लिपबोर्ड देखें"
+
+msgctxt "wizard.url.clipboard.toggleDescription"
+msgid "Auto-fill the URL field when you copy a video link."
+msgstr "YouTube लिंक कॉपी करने पर URL फ़ील्ड स्वतः भर जाता है।"
+
+msgctxt "wizard.url.clipboard.undo"
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgctxt "wizard.url.closeToTray.toggle"
+msgid "Hide to tray on close"
+msgstr "बंद करने पर ट्रे में छिपाएं"
+
+msgctxt "wizard.url.closeToTray.toggleDescription"
+msgid "Continue downloads in the background after closing the window."
+msgstr "विंडो बंद करने के बाद पृष्ठभूमि में डाउनलोड जारी रखें।"
+
+msgctxt "wizard.url.concurrentDownloads.description"
+msgid "How many queued items download at the same time. More at once finishes a long queue sooner, but raises the chance a site limits you."
+msgstr "कतार के कितने आइटम एक ही समय पर डाउनलोड हों। एक साथ ज़्यादा से लंबी कतार जल्दी पूरी होती है, पर साइट द्वारा सीमित किए जाने की संभावना बढ़ती है।"
+
+msgctxt "wizard.url.concurrentDownloads.label"
+msgid "Downloads at once"
+msgstr "एक साथ डाउनलोड"
+
+msgctxt "wizard.url.concurrentDownloads.unit"
+msgid "downloads"
+msgstr "डाउनलोड"
+
+msgctxt "wizard.url.concurrentProbes.description"
+msgid "How many links Arroxy fetches details for at the same time, before they download. Fewer is gentler on sites that block busy connections. A link you open in Interactive Download always goes first."
+msgstr "डाउनलोड से पहले Arroxy एक साथ कितने लिंक का ब्योरा लाता है। कम संख्या उन साइटों के लिए नरम है जो व्यस्त कनेक्शन को रोक देती हैं। इंटरैक्टिव डाउनलोड में आप जो लिंक खोलते हैं, वह हमेशा पहले जाता है।"
+
+msgctxt "wizard.url.concurrentProbes.label"
+msgid "Links checked at once"
+msgstr "एक साथ जाँचे जाने वाले लिंक"
+
+msgctxt "wizard.url.concurrentProbes.unit"
+msgid "links"
+msgstr "लिंक"
+
+msgctxt "wizard.url.cookies.banWarning"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts whose cookies are used by download tools like Arroxy. Use a throwaway account when possible."
+msgstr "YouTube जैसी साइटें उन अकाउंट को फ़्लैग — और कभी-कभी बैन — कर सकती हैं जिनकी कुकी Arroxy जैसे डाउनलोड टूल इस्तेमाल करते हैं। हो सके तो डिस्पोज़ेबल अकाउंट का उपयोग करें।"
+
+msgctxt "wizard.url.cookies.browserHelp"
+msgid "Reads cookies directly from the browser. The browser must be closed for Chromium-family browsers."
+msgstr "ब्राउज़र से सीधे कुकी पढ़ता है। Chromium-आधारित ब्राउज़र के लिए ब्राउज़र बंद होना चाहिए।"
+
+msgctxt "wizard.url.cookies.browserLabel"
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgctxt "wizard.url.cookies.browserPlaceholder"
+msgid "Pick a browser…"
+msgstr "ब्राउज़र चुनें…"
+
+msgctxt "wizard.url.cookies.choose"
+msgid "Choose…"
+msgstr "चुनें…"
+
+msgctxt "wizard.url.cookies.clear"
+msgid "Clear"
+msgstr "साफ़"
+
+msgctxt "wizard.url.cookies.enabledButNoBrowser"
+msgid "Pick a browser to use cookies"
+msgstr "कुकी उपयोग करने के लिए ब्राउज़र चुनें"
+
+msgctxt "wizard.url.cookies.enabledButNoFile"
+msgid "Pick a file to use cookies"
+msgstr "कुकी का उपयोग करने के लिए फ़ाइल चुनें"
+
+msgctxt "wizard.url.cookies.exploreDescription"
+msgid "Uses your Explore sign-in only when a download needs it."
+msgstr "एक्सप्लोर साइन-इन का उपयोग तभी होता है जब किसी डाउनलोड को उसकी ज़रूरत हो।"
+
+msgctxt "wizard.url.cookies.exploreDisabled"
+msgid "The Explore tab is off, so downloads don't use your Explore sign-in. Turn it on under Explore below."
+msgstr "एक्सप्लोर टैब बंद है, इसलिए डाउनलोड आपके एक्सप्लोर साइन-इन का उपयोग नहीं करते। इसे नीचे एक्सप्लोर में चालू करें।"
+
+msgctxt "wizard.url.cookies.extensionChrome"
+msgid "Get cookies.txt LOCALLY (Chrome)"
+msgstr "cookies.txt स्थानीय रूप से प्राप्त करें (Chrome)"
+
+msgctxt "wizard.url.cookies.extensionFirefox"
+msgid "cookies.txt (Firefox)"
+msgstr "cookies.txt (Firefox)"
+
+msgctxt "wizard.url.cookies.fileLabel"
+msgid "Cookies file"
+msgstr "कुकी फ़ाइल"
+
+msgctxt "wizard.url.cookies.helpLink"
+msgid "How do I export cookies?"
+msgstr "कुकी कैसे एक्सपोर्ट करें?"
+
+msgctxt "wizard.url.cookies.openExplore"
+msgid "Open Explore"
+msgstr "एक्सप्लोर खोलें"
+
+msgctxt "wizard.url.cookies.placeholder"
+msgid "No file selected"
+msgstr "कोई फ़ाइल चयनित नहीं"
+
+msgctxt "wizard.url.cookies.recommended"
+msgid "Recommended"
+msgstr "अनुशंसित"
+
+msgctxt "wizard.url.cookies.risk"
+msgid "Risk: a cookies.txt contains every logged-in session for that browser — keep it private."
+msgstr "जोखिम: cookies.txt में उस ब्राउज़र के सभी लॉग-इन सत्र होते हैं — इसे निजी रखें।"
+
+msgctxt "wizard.url.cookies.sourceBrowser"
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgctxt "wizard.url.cookies.sourceExplore"
+msgid "Explore sign-in"
+msgstr "एक्सप्लोर साइन-इन"
+
+msgctxt "wizard.url.cookies.sourceFile"
+msgid "File"
+msgstr "फ़ाइल"
+
+msgctxt "wizard.url.cookies.sourceLabel"
+msgid "Cookies source"
+msgstr "कुकी स्रोत"
+
+msgctxt "wizard.url.cookies.sourceOff"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.url.cookies.toggleDescription"
+msgid "Helps with videos your own account can watch, like your private videos."
+msgstr "उन वीडियो में मदद करता है जिन्हें आपका अपना अकाउंट देख सकता है, जैसे आपके प्राइवेट वीडियो।"
+
+msgctxt "wizard.url.downloadConnections.description"
+msgid "Speeds up large downloads by fetching several parts of a video at once. Higher values raise the chance a site limits you."
+msgstr "एक साथ वीडियो के कई हिस्से लाकर बड़े डाउनलोड तेज़ करता है। ज़्यादा मान से साइट द्वारा सीमित किए जाने की संभावना बढ़ती है।"
+
+msgctxt "wizard.url.downloadConnections.label"
+msgid "Download connections"
+msgstr "डाउनलोड कनेक्शन"
+
+msgctxt "wizard.url.downloadConnections.unit"
+msgid "connections"
+msgstr "कनेक्शन"
+
+msgctxt "wizard.url.downloadList.album"
+msgid "Download album…"
+msgstr "एल्बम डाउनलोड करें…"
+
+msgctxt "wizard.url.downloadList.liked"
+msgid "Download liked videos…"
+msgstr "पसंद किए गए वीडियो डाउनलोड करें…"
+
+msgctxt "wizard.url.downloadList.mix"
+msgid "Download Mix…"
+msgstr "मिक्स डाउनलोड करें…"
+
+msgctxt "wizard.url.downloadList.playlist"
+msgid "Download playlist…"
+msgstr "प्लेलिस्ट डाउनलोड करें…"
+
+msgctxt "wizard.url.downloadList.uploads"
+msgid "Download uploads…"
+msgstr "अपलोड डाउनलोड करें…"
+
+msgctxt "wizard.url.downloadList.watchLater"
+msgid "Download Watch later…"
+msgstr "“बाद में देखें” डाउनलोड करें…"
+
+msgctxt "wizard.url.features.always.audioOnly"
+msgid "Audio only"
+msgstr "केवल ऑडियो"
+
+msgctxt "wizard.url.features.always.subtitles"
+msgid "Subtitles"
+msgstr "उपशीर्षक"
+
+msgctxt "wizard.url.features.anySite.heading"
+msgid "2000+ sites"
+msgstr "2000+ साइटें"
+
+msgctxt "wizard.url.features.anySite.musicPlaylist"
+msgid "Music playlists"
+msgstr "संगीत playlist"
+
+msgctxt "wizard.url.features.anySite.video"
+msgid "Videos"
+msgstr "वीडियो"
+
+msgctxt "wizard.url.features.anySite.videoPlaylist"
+msgid "Video playlists"
+msgstr "वीडियो playlist"
+
+msgctxt "wizard.url.features.heading"
+msgid "What Arroxy can pull"
+msgstr "Arroxy क्या डाउनलोड कर सकता है"
+
+msgctxt "wizard.url.features.youtube.channel"
+msgid "Channels"
+msgstr "चैनल"
+
+msgctxt "wizard.url.features.youtube.heading"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "wizard.url.features.youtube.music"
+msgid "Music"
+msgstr "संगीत"
+
+msgctxt "wizard.url.features.youtube.playlist"
+msgid "Playlists"
+msgstr "प्लेलिस्ट"
+
+msgctxt "wizard.url.features.youtube.podcast"
+msgid "Podcasts"
+msgstr "पॉडकास्ट"
+
+msgctxt "wizard.url.features.youtube.short"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgctxt "wizard.url.features.youtube.video"
+msgid "Videos"
+msgstr "वीडियो"
+
+msgctxt "wizard.url.fetchFormatsTooltip"
+msgid "Step-by-step wizard. Choose format, quality, and more."
+msgstr "चरण-दर-चरण विज़ार्ड। फ़ॉर्मैट, गुणवत्ता और अन्य विकल्प चुनें।"
+
+msgctxt "wizard.url.heading"
+msgid "Download from URL"
+msgstr "URL से डाउनलोड करें"
+
+msgctxt "wizard.url.hotkey.changeShortcut"
+msgid "Change shortcut"
+msgstr "शॉर्टकट बदलें"
+
+msgctxt "wizard.url.hotkey.conflict"
+msgid "This shortcut is taken by another app — pick another one."
+msgstr "यह शॉर्टकट किसी दूसरे ऐप के पास है — दूसरा चुनें।"
+
+msgctxt "wizard.url.hotkey.globalLabel"
+msgid "Global shortcut"
+msgstr "ग्लोबल शॉर्टकट"
+
+msgctxt "wizard.url.hotkey.recording"
+msgid "Press keys…"
+msgstr "कुंजियाँ दबाएँ…"
+
+msgctxt "wizard.url.hotkey.reset"
+msgid "Reset to default"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
+
+msgctxt "wizard.url.hotkey.sectionDescription"
+msgid "Download whatever link you copy, from any app, without opening Arroxy."
+msgstr "जो भी लिंक कॉपी करें, उसे किसी भी ऐप से डाउनलोड करें — Arroxy खोले बिना।"
+
+msgctxt "wizard.url.hotkey.sectionTitle"
+msgid "Global hotkey"
+msgstr "ग्लोबल हॉटकी"
+
+msgctxt "wizard.url.hotkey.test"
+msgid "Test"
+msgstr "जाँचें"
+
+msgctxt "wizard.url.hotkey.toggle"
+msgid "Enable global hotkey"
+msgstr "ग्लोबल हॉटकी चालू करें"
+
+msgctxt "wizard.url.hotkey.toggleDescriptionDetail"
+msgid "Copy a video link in any app and press the shortcut: Arroxy queues it with your active profile, without switching windows. A link to a video in a playlist downloads the video."
+msgstr "किसी भी ऐप में वीडियो लिंक कॉपी करें और शॉर्टकट दबाएँ: Arroxy उसे विंडो बदले बिना आपकी सक्रिय प्रोफ़ाइल के साथ कतार में जोड़ देता है। प्लेलिस्ट के किसी वीडियो का लिंक हो तो केवल वीडियो डाउनलोड होता है।"
+
+msgctxt "wizard.url.interactiveDownload"
+msgid "Interactive Download"
+msgstr "इंटरैक्टिव डाउनलोड"
+
+msgctxt "wizard.url.interactiveDownloadAsks"
+msgid "Interactive Download…"
+msgstr "इंटरैक्टिव डाउनलोड…"
+
+msgctxt "wizard.url.limitRate.activeWarning"
+msgid "Active downloads keep their current limit. Pause + Resume to apply changes."
+msgstr "चल रहे डाउनलोड अपनी मौजूदा सीमा रखते हैं। लागू करने के लिए विराम + फिर शुरू करें।"
+
+msgctxt "wizard.url.limitRate.custom"
+msgid "Custom…"
+msgstr "कस्टम…"
+
+msgctxt "wizard.url.limitRate.customPlaceholder"
+msgid "e.g. 750K or 1.5M"
+msgstr "जैसे 750K या 1.5M"
+
+msgctxt "wizard.url.limitRate.description"
+msgid "Cap bandwidth for media downloads. Request pacing below is usually the stronger rate-limit lever."
+msgstr "मीडिया डाउनलोड के लिए बैंडविड्थ सीमित करें। नीचे की अनुरोध गति अक्सर अधिक मजबूत सीमा नियंत्रण है।"
+
+msgctxt "wizard.url.limitRate.invalid"
+msgid "Use a number followed by K or M (e.g. 500K, 1.5M)"
+msgstr "K या M के बाद वाली संख्या दें (जैसे 500K, 1.5M)"
+
+msgctxt "wizard.url.limitRate.label"
+msgid "Download speed limit"
+msgstr "डाउनलोड गति सीमा"
+
+msgctxt "wizard.url.limitRate.off"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.url.mascotBusy"
+msgid "Downloading in the background… I can multitask 😎"
+msgstr "पीछे चुपचाप डाउनलोड कर रहा हूँ… मैं एक साथ कई काम कर सकता हूँ 😎"
+
+msgctxt "wizard.url.mascotCollection"
+msgid "Quick queues loaded items with {{profileName}}. Interactive lets you inspect or select items first."
+msgstr "क्विक डाउनलोड लोड किए गए आइटम को {{profileName}} के साथ कतार में जोड़ता है। इंटरैक्टिव डाउनलोड में आप पहले आइटम देख या चुन सकते हैं।"
+
+msgctxt "wizard.url.mascotIdle"
+msgid "Drop a link and let Arroxy pull it ✨"
+msgstr "एक लिंक डालें और Arroxy को उसे खींच लाने दें ✨"
+
+msgctxt "wizard.url.mascotSingle"
+msgid "Quick starts one download with {{profileName}}. Use Interactive for one-off changes."
+msgstr "क्विक डाउनलोड {{profileName}} के साथ एक डाउनलोड शुरू करता है। एक बार के बदलावों के लिए इंटरैक्टिव डाउनलोड इस्तेमाल करें।"
+
+msgctxt "wizard.url.mascotVideoInList"
+msgid "This link names a video and the list it’s in: download just the video, or the list."
+msgstr "इस लिंक में एक वीडियो और वह सूची दोनों हैं जिसमें वह है: केवल वीडियो डाउनलोड करें, या पूरी सूची।"
+
+msgctxt "wizard.url.nativeAudioPreference.compatible"
+msgid "Compatible stereo"
+msgstr "संगत स्टीरियो"
+
+msgctxt "wizard.url.nativeAudioPreference.description"
+msgid "Stereo or surround when a profile picks native audio. A profile can override it."
+msgstr "जब प्रोफ़ाइल नेटिव ऑडियो चुने, तब स्टीरियो या सराउंड। प्रोफ़ाइल इसे बदल सकती है।"
+
+msgctxt "wizard.url.nativeAudioPreference.label"
+msgid "Native audio preference"
+msgstr "नेटिव ऑडियो प्राथमिकता"
+
+msgctxt "wizard.url.nativeAudioPreference.surround"
+msgid "Prefer surround / Dolby"
+msgstr "सराउंड / Dolby को प्राथमिकता दें"
+
+msgctxt "wizard.url.networkPacing.description"
+msgid "Add small waits during each download so Arroxy does not hit the site too aggressively. Values are in seconds."
+msgstr "हर डाउनलोड के दौरान छोटे-छोटे इंतज़ार जोड़ें ताकि Arroxy साइट पर ज़्यादा दबाव न डाले। मान सेकंड में हैं।"
+
+msgctxt "wizard.url.networkPacing.fields.maxSleepInterval"
+msgid "Pause before media starts: max"
+msgstr "मीडिया शुरू होने से पहले पॉज़: अधिकतम"
+
+msgctxt "wizard.url.networkPacing.fields.sleepInterval"
+msgid "Pause before media starts: min"
+msgstr "मीडिया शुरू होने से पहले पॉज़: न्यूनतम"
+
+msgctxt "wizard.url.networkPacing.fields.sleepRequests"
+msgid "Wait between metadata checks"
+msgstr "मेटाडेटा जाँचों के बीच इंतज़ार"
+
+msgctxt "wizard.url.networkPacing.fields.sleepSubtitles"
+msgid "Wait before subtitle files"
+msgstr "सबटाइटल फ़ाइलों से पहले इंतज़ार"
+
+msgctxt "wizard.url.networkPacing.heading"
+msgid "Gentle downloads"
+msgstr "सौम्य डाउनलोड"
+
+msgctxt "wizard.url.networkPacing.presetLabel"
+msgid "How cautious should Arroxy be?"
+msgstr "Arroxy को कितना सावधान रहना चाहिए?"
+
+msgctxt "wizard.url.networkPacing.presets.balanced"
+msgid "Balanced"
+msgstr "संतुलित"
+
+msgctxt "wizard.url.networkPacing.presets.careful"
+msgid "Careful"
+msgstr "सावधान"
+
+msgctxt "wizard.url.networkPacing.presets.custom"
+msgid "Custom"
+msgstr "कस्टम"
+
+msgctxt "wizard.url.networkPacing.presets.off"
+msgid "Off"
+msgstr "बंद"
+
+msgctxt "wizard.url.networkPacing.summary"
+msgid "Waits: {{requests}} between checks, {{downloads}} before media starts, {{subtitles}} before subtitle files."
+msgstr "इंतज़ार: {{requests}} जाँचों के बीच, {{downloads}} मीडिया शुरू होने से पहले, {{subtitles}} सबटाइटल फ़ाइलों से पहले।"
+
+msgctxt "wizard.url.networkPacing.tooltip"
+msgid "These waits happen inside each download. How many downloads run at the same time is set separately, under Downloads at once."
+msgstr "ये इंतज़ार हर डाउनलोड के भीतर होते हैं। एक साथ कितने डाउनलोड चलें यह «एक साथ डाउनलोड» में अलग से सेट होता है।"
+
+msgctxt "wizard.url.networkPacing.tooltips.balanced"
+msgid "Default. Adds short pauses between requests and before media starts."
+msgstr "डिफ़ॉल्ट। अनुरोधों के बीच और मीडिया शुरू होने से पहले छोटे पॉज़ जोड़ता है।"
+
+msgctxt "wizard.url.networkPacing.tooltips.careful"
+msgid "Adds longer pauses for large playlists or networks that frequently hit limits."
+msgstr "बड़ी playlist या ऐसे नेटवर्क के लिए लंबे पॉज़ जोड़ता है जो अक्सर सीमाओं तक पहुँचते हैं।"
+
+msgctxt "wizard.url.networkPacing.tooltips.custom"
+msgid "Tune the advanced per-download controls yourself."
+msgstr "डाउनलोड के उन्नत नियंत्रण खुद ट्यून करें।"
+
+msgctxt "wizard.url.networkPacing.tooltips.off"
+msgid "Uses only the small baseline pauses Arroxy keeps for media and subtitles."
+msgstr "केवल वे छोटे बेसलाइन पॉज़ उपयोग करता है जो Arroxy मीडिया और सबटाइटल के लिए रखता है।"
+
+msgctxt "wizard.url.networkPacing.units.seconds"
+msgid "sec"
+msgstr "से."
+
+msgctxt "wizard.url.openedLink.added"
+msgid "Link opened in Arroxy"
+msgstr "लिंक Arroxy में खोला गया"
+
+msgctxt "wizard.url.openedLink.replaced"
+msgid "Replaced with the link opened in Arroxy"
+msgstr "Arroxy में खोले गए लिंक से बदला गया"
+
+msgctxt "wizard.url.pasteLink"
+msgid "Paste link"
+msgstr "लिंक पेस्ट करें"
+
+msgctxt "wizard.url.placeholder"
+msgid "https://..."
+msgstr "https://www.youtube.com/watch?v=..."
+
+msgctxt "wizard.url.playlistProbeLimit.current"
+msgid "Current limit: {{count}} items"
+msgstr "वर्तमान सीमा: {{count}} आइटम"
+
+msgctxt "wizard.url.playlistProbeLimit.custom"
+msgid "Custom…"
+msgstr "कस्टम…"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogCancel"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogDescription"
+msgid "Use a whole number from {{min}} to {{max}}."
+msgstr "{{min}} से {{max}} के बीच कोई पूर्ण संख्या उपयोग करें।"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogSave"
+msgid "Save limit"
+msgstr "सीमा सहेजें"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogTitle"
+msgid "Custom playlist scan limit"
+msgstr "कस्टम प्लेलिस्ट स्कैन सीमा"
+
+msgctxt "wizard.url.playlistProbeLimit.customValue"
+msgid "Custom: {{count}} items"
+msgstr "कस्टम: {{count}} आइटम"
+
+msgctxt "wizard.url.playlistProbeLimit.description"
+msgid "Maximum entries Arroxy loads when a playlist, channel, or search result is opened."
+msgstr "Arroxy जब कोई प्लेलिस्ट, चैनल या सर्च परिणाम खोलता है तो अधिकतम कितनी प्रविष्टियाँ लोड करे।"
+
+msgctxt "wizard.url.playlistProbeLimit.invalid"
+msgid "Use a whole number from 1 to 5000"
+msgstr "1 से 5000 के बीच कोई पूर्ण संख्या उपयोग करें"
+
+msgctxt "wizard.url.playlistProbeLimit.label"
+msgid "Playlist items to scan"
+msgstr "स्कैन करने वाले प्लेलिस्ट आइटम"
+
+msgctxt "wizard.url.playlistProbeLimit.option"
+msgid "{{count}} items"
+msgstr "{{count}} आइटम"
+
+msgctxt "wizard.url.playlistScope.appLimit"
+msgid "Use app limit: {{count}}"
+msgstr "ऐप की सीमा उपयोग करें: {{count}}"
+
+msgctxt "wizard.url.playlistScope.apply"
+msgid "Apply"
+msgstr "लागू करें"
+
+msgctxt "wizard.url.playlistScope.applyError"
+msgid "Could not apply that playlist scope: {{message}}"
+msgstr "वह प्लेलिस्ट दायरा लागू नहीं हो सका: {{message}}"
+
+msgctxt "wizard.url.playlistScope.applyReload"
+msgid "Apply and reload"
+msgstr "लागू करें और रीलोड करें"
+
+msgctxt "wizard.url.playlistScope.cancel"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgctxt "wizard.url.playlistScope.change"
+msgid "Change"
+msgstr "बदलें"
+
+msgctxt "wizard.url.playlistScope.dialogDescription"
+msgid "Choose what Arroxy loads for this playlist."
+msgstr "चुनें कि Arroxy इस प्लेलिस्ट के लिए क्या लोड करे।"
+
+msgctxt "wizard.url.playlistScope.dialogTitle"
+msgid "Playlist scope"
+msgstr "प्लेलिस्ट का दायरा"
+
+msgctxt "wizard.url.playlistScope.emptyTitle"
+msgid "No videos in that scope"
+msgstr "इस दायरे में कोई वीडियो नहीं"
+
+msgctxt "wizard.url.playlistScope.first"
+msgid "First"
+msgstr "पहले"
+
+msgctxt "wizard.url.playlistScope.invalid"
+msgid "Use whole item numbers from 1 to {{max}}, with the start no higher than the end."
+msgstr "1 से {{max}} तक पूर्ण संख्याएँ उपयोग करें, शुरुआत अंत से बड़ी न हो।"
+
+msgctxt "wizard.url.playlistScope.itemsLabel"
+msgid "Items to load"
+msgstr "लोड करने वाले आइटम"
+
+msgctxt "wizard.url.playlistScope.label"
+msgid "Playlist scope"
+msgstr "प्लेलिस्ट का दायरा"
+
+msgctxt "wizard.url.playlistScope.range"
+msgid "Range"
+msgstr "रेंज"
+
+msgctxt "wizard.url.playlistScope.reloading"
+msgid "Reloading..."
+msgstr "रीलोड हो रहा है..."
+
+msgctxt "wizard.url.playlistScope.reset"
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgctxt "wizard.url.playlistScope.summaryAppLimit"
+msgid "Load first items: {{count}}"
+msgstr "पहले {{count}} आइटम लोड करें"
+
+msgctxt "wizard.url.playlistScope.summaryFirst"
+msgid "Load first items: {{count}}"
+msgstr "पहले {{count}} आइटम लोड करें"
+
+msgctxt "wizard.url.playlistScope.summaryRange"
+msgid "Load items {{from}}-{{to}}"
+msgstr "आइटम {{from}}-{{to}} लोड करें"
+
+msgctxt "wizard.url.playlistScope.to"
+msgid "to"
+msgstr "तक"
+
+msgctxt "wizard.url.profile.activeLabel"
+msgid "Active profile"
+msgstr "सक्रिय प्रोफ़ाइल"
+
+msgctxt "wizard.url.profile.badgeBuiltIn"
+msgid "Built-in"
+msgstr "बिल्ट-इन"
+
+msgctxt "wizard.url.profile.badgeCustom"
+msgid "Custom"
+msgstr "कस्टम"
+
+msgctxt "wizard.url.profile.badgeDisabled"
+msgid "Hidden"
+msgstr "छिपा हुआ"
+
+msgctxt "wizard.url.profile.badgeModified"
+msgid "Modified"
+msgstr "बदला हुआ"
+
+msgctxt "wizard.url.profile.builtinName.audio-only"
+msgid "Audio only"
+msgstr "केवल ऑडियो"
+
+msgctxt "wizard.url.profile.builtinName.balanced"
+msgid "Balanced 720p"
+msgstr "संतुलित 720p"
+
+msgctxt "wizard.url.profile.builtinName.best-1440"
+msgid "QHD 1440p"
+msgstr "QHD 1440p"
+
+msgctxt "wizard.url.profile.builtinName.best-2160"
+msgid "4K UHD 2160p"
+msgstr "4K UHD 2160p"
+
+msgctxt "wizard.url.profile.builtinName.best-quality"
+msgid "Best available"
+msgstr "सर्वोत्तम गुणवत्ता"
+
+msgctxt "wizard.url.profile.builtinName.hd-1080"
+msgid "Full HD 1080p"
+msgstr "Full HD 1080p"
+
+msgctxt "wizard.url.profile.builtinName.low-144"
+msgid "Lowest 144p"
+msgstr "सबसे कम गुणवत्ता 144p"
+
+msgctxt "wizard.url.profile.builtinName.low-240"
+msgid "Low data 240p"
+msgstr "कम डेटा 240p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-1080"
+msgid "Smart TV 1080p"
+msgstr "स्मार्ट TV 1080p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-480"
+msgid "Smart TV 480p"
+msgstr "स्मार्ट TV 480p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-720"
+msgid "Smart TV 720p"
+msgstr "स्मार्ट TV 720p"
+
+msgctxt "wizard.url.profile.builtinName.small-file"
+msgid "Small file 480p"
+msgstr "छोटी फ़ाइल 480p"
+
+msgctxt "wizard.url.profile.builtinName.subtitles-only"
+msgid "Subtitles only"
+msgstr "केवल उपशीर्षक"
+
+msgctxt "wizard.url.profile.changeGlobalDestination"
+msgid "Change global destination"
+msgstr "वैश्विक गंतव्य बदलें"
+
+msgctxt "wizard.url.profile.destinationDetail.global"
+msgid "Using global destination"
+msgstr "वैश्विक गंतव्य का उपयोग"
+
+msgctxt "wizard.url.profile.destinationDetail.globalSubfolder"
+msgid "Using global destination + profile subfolder"
+msgstr "वैश्विक गंतव्य + प्रोफ़ाइल सबफ़ोल्डर का उपयोग"
+
+msgctxt "wizard.url.profile.destinationDetail.override"
+msgid "Using profile override"
+msgstr "प्रोफ़ाइल ओवरराइड का उपयोग"
+
+msgctxt "wizard.url.profile.destinationDetail.overrideSubfolder"
+msgid "Using profile override + profile subfolder"
+msgstr "प्रोफ़ाइल ओवरराइड + प्रोफ़ाइल सबफ़ोल्डर का उपयोग"
+
+msgctxt "wizard.url.profile.destinationEditHint"
+msgid "To change where it saves, edit the profile."
+msgstr "सहेजने की जगह बदलने के लिए प्रोफ़ाइल बदलें।"
+
+msgctxt "wizard.url.profile.destinationFallback"
+msgid "Destination"
+msgstr "गंतव्य"
+
+msgctxt "wizard.url.profile.edit"
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgctxt "wizard.url.profile.editActive"
+msgid "Edit active profile"
+msgstr "सक्रिय प्रोफ़ाइल संपादित करें"
+
+msgctxt "wizard.url.profile.enableHint"
+msgid "Hidden profiles stay here but disappear from every profile picker."
+msgstr "छिपे हुए प्रोफ़ाइल यहीं रहते हैं, लेकिन हर पिकर से गायब हो जाते हैं।"
+
+msgctxt "wizard.url.profile.enableToggleAria"
+msgid "Show profile in pickers: {{profileName}}"
+msgstr "पिकर में प्रोफ़ाइल दिखाएं: {{profileName}}"
+
+msgctxt "wizard.url.profile.lastEnabledHint"
+msgid "Keep at least one profile available."
+msgstr "कम से कम एक प्रोफ़ाइल उपलब्ध रखें।"
+
+msgctxt "wizard.url.profile.manageProfiles"
+msgid "Manage profiles"
+msgstr "प्रोफ़ाइल प्रबंधित करें"
+
+msgctxt "wizard.url.profile.menuDescription"
+msgid "Change the active profile for Quick Download, Bulk URLs, and playlists."
+msgstr "Quick Download, Bulk URLs और प्लेलिस्ट के लिए सक्रिय प्रोफ़ाइल बदलें।"
+
+msgctxt "wizard.url.profile.menuTitle"
+msgid "Switch profile"
+msgstr "प्रोफ़ाइल बदलें"
+
+msgctxt "wizard.url.profile.movableProfile"
+msgid "movable profile"
+msgstr "स्थानांतरित करने योग्य प्रोफ़ाइल"
+
+msgctxt "wizard.url.profile.moveCancelled"
+msgid "Move cancelled. {{profileName}} stays in position {{position}} of {{count}}."
+msgstr "ले जाना रद्द किया गया। {{profileName}} {{count}} में से स्थिति {{position}} पर ही रहेगा।"
+
+msgctxt "wizard.url.profile.moveDropped"
+msgid "Dropped {{profileName}} in position {{position}} of {{count}}."
+msgstr "{{profileName}} को {{count}} में से स्थिति {{position}} पर छोड़ा गया।"
+
+msgctxt "wizard.url.profile.moveHandleAria"
+msgid "Move {{profileName}}"
+msgstr "{{profileName}} को ले जाएँ"
+
+msgctxt "wizard.url.profile.moveInstructions"
+msgid "To move a profile, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "प्रोफ़ाइल को ले जाने के लिए Space या Enter दबाएँ, तीर कुंजियों से उसे ले जाएँ, फिर छोड़ने के लिए Space या Enter दबाएँ। रद्द करने के लिए Escape दबाएँ।"
+
+msgctxt "wizard.url.profile.moveOver"
+msgid "{{profileName}} is over position {{position}} of {{count}}."
+msgstr "{{profileName}} {{count}} में से स्थिति {{position}} के ऊपर है।"
+
+msgctxt "wizard.url.profile.movePickedUp"
+msgid "Picked up {{profileName}}. It is in position {{position}} of {{count}}."
+msgstr "{{profileName}} उठाया गया। यह {{count}} में से स्थिति {{position}} पर है।"
+
+msgctxt "wizard.url.profile.newProfile"
+msgid "New profile"
+msgstr "नई प्रोफ़ाइल"
+
+msgctxt "wizard.url.profile.outputMissing"
+msgid "This profile saves to a folder that isn't set. Choose a folder in the profile, or set it back to the default."
+msgstr "यह प्रोफ़ाइल ऐसे फ़ोल्डर में सेव होती है जो सेट नहीं है। प्रोफ़ाइल में कोई फ़ोल्डर चुनें, या इसे वापस डिफ़ॉल्ट पर सेट करें।"
+
+msgctxt "wizard.url.profile.panelDescription"
+msgid "Create, select, edit, or remove reusable download setups."
+msgstr "दोबारा इस्तेमाल होने वाले डाउनलोड सेटअप बनाएँ, चुनें, संपादित करें या हटाएँ।"
+
+msgctxt "wizard.url.profile.panelTitle"
+msgid "Download Profiles"
+msgstr "डाउनलोड प्रोफ़ाइल"
+
+msgctxt "wizard.url.profile.remove"
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgctxt "wizard.url.profile.reorderHint"
+msgid "Drag a profile to move it. Every profile picker follows this order."
+msgstr "प्रोफ़ाइल को ले जाने के लिए उसे खींचें। हर पिकर इसी क्रम का पालन करता है।"
+
+msgctxt "wizard.url.profile.reset"
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgctxt "wizard.url.profile.savesTo"
+msgid "Saves to"
+msgstr "यहाँ सहेजा जाता है"
+
+msgctxt "wizard.url.profile.switchAria"
+msgid "Switch download profile: {{profileName}}"
+msgstr "डाउनलोड प्रोफ़ाइल बदलें: {{profileName}}"
+
+msgctxt "wizard.url.profile.switchTitle"
+msgid "Switch download profile"
+msgstr "डाउनलोड प्रोफ़ाइल बदलें"
+
+msgctxt "wizard.url.proxy.clear"
+msgid "Clear"
+msgstr "साफ़ करें"
+
+msgctxt "wizard.url.proxy.description"
+msgid "Route traffic through a proxy server."
+msgstr "ट्रैफ़िक को प्रॉक्सी सर्वर के ज़रिए भेजें।"
+
+msgctxt "wizard.url.proxy.label"
+msgid "Proxy URL"
+msgstr "प्रॉक्सी पता"
+
+msgctxt "wizard.url.proxy.placeholder"
+msgid "http://host:port"
+msgstr "http://host:port"
+
+msgctxt "wizard.url.quickDownload"
+msgid "Quick Download"
+msgstr "क्विक डाउनलोड"
+
+msgctxt "wizard.url.quickDownloadTooltip"
+msgid "Will download using: {{profileName}}"
+msgstr "{{profileName}} का उपयोग करके डाउनलोड होगा"
+
+msgctxt "wizard.url.quickFailed"
+msgid "Couldn't add this one: {{error}}"
+msgstr "इसे जोड़ा नहीं जा सका: {{error}}"
+
+msgctxt "wizard.url.quickPrepareFailed"
+msgid "Queue item could not be prepared"
+msgstr "क्यू आइटम तैयार नहीं किया जा सका"
+
+msgctxt "wizard.url.quickPreparing"
+msgid "Preparing"
+msgstr "तैयार हो रहा है"
+
+msgctxt "wizard.url.quickProbeFailed"
+msgid "Probe failed"
+msgstr "जाँच विफल रही"
+
+msgctxt "wizard.url.quickSingleOnly"
+msgid "Paste a video, playlist, channel, or search URL to get started."
+msgstr "शुरू करने के लिए वीडियो, प्लेलिस्ट, चैनल या खोज URL पेस्ट करें।"
+
+msgctxt "wizard.url.reports.toggle"
+msgid "Send anonymous heartbeat and setup reports"
+msgstr "गुमनाम हार्टबीट और सेटअप रिपोर्ट भेजें"
+
+msgctxt "wizard.url.reports.toggleDescription"
+msgid "No tracking. Once a day, an anonymous heartbeat sends the app version, install channel, OS, language, country and roughly how long ago Arroxy was installed, so we can count active and new users. When Arroxy sets up or updates its download engine or media tools, it also reports whether that worked and roughly how long it took. No IDs, URLs, video titles or filenames."
+msgstr "कोई ट्रैकिंग नहीं। दिन में एक बार, एक गुमनाम हार्टबीट ऐप वर्ज़न, इंस्टॉल चैनल, OS, भाषा, देश और लगभग कितने समय पहले Arroxy इंस्टॉल हुआ था, यह भेजती है, ताकि हम सक्रिय और नए उपयोगकर्ताओं की गिनती कर सकें। जब Arroxy अपना डाउनलोड इंजन या मीडिया टूल सेट अप या अपडेट करता है, तो वह यह भी बताता है कि वह सफल रहा या नहीं और लगभग कितना समय लगा। कोई ID, URL, वीडियो शीर्षक या फ़ाइलनाम नहीं।"
+
+msgctxt "wizard.url.settings.behaviorDescription"
+msgid "Global behavior that affects profile-driven downloads too."
+msgstr "ग्लोबल व्यवहार जो प्रोफ़ाइल-आधारित डाउनलोड को भी प्रभावित करता है।"
+
+msgctxt "wizard.url.settings.behaviorHeading"
+msgid "Download behavior"
+msgstr "डाउनलोड व्यवहार"
+
+msgctxt "wizard.url.settings.inputHeading"
+msgid "Input"
+msgstr "इनपुट"
+
+msgctxt "wizard.url.style.aurora.description"
+msgid "Glass panels over a moving sky. Needs graphics acceleration."
+msgstr "चलते आसमान पर काँच जैसे पैनल। ग्राफ़िक्स एक्सेलेरेशन ज़रूरी है।"
+
+msgctxt "wizard.url.style.aurora.label"
+msgid "Aurora"
+msgstr "ऑरोरा"
+
+msgctxt "wizard.url.style.minimal.description"
+msgid "Solid, quiet surfaces. Runs light on any computer."
+msgstr "ठोस और शांत सतहें। किसी भी कंप्यूटर पर हल्का चलता है।"
+
+msgctxt "wizard.url.style.minimal.label"
+msgid "Minimal"
+msgstr "मिनिमल"
+
+msgctxt "wizard.url.style.modeDescription"
+msgid "Both styles come in light and dark."
+msgstr "दोनों स्टाइल लाइट और डार्क में उपलब्ध हैं।"
+
+msgctxt "wizard.url.style.modeLabel"
+msgid "Style"
+msgstr "स्टाइल"
+
+msgctxt "wizard.url.style.panelDescription"
+msgid "How Arroxy looks. Switch between light and dark in the footer."
+msgstr "Arroxy कैसा दिखता है। फ़ुटर में लाइट और डार्क के बीच बदलें।"
+
+msgctxt "wizard.url.style.panelTitle"
+msgid "Appearance"
+msgstr "दिखावट"
+
+msgctxt "wizard.url.style.unavailableNotice"
+msgid "{{style}} needs graphics acceleration, which isn't available right now, so Arroxy is showing {{fallback}}."
+msgstr "{{style}} के लिए ग्राफ़िक्स एक्सेलेरेशन चाहिए, जो अभी उपलब्ध नहीं है, इसलिए Arroxy {{fallback}} दिखा रहा है।"
+
+msgctxt "wizard.url.tabs.profiles"
+msgid "Profiles"
+msgstr "प्रोफ़ाइल"
+
+msgctxt "wizard.url.tabs.settings"
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgctxt "wizard.url.thisVideo"
+msgid "This video"
+msgstr "यह वीडियो"
+
+msgctxt "wizard.url.thisVideoTooltip"
+msgid "Downloads just this video with {{profileName}}"
+msgstr "केवल यह वीडियो {{profileName}} के साथ डाउनलोड होता है"

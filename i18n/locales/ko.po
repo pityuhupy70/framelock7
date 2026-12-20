@@ -1,0 +1,5233 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arroxy\n"
+"Report-Msgid-Bugs-To: https://github.com/antonio-orionus/Arroxy/issues\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "about.button"
+msgid "About"
+msgstr "정보"
+
+msgctxt "about.githubLink"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "about.licenseLine"
+msgid "GPLv3 · by Antonio Orionus"
+msgstr "GPLv3 · Antonio Orionus 제작"
+
+msgctxt "about.openTitle"
+msgid "About Arroxy"
+msgstr "Arroxy 정보"
+
+msgctxt "about.tagline"
+msgid "Fast, friendly downloader for YouTube and 2000+ other sites."
+msgstr "YouTube 및 2000개 이상의 사이트를 위한 빠르고 편리한 다운로더입니다."
+
+msgctxt "about.thirdPartyNotices"
+msgid "View third-party notices"
+msgstr "타사 고지 사항 보기"
+
+msgctxt "about.websiteLink"
+msgid "Website"
+msgstr "웹사이트"
+
+msgctxt "aiUpscaled.allow"
+msgid "Allow"
+msgstr "허용"
+
+msgctxt "aiUpscaled.allowedSummary"
+msgid "AI-upscaled allowed"
+msgstr "AI 업스케일 허용"
+
+msgctxt "aiUpscaled.description"
+msgid "YouTube offers some old videos in sizes it made with AI. Skip keeps the original streams; you can still pick an upscaled one by hand."
+msgstr "YouTube는 일부 오래된 동영상을 AI로 만든 크기로도 제공합니다. 건너뛰기를 선택하면 원본 스트림을 유지하며, 업스케일된 스트림을 직접 고를 수도 있습니다."
+
+msgctxt "aiUpscaled.label"
+msgid "AI-upscaled streams"
+msgstr "AI 업스케일 스트림"
+
+msgctxt "aiUpscaled.skip"
+msgid "Skip"
+msgstr "건너뛰기"
+
+msgctxt "app.feedback"
+msgid "Feedback"
+msgstr "피드백"
+
+msgctxt "app.feedbackNudge"
+msgid "Enjoying Arroxy? I'd love to hear from you! 💬"
+msgstr "Arroxy가 마음에 드시나요? 의견을 들려주세요! 💬"
+
+msgctxt "app.logs"
+msgid "Logs"
+msgstr "로그"
+
+msgctxt "app.saveDiagnostics"
+msgid "Save diagnostics file"
+msgstr "진단 파일 저장"
+
+msgctxt "app.saveDiagnosticsDescription"
+msgid "Puts your logs and app details into one file in Downloads, ready to attach to a GitHub issue. Your user folder name is removed; video links and titles stay."
+msgstr "로그와 앱 정보를 다운로드 폴더의 파일 하나로 모아 GitHub 이슈에 바로 첨부할 수 있게 합니다. 사용자 폴더 이름은 제거되지만 동영상 링크와 제목은 유지됩니다."
+
+msgctxt "app.styleHint"
+msgid "New: choose Aurora or Minimal here"
+msgstr "새 기능: 여기서 오로라 또는 미니멀을 선택하세요"
+
+msgctxt "app.theme"
+msgid "Theme"
+msgstr "테마"
+
+msgctxt "app.zoomIn"
+msgid "Zoom in"
+msgstr "확대"
+
+msgctxt "app.zoomOut"
+msgid "Zoom out"
+msgstr "축소"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr "뒤로"
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "common.close"
+msgid "Close"
+msgstr "닫기"
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr "계속"
+
+msgctxt "common.loading"
+msgid "Loading"
+msgstr "불러오는 중"
+
+msgctxt "common.retry"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "common.startOver"
+msgid "Start over"
+msgstr "처음부터"
+
+msgctxt "dialogs.closeToTray.detail"
+msgid "Arroxy keeps running and finishes active downloads. Change this later in Advanced settings."
+msgstr "Arroxy는 계속 실행되며 진행 중인 다운로드를 완료합니다. 나중에 고급 설정에서 변경할 수 있습니다."
+
+msgctxt "dialogs.closeToTray.hide"
+msgid "Hide to tray"
+msgstr "트레이로 숨기기"
+
+msgctxt "dialogs.closeToTray.message"
+msgid "Hide Arroxy to the system tray when closing?"
+msgstr "닫을 때 Arroxy를 시스템 트레이로 숨길까요?"
+
+msgctxt "dialogs.closeToTray.quit"
+msgid "Quit"
+msgstr "종료"
+
+msgctxt "dialogs.closeToTray.remember"
+msgid "Don't ask again"
+msgstr "다시 묻지 않기"
+
+msgctxt "dialogs.quitWithActiveDownloads.continueDetail"
+msgid "Your queue is kept, and downloads pick up where they stopped the next time you open Arroxy."
+msgstr "대기열은 그대로 유지되며, 다음에 Arroxy를 열면 다운로드가 중단된 지점부터 이어집니다."
+
+msgctxt "dialogs.quitWithActiveDownloads.keep"
+msgid "Keep Downloading"
+msgstr "계속 다운로드"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "dialogs.quitWithActiveDownloads.message_other"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}}개 다운로드 진행 중"
+
+msgctxt "dialogs.quitWithActiveDownloads.quit"
+msgid "Quit"
+msgstr "종료"
+
+msgctxt "dialogs.rendererCrashed.detail"
+msgid "The renderer process crashed ({{reason}}). Reload to try again."
+msgstr "렌더러 프로세스가 중단되었습니다({{reason}}). 다시 시도하려면 새로고침하세요."
+
+msgctxt "dialogs.rendererCrashed.message"
+msgid "Arroxy encountered a problem"
+msgstr "Arroxy에 문제가 발생했습니다"
+
+msgctxt "dialogs.rendererCrashed.quit"
+msgid "Quit"
+msgstr "종료"
+
+msgctxt "dialogs.rendererCrashed.reload"
+msgid "Reload"
+msgstr "새로고침"
+
+msgctxt "donate.copied"
+msgid "Copied!"
+msgstr "복사됨!"
+
+msgctxt "donate.copyAddress"
+msgid "Copy address"
+msgstr "주소 복사"
+
+msgctxt "donate.description"
+msgid "Arroxy is free and open-source, with no ads or paid tier. Donations are optional and buy no influence over the roadmap."
+msgstr "Arroxy는 무료 오픈소스이며 광고와 유료 요금제가 없습니다. 후원은 선택 사항이며 로드맵에 대한 영향력을 주지 않습니다."
+
+msgctxt "donate.footerLabel"
+msgid "Donate"
+msgstr "후원"
+
+msgctxt "donate.footerTooltip"
+msgid "Support Arroxy"
+msgstr "Arroxy 후원"
+
+msgctxt "donate.qrAlt"
+msgid "{{coin}} donation address QR code"
+msgstr "{{coin}} 후원 주소 QR 코드"
+
+msgctxt "donate.title"
+msgid "Support Arroxy"
+msgstr "Arroxy 후원"
+
+msgctxt "donate.warning"
+msgid "Crypto payments are irreversible. Send only on the network shown, and compare the whole address."
+msgstr "암호화폐 송금은 되돌릴 수 없습니다. 표시된 네트워크로만 보내고 주소 전체를 비교하세요."
+
+msgctxt "errors.noSubtitlesIn"
+msgid "This video has no subtitles in {{languages}}."
+msgstr "이 동영상에는 {{languages}} 자막이 없습니다."
+
+msgctxt "errors.ytdlp.ageRestricted"
+msgid "This video is age-restricted and cannot be downloaded without a signed-in account."
+msgstr "이 동영상은 연령 제한이 있어 로그인한 계정 없이는 다운로드할 수 없습니다."
+
+msgctxt "errors.ytdlp.botBlock"
+msgid "The site's bot protection stopped this download. Wait a while and try again, or download fewer videos at once. If it keeps failing, this may be a temporary site-side change — Arroxy updates its download engine on launch, so the fix lands automatically once it ships."
+msgstr "사이트의 봇 방지 기능이 이 다운로드를 막았습니다. 잠시 기다렸다가 다시 시도하거나 한 번에 다운로드하는 동영상 수를 줄이세요. 계속 실패한다면 사이트의 일시적인 변경 때문일 수 있습니다. Arroxy는 시작할 때 다운로드 엔진을 업데이트하므로 수정본이 배포되면 자동으로 적용됩니다."
+
+msgctxt "errors.ytdlp.chunkTransferFailure"
+msgid "The server kept cutting the download mid-stream, and Arroxy gave up after retrying. This usually hits the largest video formats (4K HDR / high-bitrate VP9). Retry, switch network/VPN, or pick a lower-resolution format."
+msgstr "서버가 다운로드 도중 연결을 계속 끊어 Arroxy가 재시도 후 포기했습니다. 주로 가장 큰 동영상 형식(4K HDR/고비트레이트 VP9)에서 발생합니다. 다시 시도하거나 네트워크/VPN을 바꾸거나 더 낮은 해상도의 형식을 선택하세요."
+
+msgctxt "errors.ytdlp.drmProtected"
+msgid "This video is DRM-protected. Arroxy can't remove DRM, so the file can't be downloaded."
+msgstr "이 동영상은 DRM으로 보호됩니다. Arroxy는 DRM을 제거할 수 없으므로 파일을 다운로드할 수 없습니다."
+
+msgctxt "errors.ytdlp.formatUnavailable"
+msgid "This video no longer offers the format you picked. Paste the link again and pick from the formats it offers now."
+msgstr "이 동영상은 더 이상 선택하신 형식을 제공하지 않습니다. 링크를 다시 붙여넣고 현재 제공되는 형식 중에서 선택하세요."
+
+msgctxt "errors.ytdlp.geoBlocked"
+msgid "This video is not available in your region."
+msgstr "이 동영상은 현재 지역에서 볼 수 없습니다."
+
+msgctxt "errors.ytdlp.ipBlock"
+msgid "The site is blocking requests from this connection. Try again later."
+msgstr "사이트에서 이 연결의 요청을 차단하고 있습니다. 나중에 다시 시도하세요."
+
+msgctxt "errors.ytdlp.loginRequired"
+msgid "This video needs a signed-in account."
+msgstr "이 동영상은 로그인한 계정이 필요합니다."
+
+msgctxt "errors.ytdlp.missingDependency"
+msgid "Arroxy could not find FFmpeg or FFprobe. Run setup again or set an FFmpeg location, then retry the download."
+msgstr "Arroxy가 FFmpeg 또는 FFprobe를 찾지 못했습니다. 설정을 다시 실행하거나 FFmpeg 위치를 지정한 다음 다운로드를 다시 시도하세요."
+
+msgctxt "errors.ytdlp.network"
+msgid "Network error. Check your connection and retry."
+msgstr "네트워크 오류입니다. 연결을 확인하고 다시 시도하세요."
+
+msgctxt "errors.ytdlp.noSubtitles"
+msgid "This video has no subtitles in the requested languages."
+msgstr "이 동영상에는 요청한 언어의 자막이 없습니다."
+
+msgctxt "errors.ytdlp.outOfDiskSpace"
+msgid "Not enough disk space. Free up space and retry."
+msgstr "디스크 공간이 부족합니다. 공간을 확보하고 다시 시도하세요."
+
+msgctxt "errors.ytdlp.outputNotWritable"
+msgid "Arroxy can't write to the download folder. It may be read-only, on a locked drive, or blocked by your system's privacy settings. Choose another folder or allow access, then retry."
+msgstr "Arroxy가 다운로드 폴더에 쓸 수 없습니다. 폴더가 읽기 전용이거나, 잠긴 드라이브에 있거나, 시스템의 개인정보 보호 설정으로 차단되었을 수 있습니다. 다른 폴더를 선택하거나 접근을 허용한 뒤 다시 시도하세요."
+
+msgctxt "errors.ytdlp.parse"
+msgid "Couldn't parse the response from the site. The site may have changed how it serves videos. Arroxy updates its download engine on launch — retry in a few minutes once the fix ships."
+msgstr "사이트의 응답을 분석할 수 없습니다. 사이트가 동영상을 제공하는 방식이 바뀌었을 수 있습니다. Arroxy는 시작 시 다운로드 엔진을 업데이트하므로 수정본이 배포된 뒤 몇 분 후 다시 시도하세요."
+
+msgctxt "errors.ytdlp.postprocessFailure"
+msgid "The download finished, but post-processing (merge / mux / convert) failed. Often this is a transient ffmpeg issue — retry, and if it persists try a different format combination."
+msgstr "다운로드는 완료되었지만 후처리(병합/먹싱/변환)에 실패했습니다. 일시적인 ffmpeg 문제인 경우가 많으니 다시 시도하고, 문제가 계속되면 다른 형식 조합을 사용해 보세요."
+
+msgctxt "errors.ytdlp.rateLimit"
+msgid "The site is rate-limiting requests from this connection."
+msgstr "사이트에서 이 연결의 요청을 제한하고 있습니다."
+
+msgctxt "errors.ytdlp.unavailable"
+msgid "This video is unavailable — it may be private, deleted, or region-locked."
+msgstr "이 동영상을 사용할 수 없습니다. 비공개이거나 삭제되었거나 지역 제한이 있을 수 있습니다."
+
+msgctxt "errors.ytdlp.unknown"
+msgid "Download failed. See the raw output below."
+msgstr "다운로드에 실패했습니다. 아래 원시 출력을 확인하세요."
+
+msgctxt "errors.ytdlp.unsupportedUrl"
+msgid "Arroxy doesn't support this URL. Try a link from a different site."
+msgstr "Arroxy는 이 URL을 지원하지 않습니다. 다른 사이트의 링크를 시도해 보세요."
+
+msgctxt "explore.error.loadBody"
+msgid "Check your connection, then try again."
+msgstr "연결을 확인한 다음 다시 시도하세요."
+
+msgctxt "explore.error.loadTitle"
+msgid "This page didn't load"
+msgstr "이 페이지를 불러오지 못했습니다"
+
+msgctxt "explore.error.openSettings"
+msgid "Open Settings"
+msgstr "설정 열기"
+
+msgctxt "explore.error.proxyBody"
+msgid "Check the proxy in Settings, then try again."
+msgstr "설정에서 프록시를 확인한 다음 다시 시도하세요."
+
+msgctxt "explore.error.proxyTitle"
+msgid "Explore can't connect through your proxy"
+msgstr "탐색에서 프록시를 통해 연결할 수 없습니다"
+
+msgctxt "explore.error.retry"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "explore.linkCallout.body"
+msgid "Right-click any video, playlist or channel link on the page to download it with your active profile, pick another profile, or open the step-by-step flow."
+msgstr "페이지의 동영상, 재생목록 또는 채널 링크를 오른쪽 클릭하면 활성 프로필로 다운로드하거나, 다른 프로필을 고르거나, 대화형 다운로드를 열 수 있습니다."
+
+msgctxt "explore.linkCallout.title"
+msgid "Right-click a link to download it"
+msgstr "링크를 오른쪽 클릭해 다운로드하세요"
+
+msgctxt "explore.linkMenu.background.album"
+msgid "Download the album in the background"
+msgstr "앨범을 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.background.liked"
+msgid "Download your liked videos in the background"
+msgstr "좋아요 표시한 동영상을 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.background.mix"
+msgid "Download the Mix in the background"
+msgstr "믹스를 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.background.playlist"
+msgid "Download the playlist in the background"
+msgstr "재생목록을 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.background.uploads"
+msgid "Download the uploads in the background"
+msgstr "업로드한 동영상을 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.background.watchLater"
+msgid "Download Watch later in the background"
+msgstr "나중에 볼 동영상을 백그라운드에서 다운로드"
+
+msgctxt "explore.linkMenu.copyLink"
+msgid "Copy link"
+msgstr "링크 복사"
+
+msgctxt "explore.linkMenu.downloadFirst"
+msgid "Download the first {{count}}"
+msgstr "처음 {{count}}개 다운로드"
+
+msgctxt "explore.linkMenu.downloadThisVideo"
+msgid "Download this video · {{profileName}}"
+msgstr "이 동영상 다운로드 · {{profileName}}"
+
+msgctxt "explore.linkMenu.downloadWith"
+msgid "Download with"
+msgstr "프로필로 다운로드"
+
+msgctxt "explore.linkMenu.fromList.album"
+msgid "From this album"
+msgstr "이 앨범에서"
+
+msgctxt "explore.linkMenu.fromList.liked"
+msgid "From your liked videos"
+msgstr "좋아요 표시한 동영상에서"
+
+msgctxt "explore.linkMenu.fromList.mix"
+msgid "From this Mix"
+msgstr "이 믹스에서"
+
+msgctxt "explore.linkMenu.fromList.playlist"
+msgid "From this playlist"
+msgstr "이 재생목록에서"
+
+msgctxt "explore.linkMenu.fromList.uploads"
+msgid "From this channel’s uploads"
+msgstr "이 채널의 업로드에서"
+
+msgctxt "explore.linkMenu.fromList.watchLater"
+msgid "From Watch later"
+msgstr "나중에 볼 동영상에서"
+
+msgctxt "explore.linkMenu.interactive"
+msgid "Interactive Download…"
+msgstr "대화형 다운로드…"
+
+msgctxt "explore.linkMenu.thisVideoWith"
+msgid "This video with"
+msgstr "이 동영상을 다음 프로필로"
+
+msgctxt "explore.newBadge"
+msgid "New"
+msgstr "새 기능"
+
+msgctxt "explore.notice.body"
+msgid "Find a video on YouTube or any other site and download it from here — no copying links. Sign in to a site here to download videos that need an account."
+msgstr "YouTube나 다른 사이트에서 동영상을 찾아 링크 복사 없이 여기서 바로 다운로드하세요. 계정이 필요한 동영상을 받으려면 여기서 사이트에 로그인하세요."
+
+msgctxt "explore.notice.continue"
+msgid "Continue"
+msgstr "계속"
+
+msgctxt "explore.notice.riskBody"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts used with download tools like Arroxy. Use an account you can afford to lose, not your main one."
+msgstr "YouTube 같은 사이트는 Arroxy 같은 다운로드 도구로 사용한 계정에 표시를 하거나 때로는 정지할 수 있습니다. 주 계정이 아니라 잃어도 괜찮은 계정을 사용하세요."
+
+msgctxt "explore.notice.riskTitle"
+msgid "Sign in with a secondary account"
+msgstr "보조 계정으로 로그인하세요"
+
+msgctxt "explore.notice.title"
+msgid "Browse the web right inside Arroxy"
+msgstr "Arroxy에서 바로 웹 둘러보기"
+
+msgctxt "explore.nudge.browser"
+msgid "Downloads use your browser's cookies, not your Explore sign-in."
+msgstr "다운로드에는 탐색 로그인이 아니라 브라우저의 쿠키가 사용됩니다."
+
+msgctxt "explore.nudge.file"
+msgid "Downloads use your cookies file, not your Explore sign-in."
+msgstr "다운로드에는 탐색 로그인이 아니라 쿠키 파일이 사용됩니다."
+
+msgctxt "explore.nudge.notNow"
+msgid "Not now"
+msgstr "나중에"
+
+msgctxt "explore.nudge.off"
+msgid "Cookies are off, so downloads don't use your Explore sign-in."
+msgstr "쿠키가 꺼져 있어 다운로드에 탐색 로그인이 사용되지 않습니다."
+
+msgctxt "explore.nudge.useExplore"
+msgid "Use Explore sign-in"
+msgstr "탐색 로그인 사용"
+
+msgctxt "explore.settings.description"
+msgid "Browse YouTube or any other site inside Arroxy, and sign in for videos that need an account."
+msgstr "Arroxy에서 YouTube나 다른 사이트를 둘러보고 계정이 필요한 동영상을 위해 로그인하세요."
+
+msgctxt "explore.settings.idleUnload"
+msgid "Free memory while away"
+msgstr "자리를 비운 동안 메모리 확보"
+
+msgctxt "explore.settings.idleUnloadDescription"
+msgid "After 5 minutes on another tab, closes the YouTube home or search page. Coming back reloads it, which takes a few seconds."
+msgstr "다른 탭에서 5분이 지나면 YouTube 홈 또는 검색 페이지를 닫습니다. 돌아오면 다시 불러오며, 몇 초 걸립니다."
+
+msgctxt "explore.settings.searchEngine"
+msgid "Search engine"
+msgstr "검색 엔진"
+
+msgctxt "explore.settings.searchEngineDescription"
+msgid "Where text typed in the address bar is searched. Links open as typed."
+msgstr "주소 표시줄에 입력한 텍스트를 검색할 곳입니다. 링크는 입력한 그대로 열립니다."
+
+msgctxt "explore.settings.showTab"
+msgid "Show the Explore tab"
+msgstr "탐색 탭 표시"
+
+msgctxt "explore.settings.showTabDescription"
+msgid "Turning it off also stops downloads from using your Explore sign-in."
+msgstr "끄면 다운로드에도 탐색 로그인이 사용되지 않습니다."
+
+msgctxt "explore.settings.signOut"
+msgid "Sign out of Explore"
+msgstr "탐색에서 로그아웃"
+
+msgctxt "explore.settings.signOutConfirm"
+msgid "Sign out"
+msgstr "로그아웃"
+
+msgctxt "explore.settings.signOutConfirmBody"
+msgid "This clears your sign-ins and browsing data in Explore, on every site. Downloads that need an account will fail until you sign in again."
+msgstr "탐색에서 모든 사이트의 로그인 정보와 방문 기록이 삭제됩니다. 계정이 필요한 다운로드는 다시 로그인할 때까지 실패합니다."
+
+msgctxt "explore.settings.signOutConfirmTitle"
+msgid "Sign out of Explore?"
+msgstr "탐색에서 로그아웃할까요?"
+
+msgctxt "explore.settings.signOutDescription"
+msgid "Clears your sign-ins and browsing data in Explore, on every site."
+msgstr "탐색에서 모든 사이트의 로그인 정보와 방문 기록을 삭제합니다."
+
+msgctxt "explore.settings.title"
+msgid "Explore"
+msgstr "탐색"
+
+msgctxt "explore.tabLabel"
+msgid "Explore"
+msgstr "탐색"
+
+msgctxt "explore.toolbar.adBlock.accountNote"
+msgid "YouTube may push back on ad blockers for signed-in accounts."
+msgstr "로그인한 계정에 대해서는 YouTube가 광고 차단에 대응할 수 있습니다."
+
+msgctxt "explore.toolbar.adBlock.aria"
+msgid "Ad blocker"
+msgstr "광고 차단"
+
+msgctxt "explore.toolbar.adBlock.off"
+msgid "Ad blocker: off — click to turn on"
+msgstr "광고 차단: 꺼짐 — 클릭하여 켜기"
+
+msgctxt "explore.toolbar.adBlock.on"
+msgid "Ad blocker: on — click to turn off"
+msgstr "광고 차단: 켜짐 — 클릭하여 끄기"
+
+msgctxt "explore.toolbar.adBlock.starting"
+msgid "Ad blocker: starting — click to turn off"
+msgstr "광고 차단: 시작 중 — 클릭하여 끄기"
+
+msgctxt "explore.toolbar.adBlock.unavailable"
+msgid "Ad blocker: unavailable, its filter lists couldn't be downloaded — click to turn off"
+msgstr "광고 차단: 사용할 수 없음, 필터 목록을 다운로드하지 못했습니다 — 클릭하여 끄기"
+
+msgctxt "explore.toolbar.addressAria"
+msgid "Address"
+msgstr "주소"
+
+msgctxt "explore.toolbar.addressPlaceholder"
+msgid "Search {{engine}} or open any site (Vimeo, Instagram…)"
+msgstr "{{engine}} 검색 또는 아무 사이트 열기 (Vimeo, Instagram…)"
+
+msgctxt "explore.toolbar.aria"
+msgid "Explore browser controls"
+msgstr "현재 페이지"
+
+msgctxt "explore.toolbar.back"
+msgid "Back"
+msgstr "뒤로"
+
+msgctxt "explore.toolbar.compactLayout"
+msgid "Compact layout"
+msgstr "컴팩트 레이아웃"
+
+msgctxt "explore.toolbar.download"
+msgid "Download"
+msgstr "다운로드"
+
+msgctxt "explore.toolbar.downloadWithProfile"
+msgid "Download · {{profileName}}"
+msgstr "다운로드 · {{profileName}}"
+
+msgctxt "explore.toolbar.forward"
+msgid "Forward"
+msgstr "앞으로"
+
+msgctxt "explore.toolbar.fullLayout"
+msgid "Show full layout"
+msgstr "전체 레이아웃 표시"
+
+msgctxt "explore.toolbar.grabUnavailable"
+msgid "Open a video, playlist, or channel to download it"
+msgstr "동영상, 재생목록 또는 채널을 열면 다운로드할 수 있습니다"
+
+msgctxt "explore.toolbar.home"
+msgid "YouTube home"
+msgstr "YouTube 홈"
+
+msgctxt "explore.toolbar.interactiveHint"
+msgid "Interactive Download: choose format, subtitles and more…"
+msgstr "대화형 다운로드: 형식, 자막 등을 선택…"
+
+msgctxt "explore.toolbar.refusedHint"
+msgid "Explore can't open that address."
+msgstr "탐색에서 해당 주소를 열 수 없습니다."
+
+msgctxt "explore.toolbar.reload"
+msgid "Reload"
+msgstr "새로고침"
+
+msgctxt "explore.toolbar.searchTooLong"
+msgid "That search is too long."
+msgstr "검색어가 너무 깁니다."
+
+msgctxt "explore.toolbar.thisVideo"
+msgid "This video"
+msgstr "이 동영상만"
+
+msgctxt "explore.toolbar.thisVideoHint"
+msgid "Download just this video with {{profileName}}"
+msgstr "{{profileName}} 프로필로 이 동영상만 다운로드"
+
+msgctxt "explore.toolbar.zoom.hint"
+msgid "Page zoom: {{percent}}%"
+msgstr "페이지 확대/축소: {{percent}}%"
+
+msgctxt "explore.toolbar.zoom.in"
+msgid "Zoom in"
+msgstr "확대"
+
+msgctxt "explore.toolbar.zoom.label"
+msgid "Page zoom"
+msgstr "페이지 확대/축소"
+
+msgctxt "explore.toolbar.zoom.out"
+msgid "Zoom out"
+msgstr "축소"
+
+msgctxt "explore.toolbar.zoom.percent"
+msgid "Zoom percent"
+msgstr "확대/축소 비율"
+
+msgctxt "explore.toolbar.zoom.reset"
+msgid "Reset zoom to 100%"
+msgstr "확대/축소를 100%로 초기화"
+
+msgctxt "filenameTemplate.description"
+msgid "Choose how downloaded files are named. Click a token to insert it. Use / to sort downloads into folders."
+msgstr "다운로드한 파일의 이름 지정 방식을 선택하세요. 토큰을 클릭해 삽입하고 /를 사용해 다운로드를 폴더로 분류하세요."
+
+msgctxt "filenameTemplate.error.empty"
+msgid "Enter a filename template."
+msgstr "파일 이름 템플릿을 입력하세요."
+
+msgctxt "filenameTemplate.error.empty-segment"
+msgid "Remove the extra / — every folder needs a name."
+msgstr "여분의 /를 제거하세요. 모든 폴더에는 이름이 필요합니다."
+
+msgctxt "filenameTemplate.error.forbidden-char"
+msgid "Remove characters that aren't allowed in filenames: \\ : * ? \" < > |"
+msgstr "파일 이름에 사용할 수 없는 문자를 제거하세요: \\ : * ? \" < > |"
+
+msgctxt "filenameTemplate.error.invalid-segment"
+msgid "That folder name isn't allowed. Avoid . and .. and reserved names like CON."
+msgstr "이 폴더 이름은 사용할 수 없습니다. . 및 .. 그리고 CON 같은 예약어를 피하세요."
+
+msgctxt "filenameTemplate.error.no-unique-token"
+msgid "Add {title} or {id} to the filename so each download gets its own name."
+msgstr "각 다운로드에 고유한 이름이 지정되도록 파일 이름에 {title} 또는 {id}를 추가하세요."
+
+msgctxt "filenameTemplate.error.resolution-in-dir"
+msgid "{resolution} can't name a folder — the quality isn't known until the download starts."
+msgstr "{resolution}은 폴더 이름으로 사용할 수 없습니다. 다운로드가 시작될 때까지 화질을 알 수 없기 때문입니다."
+
+msgctxt "filenameTemplate.error.stray-brace"
+msgid "Unmatched { or } — wrap tokens like {title}."
+msgstr "일치하지 않는 { 또는 }가 있습니다. {title}처럼 토큰을 감싸세요."
+
+msgctxt "filenameTemplate.error.too-long"
+msgid "Template is too long."
+msgstr "템플릿이 너무 깁니다."
+
+msgctxt "filenameTemplate.error.unknown-token"
+msgid "Unknown token {{token}}."
+msgstr "알 수 없는 토큰 {{token}}입니다."
+
+msgctxt "filenameTemplate.idEndingWarning"
+msgid "End the name with [{id}] so Arroxy can detect already-downloaded playlist items and generate .m3u playlists."
+msgstr "이름을 [{id}]로 끝내면 Arroxy가 이미 다운로드한 재생목록 항목을 감지하고 .m3u 재생목록을 만들 수 있습니다."
+
+msgctxt "filenameTemplate.label"
+msgid "Filename template"
+msgstr "파일 이름 템플릿"
+
+msgctxt "filenameTemplate.m3uDisabledIdEnding"
+msgid "Unavailable because your filename template either doesn't end with [{id}] or sorts downloads into folders."
+msgstr "파일 이름 템플릿이 [{id}]로 끝나지 않거나 다운로드를 폴더로 분류하므로 사용할 수 없습니다."
+
+msgctxt "filenameTemplate.previewPlaylist"
+msgid "In a playlist"
+msgstr "재생목록에서"
+
+msgctxt "filenameTemplate.previewSingle"
+msgid "Single video"
+msgstr "단일 동영상"
+
+msgctxt "filenameTemplate.profileOverrideDescription"
+msgid "Leave empty to inherit the global template."
+msgstr "전역 템플릿을 사용하려면 비워 두세요."
+
+msgctxt "filenameTemplate.profileOverrideLabel"
+msgid "Filename template"
+msgstr "파일 이름 템플릿"
+
+msgctxt "fileType.auto"
+msgid "Auto"
+msgstr "자동"
+
+msgctxt "fileType.autoValue"
+msgid "Auto (.{{ext}})"
+msgstr "자동 (.{{ext}})"
+
+msgctxt "fileType.description.auto"
+msgid "The picked streams decide the file type."
+msgstr "선택된 스트림에 따라 파일 형식이 정해집니다."
+
+msgctxt "fileType.description.mkv"
+msgid "Holds any codec. Some TVs and phones can't open it."
+msgstr "모든 코덱을 담을 수 있습니다. 일부 TV와 휴대폰에서는 열리지 않습니다."
+
+msgctxt "fileType.description.mp4"
+msgid "Plays almost everywhere. VP9 in an MP4 won't play video in QuickTime."
+msgstr "거의 모든 곳에서 재생됩니다. MP4 안의 VP9는 QuickTime에서 영상이 재생되지 않습니다."
+
+msgctxt "fileType.description.webm"
+msgid "Open format for browsers. Holds only VP9 or AV1 with Opus."
+msgstr "브라우저용 오픈 형식입니다. VP9 또는 AV1과 Opus만 담을 수 있습니다."
+
+msgctxt "fileType.mkv"
+msgid "MKV"
+msgstr "MKV"
+
+msgctxt "fileType.mp4"
+msgid "MP4"
+msgstr "MP4"
+
+msgctxt "fileType.mp4CaveatAv1"
+msgid "AV1 in an MP4 needs a recent Mac to play in QuickTime. H.264 plays everywhere."
+msgstr "MP4 안의 AV1을 QuickTime에서 재생하려면 최신 Mac이 필요합니다. H.264는 어디서나 재생됩니다."
+
+msgctxt "fileType.mp4CaveatVp9"
+msgid "VP9 in an MP4 won't play video in QuickTime. H.264 plays everywhere."
+msgstr "MP4 안의 VP9는 QuickTime에서 영상이 재생되지 않습니다. H.264는 어디서나 재생됩니다."
+
+msgctxt "fileType.profileMark"
+msgid "Profile"
+msgstr "프로필"
+
+msgctxt "fileType.smartTvNoWebm"
+msgid "WebM isn't offered with Smart TV: it can't hold H.264."
+msgstr "스마트 TV에서는 WebM을 선택할 수 없습니다. H.264를 담을 수 없기 때문입니다."
+
+msgctxt "fileType.webm"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "fileType.webmBlocked"
+msgid "WebM can't hold {{codec}}. Choose MKV or MP4."
+msgstr "WebM에는 {{codec}}을(를) 담을 수 없습니다. MKV 또는 MP4를 선택하세요."
+
+msgctxt "formatLabel.audioFallback"
+msgid "Audio"
+msgstr "오디오"
+
+msgctxt "formatLabel.audioOnlyDot"
+msgid "Audio only · {{audio}}"
+msgstr "오디오만 · {{audio}}"
+
+msgctxt "formatLabel.videoDot"
+msgid "{{resolution}} · {{audio}}"
+msgstr "{{resolution}} · {{audio}}"
+
+msgctxt "hdrPreference.auto"
+msgid "Auto"
+msgstr "자동"
+
+msgctxt "hdrPreference.description"
+msgid "Auto picks HDR when this screen can show it, otherwise SDR. HDR looks washed out on regular screens."
+msgstr "자동은 이 화면이 HDR을 표시할 수 있으면 HDR을, 아니면 SDR을 선택합니다. HDR은 일반 화면에서는 색이 바래 보입니다."
+
+msgctxt "hdrPreference.hdr"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "hdrPreference.label"
+msgid "HDR video"
+msgstr "HDR 영상"
+
+msgctxt "hdrPreference.sdr"
+msgid "SDR"
+msgstr "SDR"
+
+msgctxt "language.label"
+msgid "Language"
+msgstr "언어"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.exploreSignInRetrying_other"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "탐색으로 로그인함 — 링크 {{count}}개 다시 시도 중"
+
+msgctxt "notifications.exploreSignOutFailed"
+msgid "Could not sign out of Explore. Try again."
+msgstr "탐색에서 로그아웃하지 못했습니다. 다시 시도하세요."
+
+msgctxt "notifications.filenameFolderTooDeep"
+msgid "This folder is too deep for your system. The download may still fail — pick a shorter folder."
+msgstr "이 폴더의 경로가 시스템에서 허용하는 것보다 너무 깊습니다. 다운로드가 실패할 수 있으니 더 짧은 폴더를 선택하세요."
+
+msgctxt "notifications.filenameTemplateCannotFit"
+msgid "This video's name can't fit every part of your template, so the default name was used."
+msgstr "이 동영상 이름이 템플릿의 모든 부분에 맞지 않아 기본 이름을 사용했습니다."
+
+msgctxt "notifications.folderSelectFailed"
+msgid "Could not open the folder picker."
+msgstr "폴더 선택기를 열 수 없습니다."
+
+msgctxt "notifications.hotkey.alreadyQueued"
+msgid "Already in the queue — no copy added"
+msgstr "이미 대기열에 있음 — 사본을 추가하지 않았습니다"
+
+msgctxt "notifications.hotkey.cookiesSetup"
+msgid "Finish setting up cookies in Arroxy, then try again"
+msgstr "Arroxy에서 쿠키 설정을 마친 뒤 다시 시도하세요"
+
+msgctxt "notifications.hotkey.invalidClipboard"
+msgid "No link on your clipboard — copy one first"
+msgstr "클립보드에 링크가 없습니다. 먼저 링크를 복사하세요"
+
+msgctxt "notifications.hotkey.multipleUrls"
+msgid "Multiple links copied — use Bulk URLs in Arroxy"
+msgstr "여러 링크가 복사되었습니다. Arroxy의 URL 일괄 추가를 사용하세요"
+
+msgctxt "notifications.hotkey.needsReview"
+msgid "That link needs your choice — see Downloads in Arroxy"
+msgstr "이 링크는 선택이 필요합니다 — Arroxy의 다운로드를 확인하세요"
+
+msgctxt "notifications.hotkey.queued"
+msgid "Download queued from clipboard"
+msgstr "클립보드에서 다운로드를 대기열에 추가했습니다"
+
+msgctxt "notifications.hotkey.submissionFailed"
+msgid "Could not add that link — try again in Arroxy"
+msgstr "링크를 추가할 수 없습니다. Arroxy에서 다시 시도하세요"
+
+msgctxt "notifications.playlistFolderRejected"
+msgid "That folder can't be used for this playlist."
+msgstr "이 폴더는 이 재생목록에 사용할 수 없습니다."
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.queue.skippedAlreadyQueued_other"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "이미 대기열에 있는 동영상 {{count}}개를 건너뛰었습니다"
+
+msgctxt "notifications.quickDownload.added"
+msgid "Added: {{title}}"
+msgstr "추가됨: {{title}}"
+
+msgctxt "notifications.quickDownload.alreadyQueued"
+msgid "Already in the queue"
+msgstr "이미 대기열에 있습니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAdded_other"
+msgid "Added {{count}} links to Downloads"
+msgstr "링크 {{count}}개를 다운로드에 추가했습니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_other"
+msgid "{{count}} already in the queue"
+msgstr "{{count}}개는 이미 대기열에 있습니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNoneAdded_other"
+msgid "{{count}} links couldn't be added"
+msgstr "링크 {{count}}개를 추가하지 못했습니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.batchNotAdded_other"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}}개를 추가하지 못했습니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseFromList_other"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "이 목록에 동영상 {{count}}개 — 다운로드할 항목을 선택하세요"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "notifications.quickDownload.chooseHowMany_other"
+msgid "{{count}}+ videos — choose how many"
+msgstr "동영상 {{count}}개 이상 — 개수 선택"
+
+msgctxt "notifications.quickDownload.failed"
+msgid "Couldn't prepare {{title}}"
+msgstr "{{title}}을(를) 준비하지 못했습니다"
+
+msgctxt "notifications.quickDownload.notAdded"
+msgid "Couldn't add that link — try again"
+msgstr "링크를 추가하지 못했습니다 — 다시 시도하세요"
+
+msgctxt "notifications.quickDownload.view"
+msgid "View"
+msgstr "보기"
+
+msgctxt "notifications.settingsSaveFailed"
+msgid "Could not save your settings."
+msgstr "설정을 저장할 수 없습니다."
+
+msgctxt "notifications.shellActionFailed"
+msgid "Could not open that."
+msgstr "열 수 없습니다."
+
+msgctxt "notifications.warmupFailed"
+msgid "Setup did not finish. Some downloads may fail until it does."
+msgstr "설정이 완료되지 않았습니다. 완료될 때까지 일부 다운로드가 실패할 수 있습니다."
+
+msgctxt "playlistPresets.audioFormat.best"
+msgid "Audio (best)"
+msgstr "오디오(최고)"
+
+msgctxt "playlistPresets.audioFormat.m4a"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "playlistPresets.audioFormat.mp3"
+msgid "MP3"
+msgstr "MP3"
+
+msgctxt "playlistPresets.audioFormat.opus"
+msgid "Opus"
+msgstr "Opus"
+
+msgctxt "playlistPresets.audioFormatBitrate"
+msgid "Audio ({{format}} {{kbps}}K)"
+msgstr "오디오({{format}} {{kbps}}K)"
+
+msgctxt "playlistPresets.audioFormatDesc.best"
+msgid "Native best audio, no re-encode"
+msgstr "최상의 원본 오디오, 재인코딩 없음"
+
+msgctxt "playlistPresets.audioFormatDesc.m4a"
+msgid "Convert to M4A (AAC)"
+msgstr "M4A(AAC)로 변환"
+
+msgctxt "playlistPresets.audioFormatDesc.mp3"
+msgid "Convert to MP3"
+msgstr "MP3로 변환"
+
+msgctxt "playlistPresets.audioFormatDesc.opus"
+msgid "Convert to Opus"
+msgstr "Opus로 변환"
+
+msgctxt "playlistPresets.mp4Cap"
+msgid "H.264 above 1080p is not available on YouTube — capped to 1080p automatically"
+msgstr "YouTube에서는 1080p를 초과하는 H.264를 사용할 수 없어 자동으로 1080p로 제한됩니다"
+
+msgctxt "playlistPresets.subtitles.deliveryHeading"
+msgid "Save as"
+msgstr "저장 형식"
+
+msgctxt "playlistPresets.subtitles.deliveryLoose"
+msgid "Directly in the save folder"
+msgstr "저장 폴더에 바로"
+
+msgctxt "playlistPresets.subtitles.languages"
+msgid "Languages"
+msgstr "언어"
+
+msgctxt "playlistPresets.subtitles.languagesRequired"
+msgid "Choose at least one language to continue."
+msgstr "계속하려면 언어를 하나 이상 선택하세요."
+
+msgctxt "playlistPresets.subtitles.note"
+msgid "Only subtitle files are saved for each video — no video or audio is downloaded."
+msgstr "각 동영상의 자막 파일만 저장됩니다 — 동영상이나 오디오는 다운로드하지 않습니다."
+
+msgctxt "playlistPresets.subtitles.source"
+msgid "Source"
+msgstr "소스"
+
+msgctxt "playlistPresets.tier.1080"
+msgid "Up to 1080p"
+msgstr "최대 1080p"
+
+msgctxt "playlistPresets.tier.144"
+msgid "Up to 144p"
+msgstr "최대 144p"
+
+msgctxt "playlistPresets.tier.1440"
+msgid "Up to 1440p"
+msgstr "최대 1440p"
+
+msgctxt "playlistPresets.tier.2160"
+msgid "Up to 4K"
+msgstr "최대 4K"
+
+msgctxt "playlistPresets.tier.240"
+msgid "Up to 240p"
+msgstr "최대 240p"
+
+msgctxt "playlistPresets.tier.360"
+msgid "Up to 360p"
+msgstr "최대 360p"
+
+msgctxt "playlistPresets.tier.480"
+msgid "Up to 480p"
+msgstr "최대 480p"
+
+msgctxt "playlistPresets.tier.720"
+msgid "Up to 720p"
+msgstr "최대 720p"
+
+msgctxt "playlistPresets.tier.best"
+msgid "Best quality"
+msgstr "최고 품질"
+
+msgctxt "playlistPresets.tierDesc.1080"
+msgid "Capped at 1080p, falls back to lower per item"
+msgstr "1080p로 제한되며 항목별로 더 낮은 화질을 사용합니다"
+
+msgctxt "playlistPresets.tierDesc.144"
+msgid "Smallest possible files"
+msgstr "가능한 가장 작은 파일"
+
+msgctxt "playlistPresets.tierDesc.1440"
+msgid "Capped at 2K, falls back to lower per item"
+msgstr "2K로 제한되며 항목별로 더 낮은 화질을 사용합니다"
+
+msgctxt "playlistPresets.tierDesc.2160"
+msgid "Capped at 2160p, falls back to lower per item"
+msgstr "2160p로 제한되며 항목별로 더 낮은 화질을 사용합니다"
+
+msgctxt "playlistPresets.tierDesc.240"
+msgid "Very small files, low quality"
+msgstr "매우 작은 파일, 낮은 화질"
+
+msgctxt "playlistPresets.tierDesc.360"
+msgid "Small files for tight bandwidth"
+msgstr "제한된 대역폭을 위한 작은 파일"
+
+msgctxt "playlistPresets.tierDesc.480"
+msgid "Low bandwidth"
+msgstr "낮은 대역폭"
+
+msgctxt "playlistPresets.tierDesc.720"
+msgid "Smaller files, broad compatibility"
+msgstr "더 작은 파일, 높은 호환성"
+
+msgctxt "playlistPresets.tierDesc.best"
+msgid "Highest available video + audio per item"
+msgstr "항목별 최고 품질의 동영상과 오디오"
+
+msgctxt "playlistPresets.type.audio"
+msgid "Audio"
+msgstr "오디오"
+
+msgctxt "playlistPresets.type.subtitles"
+msgid "Subtitles"
+msgstr "자막"
+
+msgctxt "playlistPresets.type.video"
+msgid "Video"
+msgstr "동영상"
+
+msgctxt "playlistPresets.videoFormat.best"
+msgid "Best native"
+msgstr "최상의 원본"
+
+msgctxt "playlistPresets.videoFormat.mp4"
+msgid "Smart TV H.264 MP4"
+msgstr "스마트 TV H.264 MP4"
+
+msgctxt "playlistPresets.videoFormatDesc.best"
+msgid "Best available container and codecs per item"
+msgstr "항목별 최상의 컨테이너와 코덱"
+
+msgctxt "playlistPresets.videoFormatDesc.mp4"
+msgid "Prefer H.264 video + AAC audio in MP4 when possible"
+msgstr "가능한 경우 MP4의 H.264 동영상 + AAC 오디오 선호"
+
+msgctxt "queue.artifact.companion"
+msgid "Companion"
+msgstr "보조 파일"
+
+msgctxt "queue.artifact.description"
+msgid "Description"
+msgstr "설명"
+
+msgctxt "queue.artifact.media"
+msgid "Media"
+msgstr "미디어"
+
+msgctxt "queue.artifact.missing"
+msgid "Missing"
+msgstr "누락됨"
+
+msgctxt "queue.artifact.subtitle"
+msgid "Subtitle"
+msgstr "자막"
+
+msgctxt "queue.artifact.thumbnail"
+msgid "Thumbnail"
+msgstr "미리보기 이미지"
+
+msgctxt "queue.artifact.unknown"
+msgid "Artifact"
+msgstr "결과물"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.attentionBadge_other"
+msgid "{{count}} downloads need your attention"
+msgstr "다운로드 {{count}}개 확인 필요"
+
+msgctxt "queue.autoRemoveCompleted.hint"
+msgid "Remove each download from the list a few seconds after it finishes. Files stay in your folder."
+msgstr "각 다운로드를 끝나고 몇 초 뒤에 목록에서 제거합니다. 파일은 폴더에 그대로 남습니다."
+
+msgctxt "queue.autoRemoveCompleted.label"
+msgid "Auto-clear done"
+msgstr "완료 시 자동 지우기"
+
+msgctxt "queue.cancelAllTitle"
+msgid "Cancel all active and pending downloads"
+msgstr "진행 중이거나 대기 중인 모든 다운로드 취소"
+
+msgctxt "queue.choice.all"
+msgid "All videos"
+msgstr "모든 동영상"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.cappedBody_other"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "이 재생목록에 동영상이 {{count}}개를 넘습니다. 모두 다운로드하거나, 처음 {{count}}개만 받거나, 검토해서 직접 고를 수 있습니다."
+
+msgctxt "queue.choice.first"
+msgid "First {{count}}"
+msgstr "처음 {{count}}개"
+
+msgctxt "queue.choice.list.album"
+msgid "The album"
+msgstr "앨범"
+
+msgctxt "queue.choice.list.liked"
+msgid "Liked videos"
+msgstr "좋아요 표시한 동영상"
+
+msgctxt "queue.choice.list.mix"
+msgid "The Mix"
+msgstr "믹스"
+
+msgctxt "queue.choice.list.playlist"
+msgid "The playlist"
+msgstr "재생목록"
+
+msgctxt "queue.choice.list.uploads"
+msgid "All the uploads"
+msgstr "업로드한 동영상 전체"
+
+msgctxt "queue.choice.list.watchLater"
+msgid "Watch later"
+msgstr "나중에 볼 동영상"
+
+msgctxt "queue.choice.pick"
+msgid "Pick from it…"
+msgstr "그 안에서 선택…"
+
+msgctxt "queue.choice.review"
+msgid "Review"
+msgstr "검토"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "queue.choice.uncappedBody_other"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "이 링크는 동영상 {{count}}개짜리 목록입니다. 모두 다운로드하거나, 검토해서 직접 고를 수 있습니다."
+
+msgctxt "queue.choice.video"
+msgid "This video"
+msgstr "이 동영상"
+
+msgctxt "queue.choice.videoOrList.album"
+msgid "This link is a video in an album. Download just the video, or the album?"
+msgstr "이 링크는 앨범에 있는 동영상입니다. 동영상만 다운로드할까요, 앨범 전체를 다운로드할까요?"
+
+msgctxt "queue.choice.videoOrList.liked"
+msgid "This link is a video in your liked videos. Download just the video, or all your liked videos?"
+msgstr "이 링크는 좋아요 표시한 동영상에 있는 동영상입니다. 동영상만 다운로드할까요, 좋아요 표시한 동영상 전체를 다운로드할까요?"
+
+msgctxt "queue.choice.videoOrList.mix"
+msgid "This link is a video in a Mix. Download just the video, or the Mix?"
+msgstr "이 링크는 믹스에 있는 동영상입니다. 동영상만 다운로드할까요, 믹스 전체를 다운로드할까요?"
+
+msgctxt "queue.choice.videoOrList.playlist"
+msgid "This link is a video in a playlist. Download just the video, or the playlist?"
+msgstr "이 링크는 재생목록에 있는 동영상입니다. 동영상만 다운로드할까요, 재생목록 전체를 다운로드할까요?"
+
+msgctxt "queue.choice.videoOrList.uploads"
+msgid "This link is a video in a channel's uploads. Download just the video, or all the uploads?"
+msgstr "이 링크는 채널의 업로드에 있는 동영상입니다. 동영상만 다운로드할까요, 업로드한 동영상 전체를 다운로드할까요?"
+
+msgctxt "queue.choice.videoOrList.watchLater"
+msgid "This link is a video in your Watch later list. Download just the video, or the whole list?"
+msgstr "이 링크는 나중에 볼 동영상 목록에 있는 동영상입니다. 동영상만 다운로드할까요, 목록 전체를 다운로드할까요?"
+
+msgctxt "queue.clearTitle"
+msgid "Clear completed downloads"
+msgstr "완료된 다운로드 지우기"
+
+msgctxt "queue.empty"
+msgid "Queued downloads will appear here"
+msgstr "대기열에 추가한 다운로드가 여기에 표시됩니다"
+
+msgctxt "queue.filterAll"
+msgid "All"
+msgstr "전체"
+
+msgctxt "queue.filtersLabel"
+msgid "Queue status filters"
+msgstr "대기열 상태 필터"
+
+msgctxt "queue.globalActionsLabel"
+msgid "All items"
+msgstr "모든 항목"
+
+msgctxt "queue.header"
+msgid "Downloads"
+msgstr "다운로드"
+
+msgctxt "queue.item.audioKept"
+msgid "Sound not removed"
+msgstr "오디오 제거 안 됨"
+
+msgctxt "queue.item.audioKeptSubtitlesFailed"
+msgid "Sound not removed · some subtitles failed"
+msgstr "오디오 제거 안 됨 · 일부 자막 실패"
+
+msgctxt "queue.item.cancel"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "queue.item.defaultError"
+msgid "Download failed"
+msgstr "다운로드 실패"
+
+msgctxt "queue.item.openDestinationFolder"
+msgid "Open destination folder"
+msgstr "대상 폴더 열기"
+
+msgctxt "queue.item.pause"
+msgid "Pause"
+msgstr "일시 중지"
+
+msgctxt "queue.item.pendingOnly"
+msgid "Pending only"
+msgstr "대기 중만"
+
+msgctxt "queue.item.pullNow"
+msgid "Pull now — skip the queue"
+msgstr "지금 받기 — 대기열 건너뛰기"
+
+msgctxt "queue.item.qualityLimited"
+msgid "Limited to {{height}}p"
+msgstr "{{height}}p로 제한됨"
+
+msgctxt "queue.item.qualityLimitedSubtitlesFailed"
+msgid "Limited to {{height}}p · some subtitles failed"
+msgstr "{{height}}p로 제한됨 · 일부 자막 실패"
+
+msgctxt "queue.item.remove"
+msgid "Remove"
+msgstr "제거"
+
+msgctxt "queue.item.resume"
+msgid "Resume"
+msgstr "다시 시작"
+
+msgctxt "queue.item.retry"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "queue.item.retryingSoon"
+msgid "retrying automatically (attempt {{attempt}})"
+msgstr "자동 재시도 중({{attempt}}번째 시도)"
+
+msgctxt "queue.item.setLocation"
+msgid "Set location"
+msgstr "위치 설정"
+
+msgctxt "queue.item.setLocationHint"
+msgid "Select pending items to set location."
+msgstr "위치를 설정할 대기 중인 항목을 선택하세요."
+
+msgctxt "queue.item.statusCancelled"
+msgid "Cancelled"
+msgstr "취소됨"
+
+msgctxt "queue.item.statusDone"
+msgid "Done"
+msgstr "완료"
+
+msgctxt "queue.item.statusError"
+msgid "Error"
+msgstr "오류"
+
+msgctxt "queue.item.statusHeld"
+msgid "Held"
+msgstr "보류됨"
+
+msgctxt "queue.item.statusNeedsChoice"
+msgid "Needs your choice"
+msgstr "선택 필요"
+
+msgctxt "queue.item.statusPaused"
+msgid "Paused"
+msgstr "일시 중지됨"
+
+msgctxt "queue.item.statusPending"
+msgid "Waiting"
+msgstr "대기 중"
+
+msgctxt "queue.item.statusProbing"
+msgid "Fetching details"
+msgstr "세부 정보 가져오는 중"
+
+msgctxt "queue.item.statusRunning"
+msgid "Downloading"
+msgstr "다운로드 중"
+
+msgctxt "queue.item.subtitleLanguagesMissing"
+msgid "No subtitles in {{languages}}"
+msgstr "{{languages}} 자막 없음"
+
+msgctxt "queue.item.waitingForSite"
+msgid "Waits for {{site}} until {{time}}"
+msgstr "{{site}} 때문에 {{time}}까지 대기"
+
+msgctxt "queue.item.waitingHint"
+msgid "{{site}} is rate-limiting this connection. Arroxy fetches this link's details after {{time}}, so the limit can clear."
+msgstr "{{site}}에서 이 연결의 요청을 제한하고 있습니다. 제한이 풀릴 수 있도록 Arroxy가 {{time}} 이후에 이 링크의 세부 정보를 가져옵니다."
+
+msgctxt "queue.listOffer.dismiss"
+msgid "Dismiss"
+msgstr "닫기"
+
+msgctxt "queue.listOffer.from.album"
+msgid "From an album"
+msgstr "앨범에서"
+
+msgctxt "queue.listOffer.from.liked"
+msgid "From your liked videos"
+msgstr "좋아요 표시한 동영상에서"
+
+msgctxt "queue.listOffer.from.mix"
+msgid "From a Mix"
+msgstr "믹스에서"
+
+msgctxt "queue.listOffer.from.playlist"
+msgid "From a playlist"
+msgstr "재생목록에서"
+
+msgctxt "queue.listOffer.from.uploads"
+msgid "From a channel's uploads"
+msgstr "채널의 업로드에서"
+
+msgctxt "queue.listOffer.from.watchLater"
+msgid "From Watch later"
+msgstr "나중에 볼 동영상에서"
+
+msgctxt "queue.listOffer.get.album"
+msgid "Get the whole album"
+msgstr "앨범 전체 가져오기"
+
+msgctxt "queue.listOffer.get.liked"
+msgid "Get all liked videos"
+msgstr "좋아요 표시한 동영상 모두 가져오기"
+
+msgctxt "queue.listOffer.get.mix"
+msgid "Get the whole Mix"
+msgstr "믹스 전체 가져오기"
+
+msgctxt "queue.listOffer.get.playlist"
+msgid "Get the whole playlist"
+msgstr "재생목록 전체 가져오기"
+
+msgctxt "queue.listOffer.get.uploads"
+msgid "Get all uploads"
+msgstr "업로드한 동영상 모두 가져오기"
+
+msgctxt "queue.listOffer.get.watchLater"
+msgid "Get all of Watch later"
+msgstr "나중에 볼 동영상 모두 가져오기"
+
+msgctxt "queue.listOffer.hint"
+msgid "Adds the list as its own row. This video is left out."
+msgstr "목록을 별도의 행으로 추가합니다. 이 동영상은 제외됩니다."
+
+msgctxt "queue.pauseAllTitle"
+msgid "Pause every active download and stop new ones from starting"
+msgstr "모든 진행 중인 다운로드를 일시 중지하고 새 다운로드가 시작되지 않게 합니다"
+
+msgctxt "queue.pausedBanner"
+msgid "The queue is paused — waiting items won't start until you resume it"
+msgstr "대기열이 일시 중지되었습니다. 다시 시작할 때까지 대기 항목은 시작되지 않습니다"
+
+msgctxt "queue.resumeAllTitle"
+msgid "Resume paused downloads and let the queue keep going"
+msgstr "일시 중지된 다운로드를 다시 시작하고 대기열을 계속 진행합니다"
+
+msgctxt "queue.resumeQueueAction"
+msgid "Resume queue"
+msgstr "대기열 다시 시작"
+
+msgctxt "queue.selectedActionsLabel"
+msgid "Selected items"
+msgstr "선택한 항목"
+
+msgctxt "queue.selectionSummary"
+msgid "{{selected}} selected · {{total}} total"
+msgstr "{{selected}}개 선택 · 총 {{total}}개"
+
+msgctxt "queue.tabLabel"
+msgid "Downloads"
+msgstr "다운로드"
+
+msgctxt "queue.table.added"
+msgid "Added"
+msgstr "추가됨"
+
+msgctxt "queue.table.artifacts"
+msgid "Artifacts"
+msgstr "결과물"
+
+msgctxt "queue.table.columnDropped"
+msgid "Dropped the {{column}} column."
+msgstr "{{column}} 열을 놓았습니다."
+
+msgctxt "queue.table.columnMoveCancelled"
+msgid "Moving the {{column}} column was cancelled."
+msgstr "{{column}} 열 이동이 취소되었습니다."
+
+msgctxt "queue.table.columnMovedOver"
+msgid "The {{column}} column is over {{target}}."
+msgstr "{{column}} 열이 {{target}} 위에 있습니다."
+
+msgctxt "queue.table.columnPickedUp"
+msgid "Picked up the {{column}} column."
+msgstr "{{column}} 열을 집었습니다."
+
+msgctxt "queue.table.columns"
+msgid "Columns"
+msgstr "열"
+
+msgctxt "queue.table.finished"
+msgid "Finished"
+msgstr "완료 시간"
+
+msgctxt "queue.table.format"
+msgid "Format"
+msgstr "형식"
+
+msgctxt "queue.table.hideArtifactsFor"
+msgid "Hide artifacts for {{title}}"
+msgstr "{{title}}의 결과물 숨기기"
+
+msgctxt "queue.table.movableColumn"
+msgid "movable column"
+msgstr "이동 가능한 열"
+
+msgctxt "queue.table.moveColumnInstructions"
+msgid "To move a column, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "열을 이동하려면 Space 또는 Enter 키를 누르고, 방향키로 이동한 다음 Space 또는 Enter 키를 눌러 놓으세요. 취소하려면 Esc 키를 누르세요."
+
+msgctxt "queue.table.notAvailable"
+msgid "—"
+msgstr "—"
+
+msgctxt "queue.table.outputTarget"
+msgid "Output target"
+msgstr "출력 대상"
+
+msgctxt "queue.table.progress"
+msgid "Progress"
+msgstr "진행률"
+
+msgctxt "queue.table.resetColumns"
+msgid "Reset columns"
+msgstr "열 재설정"
+
+msgctxt "queue.table.resizeColumn"
+msgid "Resize {{column}} column"
+msgstr "{{column}} 열 크기 조절"
+
+msgctxt "queue.table.showArtifactsFor"
+msgid "Show artifacts for {{title}}"
+msgstr "{{title}}의 결과물 표시"
+
+msgctxt "queue.table.size"
+msgid "Size"
+msgstr "크기"
+
+msgctxt "queue.table.sortBy"
+msgid "Sort by {{label}}"
+msgstr "{{label}} 기준 정렬"
+
+msgctxt "queue.table.status"
+msgid "Status"
+msgstr "상태"
+
+msgctxt "queue.table.title"
+msgid "Title"
+msgstr "제목"
+
+msgctxt "queue.tabTip"
+msgid "Downloads live in the Downloads tab now — open it anytime to track progress."
+msgstr "이제 다운로드는 다운로드 탭에 있습니다. 언제든 열어 진행 상황을 확인하세요."
+
+msgctxt "releaseNotes.continue"
+msgid "Continue"
+msgstr "계속"
+
+msgctxt "releaseNotes.description"
+msgid "You're running a fresh update. Here are the highlights."
+msgstr "새 업데이트를 실행 중입니다. 주요 변경 사항을 확인하세요."
+
+msgctxt "releaseNotes.fullNotes"
+msgid "Full release notes ↗"
+msgstr "전체 릴리스 노트 ↗"
+
+msgctxt "releaseNotes.title"
+msgid "What's new in Arroxy {{version}}"
+msgstr "Arroxy {{version}}의 새로운 기능"
+
+msgctxt "repair.actions.cancel"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "repair.actions.chooseExecutable"
+msgid "Choose executable"
+msgstr "실행 파일 선택"
+
+msgctxt "repair.actions.installWithHomebrew"
+msgid "Install with Homebrew"
+msgstr "Homebrew로 설치"
+
+msgctxt "repair.actions.installWithWinget"
+msgid "Install with WinGet"
+msgstr "WinGet으로 설치"
+
+msgctxt "repair.actions.openDependencyFolder"
+msgid "Open dependency folder"
+msgstr "의존성 폴더 열기"
+
+msgctxt "repair.actions.resetToDefault"
+msgid "Reset to default"
+msgstr "기본값으로 재설정"
+
+msgctxt "repair.actions.retrySetup"
+msgid "Try again"
+msgstr "다시 시도"
+
+msgctxt "repair.actions.viewSetupLog"
+msgid "View setup log"
+msgstr "설정 로그 보기"
+
+msgctxt "repair.causes.badExitCode.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "다시 시도하세요. 계속 실패하면 아래에서 정상 작동하는 사본을 선택하세요."
+
+msgctxt "repair.causes.badExitCode.title"
+msgid "A tool isn't working right"
+msgstr "도구가 제대로 작동하지 않습니다"
+
+msgctxt "repair.causes.blockedOrQuarantined.body"
+msgid "Allow Arroxy in your antivirus or SmartScreen, then try again."
+msgstr "백신 프로그램이나 SmartScreen에서 Arroxy를 허용한 다음 다시 시도하세요."
+
+msgctxt "repair.causes.blockedOrQuarantined.title"
+msgid "Your antivirus blocked a tool"
+msgstr "백신 프로그램이 도구를 차단했습니다"
+
+msgctxt "repair.causes.downloadFailed.body"
+msgid "Check your internet connection, then try again."
+msgstr "인터넷 연결을 확인한 다음 다시 시도하세요."
+
+msgctxt "repair.causes.downloadFailed.title"
+msgid "Couldn't download what Arroxy needs"
+msgstr "Arroxy에 필요한 항목을 다운로드하지 못했습니다"
+
+msgctxt "repair.causes.extractFailed.body"
+msgid "Try again to download it fresh."
+msgstr "다시 시도하여 새로 다운로드하세요."
+
+msgctxt "repair.causes.extractFailed.title"
+msgid "A download arrived damaged"
+msgstr "다운로드한 파일이 손상되었습니다"
+
+msgctxt "repair.causes.hashFailed.body"
+msgid "Try again to download it fresh."
+msgstr "다시 시도하여 새로 다운로드하세요."
+
+msgctxt "repair.causes.hashFailed.title"
+msgid "A download didn't match its checksum"
+msgstr "다운로드한 파일의 체크섬이 일치하지 않습니다"
+
+msgctxt "repair.causes.pairIncomplete.body"
+msgid "Choose both below, or reset them to default."
+msgstr "아래에서 둘 다 선택하거나 기본값으로 재설정하세요."
+
+msgctxt "repair.causes.pairIncomplete.title"
+msgid "FFmpeg and FFprobe have to be set together"
+msgstr "FFmpeg와 FFprobe는 함께 설정해야 합니다"
+
+msgctxt "repair.causes.permissionDenied.body"
+msgid "Try again. If it keeps failing, choose a copy you trust below."
+msgstr "다시 시도하세요. 계속 실패하면 아래에서 신뢰할 수 있는 사본을 선택하세요."
+
+msgctxt "repair.causes.permissionDenied.title"
+msgid "Your system won't let Arroxy run a tool"
+msgstr "시스템에서 Arroxy의 도구 실행을 허용하지 않습니다"
+
+msgctxt "repair.causes.spawnFailed.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "다시 시도하세요. 계속 실패하면 아래에서 정상 작동하는 사본을 선택하세요."
+
+msgctxt "repair.causes.spawnFailed.title"
+msgid "A tool is missing or won't start"
+msgstr "도구가 없거나 시작되지 않습니다"
+
+msgctxt "repair.causes.timeout.body"
+msgid "This is often a security scan on first run. Try again."
+msgstr "처음 실행할 때 보안 검사 때문에 느려지는 경우가 많습니다. 다시 시도하세요."
+
+msgctxt "repair.causes.timeout.title"
+msgid "A tool took too long to respond"
+msgstr "도구가 응답하는 데 너무 오래 걸렸습니다"
+
+msgctxt "repair.causes.unknown.body"
+msgid "Try again, or open the setup log for details."
+msgstr "다시 시도하거나 설정 로그를 열어 자세한 내용을 확인하세요."
+
+msgctxt "repair.causes.unknown.title"
+msgid "Something went wrong during setup"
+msgstr "설정 중에 문제가 발생했습니다"
+
+msgctxt "repair.deps.ffmpeg"
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+msgctxt "repair.deps.ffprobe"
+msgid "FFprobe"
+msgstr "FFprobe"
+
+msgctxt "repair.deps.ytDlp"
+msgid "yt-dlp"
+msgstr "yt-dlp"
+
+msgctxt "repair.groups.engine"
+msgid "Download engine"
+msgstr "다운로드 엔진"
+
+msgctxt "repair.groups.media"
+msgid "Media tools"
+msgstr "미디어 도구"
+
+msgctxt "repair.installing.homebrew"
+msgid "Installing with Homebrew… This can take a few minutes."
+msgstr "Homebrew로 설치하는 중… 몇 분 걸릴 수 있습니다."
+
+msgctxt "repair.installing.winget"
+msgid "Installing with WinGet… This can take a few minutes."
+msgstr "WinGet으로 설치하는 중… 몇 분 걸릴 수 있습니다."
+
+msgctxt "repair.manual.intro"
+msgid "Point Arroxy at copies you already have, or install them another way."
+msgstr "이미 가지고 있는 사본을 Arroxy에 지정하거나 다른 방법으로 설치하세요."
+
+msgctxt "repair.manual.linuxHint"
+msgid "You can also install yt-dlp and ffmpeg with your package manager, then click Try again."
+msgstr "패키지 관리자로 yt-dlp와 ffmpeg를 설치한 다음 '다시 시도'를 클릭할 수도 있습니다."
+
+msgctxt "repair.manual.toggle"
+msgid "Set it up manually"
+msgstr "직접 설정하기"
+
+msgctxt "repair.stopped.body"
+msgid "Try again, or point Arroxy at tools you already have below."
+msgstr "다시 시도하거나 아래에서 이미 가지고 있는 도구를 Arroxy에 지정하세요."
+
+msgctxt "repair.stopped.title"
+msgid "Setup stopped"
+msgstr "설정이 중단되었습니다"
+
+msgctxt "repair.title"
+msgid "Setup needs your help"
+msgstr "설정에 도움이 필요합니다"
+
+msgctxt "selectionOrder.editorTitle"
+msgid "How this profile picks"
+msgstr "이 프로필이 고르는 방식"
+
+msgctxt "selectionOrder.rank.aacFileType.label"
+msgid "AAC audio"
+msgstr "AAC 오디오"
+
+msgctxt "selectionOrder.rank.aacFileType.reason"
+msgid "fits MP4 players"
+msgstr "MP4 플레이어와 호환"
+
+msgctxt "selectionOrder.rank.aacSmartTv.label"
+msgid "AAC audio"
+msgstr "AAC 오디오"
+
+msgctxt "selectionOrder.rank.aacSmartTv.reason"
+msgid "plays everywhere"
+msgstr "어디서나 재생"
+
+msgctxt "selectionOrder.rank.codec.label"
+msgid "AV1, then VP9, then H.264"
+msgstr "AV1, 그다음 VP9, 그다음 H.264"
+
+msgctxt "selectionOrder.rank.codec.reason"
+msgid "sharpest at a given size"
+msgstr "같은 크기에서 가장 선명"
+
+msgctxt "selectionOrder.rank.codecH264First.label"
+msgid "H.264, then VP9, then AV1"
+msgstr "H.264, 그다음 VP9, 그다음 AV1"
+
+msgctxt "selectionOrder.rank.codecH264First.reason"
+msgid "this profile's codec"
+msgstr "이 프로필의 코덱"
+
+msgctxt "selectionOrder.rank.codecVp9First.label"
+msgid "VP9, then H.264, then AV1"
+msgstr "VP9, 그다음 H.264, 그다음 AV1"
+
+msgctxt "selectionOrder.rank.codecVp9First.reason"
+msgid "this profile's codec"
+msgstr "이 프로필의 코덱"
+
+msgctxt "selectionOrder.rank.fps.label"
+msgid "Highest frame rate"
+msgstr "가장 높은 프레임 속도"
+
+msgctxt "selectionOrder.rank.fps.reason"
+msgid "smoother motion"
+msgstr "더 부드러운 움직임"
+
+msgctxt "selectionOrder.rank.h264.label"
+msgid "H.264 video"
+msgstr "H.264 비디오"
+
+msgctxt "selectionOrder.rank.h264.reason"
+msgid "plays on every device"
+msgstr "모든 기기에서 재생"
+
+msgctxt "selectionOrder.rank.hdrFirst.label"
+msgid "HDR before SDR"
+msgstr "SDR보다 HDR 우선"
+
+msgctxt "selectionOrder.rank.hdrFirst.reason"
+msgid "richer colour on HDR screens"
+msgstr "HDR 화면에서 더 풍부한 색상"
+
+msgctxt "selectionOrder.rank.hdrFirst.reasonScreen"
+msgid "this screen shows HDR"
+msgstr "이 화면이 HDR을 표시함"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.label"
+msgid "SDR before HDR"
+msgstr "HDR보다 SDR 우선"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reason"
+msgid "looks right on any screen"
+msgstr "어떤 화면에서도 자연스럽게 보임"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reasonScreen"
+msgid "this screen isn't HDR"
+msgstr "이 화면이 HDR이 아님"
+
+msgctxt "selectionOrder.rank.mp4Streams.label"
+msgid "MP4 streams"
+msgstr "MP4 스트림"
+
+msgctxt "selectionOrder.rank.mp4Streams.reason"
+msgid "ready for an MP4 file"
+msgstr "MP4 파일에 적합"
+
+msgctxt "selectionOrder.rank.nativeCompatible.label"
+msgid "Stereo audio"
+msgstr "스테레오 오디오"
+
+msgctxt "selectionOrder.rank.nativeSource.profile"
+msgid "this profile"
+msgstr "이 프로필"
+
+msgctxt "selectionOrder.rank.nativeSource.settings"
+msgid "from Settings"
+msgstr "설정에서"
+
+msgctxt "selectionOrder.rank.nativeSurround.label"
+msgid "Surround audio when offered"
+msgstr "서라운드 오디오 (제공되는 경우)"
+
+msgctxt "selectionOrder.rank.opus.label"
+msgid "Opus audio"
+msgstr "Opus 오디오"
+
+msgctxt "selectionOrder.rank.opus.reason"
+msgid "fits WebM"
+msgstr "WebM과 호환"
+
+msgctxt "selectionOrder.rank.original.label"
+msgid "Original streams, not AI-upscaled ones"
+msgstr "AI 업스케일이 아닌 원본 스트림"
+
+msgctxt "selectionOrder.rank.original.reason"
+msgid "an upscaled copy is taller but adds no real detail"
+msgstr "업스케일 사본은 해상도가 높아도 실제 디테일은 늘지 않음"
+
+msgctxt "selectionOrder.rank.protocol.label"
+msgid "Direct downloads before streamed copies"
+msgstr "직접 다운로드를 스트리밍 사본보다 우선"
+
+msgctxt "selectionOrder.rank.protocol.reason"
+msgid "the same picture, downloaded faster"
+msgstr "같은 화질, 더 빠른 다운로드"
+
+msgctxt "selectionOrder.rank.resolution.label"
+msgid "Up to {{tier}}p"
+msgstr "최대 {{tier}}p"
+
+msgctxt "selectionOrder.rank.resolution.reason"
+msgid "your limit"
+msgstr "설정한 한도"
+
+msgctxt "selectionOrder.rank.resolutionBest.label"
+msgid "Highest resolution"
+msgstr "최고 해상도"
+
+msgctxt "selectionOrder.rank.resolutionBest.reason"
+msgid "no limit set"
+msgstr "한도 없음"
+
+msgctxt "selectionOrder.rank.sitePreference.label"
+msgid "Streams the site does not mark down"
+msgstr "사이트가 후순위로 두지 않은 스트림"
+
+msgctxt "selectionOrder.rank.sitePreference.reason"
+msgid "skips damaged, watermarked and fallback copies"
+msgstr "손상, 워터마크, 대체용 사본 제외"
+
+msgctxt "selectionOrder.rank.size.label"
+msgid "Larger file"
+msgstr "더 큰 파일"
+
+msgctxt "selectionOrder.rank.size.reason"
+msgid "more detail at the same settings"
+msgstr "같은 설정에서 더 세밀함"
+
+msgctxt "selectionOrder.rank.source.label"
+msgid "Enhanced-bitrate streams first"
+msgstr "향상된 비트레이트 스트림 우선"
+
+msgctxt "selectionOrder.rank.source.reason"
+msgid "more detail at the same resolution"
+msgstr "같은 해상도에서 더 세밀함"
+
+msgctxt "selectionOrder.summary.fileType.auto"
+msgid "file type from the streams"
+msgstr "스트림에 따라 파일 형식 결정"
+
+msgctxt "selectionOrder.summary.fileType.explicit"
+msgid "saves as .{{ext}}"
+msgstr ".{{ext}}로 저장"
+
+msgctxt "selectionOrder.summary.goal.bestPicture"
+msgid "best picture"
+msgstr "최고 화질"
+
+msgctxt "selectionOrder.summary.goal.smartTv"
+msgid "plays on any device"
+msgstr "모든 기기에서 재생"
+
+msgctxt "selectionOrder.whyLabel"
+msgid "Why this one?"
+msgstr "왜 이것일까요?"
+
+msgctxt "selectionOrder.whyTitle"
+msgid "Why the profile picked this"
+msgstr "프로필이 이것을 고른 이유"
+
+msgctxt "share.copied"
+msgid "Copied!"
+msgstr "복사됨!"
+
+msgctxt "share.copyLink"
+msgid "Copy link"
+msgstr "링크 복사"
+
+msgctxt "share.defaultMessage"
+msgid ""
+"Arroxy — free, open-source video downloader for Windows, macOS & Linux. Works with YouTube, Vimeo, Twitch, and 2000+ sites.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+msgstr ""
+"Arroxy — Windows, macOS 및 Linux용 무료 오픈 소스 동영상 다운로더. YouTube, Vimeo, Twitch 및 2000개 이상의 사이트를 지원합니다.\n"
+"4K · HDR · MP3 · Shorts · 자막 · SponsorBlock"
+
+msgctxt "share.description"
+msgid "Arroxy is free and open-source. Sharing helps more people discover it."
+msgstr "Arroxy는 무료 오픈 소스입니다. 공유하면 더 많은 사람이 Arroxy를 발견할 수 있습니다."
+
+msgctxt "share.footerLabel"
+msgid "Share"
+msgstr "공유"
+
+msgctxt "share.footerTooltip"
+msgid "Share Arroxy"
+msgstr "Arroxy 공유"
+
+msgctxt "share.shareAction"
+msgid "Share Arroxy"
+msgstr "Arroxy 공유"
+
+msgctxt "share.title"
+msgid "Share Arroxy"
+msgstr "Arroxy 공유"
+
+msgctxt "splash.cancel"
+msgid "Having trouble? Set it up manually"
+msgstr "문제가 있나요? 수동으로 설정하세요"
+
+msgctxt "splash.greeting"
+msgid "Hey, welcome back!"
+msgstr "다시 오신 것을 환영합니다!"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "splash.setup.left.minutes_other"
+msgid "about {{count}} min left"
+msgstr "약 {{count}}분 남음"
+
+msgctxt "splash.setup.left.underMinute"
+msgid "less than a minute left"
+msgstr "1분 미만 남음"
+
+msgctxt "splash.setup.stage.checking"
+msgid "Checking everything works"
+msgstr "모든 것이 작동하는지 확인하는 중"
+
+msgctxt "splash.setup.stage.connecting"
+msgid "Connecting…"
+msgstr "연결하는 중…"
+
+msgctxt "splash.setup.stage.unpacking"
+msgid "Unpacking the media tools"
+msgstr "미디어 도구 압축을 푸는 중"
+
+msgctxt "splash.setup.stage.unpackingEngine"
+msgid "Unpacking the download engine"
+msgstr "다운로드 엔진 압축을 푸는 중"
+
+msgctxt "splash.setup.title.both"
+msgid "Updating Arroxy's tools"
+msgstr "Arroxy 도구 업데이트 중"
+
+msgctxt "splash.setup.title.engine"
+msgid "Updating the download engine"
+msgstr "다운로드 엔진 업데이트 중"
+
+msgctxt "splash.setup.title.firstRun"
+msgid "First-time setup"
+msgstr "처음 설정"
+
+msgctxt "splash.setup.title.media"
+msgid "Updating the media tools"
+msgstr "미디어 도구 업데이트 중"
+
+msgctxt "splash.verifyFirstCheck"
+msgid "First check of this version — this one is slow. Usually about a minute."
+msgstr "이 버전의 첫 확인이라 시간이 걸립니다. 보통 1분 정도 걸립니다."
+
+msgctxt "splash.verifying"
+msgid "Checking {{binary}}…"
+msgstr "{{binary}} 확인 중…"
+
+msgctxt "splash.warmup"
+msgid "Preparing downloads…"
+msgstr "다운로드 준비 중…"
+
+msgctxt "splash.warmupFailedNoDiag"
+msgid "Setup failed. Open the setup log for details."
+msgstr "설정에 실패했습니다. 자세한 내용은 설정 로그를 여세요."
+
+msgctxt "status.audioKept"
+msgid "Video saved with its sound — the audio could not be removed"
+msgstr "동영상이 오디오와 함께 저장되었습니다 — 오디오를 제거하지 못했습니다"
+
+msgctxt "status.audioKeptSubtitlesFailed"
+msgid "Video saved with its sound — the audio could not be removed, and some subtitles could not be downloaded"
+msgstr "동영상이 오디오와 함께 저장되었습니다 — 오디오를 제거하지 못했고 일부 자막도 다운로드하지 못했습니다"
+
+msgctxt "status.cancelled"
+msgid "Download cancelled"
+msgstr "다운로드 취소됨"
+
+msgctxt "status.complete"
+msgid "Download complete"
+msgstr "다운로드 완료"
+
+msgctxt "status.convertingVideo"
+msgid "Converting video…"
+msgstr "동영상 변환 중…"
+
+msgctxt "status.diskSpaceInsufficient"
+msgid "Not enough disk space — need {{required}}, only {{free}} available"
+msgstr "디스크 공간 부족 — {{required}}이(가) 필요하지만 {{free}}만 사용할 수 있습니다"
+
+msgctxt "status.downloadingBinary"
+msgid "Downloading {{name}} binary…"
+msgstr "{{name}} 바이너리 다운로드 중…"
+
+msgctxt "status.downloadingMedia"
+msgid "Downloading video & audio…"
+msgstr "동영상과 오디오 다운로드 중…"
+
+msgctxt "status.embeddingMetadata"
+msgid "Embedding metadata…"
+msgstr "메타데이터 삽입 중…"
+
+msgctxt "status.exploreSignedOut"
+msgid "Signed out of Explore — sign in again"
+msgstr "탐색에서 로그아웃됨 — 다시 로그인하세요"
+
+msgctxt "status.extractingAudio"
+msgid "Converting audio…"
+msgstr "오디오 변환 중…"
+
+msgctxt "status.fetchingSponsorBlock"
+msgid "Contacting SponsorBlock…"
+msgstr "SponsorBlock에 연결 중…"
+
+msgctxt "status.fetchingSubtitles"
+msgid "Fetching subtitles…"
+msgstr "자막 가져오는 중…"
+
+msgctxt "status.mergingFormats"
+msgid "Merging audio and video…"
+msgstr "오디오와 동영상 병합 중…"
+
+msgctxt "status.mintingToken"
+msgid "Preparing YouTube download…"
+msgstr "YouTube 다운로드 준비 중…"
+
+msgctxt "status.movingFiles"
+msgid "Moving files…"
+msgstr "파일 이동 중…"
+
+msgctxt "status.noSubtitles"
+msgid "No subtitles in {{languages}}"
+msgstr "{{languages}} 자막 없음"
+
+msgctxt "status.outputNotWritable"
+msgid "Can't save to {{dir}} — Arroxy isn't allowed to write there"
+msgstr "{{dir}}에 저장할 수 없습니다 — Arroxy에 그곳에 쓸 권한이 없습니다"
+
+msgctxt "status.preparingBinaries"
+msgid "Preparing binaries…"
+msgstr "바이너리 준비 중…"
+
+msgctxt "status.qualityLimited"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download. Trying again later may help."
+msgstr "{{height}}p로 저장됨 — YouTube가 이 다운로드에 더 높은 화질을 제공하지 않았습니다. 나중에 다시 시도하면 도움이 될 수 있습니다."
+
+msgctxt "status.qualityLimitedSubtitlesFailed"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download, and some subtitles could not be downloaded. Trying again later may help."
+msgstr "{{height}}p로 저장됨 — YouTube가 이 다운로드에 더 높은 화질을 제공하지 않았고 일부 자막을 다운로드하지 못했습니다. 나중에 다시 시도하면 도움이 될 수 있습니다."
+
+msgctxt "status.remintingToken"
+msgid "Preparing YouTube download again…"
+msgstr "YouTube 다운로드 다시 준비 중…"
+
+msgctxt "status.retryingSponsorBlock"
+msgid "SponsorBlock unavailable, retrying ({{attempt}}/{{total}})…"
+msgstr "SponsorBlock을 사용할 수 없어 재시도 중({{attempt}}/{{total}})…"
+
+msgctxt "status.retryingTransfer"
+msgid "Connection stalled, retrying ({{attempt}}/{{total}})…"
+msgstr "연결이 멈춰 재시도 중({{attempt}}/{{total}})…"
+
+msgctxt "status.signingInWithExplore"
+msgid "Signing in with your Explore account…"
+msgstr "탐색 계정으로 로그인하는 중…"
+
+msgctxt "status.sleepingBetweenRequests"
+msgid "Waiting {{seconds}}s to avoid rate limits…"
+msgstr "요청 제한을 피하기 위해 {{seconds}}초 대기 중…"
+
+msgctxt "status.startingYtdlp"
+msgid "Starting the download engine…"
+msgstr "다운로드 엔진 시작 중…"
+
+msgctxt "status.subtitleLanguagesMissing"
+msgid "This video has no subtitles in {{languages}}. The video was saved without them."
+msgstr "이 동영상에는 {{languages}} 자막이 없습니다. 동영상은 자막 없이 저장되었습니다."
+
+msgctxt "status.subtitleLanguagesMissingOthersSaved"
+msgid "This video has no subtitles in {{languages}}. The other languages were saved."
+msgstr "이 동영상에는 {{languages}} 자막이 없습니다. 나머지 언어는 저장되었습니다."
+
+msgctxt "status.subtitlesFailed"
+msgid "Video saved — some subtitles could not be downloaded"
+msgstr "동영상이 저장되었지만 일부 자막을 다운로드하지 못했습니다"
+
+msgctxt "status.unknownStartupFailure"
+msgid "Unknown download startup failure"
+msgstr "알 수 없는 다운로드 시작 오류"
+
+msgctxt "status.usedExtractorFallback"
+msgid "Downloaded with relaxed extractor — set up a cookies.txt for more reliable downloads"
+msgstr "완화된 추출기로 다운로드했습니다. 더 안정적인 다운로드를 위해 cookies.txt를 설정하세요"
+
+msgctxt "status.ytdlpExitCode"
+msgid "The download engine exited with code {{code}}"
+msgstr "다운로드 엔진이 코드 {{code}}로 종료되었습니다"
+
+msgctxt "status.ytdlpProcessError"
+msgid "Download engine error: {{error}}"
+msgstr "다운로드 엔진 오류: {{error}}"
+
+msgctxt "theme.dark"
+msgid "Dark mode"
+msgstr "다크 모드"
+
+msgctxt "theme.light"
+msgid "Light mode"
+msgstr "라이트 모드"
+
+msgctxt "theme.system"
+msgid "System default"
+msgstr "시스템 기본값"
+
+msgctxt "titleBar.close"
+msgid "Close"
+msgstr "닫기"
+
+msgctxt "titleBar.maximize"
+msgid "Maximize"
+msgstr "최대화"
+
+msgctxt "titleBar.minimize"
+msgid "Minimize"
+msgstr "최소화"
+
+msgctxt "titleBar.restore"
+msgid "Restore"
+msgstr "복원"
+
+msgctxt "tray.menu.downloadFromClipboard"
+msgid "Download from clipboard"
+msgstr "클립보드에서 다운로드"
+
+msgctxt "tray.menu.open"
+msgid "Open Arroxy"
+msgstr "Arroxy 열기"
+
+msgctxt "tray.menu.quit"
+msgid "Quit Arroxy"
+msgstr "Arroxy 종료"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "tray.menu.statusActive_other"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}}개 다운로드 중 · {{percent}}%"
+
+msgctxt "tray.menu.statusIdle"
+msgid "Idle"
+msgstr "유휴"
+
+msgctxt "tray.tooltip"
+msgid "Arroxy"
+msgstr "Arroxy"
+
+msgctxt "update.copied"
+msgid "Copied command to clipboard"
+msgstr "명령을 클립보드에 복사했습니다"
+
+msgctxt "update.copy"
+msgid "Copy command to clipboard"
+msgstr "명령을 클립보드에 복사"
+
+msgctxt "update.dismiss"
+msgid "Dismiss update banner"
+msgstr "업데이트 배너 닫기"
+
+msgctxt "update.download"
+msgid "Download ↗"
+msgstr "다운로드 ↗"
+
+msgctxt "update.downloadDmg"
+msgid "Download DMG ↗"
+msgstr "DMG 다운로드 ↗"
+
+msgctxt "update.downloading"
+msgid "Downloading…"
+msgstr "다운로드 중…"
+
+msgctxt "update.install"
+msgid "Install & Restart"
+msgstr "설치 후 다시 시작"
+
+msgctxt "update.installFailed"
+msgid "Update failed"
+msgstr "업데이트 실패"
+
+msgctxt "update.message.generic"
+msgid "Arroxy {{version}} is available — you have {{currentVersion}}."
+msgstr "Arroxy {{version}}을(를) 사용할 수 있습니다. 현재 버전은 {{currentVersion}}입니다."
+
+msgctxt "update.message.homebrew"
+msgid "Arroxy {{version}} is available — update with Homebrew."
+msgstr "Arroxy {{version}}을(를) 사용할 수 있습니다. Homebrew로 업데이트하세요."
+
+msgctxt "update.message.macosDirect"
+msgid "Arroxy {{version}} is available — download the new DMG."
+msgstr "Arroxy {{version}}을(를) 사용할 수 있습니다. 새 DMG를 다운로드하세요."
+
+msgctxt "update.message.macosDirectHomebrew"
+msgid "Arroxy {{version}} is available — download the DMG or switch to Homebrew."
+msgstr "Arroxy {{version}}을(를) 사용할 수 있습니다. DMG를 다운로드하거나 Homebrew로 전환하세요."
+
+msgctxt "update.message.portable"
+msgid "Arroxy {{version}} is available — download the new build."
+msgstr "Arroxy {{version}}을(를) 사용할 수 있습니다. 새 빌드를 다운로드하세요."
+
+msgctxt "update.retry"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "update.runAndRestart"
+msgid "Run & Restart"
+msgstr "실행 후 다시 시작"
+
+msgctxt "update.upgrading"
+msgid "Upgrading…"
+msgstr "업그레이드 중…"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "videoCard.chapters_other"
+msgid "{{count}} chapters"
+msgstr "{{count}}개 챕터"
+
+msgctxt "videoCard.titlePlaceholder"
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgctxt "videoCodec.auto"
+msgid "Auto"
+msgstr "자동"
+
+msgctxt "videoCodec.description"
+msgid "Which codec to take first among streams of the same height. Auto keeps yt-dlp's own order, which favours AV1, the smallest; H.264 plays on older TVs and phones."
+msgstr "높이가 같은 스트림 중 먼저 선택할 코덱입니다. 자동은 yt-dlp 자체 순서를 유지하며, 가장 작은 AV1을 우선하고, H.264는 오래된 TV와 휴대폰에서 재생됩니다."
+
+msgctxt "videoCodec.h264"
+msgid "H.264 first"
+msgstr "H.264 우선"
+
+msgctxt "videoCodec.label"
+msgid "Video codec"
+msgstr "비디오 코덱"
+
+msgctxt "videoCodec.smartTv"
+msgid "Smart TV always takes H.264."
+msgstr "스마트 TV는 항상 H.264를 선택합니다."
+
+msgctxt "videoCodec.vp9"
+msgid "VP9 first"
+msgstr "VP9 우선"
+
+msgctxt "wizard.bulk.acceptedCount"
+msgid "Ready"
+msgstr "준비됨"
+
+msgctxt "wizard.bulk.description"
+msgid "Paste video, playlist, channel, search, or audio URLs. Arroxy will clean duplicates before queueing."
+msgstr "동영상, 재생목록, 채널, 검색 또는 오디오 URL을 붙여넣으세요. Arroxy가 대기열에 추가하기 전에 중복을 제거합니다."
+
+msgctxt "wizard.bulk.emptyPreview"
+msgid "Paste one or more URLs to preview the batch."
+msgstr "일괄 미리보기를 보려면 하나 이상의 URL을 붙여넣으세요."
+
+msgctxt "wizard.bulk.ignoredCount"
+msgid "Ignored"
+msgstr "무시됨"
+
+msgctxt "wizard.bulk.needsAtLeastOne"
+msgid "Add at least one supported URL to continue."
+msgstr "계속하려면 지원되는 URL을 하나 이상 추가하세요."
+
+msgctxt "wizard.bulk.reject.duplicate"
+msgid "Duplicate"
+msgstr "중복"
+
+msgctxt "wizard.bulk.textareaLabel"
+msgid "URL list"
+msgstr "URL 목록"
+
+msgctxt "wizard.bulk.textareaPlaceholder"
+msgid ""
+"https://example.com/video-1\n"
+"https://example.com/video-2\n"
+"https://example.com/video-3"
+msgstr ""
+"https://video.example/one\n"
+"https://video.example/two\n"
+"https://video.example/three"
+
+msgctxt "wizard.bulk.title"
+msgid "Bulk URLs"
+msgstr "URL 일괄 추가"
+
+msgctxt "wizard.confirm.addToQueue"
+msgid "+ Queue"
+msgstr "+ 대기열"
+
+msgctxt "wizard.confirm.addToQueueTooltip"
+msgid "Adds to the queue — starts when the active download finishes"
+msgstr "대기열에 추가합니다. 진행 중인 다운로드가 끝나면 시작됩니다"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValue_other"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{total}}개 동영상 중 {{count}}개"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueAudio_other"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{total}}개 트랙 중 {{count}}개"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.itemsValueBulk_other"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{total}}개 URL 중 {{count}}개"
+
+msgctxt "wizard.confirm.labelAudio"
+msgid "Audio"
+msgstr "오디오"
+
+msgctxt "wizard.confirm.labelBulk"
+msgid "Batch"
+msgstr "일괄"
+
+msgctxt "wizard.confirm.labelItems"
+msgid "Items"
+msgstr "항목"
+
+msgctxt "wizard.confirm.labelPlaylist"
+msgid "Playlist"
+msgstr "재생목록"
+
+msgctxt "wizard.confirm.labelPreset"
+msgid "Preset"
+msgstr "프리셋"
+
+msgctxt "wizard.confirm.labelSaveTo"
+msgid "Save to"
+msgstr "저장 위치"
+
+msgctxt "wizard.confirm.labelSize"
+msgid "Size"
+msgstr "크기"
+
+msgctxt "wizard.confirm.labelSubtitles"
+msgid "Subtitles"
+msgstr "자막"
+
+msgctxt "wizard.confirm.labelVideo"
+msgid "Video"
+msgstr "동영상"
+
+msgctxt "wizard.confirm.landIn"
+msgid "Your file will land in"
+msgstr "파일 저장 위치"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.landInMultiProfile_other"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "아래 {{count}}개 대상에 저장됩니다"
+
+msgctxt "wizard.confirm.nothingToDownload"
+msgid "The Subtitles only profile is active but no subtitle language is selected — nothing will be downloaded."
+msgstr "‘자막만’ 프로필이 활성화되어 있지만 자막 언어가 선택되지 않아 다운로드할 항목이 없습니다."
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.confirm.profileBreakdownCount_other"
+msgid "{{count}} items"
+msgstr "{{count}}개 항목"
+
+msgctxt "wizard.confirm.profileBreakdownHeading"
+msgid "Profiles in this batch"
+msgstr "이 일괄 작업의 프로필"
+
+msgctxt "wizard.confirm.pullIt"
+msgid "Pull it! ↓"
+msgstr "받기! ↓"
+
+msgctxt "wizard.confirm.pullItTooltip"
+msgid "Skips the queue — starts now, runs alongside other active downloads"
+msgstr "대기열을 건너뛰고 지금 시작해 다른 진행 중인 다운로드와 함께 실행합니다"
+
+msgctxt "wizard.confirm.readyHeadline"
+msgid "Ready to pull it in!"
+msgstr "다운로드할 준비가 되었습니다!"
+
+msgctxt "wizard.confirm.sizeUnknown"
+msgid "Unknown"
+msgstr "알 수 없음"
+
+msgctxt "wizard.confirm.subtitleEmbedAudioOnly"
+msgid "Subtitle embed changed to sidecar — audio tracks do not support embedded subtitle streams."
+msgstr "오디오 트랙은 내장 자막 스트림을 지원하지 않아 자막 포함 방식이 별도 파일로 변경되었습니다."
+
+msgctxt "wizard.confirm.subtitleEmbedForcesMkv"
+msgid "Subtitles inside the video need an MKV file, so this download saves as .mkv."
+msgstr "영상 안에 자막을 넣으려면 MKV 파일이 필요하므로 .mkv로 저장됩니다."
+
+msgctxt "wizard.confirm.subtitlesNone"
+msgid "—"
+msgstr "—"
+
+msgctxt "wizard.confirm.thumbnailEmbedNotSupported"
+msgid "Thumbnail embed skipped — output container does not support it."
+msgstr "출력 컨테이너가 지원하지 않아 미리보기 이미지 포함을 건너뛰었습니다."
+
+msgctxt "wizard.folder.custom"
+msgid "Custom…"
+msgstr "사용자 지정…"
+
+msgctxt "wizard.folder.desktop"
+msgid "Desktop"
+msgstr "데스크탑"
+
+msgctxt "wizard.folder.documents"
+msgid "Documents"
+msgstr "문서"
+
+msgctxt "wizard.folder.downloads"
+msgid "Downloads"
+msgstr "다운로드"
+
+msgctxt "wizard.folder.heading"
+msgid "Save to"
+msgstr "저장 위치"
+
+msgctxt "wizard.folder.home"
+msgid "Home"
+msgstr "홈"
+
+msgctxt "wizard.folder.music"
+msgid "Music"
+msgstr "음악"
+
+msgctxt "wizard.folder.pictures"
+msgid "Pictures"
+msgstr "사진"
+
+msgctxt "wizard.folder.subfolder.invalid"
+msgid "Folder name has invalid characters"
+msgstr "폴더 이름에 잘못된 문자가 있습니다"
+
+msgctxt "wizard.folder.subfolder.placeholder"
+msgid "e.g. lectures"
+msgstr "예: 강의"
+
+msgctxt "wizard.folder.subfolder.toggle"
+msgid "Save inside subfolder"
+msgstr "하위 폴더에 저장"
+
+msgctxt "wizard.folder.videos"
+msgid "Movies"
+msgstr "동영상"
+
+msgctxt "wizard.formats.audio"
+msgid "Audio"
+msgstr "오디오"
+
+msgctxt "wizard.formats.audioLanguage"
+msgid "Audio language"
+msgstr "오디오 언어"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.formats.audioLanguageCount_other"
+msgid "{{count}} languages"
+msgstr "언어 {{count}}개"
+
+msgctxt "wizard.formats.bitrateValue"
+msgid "Bitrate {{bitrate}}"
+msgstr "비트레이트 {{bitrate}}"
+
+msgctxt "wizard.formats.botWall.bodyDisabled"
+msgid "Cookies are configured but turned off. Enable them and retry to get the full list, or change network and retry."
+msgstr "쿠키가 설정되었지만 꺼져 있습니다. 전체 목록을 받으려면 쿠키를 켜고 다시 시도하거나 네트워크를 바꿔 보세요."
+
+msgctxt "wizard.formats.botWall.bodyEnabled"
+msgid "Even with cookies, YouTube limited this probe. Try again later or switch network."
+msgstr "쿠키를 사용해도 YouTube에서 이 분석을 제한했습니다. 나중에 다시 시도하거나 네트워크를 바꾸세요."
+
+msgctxt "wizard.formats.botWall.bodyExplore"
+msgid "YouTube limited this request. Try again later or switch network."
+msgstr "YouTube가 이 요청을 제한했습니다. 나중에 다시 시도하거나 네트워크를 바꿔 보세요."
+
+msgctxt "wizard.formats.botWall.bodyUnconfigured"
+msgid "The format list may be incomplete. Set up cookies in advanced settings, or change network and retry."
+msgstr "형식 목록이 불완전할 수 있습니다. 고급 설정에서 쿠키를 설정하거나 네트워크를 바꿔 다시 시도하세요."
+
+msgctxt "wizard.formats.botWall.enableRetryCta"
+msgid "Enable cookies and retry"
+msgstr "쿠키를 켜고 다시 시도"
+
+msgctxt "wizard.formats.botWall.heading"
+msgid "Probe was limited"
+msgstr "분석이 제한됨"
+
+msgctxt "wizard.formats.botWall.retryCta"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "wizard.formats.convert.bitrate"
+msgid "Bitrate"
+msgstr "비트레이트"
+
+msgctxt "wizard.formats.convert.bitrateCopyHint"
+msgid "A source that is already {{target}} keeps its own stream and bitrate: it is copied, not re-encoded."
+msgstr "이미 {{target}} 형식인 원본은 자체 스트림과 비트레이트를 유지합니다. 재인코딩 없이 복사됩니다."
+
+msgctxt "wizard.formats.convert.copyLabel"
+msgid "{{target}} {{bitrate}} kbps, no re-encode"
+msgstr "{{target}} {{bitrate}}kbps, 재인코딩 없음"
+
+msgctxt "wizard.formats.convert.copyLabelNoBitrate"
+msgid "{{target}}, no re-encode"
+msgstr "{{target}}, 재인코딩 없음"
+
+msgctxt "wizard.formats.convert.copyNote"
+msgid "{{kbps}} kbps, as the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "원본 그대로 {{kbps}}kbps: 이미 {{target}} 스트림이므로 재인코딩 없이 복사합니다"
+
+msgctxt "wizard.formats.convert.copyNoteNoBitrate"
+msgid "As the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "원본 그대로: 이미 {{target}} 스트림이므로 재인코딩 없이 복사합니다"
+
+msgctxt "wizard.formats.convert.label"
+msgid "Convert"
+msgstr "변환"
+
+msgctxt "wizard.formats.convert.lossyLabel"
+msgid "{{target}} {{bitrate}} kbps"
+msgstr "{{target}} {{bitrate}}kbps"
+
+msgctxt "wizard.formats.convert.sourceKbps"
+msgid "Source is {{kbps}} kbps"
+msgstr "원본 {{kbps}} kbps"
+
+msgctxt "wizard.formats.convert.wavLabel"
+msgid "WAV (uncompressed)"
+msgstr "WAV(비압축)"
+
+msgctxt "wizard.formats.cookiesError.currentModeBrowser"
+msgid "Browser"
+msgstr "브라우저"
+
+msgctxt "wizard.formats.cookiesError.currentModeExplore"
+msgid "Explore sign-in"
+msgstr "탐색 로그인"
+
+msgctxt "wizard.formats.cookiesError.currentModeFile"
+msgid "File"
+msgstr "파일"
+
+msgctxt "wizard.formats.cookiesError.currentModeLabel"
+msgid "Cookies source"
+msgstr "쿠키 소스"
+
+msgctxt "wizard.formats.cookiesError.dpapi.docsLinkLabel"
+msgid "yt-dlp docs (issue #10927)"
+msgstr "yt-dlp 문서(이슈 #10927)"
+
+msgctxt "wizard.formats.cookiesError.dpapi.explanation"
+msgid "Chrome 127 and newer encrypts cookies in a way other apps can't read on Windows. Try one of the workarounds below."
+msgstr "Chrome 127 이상은 Windows에서 다른 앱이 읽을 수 없는 방식으로 쿠키를 암호화합니다. 아래 해결 방법 중 하나를 시도하세요."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileBody"
+msgid "Export cookies from Chrome with a browser extension, then switch this app to File mode and pick the exported file."
+msgstr "브라우저 확장 프로그램으로 Chrome의 쿠키를 내보낸 다음 이 앱을 파일 모드로 전환하고 내보낸 파일을 선택하세요."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileLabel"
+msgid "Export cookies.txt"
+msgstr "cookies.txt 내보내기"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxBody"
+msgid "Firefox doesn't use App-Bound Encryption. Open cookies settings and pick Firefox from the browser list."
+msgstr "Firefox는 앱 바인딩 암호화를 사용하지 않습니다. 쿠키 설정을 열고 브라우저 목록에서 Firefox를 선택하세요."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxLabel"
+msgid "Switch to Firefox"
+msgstr "Firefox로 전환"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeBody"
+msgid "Add --disable-features=LockProfileCookieDatabase to Chrome's launch shortcut. Warning: this invalidates previously encrypted cookies, so you'll be signed out of every site and need to log in again."
+msgstr "Chrome 실행 바로 가기에 --disable-features=LockProfileCookieDatabase를 추가하세요. 경고: 기존에 암호화된 쿠키가 무효화되어 모든 사이트에서 로그아웃되며 다시 로그인해야 합니다."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeLabel"
+msgid "Launch Chrome with App-Bound Encryption disabled"
+msgstr "앱 바인딩 암호화를 끄고 Chrome 실행"
+
+msgctxt "wizard.formats.cookiesError.dpapi.heading"
+msgid "Chrome cookies blocked by Windows encryption"
+msgstr "Windows 암호화로 Chrome 쿠키가 차단됨"
+
+msgctxt "wizard.formats.cookiesError.explanationBrowser"
+msgid "Cookies are read directly from the browser. If the browser is currently running, its cookie database may be locked (Chromium-family). The browser must also be signed in to YouTube. Try closing the browser, switching to a different browser, switching to File mode, or turning cookies off."
+msgstr "쿠키는 브라우저에서 직접 읽습니다. 브라우저가 실행 중이면 쿠키 데이터베이스가 잠겨 있을 수 있습니다(Chromium 계열). 브라우저에서 YouTube에도 로그인되어 있어야 합니다. 브라우저를 닫거나 다른 브라우저로 바꾸거나 파일 모드로 전환하거나 쿠키를 꺼 보세요."
+
+msgctxt "wizard.formats.cookiesError.explanationFile"
+msgid "Your cookies file might be empty, expired, or in the wrong format (Arroxy needs a Netscape cookies.txt file). Try re-exporting cookies, picking a different file, switching to Browser mode, or turning cookies off."
+msgstr "쿠키 파일이 비었거나 만료되었거나 형식이 잘못되었을 수 있습니다(Arroxy는 Netscape cookies.txt 형식이 필요합니다). 쿠키를 다시 내보내거나 다른 파일을 선택하거나 브라우저 모드로 전환하거나 쿠키를 꺼 보세요."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.body"
+msgid "Sign in with Explore and Arroxy will retry it."
+msgstr "탐색으로 로그인하면 Arroxy가 다시 시도합니다."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.cta"
+msgid "Sign in with Explore"
+msgstr "탐색으로 로그인"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.heading"
+msgid "This video may need a YouTube account"
+msgstr "이 동영상에는 YouTube 계정이 필요할 수 있습니다"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.body"
+msgid "Arroxy already tried it signed in through Explore, so signing in again won't help. The site may be having trouble, or this account can't open it. Try again later."
+msgstr "Arroxy가 이미 탐색의 로그인으로 시도했으므로 다시 로그인해도 소용없습니다. 사이트에 문제가 있거나 이 계정으로는 열 수 없을 수 있습니다. 나중에 다시 시도하세요."
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.heading"
+msgid "The site refused this even with your Explore sign-in"
+msgstr "탐색에서 로그인했는데도 사이트가 요청을 거부했습니다"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.body"
+msgid "You're signed in to Explore, but downloads aren't using that sign-in right now."
+msgstr "탐색에 로그인되어 있지만 지금은 다운로드에서 그 로그인을 사용하지 않고 있습니다."
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.cta"
+msgid "Use my Explore sign-in and retry"
+msgstr "내 탐색 로그인으로 다시 시도"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.heading"
+msgid "This video may need a YouTube account"
+msgstr "이 동영상에는 YouTube 계정이 필요할 수 있습니다"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.body"
+msgid "If this video needs an account, Arroxy uses your Explore sign-in automatically. It may be unavailable for another reason."
+msgstr "이 동영상에 계정이 필요하면 Arroxy가 탐색 로그인을 자동으로 사용합니다. 다른 이유로 사용할 수 없는 것일 수도 있습니다."
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.heading"
+msgid "Signed in to Explore"
+msgstr "탐색에 로그인됨"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.body"
+msgid "If this video needs a YouTube account, sign in in Explore and retry. Arroxy uses that sign-in only when a download needs it."
+msgstr "이 동영상에 YouTube 계정이 필요하면 탐색에서 로그인한 다음 다시 시도하세요. Arroxy는 다운로드에 필요할 때만 그 로그인을 사용합니다."
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.cta"
+msgid "Sign in in Explore"
+msgstr "탐색에서 로그인"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.heading"
+msgid "This video may need a YouTube account"
+msgstr "이 동영상은 YouTube 계정이 필요할 수 있습니다"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.heading"
+msgid "This link may need an account on {{host}}"
+msgstr "이 링크에는 {{host}} 사이트의 계정이 필요할 수 있습니다"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.offerBody"
+msgid "Sign in to {{host}} with Explore, then try again."
+msgstr "탐색으로 {{host}} 사이트에 로그인한 다음 다시 시도하세요."
+
+msgctxt "wizard.formats.cookiesError.exploreSite.signInBody"
+msgid "Sign in to {{host}} in Explore, then try again. Arroxy uses that sign-in only when a download needs it."
+msgstr "탐색에서 {{host}} 사이트에 로그인한 다음 다시 시도하세요. Arroxy는 다운로드에 필요할 때만 그 로그인을 사용합니다."
+
+msgctxt "wizard.formats.cookiesError.heading"
+msgid "Cookies might be the cause"
+msgstr "쿠키가 원인일 수 있음"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.body"
+msgid "Arroxy couldn't access this video without authentication. Configure cookies in advanced settings — point them at a browser you're already signed in to, or import a cookies.txt file."
+msgstr "인증 없이는 Arroxy가 이 동영상에 접근할 수 없었습니다. 고급 설정에서 쿠키를 설정하세요. 이미 로그인한 브라우저를 지정하거나 cookies.txt 파일을 가져오면 됩니다."
+
+msgctxt "wizard.formats.cookiesError.needsCookies.heading"
+msgid "This site requires sign-in"
+msgstr "이 사이트는 로그인이 필요함"
+
+msgctxt "wizard.formats.cookiesError.openSettingsCta"
+msgid "Open cookies settings"
+msgstr "쿠키 설정 열기"
+
+msgctxt "wizard.formats.cookiesError.otherCookiesCta"
+msgid "Use a cookies file or browser instead…"
+msgstr "대신 쿠키 파일 또는 브라우저 사용…"
+
+msgctxt "wizard.formats.drc.description"
+msgid "Quieter loud parts and louder quiet ones, for speakers and noisy rooms."
+msgstr "큰 소리는 줄이고 작은 소리는 키워 스피커나 시끄러운 곳에서 듣기 좋게 합니다."
+
+msgctxt "wizard.formats.drc.label"
+msgid "Even out loudness (DRC)"
+msgstr "음량 고르게 하기 (DRC)"
+
+msgctxt "wizard.formats.drc.tag"
+msgid "Even loudness"
+msgstr "음량 균일"
+
+msgctxt "wizard.formats.fit.mp4Unavailable"
+msgid "Your profile is Smart TV (H.264). This video doesn't offer H.264, so the closest stream is selected."
+msgstr "프로필이 스마트 TV(H.264)입니다. 이 영상에는 H.264가 없어 가장 가까운 스트림이 선택되었습니다."
+
+msgctxt "wizard.formats.fit.noVideo"
+msgid "This link has no video, so audio is selected."
+msgstr "이 링크에는 영상이 없어 오디오를 선택했습니다."
+
+msgctxt "wizard.formats.fit.subtitlesMissing"
+msgid "Your profile asks for subtitles in {{languages}}. This video doesn't have them."
+msgstr "프로필에서 {{languages}} 자막을 요청했지만 이 동영상에는 없습니다."
+
+msgctxt "wizard.formats.fit.tierAbove"
+msgid "Your profile asks for {{wanted}}p. This video has nothing that small, so {{picked}}p is selected."
+msgstr "프로필에서 {{wanted}}p를 요청했지만 이 동영상에는 그보다 낮은 화질이 없어 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.tierAbovePassedOver"
+msgid "Your profile asks for {{wanted}}p. The smaller streams this video has don't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "프로필에서 {{wanted}}p를 요청했지만, 이 동영상의 더 작은 스트림은 프로필의 나머지 설정과 맞지 않아 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.tierBelowTakeable"
+msgid "Your profile asks for {{wanted}}p. This video has no {{wanted}}p it can take, so {{picked}}p is selected."
+msgstr "프로필에서 {{wanted}}p를 요청했지만 이 동영상에는 사용할 수 있는 {{wanted}}p가 없어 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.tierPassedOverAiUpscaled"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p is AI-upscaled, so the original {{picked}}p is selected."
+msgstr "프로필에서 {{wanted}}p를 요청했지만 이 동영상의 {{wanted}}p는 AI로 업스케일된 것이라 원본 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.tierPassedOverH264"
+msgid "Your profile asks for {{wanted}}p in H.264. This video has {{wanted}}p only in other codecs, so {{picked}}p in H.264 is selected."
+msgstr "프로필에서 H.264 {{wanted}}p를 요청했지만 이 동영상의 {{wanted}}p는 다른 코덱만 있어 H.264 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.tierPassedOverProfile"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p doesn't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "프로필에서 {{wanted}}p를 요청했지만 이 동영상의 {{wanted}}p는 프로필의 나머지 설정과 맞지 않아 {{picked}}p를 선택했습니다."
+
+msgctxt "wizard.formats.fit.webmUnavailable"
+msgid "Your profile asks for WebM. This video's picked streams include {{codec}}, which WebM can't hold, so the file type is Auto."
+msgstr "프로필이 WebM을 요청합니다. 이 영상에서 선택된 스트림에 WebM에 담을 수 없는 {{codec}}이(가) 포함되어 있어 파일 형식은 자동으로 설정됩니다."
+
+msgctxt "wizard.formats.footer.addToQueue"
+msgid "Add to queue without starting"
+msgstr "시작하지 않고 대기열에 추가"
+
+msgctxt "wizard.formats.footer.download"
+msgid "Download"
+msgstr "다운로드"
+
+msgctxt "wizard.formats.footer.moreActions"
+msgid "More download options"
+msgstr "다운로드 옵션 더 보기"
+
+msgctxt "wizard.formats.footer.subtitlesRequired"
+msgid "Choose at least one subtitle language."
+msgstr "자막 언어를 하나 이상 선택하세요."
+
+msgctxt "wizard.formats.keepAudio"
+msgid "Keep as-is"
+msgstr "그대로 유지"
+
+msgctxt "wizard.formats.keepAudioMeta"
+msgid "Built-in audio"
+msgstr "내장 오디오"
+
+msgctxt "wizard.formats.kind.audio"
+msgid "Audio only"
+msgstr "오디오만"
+
+msgctxt "wizard.formats.kind.label"
+msgid "What to download"
+msgstr "다운로드할 항목"
+
+msgctxt "wizard.formats.kind.subtitles"
+msgid "Subtitles only"
+msgstr "자막만"
+
+msgctxt "wizard.formats.kind.video"
+msgid "Video + audio"
+msgstr "동영상 + 오디오"
+
+msgctxt "wizard.formats.kind.videoOnly"
+msgid "Video, no audio"
+msgstr "동영상, 오디오 없음"
+
+msgctxt "wizard.formats.loadingAria"
+msgid "Loading formats"
+msgstr "형식 불러오는 중"
+
+msgctxt "wizard.formats.loadingHint"
+msgid "Please wait until probing finishes — playlists and searches can take a while."
+msgstr "분석이 끝날 때까지 기다려 주세요. 재생목록과 검색은 시간이 걸릴 수 있습니다."
+
+msgctxt "wizard.formats.marker.aiDubbed"
+msgid "AI dubbed"
+msgstr "AI 더빙"
+
+msgctxt "wizard.formats.marker.aiUpscaled"
+msgid "AI upscaled"
+msgstr "AI 업스케일"
+
+msgctxt "wizard.formats.marker.audioDescription"
+msgid "Audio description"
+msgstr "화면 해설"
+
+msgctxt "wizard.formats.marker.damaged"
+msgid "Damaged"
+msgstr "손상됨"
+
+msgctxt "wizard.formats.marker.enhancedBitrate"
+msgid "Enhanced bitrate"
+msgstr "향상된 비트레이트"
+
+msgctxt "wizard.formats.marker.original"
+msgid "Original"
+msgstr "원어"
+
+msgctxt "wizard.formats.marker.spatialAudio"
+msgid "Spatial audio"
+msgstr "공간 음향"
+
+msgctxt "wizard.formats.marker.vr"
+msgid "360° / VR"
+msgstr "360° / VR"
+
+msgctxt "wizard.formats.marker.watermarked"
+msgid "Watermarked"
+msgstr "워터마크"
+
+msgctxt "wizard.formats.noAudio"
+msgid "No audio"
+msgstr "오디오 없음"
+
+msgctxt "wizard.formats.profile.calloutBody"
+msgid "Your active profile pre-selects the streams for you. Switch profiles from the menu, or use the pencil to tune one without leaving this download."
+msgstr "활성 프로필이 스트림을 미리 골라 줍니다. 메뉴에서 프로필을 바꾸거나, 연필 아이콘으로 이 다운로드를 벗어나지 않고 프로필을 조정할 수 있습니다."
+
+msgctxt "wizard.formats.profile.calloutTitle"
+msgid "Formats start from your profile"
+msgstr "형식은 내 프로필에서 시작됩니다"
+
+msgctxt "wizard.formats.profile.closestTag"
+msgid "Closest to profile"
+msgstr "프로필과 가장 가까움"
+
+msgctxt "wizard.formats.profile.edit"
+msgid "Edit {{name}}"
+msgstr "{{name}} 편집"
+
+msgctxt "wizard.formats.profile.keepEdits"
+msgid "Keep my changes"
+msgstr "변경 사항 유지"
+
+msgctxt "wizard.formats.profile.menuDescription"
+msgid "For this download only. Your default profile stays as it is."
+msgstr "이 다운로드에만 적용됩니다. 기본 프로필은 그대로 유지됩니다."
+
+msgctxt "wizard.formats.profile.preselected"
+msgid "Pre-selected from"
+msgstr "미리 선택됨:"
+
+msgctxt "wizard.formats.profile.resetAll"
+msgid "Reset all"
+msgstr "모두 재설정"
+
+msgctxt "wizard.formats.profile.switchBody"
+msgid "You changed {{areas}} for this download. “{{profile}}” picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "이 다운로드에서 {{areas}}을(를) 변경했습니다. 어느 쪽이든 동영상과 오디오는 “{{profile}}”이(가) 선택합니다. 다른 변경 사항을 유지할까요, 아니면 모두 프로필대로 재설정할까요?"
+
+msgctxt "wizard.formats.profile.switchTitle"
+msgid "Switch profile?"
+msgstr "프로필을 전환할까요?"
+
+msgctxt "wizard.formats.profile.tag"
+msgid "Profile"
+msgstr "프로필"
+
+msgctxt "wizard.formats.profile.updatedBody"
+msgid "You changed {{areas}} for this download. The updated profile picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "이 다운로드에서 {{areas}}을(를) 변경했습니다. 어느 쪽이든 동영상과 오디오는 업데이트된 프로필이 선택합니다. 다른 변경 사항을 유지할까요, 아니면 모두 프로필대로 재설정할까요?"
+
+msgctxt "wizard.formats.profile.updatedTitle"
+msgid "Use the updated profile?"
+msgstr "업데이트된 프로필을 사용할까요?"
+
+msgctxt "wizard.formats.quality.high"
+msgid "High quality"
+msgstr "고품질"
+
+msgctxt "wizard.formats.quality.low"
+msgid "Low quality"
+msgstr "저품질"
+
+msgctxt "wizard.formats.quality.medium"
+msgid "Medium quality"
+msgstr "중간 품질"
+
+msgctxt "wizard.formats.rateLimit.heading"
+msgid "{{site}} is rate-limiting this connection"
+msgstr "{{site}}에서 이 연결의 요청을 제한하고 있습니다"
+
+msgctxt "wizard.formats.rateLimit.leadDegraded"
+msgid "The format list may be incomplete."
+msgstr "형식 목록이 완전하지 않을 수 있습니다."
+
+msgctxt "wizard.formats.rateLimit.leadFailed"
+msgid "{{site}} turned this request away for now."
+msgstr "{{site}}에서 지금은 이 요청을 거절했습니다."
+
+msgctxt "wizard.formats.rateLimit.retryCta"
+msgid "Retry"
+msgstr "다시 시도"
+
+msgctxt "wizard.formats.rateLimit.sessionNote"
+msgid "{{site}} can keep this limit for up to an hour."
+msgstr "{{site}}에서 이 제한을 최대 1시간 동안 유지할 수 있습니다."
+
+msgctxt "wizard.formats.rateLimit.tryNowCta"
+msgid "Try now"
+msgstr "지금 시도"
+
+msgctxt "wizard.formats.rateLimit.waitOver"
+msgid "The wait is over, so you can try again."
+msgstr "대기 시간이 끝났습니다. 다시 시도할 수 있습니다."
+
+msgctxt "wizard.formats.rateLimit.waitUntil"
+msgid "Arroxy waits until {{time}} before asking {{site}} again, so the limit can clear."
+msgstr "제한이 풀리도록 Arroxy는 {{time}}까지 기다린 뒤 {{site}}에 다시 요청합니다."
+
+msgctxt "wizard.formats.resolutionUnknown"
+msgid "Unknown resolution"
+msgstr "해상도 알 수 없음"
+
+msgctxt "wizard.formats.savesAs.label"
+msgid "Saves as"
+msgstr "저장 형식"
+
+msgctxt "wizard.formats.savesAs.reset"
+msgid "WebM can't hold {{codec}}, so the file type went back to Auto."
+msgstr "WebM에는 {{codec}}을(를) 담을 수 없어 파일 형식을 자동으로 되돌렸습니다."
+
+msgctxt "wizard.formats.savesAs.value"
+msgid "Saves as .{{ext}}"
+msgstr ".{{ext}} 형식으로 저장됩니다"
+
+msgctxt "wizard.formats.sizeUnknown"
+msgid "Size unknown"
+msgstr "크기 알 수 없음"
+
+msgctxt "wizard.formats.skipToConfirm"
+msgid "Skip to confirm"
+msgstr "확인으로 건너뛰기"
+
+msgctxt "wizard.formats.skipToConfirmTooltip"
+msgid "Uses your saved preferences for all remaining steps. To change a setting, continue step by step instead — your choice will be saved for next time."
+msgstr "남은 모든 단계에 저장된 환경설정을 사용합니다. 설정을 바꾸려면 단계별로 계속 진행하세요. 선택은 다음 사용을 위해 저장됩니다."
+
+msgctxt "wizard.formats.sniffing"
+msgid "Sniffing out the best formats for you…"
+msgstr "최적의 형식을 찾는 중…"
+
+msgctxt "wizard.formats.total"
+msgid "Total"
+msgstr "합계"
+
+msgctxt "wizard.formats.video"
+msgid "Video"
+msgstr "동영상"
+
+msgctxt "wizard.formats.withAudio"
+msgid "with audio"
+msgstr "오디오 포함"
+
+msgctxt "wizard.listPrompt.backgroundHint"
+msgid "With {{profileName}}. If it has more than {{count}} videos, Downloads asks how many."
+msgstr "{{profileName}} 프로필 사용. 동영상이 {{count}}개를 넘으면 다운로드에서 개수를 묻습니다."
+
+msgctxt "wizard.listPrompt.backgroundLabel"
+msgid "Download in the background"
+msgstr "백그라운드에서 다운로드"
+
+msgctxt "wizard.listPrompt.escOnly"
+msgid "Esc cancels."
+msgstr "Esc로 취소합니다."
+
+msgctxt "wizard.listPrompt.firstHint"
+msgid "Exactly the first {{count}}, with {{profileName}}."
+msgstr "정확히 처음 {{count}}개를 {{profileName}} 프로필로."
+
+msgctxt "wizard.listPrompt.firstLabel"
+msgid "Download the first"
+msgstr "처음부터 다운로드:"
+
+msgctxt "wizard.listPrompt.interactiveHint"
+msgid "Pick from the first {{count}} videos (or change the count on the next step), then set up the download."
+msgstr "처음 {{count}}개 동영상에서 고른 다음(개수는 다음 단계에서 바꿀 수 있음) 다운로드를 설정합니다."
+
+msgctxt "wizard.listPrompt.interactiveLabel"
+msgid "Interactive download…"
+msgstr "대화형 다운로드…"
+
+msgctxt "wizard.listPrompt.limitHint"
+msgid "How many videos to take from the list: the first option asks past it, the second takes exactly that many. The same as Settings › Playlist items to scan."
+msgstr "목록에서 가져올 동영상 수입니다. 첫 번째 옵션은 이 수를 넘으면 묻고, 두 번째 옵션은 정확히 이 수만큼 가져옵니다. 설정의 '분석할 재생목록 항목'과 같습니다."
+
+msgctxt "wizard.listPrompt.limitLabel"
+msgid "Limit"
+msgstr "제한"
+
+msgctxt "wizard.listPrompt.mixNote"
+msgid "A Mix changes every time you open it."
+msgstr "믹스는 열 때마다 내용이 바뀝니다."
+
+msgctxt "wizard.listPrompt.pickLoadAfter"
+msgid "to pick from."
+msgstr "개 동영상에서 선택합니다."
+
+msgctxt "wizard.listPrompt.pickLoadBefore"
+msgid "Load the first"
+msgstr "처음"
+
+msgctxt "wizard.listPrompt.pickLoadNote"
+msgid "You can change it on the next step."
+msgstr "다음 단계에서 바꿀 수 있습니다."
+
+msgctxt "wizard.listPrompt.pickTitle.album"
+msgid "Pick from this album"
+msgstr "이 앨범에서 선택"
+
+msgctxt "wizard.listPrompt.pickTitle.liked"
+msgid "Pick from your liked videos"
+msgstr "좋아요 표시한 동영상에서 선택"
+
+msgctxt "wizard.listPrompt.pickTitle.mix"
+msgid "Pick from this Mix"
+msgstr "이 믹스에서 선택"
+
+msgctxt "wizard.listPrompt.pickTitle.playlist"
+msgid "Pick from this playlist"
+msgstr "이 재생목록에서 선택"
+
+msgctxt "wizard.listPrompt.pickTitle.uploads"
+msgid "Pick from this channel’s uploads"
+msgstr "이 채널의 업로드에서 선택"
+
+msgctxt "wizard.listPrompt.pickTitle.watchLater"
+msgid "Pick from Watch later"
+msgstr "나중에 볼 동영상에서 선택"
+
+msgctxt "wizard.listPrompt.title.album"
+msgid "Download from this album"
+msgstr "이 앨범에서 다운로드"
+
+msgctxt "wizard.listPrompt.title.liked"
+msgid "Download from your liked videos"
+msgstr "좋아요 표시한 동영상에서 다운로드"
+
+msgctxt "wizard.listPrompt.title.mix"
+msgid "Download from this Mix"
+msgstr "이 믹스에서 다운로드"
+
+msgctxt "wizard.listPrompt.title.playlist"
+msgid "Download from this playlist"
+msgstr "이 재생목록에서 다운로드"
+
+msgctxt "wizard.listPrompt.title.uploads"
+msgid "Download from this channel's uploads"
+msgstr "이 채널의 업로드에서 다운로드"
+
+msgctxt "wizard.listPrompt.title.watchLater"
+msgid "Download from Watch later"
+msgstr "나중에 볼 동영상에서 다운로드"
+
+msgctxt "wizard.listPrompt.videoHint"
+msgid "Only the video you opened, with {{profileName}}. The list isn't loaded."
+msgstr "연 동영상만 {{profileName}} 프로필로. 목록은 불러오지 않습니다."
+
+msgctxt "wizard.listPrompt.videoLabel"
+msgid "Just this video"
+msgstr "이 동영상만"
+
+msgctxt "wizard.listPrompt.videoPickHint"
+msgid "Set up only the video you opened. The list isn't loaded."
+msgstr "연 동영상만 설정합니다. 목록은 불러오지 않습니다."
+
+msgctxt "wizard.listPrompt.withProfile"
+msgid "With {{profileName}}"
+msgstr "{{profileName}} 사용"
+
+msgctxt "wizard.output.embedChapters.description"
+msgid "Chapter markers navigable in any modern player."
+msgstr "최신 플레이어에서 탐색할 수 있는 챕터 마커입니다."
+
+msgctxt "wizard.output.embedChapters.label"
+msgid "Embed chapters"
+msgstr "챕터 포함"
+
+msgctxt "wizard.output.embedChapters.short"
+msgid "Chapters"
+msgstr "챕터"
+
+msgctxt "wizard.output.embedMetadata.description"
+msgid "Title, artist, description, and upload date written into the file."
+msgstr "제목, 아티스트, 설명 및 업로드 날짜를 파일에 기록합니다."
+
+msgctxt "wizard.output.embedMetadata.label"
+msgid "Embed metadata"
+msgstr "메타데이터 포함"
+
+msgctxt "wizard.output.embedMetadata.short"
+msgid "Metadata"
+msgstr "메타데이터"
+
+msgctxt "wizard.output.embedThumbnail.description"
+msgid "Cover art inside the file. WebM video will be remuxed to MKV; skipped when subtitles are embedded."
+msgstr "파일 안에 표지 이미지를 넣습니다. WebM 동영상은 MKV로 리먹싱되며, 자막을 포함할 때는 건너뜁니다."
+
+msgctxt "wizard.output.embedThumbnail.label"
+msgid "Embed thumbnail"
+msgstr "미리보기 이미지 포함"
+
+msgctxt "wizard.output.embedThumbnail.short"
+msgid "Cover art"
+msgstr "커버 아트"
+
+msgctxt "wizard.output.writeDescription.description"
+msgid "Saves the video description as a .description text file next to the download."
+msgstr "동영상 설명을 다운로드 옆에 .description 텍스트 파일로 저장합니다."
+
+msgctxt "wizard.output.writeDescription.label"
+msgid "Save description"
+msgstr "설명 저장"
+
+msgctxt "wizard.output.writeDescription.short"
+msgid "Description file"
+msgstr "설명 파일"
+
+msgctxt "wizard.output.writeM3u.description"
+msgid "Save an .m3u playlist alongside the videos so they open in order in your media player."
+msgstr "동영상 옆에 .m3u 재생목록을 저장하여 미디어 플레이어에서 순서대로 열리게 합니다."
+
+msgctxt "wizard.output.writeM3u.label"
+msgid "Generate .m3u playlist file"
+msgstr ".m3u 재생목록 파일 생성"
+
+msgctxt "wizard.output.writeThumbnail.description"
+msgid "Saves the thumbnail as a .jpg image file next to the download."
+msgstr "미리보기 이미지를 다운로드 옆에 .jpg 이미지 파일로 저장합니다."
+
+msgctxt "wizard.output.writeThumbnail.label"
+msgid "Save thumbnail"
+msgstr "미리보기 이미지 저장"
+
+msgctxt "wizard.output.writeThumbnail.short"
+msgid "Thumbnail file"
+msgstr "미리보기 이미지 파일"
+
+msgctxt "wizard.part.calloutBody"
+msgid "Switch to Part on the video card to pick a start and end, or a chapter, and download only that stretch."
+msgstr "동영상 카드에서 ‘일부’로 바꾸면 시작과 끝 또는 챕터를 골라 그 구간만 다운로드할 수 있습니다."
+
+msgctxt "wizard.part.calloutTitle"
+msgid "Download just part of a video"
+msgstr "동영상의 일부만 다운로드"
+
+msgctxt "wizard.part.chapters"
+msgid "Chapters"
+msgstr "챕터"
+
+msgctxt "wizard.part.chapterUntitled"
+msgid "Chapter {{number}}"
+msgstr "챕터 {{number}}"
+
+msgctxt "wizard.part.connectionsNote"
+msgid "A part downloads through ffmpeg, so your download connections and pacing settings don't apply to it."
+msgstr "일부 다운로드는 ffmpeg를 통해 진행되므로 다운로드 연결 및 속도 조절 설정이 적용되지 않습니다."
+
+msgctxt "wizard.part.downloadBlocked"
+msgid "Fix the start and end of the part first."
+msgstr "먼저 일부의 시작과 종료를 수정하세요."
+
+msgctxt "wizard.part.end"
+msgid "End"
+msgstr "종료"
+
+msgctxt "wizard.part.error.endBeyondDuration"
+msgid "The video ends at {{duration}}."
+msgstr "동영상은 {{duration}}에 끝납니다."
+
+msgctxt "wizard.part.error.endInvalid"
+msgid "Enter the end as h:mm:ss, m:ss or seconds."
+msgstr "종료 시간을 h:mm:ss, m:ss 또는 초로 입력하세요."
+
+msgctxt "wizard.part.error.startInvalid"
+msgid "Enter the start as h:mm:ss, m:ss or seconds."
+msgstr "시작 시간을 h:mm:ss, m:ss 또는 초로 입력하세요."
+
+msgctxt "wizard.part.error.startNotBeforeEnd"
+msgid "The start must come before the end."
+msgstr "시작은 종료보다 앞이어야 합니다."
+
+msgctxt "wizard.part.exactCut.hint"
+msgid "Off: each cut lands on the nearest keyframe, which can be a few seconds from the time you typed."
+msgstr "꺼짐: 각 자르기는 가장 가까운 키프레임에서 이루어지므로 입력한 시간과 몇 초 차이가 날 수 있습니다."
+
+msgctxt "wizard.part.exactCut.label"
+msgid "Exact cut (re-encodes, slower)"
+msgstr "정확한 자르기(재인코딩, 느림)"
+
+msgctxt "wizard.part.length"
+msgid "{{length}} of {{duration}}"
+msgstr "{{duration}} 중 {{length}}"
+
+msgctxt "wizard.part.part"
+msgid "Part"
+msgstr "일부"
+
+msgctxt "wizard.part.rangeLabel"
+msgid "Part of the video"
+msgstr "동영상의 일부"
+
+msgctxt "wizard.part.start"
+msgid "Start"
+msgstr "시작"
+
+msgctxt "wizard.part.subtitlesFullLength"
+msgid "whole video"
+msgstr "전체 동영상"
+
+msgctxt "wizard.part.summary"
+msgid "Part {{start}}–{{end}}"
+msgstr "일부 {{start}}–{{end}}"
+
+msgctxt "wizard.part.switchLabel"
+msgid "How much of the video"
+msgstr "동영상 범위"
+
+msgctxt "wizard.part.timeHint"
+msgid "h:mm:ss, m:ss or seconds"
+msgstr "h:mm:ss, m:ss 또는 초"
+
+msgctxt "wizard.part.totalEstimate"
+msgid "Part, estimated"
+msgstr "일부, 예상"
+
+msgctxt "wizard.part.unavailableDuration"
+msgid "This video doesn't report its length, so it can only be downloaded whole."
+msgstr "이 동영상은 길이 정보를 제공하지 않아 전체만 다운로드할 수 있습니다."
+
+msgctxt "wizard.part.unavailableSubtitles"
+msgid "Subtitles always cover the whole video."
+msgstr "자막은 항상 전체 동영상에 적용됩니다."
+
+msgctxt "wizard.part.urlStart"
+msgid "Your link starts at {{time}}"
+msgstr "링크는 {{time}}에서 시작합니다"
+
+msgctxt "wizard.part.useUrlStart"
+msgid "Use as start"
+msgstr "시작 시간으로 사용"
+
+msgctxt "wizard.part.whole"
+msgid "Whole video"
+msgstr "전체 동영상"
+
+msgctxt "wizard.part.wholeTrack"
+msgid "Whole track"
+msgstr "전체 트랙"
+
+msgctxt "wizard.playlist.allRemovedDescription"
+msgid "Restore them to continue."
+msgstr "계속하려면 복원하세요."
+
+msgctxt "wizard.playlist.allRemovedTitle"
+msgid "Every item was removed"
+msgstr "모든 항목이 제거되었습니다"
+
+msgctxt "wizard.playlist.alreadyDownloaded"
+msgid "Already downloaded"
+msgstr "이미 다운로드됨"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedDesc_other"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "더 많은 동영상이 있습니다. 개수를 직접 고르려면 링크를 하나씩 붙여넣으세요."
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.bulkCappedTitle_other"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "목록 {{count}}개가 각각 동영상 {{limit}}개에서 잘립니다"
+
+msgctxt "wizard.playlist.bulkHeading"
+msgid "Bulk URLs"
+msgstr "URL 일괄 추가"
+
+msgctxt "wizard.playlist.bulkMetadataOptional"
+msgid "No need to wait — files queued now still get their real names when they download."
+msgstr "기다릴 필요가 없습니다. 지금 대기열에 추가한 파일도 다운로드할 때 실제 이름을 받습니다."
+
+msgctxt "wizard.playlist.bulkMetadataResolving"
+msgid "Fetching video details… {{done}}/{{total}}"
+msgstr "동영상 세부 정보 가져오는 중… {{done}}/{{total}}"
+
+msgctxt "wizard.playlist.bulkRowFailed"
+msgid "Details unavailable"
+msgstr "세부 정보 없음"
+
+msgctxt "wizard.playlist.bulkRowResolving"
+msgid "Fetching details"
+msgstr "세부 정보 가져오는 중"
+
+msgctxt "wizard.playlist.bulkRowWaiting"
+msgid "Waiting"
+msgstr "대기 중"
+
+msgctxt "wizard.playlist.durationUnknown"
+msgid "live"
+msgstr "라이브"
+
+msgctxt "wizard.playlist.heading"
+msgid "Playlist items"
+msgstr "재생목록 항목"
+
+msgctxt "wizard.playlist.headingGeneric"
+msgid "Videos to download"
+msgstr "다운로드할 동영상"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCount_other"
+msgid "{{count}} videos"
+msgstr "동영상 {{count}}개"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountAudio_other"
+msgid "{{count}} tracks"
+msgstr "트랙 {{count}}개"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.itemCountBulk_other"
+msgid "{{count}} URLs"
+msgstr "URL {{count}}개"
+
+msgctxt "wizard.playlist.loadingItems"
+msgid "Fetching playlist…"
+msgstr "재생목록 가져오는 중…"
+
+msgctxt "wizard.playlist.loadingItemsGeneric"
+msgid "Fetching videos…"
+msgstr "동영상 가져오는 중…"
+
+msgctxt "wizard.playlist.loadingLimitHint"
+msgid "Limited to first {{count}} items"
+msgstr "처음 {{count}}개 항목으로 제한됨"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.loadingPagesFound_other"
+msgid "{{count}} pages found"
+msgstr "{{count}}개 페이지 발견"
+
+msgctxt "wizard.playlist.loadingPhaseItems"
+msgid "Collecting videos"
+msgstr "동영상 수집 중"
+
+msgctxt "wizard.playlist.loadingPhasePages"
+msgid "Scanning channel pages"
+msgstr "채널 페이지 검색 중"
+
+msgctxt "wizard.playlist.multiProfileEntry"
+msgid "Assign profiles per item"
+msgstr "항목별 프로필 지정"
+
+msgctxt "wizard.playlist.multiProfileEntryTooltip"
+msgid "Skips Quality, SponsorBlock, Output, and Save — assign a download profile per item instead"
+msgstr "화질, SponsorBlock, 출력 및 저장 단계를 건너뛰고 각 항목에 다운로드 프로필을 지정합니다"
+
+msgctxt "wizard.playlist.nestedPlaylistBadge"
+msgid "Playlist"
+msgstr "재생목록"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.nestedPlaylistHint_other"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "이 중 {{count}}개는 동영상이 아닌 재생목록입니다. 다운로드하려면 링크를 하나씩 붙여넣으세요."
+
+msgctxt "wizard.playlist.noSelection"
+msgid "Select at least one video to continue"
+msgstr "계속하려면 동영상을 하나 이상 선택하세요"
+
+msgctxt "wizard.playlist.probeLimitAlertDesc"
+msgid "Showing first {{count}} items. Increase the load limit to see more."
+msgstr "처음 {{count}}개 항목을 표시합니다. 더 보려면 불러오기 제한을 늘리세요."
+
+msgctxt "wizard.playlist.probeLimitAlertTitle"
+msgid "Playlist scan is capped"
+msgstr "재생목록 분석 제한됨"
+
+msgctxt "wizard.playlist.probeLimitAlertTitleGeneric"
+msgid "Scan is capped"
+msgstr "분석 제한됨"
+
+msgctxt "wizard.playlist.rangeApply"
+msgid "Apply range"
+msgstr "범위 적용"
+
+msgctxt "wizard.playlist.rangeFrom"
+msgid "From"
+msgstr "시작"
+
+msgctxt "wizard.playlist.rangeTo"
+msgid "To"
+msgstr "끝"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removedCount_other"
+msgid "{{count}} removed"
+msgstr "{{count}}개 제거됨"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.removeFromListCount_other"
+msgid "Remove {{count}} from list"
+msgstr "목록에서 {{count}}개 제거"
+
+msgctxt "wizard.playlist.restore"
+msgid "Restore"
+msgstr "복원"
+
+msgctxt "wizard.playlist.selectAll"
+msgid "Select all"
+msgstr "모두 선택"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlist.selectedCount_other"
+msgid "{{count}} selected"
+msgstr "{{count}}개 선택됨"
+
+msgctxt "wizard.playlist.selectNone"
+msgid "Select none"
+msgstr "모두 선택 해제"
+
+msgctxt "wizard.playlist.sortApi"
+msgid "Playlist order"
+msgstr "재생목록 순서"
+
+msgctxt "wizard.playlist.sortFetchingDates"
+msgid "Fetching upload dates…"
+msgstr "업로드 날짜 가져오는 중…"
+
+msgctxt "wizard.playlist.sortLabel"
+msgid "Sort"
+msgstr "정렬"
+
+msgctxt "wizard.playlist.sortUploadAsc"
+msgid "Oldest first"
+msgstr "오래된 항목 먼저"
+
+msgctxt "wizard.playlist.sortUploadDesc"
+msgid "Newest first"
+msgstr "최신 항목 먼저"
+
+msgctxt "wizard.playlist.syncApply"
+msgid "Apply sync"
+msgstr "동기화 적용"
+
+msgctxt "wizard.playlist.syncChange"
+msgid "Change folder…"
+msgstr "폴더 변경…"
+
+msgctxt "wizard.playlist.syncFoundDesc"
+msgid "{{n}} of these videos are already in {{dir}}. Sync to download only the new ones?"
+msgstr "이 동영상 중 {{n}}개가 이미 {{dir}}에 있습니다. 새 항목만 다운로드하도록 동기화할까요?"
+
+msgctxt "wizard.playlist.syncFoundTitle"
+msgid "Already in folder"
+msgstr "이미 폴더에 있음"
+
+msgctxt "wizard.playlist.syncNoneDesc"
+msgid "No videos from this playlist were found in {{dir}}."
+msgstr "{{dir}}에서 이 재생목록의 동영상을 찾을 수 없습니다."
+
+msgctxt "wizard.playlist.syncNoneDescGeneric"
+msgid "No videos from this source were found in {{dir}}."
+msgstr "{{dir}}에서 이 소스의 동영상을 찾을 수 없습니다."
+
+msgctxt "wizard.playlist.syncNoneTitle"
+msgid "Nothing downloaded yet"
+msgstr "아직 다운로드 없음"
+
+msgctxt "wizard.playlist.syncScanning"
+msgid "Checking folder…"
+msgstr "폴더 확인 중…"
+
+msgctxt "wizard.playlist.thumbnailAlt"
+msgid "Video thumbnail"
+msgstr "동영상 미리보기 이미지"
+
+msgctxt "wizard.playlistPresets.heading"
+msgid "Pick quality for the batch"
+msgstr "일괄 작업의 화질 선택"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistPresets.itemCount_other"
+msgid "{{count}} items"
+msgstr "{{count}}개 항목"
+
+msgctxt "wizard.playlistPresets.subhead"
+msgid "Each video resolves the chosen tier independently — heterogeneous playlists work without surprises."
+msgstr "각 동영상이 선택한 등급을 독립적으로 결정하므로 다양한 재생목록도 예상대로 작동합니다."
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.assignTrigger_other"
+msgid "Assign to {{count}} videos"
+msgstr "동영상 {{count}}개에 지정"
+
+msgctxt "wizard.playlistProfiles.assignTriggerEmpty"
+msgid "Assign profile"
+msgstr "프로필 지정"
+
+msgctxt "wizard.playlistProfiles.columnDuration"
+msgid "Duration"
+msgstr "길이"
+
+msgctxt "wizard.playlistProfiles.columnProfile"
+msgid "Profile"
+msgstr "프로필"
+
+msgctxt "wizard.playlistProfiles.editProfile"
+msgid "Edit {{name}}"
+msgstr "{{name}} 편집"
+
+msgctxt "wizard.playlistProfiles.empty"
+msgid "No items match this filter"
+msgstr "필터와 일치하는 항목이 없습니다"
+
+msgctxt "wizard.playlistProfiles.filterChip"
+msgid "{{name}} · {{count}}"
+msgstr "{{name}} · {{count}}"
+
+msgctxt "wizard.playlistProfiles.filtersLabel"
+msgid "Profile filters"
+msgstr "프로필 필터"
+
+msgctxt "wizard.playlistProfiles.heading"
+msgid "Assign download profiles"
+msgstr "다운로드 프로필 지정"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.playlistProfiles.menuDescription_other"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "이 동영상 {{count}}개의 프로필을 선택하세요."
+
+msgctxt "wizard.playlistProfiles.selectedSummary"
+msgid "{{selected}} of {{total}} selected"
+msgstr "{{total}}개 중 {{selected}}개 선택"
+
+msgctxt "wizard.profileEditor.action.changeGlobalShort"
+msgid "Change global"
+msgstr "전역 설정 변경"
+
+msgctxt "wizard.profileEditor.action.chooseFolder"
+msgid "Choose destination folder"
+msgstr "대상 폴더 선택"
+
+msgctxt "wizard.profileEditor.action.chooseIcon"
+msgid "Choose profile icon"
+msgstr "프로필 아이콘 선택"
+
+msgctxt "wizard.profileEditor.action.removeLanguage"
+msgid "Remove {{code}}"
+msgstr "{{code}} 제거"
+
+msgctxt "wizard.profileEditor.action.reset"
+msgid "Reset profile"
+msgstr "프로필 재설정"
+
+msgctxt "wizard.profileEditor.action.resetDisabledHint"
+msgid "This profile already uses built-in settings"
+msgstr "이 프로필은 이미 기본 제공 설정을 사용합니다"
+
+msgctxt "wizard.profileEditor.action.resetHint"
+msgid "Restore the built-in profile settings"
+msgstr "기본 제공 프로필 설정 복원"
+
+msgctxt "wizard.profileEditor.action.save"
+msgid "Save profile"
+msgstr "프로필 저장"
+
+msgctxt "wizard.profileEditor.action.setOverride"
+msgid "Set profile override"
+msgstr "프로필 재정의 설정"
+
+msgctxt "wizard.profileEditor.action.setOverrideShort"
+msgid "Set override"
+msgstr "재정의 설정"
+
+msgctxt "wizard.profileEditor.action.useGlobalDefault"
+msgid "Use global default"
+msgstr "전역 기본값 사용"
+
+msgctxt "wizard.profileEditor.action.useLanguageCode"
+msgid "Use language code “{{code}}”"
+msgstr "언어 코드 “{{code}}” 사용"
+
+msgctxt "wizard.profileEditor.advanced"
+msgid "Advanced"
+msgstr "고급"
+
+msgctxt "wizard.profileEditor.appSetting"
+msgid "Use app setting ({{value}})"
+msgstr "앱 설정 사용 ({{value}})"
+
+msgctxt "wizard.profileEditor.audioFormat.best"
+msgid "Best"
+msgstr "최상"
+
+msgctxt "wizard.profileEditor.audioFormat.wav"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "wizard.profileEditor.audioQuality.128"
+msgid "Up to 128K"
+msgstr "최대 128K"
+
+msgctxt "wizard.profileEditor.audioQuality.192"
+msgid "Up to 192K"
+msgstr "최대 192K"
+
+msgctxt "wizard.profileEditor.audioQuality.320"
+msgid "Up to 320K"
+msgstr "최대 320K"
+
+msgctxt "wizard.profileEditor.audioQuality.best"
+msgid "Best quality"
+msgstr "최고 음질"
+
+msgctxt "wizard.profileEditor.defaultName"
+msgid "New profile"
+msgstr "새 프로필"
+
+msgctxt "wizard.profileEditor.destination.defaultFolder"
+msgid "Default downloads folder"
+msgstr "기본 다운로드 폴더"
+
+msgctxt "wizard.profileEditor.destination.defaultFolderWithSubfolder"
+msgid "Default downloads folder / {{subfolder}}"
+msgstr "기본 다운로드 폴더 / {{subfolder}}"
+
+msgctxt "wizard.profileEditor.destination.global"
+msgid "Global destination"
+msgstr "전역 대상"
+
+msgctxt "wizard.profileEditor.destination.globalActive"
+msgid "Active"
+msgstr "사용 중"
+
+msgctxt "wizard.profileEditor.destination.globalInherited"
+msgid "Inherited"
+msgstr "상속됨"
+
+msgctxt "wizard.profileEditor.destination.override"
+msgid "Profile override"
+msgstr "프로필 재정의"
+
+msgctxt "wizard.profileEditor.destination.overrideChoosing"
+msgid "Choose folder"
+msgstr "폴더 선택"
+
+msgctxt "wizard.profileEditor.destination.overrideNone"
+msgid "No override set"
+msgstr "재정의 없음"
+
+msgctxt "wizard.profileEditor.destination.overrideNoneNote"
+msgid "No override set. This profile uses the global destination above."
+msgstr "설정된 재정의가 없습니다. 이 프로필은 위의 전역 대상을 사용합니다."
+
+msgctxt "wizard.profileEditor.destination.overrideSet"
+msgid "Overrides global"
+msgstr "전역 설정 재정의"
+
+msgctxt "wizard.profileEditor.destination.overrideSetNote"
+msgid "This profile saves to its own root before the subfolder is added."
+msgstr "이 프로필은 하위 폴더가 추가되기 전에 자체 루트 폴더에 저장합니다."
+
+msgctxt "wizard.profileEditor.destination.resolved"
+msgid "Resolved destination"
+msgstr "확정된 대상"
+
+msgctxt "wizard.profileEditor.dialogDescription"
+msgid "One reusable setup for Quick Download, Bulk URLs, and playlists."
+msgstr "빠른 다운로드, URL 일괄 추가 및 재생목록에 재사용할 수 있는 설정입니다."
+
+msgctxt "wizard.profileEditor.dialogTitle"
+msgid "Download Profile"
+msgstr "다운로드 프로필"
+
+msgctxt "wizard.profileEditor.error.changeGlobalDestination"
+msgid "Could not change global destination."
+msgstr "전역 대상을 변경할 수 없습니다."
+
+msgctxt "wizard.profileEditor.error.folderPicker"
+msgid "Could not open folder picker. Enter a path manually."
+msgstr "폴더 선택기를 열 수 없습니다. 경로를 직접 입력하세요."
+
+msgctxt "wizard.profileEditor.error.reset"
+msgid "Could not reset profile settings."
+msgstr "프로필 설정을 재설정할 수 없습니다."
+
+msgctxt "wizard.profileEditor.error.save"
+msgid "Could not save profile settings."
+msgstr "프로필 설정을 저장할 수 없습니다."
+
+msgctxt "wizard.profileEditor.field.delivery"
+msgid "Delivery"
+msgstr "전달 방식"
+
+msgctxt "wizard.profileEditor.field.fileType"
+msgid "File type"
+msgstr "파일 형식"
+
+msgctxt "wizard.profileEditor.field.goal"
+msgid "Optimize for"
+msgstr "최적화 대상"
+
+msgctxt "wizard.profileEditor.field.icon"
+msgid "Profile icon"
+msgstr "프로필 아이콘"
+
+msgctxt "wizard.profileEditor.field.languages"
+msgid "Languages"
+msgstr "언어"
+
+msgctxt "wizard.profileEditor.field.name"
+msgid "Profile name"
+msgstr "프로필 이름"
+
+msgctxt "wizard.profileEditor.field.nameAndIcon"
+msgid "Profile name and icon"
+msgstr "프로필 이름 및 아이콘"
+
+msgctxt "wizard.profileEditor.field.nativeAudio"
+msgid "Native audio"
+msgstr "원본 오디오"
+
+msgctxt "wizard.profileEditor.field.overridePath"
+msgid "Profile override path"
+msgstr "프로필 재정의 경로"
+
+msgctxt "wizard.profileEditor.field.quality"
+msgid "Quality"
+msgstr "화질"
+
+msgctxt "wizard.profileEditor.field.resolution"
+msgid "Resolution"
+msgstr "해상도"
+
+msgctxt "wizard.profileEditor.field.source"
+msgid "Source"
+msgstr "소스"
+
+msgctxt "wizard.profileEditor.field.subfolderName"
+msgid "Subfolder name"
+msgstr "하위 폴더 이름"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloads"
+msgid "Subtitle downloads"
+msgstr "자막 다운로드"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloadsDescription"
+msgid "Profiles request language codes; availability is resolved for each URL."
+msgstr "프로필은 언어 코드를 요청하며, 사용 가능 여부는 URL마다 확인됩니다."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.description"
+msgid "Sharpest at a given size. Older TVs, QuickTime and some editors can't play it."
+msgstr "같은 크기에서 가장 선명합니다. 오래된 TV, QuickTime, 일부 편집기에서는 재생되지 않습니다."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.name"
+msgid "Best picture"
+msgstr "최고 화질"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.tag"
+msgid "AV1 · VP9"
+msgstr "AV1 · VP9"
+
+msgctxt "wizard.profileEditor.goal.smartTv.description"
+msgid "Plays on TVs, phones, WhatsApp, QuickTime and video editors. YouTube offers H.264 only up to 1080p."
+msgstr "TV, 휴대폰, WhatsApp, QuickTime, 영상 편집기에서 재생됩니다. YouTube는 H.264를 1080p까지만 제공합니다."
+
+msgctxt "wizard.profileEditor.goal.smartTv.name"
+msgid "Smart TV"
+msgstr "스마트 TV"
+
+msgctxt "wizard.profileEditor.goal.smartTv.tag"
+msgid "MP4 · H.264"
+msgstr "MP4 · H.264"
+
+msgctxt "wizard.profileEditor.icon.archive"
+msgid "Archive"
+msgstr "보관"
+
+msgctxt "wizard.profileEditor.icon.audio"
+msgid "Audio"
+msgstr "오디오"
+
+msgctxt "wizard.profileEditor.icon.captions"
+msgid "Captions"
+msgstr "캡션"
+
+msgctxt "wizard.profileEditor.icon.classes"
+msgid "Classes"
+msgstr "강의"
+
+msgctxt "wizard.profileEditor.icon.clip"
+msgid "Clip"
+msgstr "클립"
+
+msgctxt "wizard.profileEditor.icon.controls"
+msgid "Controls"
+msgstr "컨트롤"
+
+msgctxt "wizard.profileEditor.icon.download"
+msgid "Download"
+msgstr "다운로드"
+
+msgctxt "wizard.profileEditor.icon.music"
+msgid "Music"
+msgstr "음악"
+
+msgctxt "wizard.profileEditor.icon.podcast"
+msgid "Podcast"
+msgstr "팟캐스트"
+
+msgctxt "wizard.profileEditor.icon.video"
+msgid "Video"
+msgstr "동영상"
+
+msgctxt "wizard.profileEditor.mediaMode.audioOnly.description"
+msgid "Music or podcasts"
+msgstr "음악 또는 팟캐스트"
+
+msgctxt "wizard.profileEditor.mediaMode.subtitlesOnly.description"
+msgid "Caption files only"
+msgstr "자막 파일만"
+
+msgctxt "wizard.profileEditor.mediaMode.videoAudio.description"
+msgid "Normal video files"
+msgstr "일반 동영상 파일"
+
+msgctxt "wizard.profileEditor.mediaMode.videoOnly.description"
+msgid "Silent video only"
+msgstr "오디오 없는 동영상만"
+
+msgctxt "wizard.profileEditor.note.autoCaptionsSrt"
+msgid "Auto-captions will be saved as SRT instead of ASS."
+msgstr "자동 생성 자막은 ASS 대신 SRT로 저장됩니다."
+
+msgctxt "wizard.profileEditor.note.noLanguageMatches"
+msgid "No matching languages"
+msgstr "일치하는 언어 없음"
+
+msgctxt "wizard.profileEditor.note.noSubtitles"
+msgid "No subtitle files or embedded subtitle tracks will be requested for this profile."
+msgstr "이 프로필에서는 자막 파일이나 내장 자막 트랙을 요청하지 않습니다."
+
+msgctxt "wizard.profileEditor.note.searchLanguages"
+msgid "Search by language name or code"
+msgstr "언어 이름 또는 코드로 검색"
+
+msgctxt "wizard.profileEditor.note.skippedForOutputType"
+msgid "Skipped for this output type."
+msgstr "이 출력 유형에서는 건너뜁니다."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequired"
+msgid "Choose at least one language."
+msgstr "언어를 하나 이상 선택하세요."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequiredOrOff"
+msgid "Choose at least one language, or turn subtitle downloads off."
+msgstr "언어를 하나 이상 선택하거나 자막 다운로드를 끄세요."
+
+msgctxt "wizard.profileEditor.note.subtitlesOnly"
+msgid "This profile queues subtitle files only. Video, audio, SponsorBlock, and media conversion are skipped."
+msgstr "이 프로필은 자막 파일만 대기열에 추가합니다. 동영상, 오디오, SponsorBlock 및 미디어 변환은 건너뜁니다."
+
+msgctxt "wizard.profileEditor.panel.advanced.description"
+msgid "Profiles inherit the global destination unless you set a profile override."
+msgstr "프로필 재정의를 설정하지 않으면 전역 대상을 사용합니다."
+
+msgctxt "wizard.profileEditor.panel.advanced.title"
+msgid "Advanced options"
+msgstr "고급 옵션"
+
+msgctxt "wizard.profileEditor.panel.downloadType.description"
+msgid "Choose the primary way you want to download."
+msgstr "주로 사용할 다운로드 방식을 선택하세요."
+
+msgctxt "wizard.profileEditor.panel.downloadType.title"
+msgid "Download type"
+msgstr "다운로드 유형"
+
+msgctxt "wizard.profileEditor.panel.identity.description"
+msgid "Name and icon shown in Quick Download, Bulk URLs, and profile lists."
+msgstr "빠른 다운로드, URL 일괄 추가 및 프로필 목록에 표시되는 이름과 아이콘입니다."
+
+msgctxt "wizard.profileEditor.panel.identity.title"
+msgid "Profile identity"
+msgstr "프로필 식별 정보"
+
+#. Plural form "other" for ko: used for counts like 0, 1, 2, 3, 4, 5.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_other"
+msgid "{{count}} enabled"
+msgstr "{{count}}개 사용"
+
+msgctxt "wizard.profileEditor.panel.output.title"
+msgid "Output options"
+msgstr "출력 옵션"
+
+msgctxt "wizard.profileEditor.panel.sponsorBlock.title"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.profileEditor.placeholder.folder"
+msgid "Choose a folder for this profile"
+msgstr "이 프로필의 폴더 선택"
+
+msgctxt "wizard.profileEditor.skipped"
+msgid "Skipped"
+msgstr "건너뜀"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "스폰서 구간을 챕터로 표시합니다(비파괴)."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "SponsorBlock 없음 — 동영상이 업로드된 그대로 재생됩니다."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "FFmpeg로 동영상에서 스폰서 구간을 잘라냅니다."
+
+msgctxt "wizard.profileEditor.subtitleFormat.ass"
+msgid "ASS"
+msgstr "ASS"
+
+msgctxt "wizard.profileEditor.subtitleFormat.srt"
+msgid "SRT"
+msgstr "SRT"
+
+msgctxt "wizard.profileEditor.subtitleFormat.vtt"
+msgid "VTT"
+msgstr "VTT"
+
+msgctxt "wizard.profileEditor.subtitleSource.autoOnly"
+msgid "Auto-generated only"
+msgstr "자동 생성만"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualAndAuto"
+msgid "Manual and auto"
+msgstr "수동 및 자동"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualFirst"
+msgid "Manual first, then auto"
+msgstr "수동 우선, 이후 자동"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualOnly"
+msgid "Manual only"
+msgstr "수동만"
+
+msgctxt "wizard.profileSwitchRow.helpAria"
+msgid "{{label}} help"
+msgstr "{{label}} 도움말"
+
+msgctxt "wizard.review.areas.extras"
+msgid "extras"
+msgstr "추가 항목"
+
+msgctxt "wizard.review.areas.fileName"
+msgid "file name"
+msgstr "파일 이름"
+
+msgctxt "wizard.review.areas.format"
+msgid "format"
+msgstr "형식"
+
+msgctxt "wizard.review.areas.saveTo"
+msgid "folder"
+msgstr "폴더"
+
+msgctxt "wizard.review.areas.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.areas.subtitles"
+msgid "subtitles"
+msgstr "자막"
+
+msgctxt "wizard.review.callout.body"
+msgid "Subtitles, SponsorBlock, extras like the thumbnail, folder and file name used to be separate steps. Click a row to change it."
+msgstr "자막, SponsorBlock, 미리보기 이미지 같은 추가 항목, 폴더, 파일 이름은 원래 별도 단계였습니다. 행을 클릭하면 변경할 수 있습니다."
+
+msgctxt "wizard.review.callout.title"
+msgid "All the other settings are on this page now"
+msgstr "다른 모든 설정이 이제 이 페이지에 있습니다"
+
+msgctxt "wizard.review.changed"
+msgid "Changed from {{profile}}: {{areas}}. Applies to this download only."
+msgstr "{{profile}}에서 변경됨: {{areas}}. 이 다운로드에만 적용됩니다."
+
+msgctxt "wizard.review.changedFrom"
+msgid "Changed from {{profile}}:"
+msgstr "{{profile}}에서 변경됨:"
+
+msgctxt "wizard.review.changeFormat"
+msgid "Change format"
+msgstr "형식 변경"
+
+msgctxt "wizard.review.nextTime.action"
+msgid "Save as profile"
+msgstr "프로필로 저장"
+
+msgctxt "wizard.review.nextTime.defaultName"
+msgid "{{profile}} (edited)"
+msgstr "{{profile}}(수정됨)"
+
+msgctxt "wizard.review.nextTime.title"
+msgid "This download used edited settings. Use them next time?"
+msgstr "이 다운로드는 수정한 설정을 사용했습니다. 다음에도 사용할까요?"
+
+msgctxt "wizard.review.reset"
+msgid "Undo changes, back to “{{profile}}”"
+msgstr "변경 취소, “{{profile}}”(으)로 되돌리기"
+
+msgctxt "wizard.review.rows.extras"
+msgid "Extras"
+msgstr "추가 항목"
+
+msgctxt "wizard.review.rows.fileName"
+msgid "File name"
+msgstr "파일 이름"
+
+msgctxt "wizard.review.rows.saveTo"
+msgid "Save to"
+msgstr "저장 위치"
+
+msgctxt "wizard.review.rows.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.rows.subtitles"
+msgid "Subtitles"
+msgstr "자막"
+
+msgctxt "wizard.review.rowsHeading"
+msgid "Everything else"
+msgstr "그 밖의 항목"
+
+msgctxt "wizard.review.save.action"
+msgid "Save profile"
+msgstr "프로필 저장"
+
+msgctxt "wizard.review.save.description"
+msgid "Keeps these settings as a profile you can pick next time. Your Quick Download profile stays the same."
+msgstr "이 설정을 다음에 선택할 수 있는 프로필로 저장합니다. 빠른 다운로드 프로필은 그대로 유지됩니다."
+
+msgctxt "wizard.review.save.failed"
+msgid "Couldn't save the profile."
+msgstr "프로필을 저장하지 못했습니다."
+
+msgctxt "wizard.review.save.nameLabel"
+msgid "Profile name"
+msgstr "프로필 이름"
+
+msgctxt "wizard.review.save.saved"
+msgid "Saved as profile “{{name}}”"
+msgstr "프로필 “{{name}}”(으)로 저장됨"
+
+msgctxt "wizard.review.save.title"
+msgid "Save as profile"
+msgstr "프로필로 저장"
+
+msgctxt "wizard.review.saveAsProfile"
+msgid "Save as a new profile"
+msgstr "새 프로필로 저장"
+
+msgctxt "wizard.review.update.action"
+msgid "Update profile"
+msgstr "프로필 업데이트"
+
+msgctxt "wizard.review.update.builtinNote"
+msgid "This is a built-in profile. You can restore its original settings in the Profiles tab."
+msgstr "기본 제공 프로필입니다. 프로필 탭에서 원래 설정을 복원할 수 있습니다."
+
+msgctxt "wizard.review.update.description"
+msgid "From now on, every download with this profile uses the new settings."
+msgstr "이제부터 이 프로필을 사용하는 모든 다운로드에 새 설정이 적용됩니다."
+
+msgctxt "wizard.review.update.rows.format"
+msgid "Format"
+msgstr "형식"
+
+msgctxt "wizard.review.update.title"
+msgid "Update “{{profile}}”?"
+msgstr "“{{profile}}”을(를) 업데이트할까요?"
+
+msgctxt "wizard.review.update.updated"
+msgid "Updated profile “{{name}}”"
+msgstr "프로필 “{{name}}” 업데이트됨"
+
+msgctxt "wizard.review.updateProfile"
+msgid "Update “{{profile}}” with these changes"
+msgstr "이 변경 사항으로 “{{profile}}” 업데이트"
+
+msgctxt "wizard.review.value.extrasNone"
+msgid "None"
+msgstr "없음"
+
+msgctxt "wizard.review.value.sponsorBlockOff"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.review.value.subtitlesOff"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.sponsorblock.cat.filler"
+msgid "Filler"
+msgstr "필러"
+
+msgctxt "wizard.sponsorblock.cat.intro"
+msgid "Intro"
+msgstr "인트로"
+
+msgctxt "wizard.sponsorblock.cat.music_offtopic"
+msgid "Music off-topic"
+msgstr "주제와 무관한 음악"
+
+msgctxt "wizard.sponsorblock.cat.outro"
+msgid "Outro"
+msgstr "아웃트로"
+
+msgctxt "wizard.sponsorblock.cat.preview"
+msgid "Preview"
+msgstr "미리보기"
+
+msgctxt "wizard.sponsorblock.cat.selfpromo"
+msgid "Self-promo"
+msgstr "자기 홍보"
+
+msgctxt "wizard.sponsorblock.cat.sponsor"
+msgid "Sponsor"
+msgstr "스폰서"
+
+msgctxt "wizard.sponsorblock.categoriesHeading"
+msgid "Categories"
+msgstr "카테고리"
+
+msgctxt "wizard.sponsorblock.mode.mark"
+msgid "Mark as chapters"
+msgstr "챕터로 표시"
+
+msgctxt "wizard.sponsorblock.mode.off"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.sponsorblock.mode.remove"
+msgid "Remove segments"
+msgstr "구간 제거"
+
+msgctxt "wizard.sponsorblock.modeHeading"
+msgid "Sponsor filtering"
+msgstr "스폰서 필터링"
+
+msgctxt "wizard.sponsorblock.modeHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "스폰서 구간을 챕터로 표시합니다(비파괴)."
+
+msgctxt "wizard.sponsorblock.modeHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "SponsorBlock 없음 — 동영상이 업로드된 그대로 재생됩니다."
+
+msgctxt "wizard.sponsorblock.modeHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "FFmpeg로 동영상에서 스폰서 구간을 잘라냅니다."
+
+msgctxt "wizard.steps.confirm"
+msgid "Confirm"
+msgstr "확인"
+
+msgctxt "wizard.steps.folder"
+msgid "Save"
+msgstr "저장"
+
+msgctxt "wizard.steps.formats"
+msgid "Format"
+msgstr "형식"
+
+msgctxt "wizard.steps.output"
+msgid "Output"
+msgstr "출력"
+
+msgctxt "wizard.steps.playlistItems"
+msgid "Playlist"
+msgstr "재생목록"
+
+msgctxt "wizard.steps.playlistItemsGeneric"
+msgid "Videos"
+msgstr "동영상"
+
+msgctxt "wizard.steps.playlistPresets"
+msgid "Quality"
+msgstr "화질"
+
+msgctxt "wizard.steps.playlistProfiles"
+msgid "Profiles"
+msgstr "프로필"
+
+msgctxt "wizard.steps.review"
+msgid "Review"
+msgstr "검토"
+
+msgctxt "wizard.steps.sponsorblock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.steps.subtitles"
+msgid "Subtitles"
+msgstr "자막"
+
+msgctxt "wizard.steps.url"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "wizard.subtitles.autoAssNote"
+msgid "Auto-captions will be saved as SRT instead of ASS — for YouTube videos they're cleaned of rolling-cue duplication, which our ASS converter can't replicate yet."
+msgstr "자동 생성 자막은 ASS 대신 SRT로 저장됩니다. YouTube 동영상에서는 롤링 큐 중복을 정리하며, 이 처리는 아직 ASS 변환기에서 재현할 수 없습니다."
+
+msgctxt "wizard.subtitles.autoBadge"
+msgid "Auto"
+msgstr "자동"
+
+msgctxt "wizard.subtitles.clearAll"
+msgid "Clear all"
+msgstr "모두 지우기"
+
+msgctxt "wizard.subtitles.embedNote"
+msgid "Embed mode saves output as .mkv so subtitle tracks embed reliably."
+msgstr "포함 모드는 자막 트랙을 안정적으로 포함하기 위해 출력을 .mkv로 저장합니다."
+
+msgctxt "wizard.subtitles.format.heading"
+msgid "Format"
+msgstr "형식"
+
+msgctxt "wizard.subtitles.noLanguages"
+msgid "No subtitles available for this video"
+msgstr "이 동영상에 사용 가능한 자막이 없습니다"
+
+msgctxt "wizard.subtitles.noMatches"
+msgid "No languages match"
+msgstr "일치하는 언어 없음"
+
+msgctxt "wizard.subtitles.noSelected"
+msgid "No subtitles selected"
+msgstr "선택한 자막 없음"
+
+msgctxt "wizard.subtitles.removeLanguage"
+msgid "Remove {{name}}"
+msgstr "{{name}} 제거"
+
+msgctxt "wizard.subtitles.saveMode.embed"
+msgid "Embed into video"
+msgstr "동영상에 포함"
+
+msgctxt "wizard.subtitles.saveMode.heading"
+msgid "Save as"
+msgstr "저장 형식"
+
+msgctxt "wizard.subtitles.saveMode.sidecar"
+msgid "Next to video"
+msgstr "동영상 옆"
+
+msgctxt "wizard.subtitles.saveMode.sidecarNoVideo"
+msgid "In the download folder"
+msgstr "다운로드 폴더에"
+
+msgctxt "wizard.subtitles.saveMode.subfolder"
+msgid "subtitles/ subfolder"
+msgstr "subtitles/ 하위 폴더"
+
+msgctxt "wizard.subtitles.searchPlaceholder"
+msgid "Search languages…"
+msgstr "언어 검색…"
+
+msgctxt "wizard.subtitles.sectionAuto"
+msgid "Auto-generated"
+msgstr "자동 생성"
+
+msgctxt "wizard.subtitles.sectionManual"
+msgid "Manual"
+msgstr "수동"
+
+msgctxt "wizard.tabsNavAria"
+msgid "Download profile navigation"
+msgstr "다운로드 프로필 탐색"
+
+msgctxt "wizard.url.advanced"
+msgid "Advanced"
+msgstr "고급"
+
+msgctxt "wizard.url.autoRemoveCompleted.description"
+msgid "Takes a download off the Downloads list a few seconds after it finishes. The files stay in your folder; failed and cancelled downloads stay in the list."
+msgstr "다운로드가 끝나고 몇 초 뒤에 다운로드 목록에서 제거합니다. 파일은 폴더에 그대로 남으며, 실패하거나 취소된 다운로드는 목록에 남습니다."
+
+msgctxt "wizard.url.autoRemoveCompleted.label"
+msgid "Remove finished downloads"
+msgstr "완료된 다운로드 자동 제거"
+
+msgctxt "wizard.url.autoRetry.description"
+msgid "Automatically tries again after a network or server hiccup, waiting longer between each attempt. Downloads blocked by the site are never retried automatically."
+msgstr "네트워크나 서버 문제가 발생하면 재시도 간격을 늘려 자동으로 다시 시도합니다. 사이트에서 차단한 다운로드는 자동으로 재시도하지 않습니다."
+
+msgctxt "wizard.url.autoRetry.label"
+msgid "Retry failed downloads"
+msgstr "실패한 다운로드 재시도"
+
+msgctxt "wizard.url.autoRetry.unit"
+msgid "times"
+msgstr "회"
+
+msgctxt "wizard.url.bulkButton"
+msgid "Bulk URLs"
+msgstr "URL 일괄 추가"
+
+msgctxt "wizard.url.bulkTooltip"
+msgid "Add and queue multiple URLs."
+msgstr "여러 URL을 추가하고 대기열에 넣습니다."
+
+msgctxt "wizard.url.clearAria"
+msgid "Clear URL"
+msgstr "URL 지우기"
+
+msgctxt "wizard.url.clipboard.autofilledLink"
+msgid "Link added from clipboard"
+msgstr "클립보드의 링크가 추가됨"
+
+msgctxt "wizard.url.clipboard.bulkHint"
+msgid "Multiple links copied — use Bulk URLs to add them"
+msgstr "여러 링크가 복사되었습니다. URL 일괄 추가를 사용하세요"
+
+msgctxt "wizard.url.clipboard.dialog.cancelButton"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "wizard.url.clipboard.noLink"
+msgid "No link in the clipboard"
+msgstr "클립보드에 링크가 없습니다"
+
+msgctxt "wizard.url.clipboard.readFailed"
+msgid "Couldn't read the clipboard — paste the link into the field instead"
+msgstr "클립보드를 읽지 못했습니다. 대신 입력란에 링크를 붙여 넣으세요"
+
+msgctxt "wizard.url.clipboard.replacedLink"
+msgid "Replaced with copied link"
+msgstr "복사한 링크로 바뀜"
+
+msgctxt "wizard.url.clipboard.toggle"
+msgid "Watch clipboard"
+msgstr "클립보드 감시"
+
+msgctxt "wizard.url.clipboard.toggleDescription"
+msgid "Auto-fill the URL field when you copy a video link."
+msgstr "동영상 링크를 복사하면 URL 필드를 자동으로 채웁니다."
+
+msgctxt "wizard.url.clipboard.undo"
+msgid "Undo"
+msgstr "실행 취소"
+
+msgctxt "wizard.url.closeToTray.toggle"
+msgid "Hide to tray on close"
+msgstr "닫을 때 트레이로 숨기기"
+
+msgctxt "wizard.url.closeToTray.toggleDescription"
+msgid "Continue downloads in the background after closing the window."
+msgstr "창을 닫은 뒤에도 백그라운드에서 다운로드를 계속합니다."
+
+msgctxt "wizard.url.concurrentDownloads.description"
+msgid "How many queued items download at the same time. More at once finishes a long queue sooner, but raises the chance a site limits you."
+msgstr "대기열에서 동시에 다운로드할 항목 수입니다. 동시에 더 많이 받으면 긴 대기열이 빨리 끝나지만 사이트에서 제한할 가능성이 커집니다."
+
+msgctxt "wizard.url.concurrentDownloads.label"
+msgid "Downloads at once"
+msgstr "동시 다운로드"
+
+msgctxt "wizard.url.concurrentDownloads.unit"
+msgid "downloads"
+msgstr "다운로드"
+
+msgctxt "wizard.url.concurrentProbes.description"
+msgid "How many links Arroxy fetches details for at the same time, before they download. Fewer is gentler on sites that block busy connections. A link you open in Interactive Download always goes first."
+msgstr "다운로드 전에 Arroxy가 동시에 세부 정보를 가져오는 링크 수입니다. 적을수록 붐비는 연결을 차단하는 사이트에 부담을 덜 줍니다. 대화형 다운로드에서 연 링크는 항상 가장 먼저 처리됩니다."
+
+msgctxt "wizard.url.concurrentProbes.label"
+msgid "Links checked at once"
+msgstr "동시에 확인하는 링크"
+
+msgctxt "wizard.url.concurrentProbes.unit"
+msgid "links"
+msgstr "개"
+
+msgctxt "wizard.url.cookies.banWarning"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts whose cookies are used by download tools like Arroxy. Use a throwaway account when possible."
+msgstr "YouTube 같은 사이트는 Arroxy 같은 다운로드 도구에서 쿠키를 사용하는 계정을 표시하거나 때로는 정지할 수 있습니다. 가능하면 일회용 계정을 사용하세요."
+
+msgctxt "wizard.url.cookies.browserHelp"
+msgid "Reads cookies directly from the browser. The browser must be closed for Chromium-family browsers."
+msgstr "브라우저에서 쿠키를 직접 읽습니다. Chromium 계열 브라우저는 닫혀 있어야 합니다."
+
+msgctxt "wizard.url.cookies.browserLabel"
+msgid "Browser"
+msgstr "브라우저"
+
+msgctxt "wizard.url.cookies.browserPlaceholder"
+msgid "Pick a browser…"
+msgstr "브라우저 선택…"
+
+msgctxt "wizard.url.cookies.choose"
+msgid "Choose…"
+msgstr "선택…"
+
+msgctxt "wizard.url.cookies.clear"
+msgid "Clear"
+msgstr "지우기"
+
+msgctxt "wizard.url.cookies.enabledButNoBrowser"
+msgid "Pick a browser to use cookies"
+msgstr "쿠키를 사용할 브라우저 선택"
+
+msgctxt "wizard.url.cookies.enabledButNoFile"
+msgid "Pick a file to use cookies"
+msgstr "쿠키 파일 선택"
+
+msgctxt "wizard.url.cookies.exploreDescription"
+msgid "Uses your Explore sign-in only when a download needs it."
+msgstr "다운로드에 필요할 때만 탐색 로그인을 사용합니다."
+
+msgctxt "wizard.url.cookies.exploreDisabled"
+msgid "The Explore tab is off, so downloads don't use your Explore sign-in. Turn it on under Explore below."
+msgstr "탐색 탭이 꺼져 있어 다운로드에 탐색 로그인이 사용되지 않습니다. 아래 탐색 섹션에서 켜세요."
+
+msgctxt "wizard.url.cookies.extensionChrome"
+msgid "Get cookies.txt LOCALLY (Chrome)"
+msgstr "로컬에서 cookies.txt 받기(Chrome)"
+
+msgctxt "wizard.url.cookies.extensionFirefox"
+msgid "cookies.txt (Firefox)"
+msgstr "cookies.txt(Firefox)"
+
+msgctxt "wizard.url.cookies.fileLabel"
+msgid "Cookies file"
+msgstr "쿠키 파일"
+
+msgctxt "wizard.url.cookies.helpLink"
+msgid "How do I export cookies?"
+msgstr "쿠키를 내보내는 방법"
+
+msgctxt "wizard.url.cookies.openExplore"
+msgid "Open Explore"
+msgstr "탐색 열기"
+
+msgctxt "wizard.url.cookies.placeholder"
+msgid "No file selected"
+msgstr "선택한 파일 없음"
+
+msgctxt "wizard.url.cookies.recommended"
+msgid "Recommended"
+msgstr "추천"
+
+msgctxt "wizard.url.cookies.risk"
+msgid "Risk: a cookies.txt contains every logged-in session for that browser — keep it private."
+msgstr "위험: cookies.txt에는 해당 브라우저의 로그인된 모든 세션이 포함됩니다. 비공개로 보관하세요."
+
+msgctxt "wizard.url.cookies.sourceBrowser"
+msgid "Browser"
+msgstr "브라우저"
+
+msgctxt "wizard.url.cookies.sourceExplore"
+msgid "Explore sign-in"
+msgstr "탐색 로그인"
+
+msgctxt "wizard.url.cookies.sourceFile"
+msgid "File"
+msgstr "파일"
+
+msgctxt "wizard.url.cookies.sourceLabel"
+msgid "Cookies source"
+msgstr "쿠키 소스"
+
+msgctxt "wizard.url.cookies.sourceOff"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.url.cookies.toggleDescription"
+msgid "Helps with videos your own account can watch, like your private videos."
+msgstr "비공개 동영상처럼 내 계정으로 볼 수 있는 동영상에 도움이 됩니다."
+
+msgctxt "wizard.url.downloadConnections.description"
+msgid "Speeds up large downloads by fetching several parts of a video at once. Higher values raise the chance a site limits you."
+msgstr "동영상의 여러 부분을 동시에 받아 대용량 다운로드 속도를 높입니다. 값이 높을수록 사이트에서 제한할 가능성이 커집니다."
+
+msgctxt "wizard.url.downloadConnections.label"
+msgid "Download connections"
+msgstr "다운로드 연결"
+
+msgctxt "wizard.url.downloadConnections.unit"
+msgid "connections"
+msgstr "연결"
+
+msgctxt "wizard.url.downloadList.album"
+msgid "Download album…"
+msgstr "앨범 다운로드…"
+
+msgctxt "wizard.url.downloadList.liked"
+msgid "Download liked videos…"
+msgstr "좋아요 표시한 동영상 다운로드…"
+
+msgctxt "wizard.url.downloadList.mix"
+msgid "Download Mix…"
+msgstr "믹스 다운로드…"
+
+msgctxt "wizard.url.downloadList.playlist"
+msgid "Download playlist…"
+msgstr "재생목록 다운로드…"
+
+msgctxt "wizard.url.downloadList.uploads"
+msgid "Download uploads…"
+msgstr "업로드한 동영상 다운로드…"
+
+msgctxt "wizard.url.downloadList.watchLater"
+msgid "Download Watch later…"
+msgstr "나중에 볼 동영상 다운로드…"
+
+msgctxt "wizard.url.features.always.audioOnly"
+msgid "Audio only"
+msgstr "오디오만"
+
+msgctxt "wizard.url.features.always.subtitles"
+msgid "Subtitles"
+msgstr "자막"
+
+msgctxt "wizard.url.features.anySite.heading"
+msgid "2000+ sites"
+msgstr "2000개 이상의 사이트"
+
+msgctxt "wizard.url.features.anySite.musicPlaylist"
+msgid "Music playlists"
+msgstr "음악 재생목록"
+
+msgctxt "wizard.url.features.anySite.video"
+msgid "Videos"
+msgstr "동영상"
+
+msgctxt "wizard.url.features.anySite.videoPlaylist"
+msgid "Video playlists"
+msgstr "동영상 재생목록"
+
+msgctxt "wizard.url.features.heading"
+msgid "What Arroxy can pull"
+msgstr "Arroxy로 받을 수 있는 항목"
+
+msgctxt "wizard.url.features.youtube.channel"
+msgid "Channels"
+msgstr "채널"
+
+msgctxt "wizard.url.features.youtube.heading"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "wizard.url.features.youtube.music"
+msgid "Music"
+msgstr "음악"
+
+msgctxt "wizard.url.features.youtube.playlist"
+msgid "Playlists"
+msgstr "재생목록"
+
+msgctxt "wizard.url.features.youtube.podcast"
+msgid "Podcasts"
+msgstr "팟캐스트"
+
+msgctxt "wizard.url.features.youtube.short"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgctxt "wizard.url.features.youtube.video"
+msgid "Videos"
+msgstr "동영상"
+
+msgctxt "wizard.url.fetchFormatsTooltip"
+msgid "Step-by-step wizard. Choose format, quality, and more."
+msgstr "단계별 마법사에서 형식, 화질 등을 선택합니다."
+
+msgctxt "wizard.url.heading"
+msgid "Download from URL"
+msgstr "URL에서 다운로드"
+
+msgctxt "wizard.url.hotkey.changeShortcut"
+msgid "Change shortcut"
+msgstr "단축키 변경"
+
+msgctxt "wizard.url.hotkey.conflict"
+msgid "This shortcut is taken by another app — pick another one."
+msgstr "이 단축키는 다른 앱에서 사용 중입니다. 다른 단축키를 선택하세요."
+
+msgctxt "wizard.url.hotkey.globalLabel"
+msgid "Global shortcut"
+msgstr "전역 단축키"
+
+msgctxt "wizard.url.hotkey.recording"
+msgid "Press keys…"
+msgstr "키를 누르세요…"
+
+msgctxt "wizard.url.hotkey.reset"
+msgid "Reset to default"
+msgstr "기본값으로 재설정"
+
+msgctxt "wizard.url.hotkey.sectionDescription"
+msgid "Download whatever link you copy, from any app, without opening Arroxy."
+msgstr "Arroxy를 열지 않고 어떤 앱에서든 복사한 링크를 다운로드합니다."
+
+msgctxt "wizard.url.hotkey.sectionTitle"
+msgid "Global hotkey"
+msgstr "전역 단축키"
+
+msgctxt "wizard.url.hotkey.test"
+msgid "Test"
+msgstr "테스트"
+
+msgctxt "wizard.url.hotkey.toggle"
+msgid "Enable global hotkey"
+msgstr "전역 단축키 사용"
+
+msgctxt "wizard.url.hotkey.toggleDescriptionDetail"
+msgid "Copy a video link in any app and press the shortcut: Arroxy queues it with your active profile, without switching windows. A link to a video in a playlist downloads the video."
+msgstr "어떤 앱에서든 동영상 링크를 복사하고 이 단축키를 누르면 창을 전환하지 않아도 Arroxy가 활성 프로필로 대기열에 추가합니다. 재생목록에 있는 동영상의 링크는 그 동영상만 다운로드합니다."
+
+msgctxt "wizard.url.interactiveDownload"
+msgid "Interactive Download"
+msgstr "대화형 다운로드"
+
+msgctxt "wizard.url.interactiveDownloadAsks"
+msgid "Interactive Download…"
+msgstr "대화형 다운로드…"
+
+msgctxt "wizard.url.limitRate.activeWarning"
+msgid "Active downloads keep their current limit. Pause + Resume to apply changes."
+msgstr "진행 중인 다운로드는 현재 제한을 유지합니다. 변경 사항을 적용하려면 일시 중지 후 다시 시작하세요."
+
+msgctxt "wizard.url.limitRate.custom"
+msgid "Custom…"
+msgstr "사용자 지정…"
+
+msgctxt "wizard.url.limitRate.customPlaceholder"
+msgid "e.g. 750K or 1.5M"
+msgstr "예: 750K 또는 1.5M"
+
+msgctxt "wizard.url.limitRate.description"
+msgid "Cap bandwidth for media downloads. Request pacing below is usually the stronger rate-limit lever."
+msgstr "미디어 다운로드 대역폭을 제한합니다. 아래 요청 간격 설정이 일반적으로 요청 제한을 피하는 데 더 효과적입니다."
+
+msgctxt "wizard.url.limitRate.invalid"
+msgid "Use a number followed by K or M (e.g. 500K, 1.5M)"
+msgstr "숫자 뒤에 K 또는 M을 입력하세요(예: 500K, 1.5M)"
+
+msgctxt "wizard.url.limitRate.label"
+msgid "Download speed limit"
+msgstr "다운로드 속도 제한"
+
+msgctxt "wizard.url.limitRate.off"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.url.mascotBusy"
+msgid "Downloading in the background… I can multitask 😎"
+msgstr "백그라운드에서 다운로드 중… 멀티태스킹도 문제없어요 😎"
+
+msgctxt "wizard.url.mascotCollection"
+msgid "Quick queues loaded items with {{profileName}}. Interactive lets you inspect or select items first."
+msgstr "빠른 다운로드는 불러온 항목을 {{profileName}}(으)로 대기열에 추가합니다. 대화형 다운로드에서는 먼저 항목을 확인하거나 선택할 수 있습니다."
+
+msgctxt "wizard.url.mascotIdle"
+msgid "Drop a link and let Arroxy pull it ✨"
+msgstr "링크를 넣고 Arroxy에 맡기세요 ✨"
+
+msgctxt "wizard.url.mascotSingle"
+msgid "Quick starts one download with {{profileName}}. Use Interactive for one-off changes."
+msgstr "빠른 다운로드는 {{profileName}}(으)로 다운로드 하나를 시작합니다. 한 번만 바꾸려면 대화형 다운로드를 사용하세요."
+
+msgctxt "wizard.url.mascotVideoInList"
+msgid "This link names a video and the list it’s in: download just the video, or the list."
+msgstr "이 링크는 동영상과 그 동영상이 속한 목록을 가리킵니다. 동영상만 다운로드할지, 목록을 다운로드할지 선택하세요."
+
+msgctxt "wizard.url.nativeAudioPreference.compatible"
+msgid "Compatible stereo"
+msgstr "호환 스테레오"
+
+msgctxt "wizard.url.nativeAudioPreference.description"
+msgid "Stereo or surround when a profile picks native audio. A profile can override it."
+msgstr "프로필이 원본 오디오를 고를 때의 스테레오 또는 서라운드 설정입니다. 프로필에서 따로 지정할 수 있습니다."
+
+msgctxt "wizard.url.nativeAudioPreference.label"
+msgid "Native audio preference"
+msgstr "원본 오디오 환경설정"
+
+msgctxt "wizard.url.nativeAudioPreference.surround"
+msgid "Prefer surround / Dolby"
+msgstr "서라운드 / Dolby 선호"
+
+msgctxt "wizard.url.networkPacing.description"
+msgid "Add small waits during each download so Arroxy does not hit the site too aggressively. Values are in seconds."
+msgstr "각 다운로드 중 짧게 대기하여 사이트에 지나치게 많은 요청을 보내지 않습니다. 값은 초 단위입니다."
+
+msgctxt "wizard.url.networkPacing.fields.maxSleepInterval"
+msgid "Pause before media starts: max"
+msgstr "미디어 시작 전 대기: 최대"
+
+msgctxt "wizard.url.networkPacing.fields.sleepInterval"
+msgid "Pause before media starts: min"
+msgstr "미디어 시작 전 대기: 최소"
+
+msgctxt "wizard.url.networkPacing.fields.sleepRequests"
+msgid "Wait between metadata checks"
+msgstr "메타데이터 확인 사이 대기"
+
+msgctxt "wizard.url.networkPacing.fields.sleepSubtitles"
+msgid "Wait before subtitle files"
+msgstr "자막 파일 전 대기"
+
+msgctxt "wizard.url.networkPacing.heading"
+msgid "Gentle downloads"
+msgstr "신중한 다운로드"
+
+msgctxt "wizard.url.networkPacing.presetLabel"
+msgid "How cautious should Arroxy be?"
+msgstr "Arroxy를 얼마나 신중하게 사용할까요?"
+
+msgctxt "wizard.url.networkPacing.presets.balanced"
+msgid "Balanced"
+msgstr "균형"
+
+msgctxt "wizard.url.networkPacing.presets.careful"
+msgid "Careful"
+msgstr "신중하게"
+
+msgctxt "wizard.url.networkPacing.presets.custom"
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgctxt "wizard.url.networkPacing.presets.off"
+msgid "Off"
+msgstr "끄기"
+
+msgctxt "wizard.url.networkPacing.summary"
+msgid "Waits: {{requests}} between checks, {{downloads}} before media starts, {{subtitles}} before subtitle files."
+msgstr "대기: 확인 사이 {{requests}}, 미디어 시작 전 {{downloads}}, 자막 파일 전 {{subtitles}}."
+
+msgctxt "wizard.url.networkPacing.tooltip"
+msgid "These waits happen inside each download. How many downloads run at the same time is set separately, under Downloads at once."
+msgstr "이 대기는 각 다운로드 안에서 적용됩니다. 동시에 실행할 다운로드 수는 동시 다운로드에서 별도로 설정합니다."
+
+msgctxt "wizard.url.networkPacing.tooltips.balanced"
+msgid "Default. Adds short pauses between requests and before media starts."
+msgstr "기본값입니다. 요청 사이와 미디어 시작 전에 짧은 대기를 추가합니다."
+
+msgctxt "wizard.url.networkPacing.tooltips.careful"
+msgid "Adds longer pauses for large playlists or networks that frequently hit limits."
+msgstr "대규모 재생목록이나 제한이 자주 발생하는 네트워크에 더 긴 대기를 추가합니다."
+
+msgctxt "wizard.url.networkPacing.tooltips.custom"
+msgid "Tune the advanced per-download controls yourself."
+msgstr "다운로드별 고급 제어를 직접 조정합니다."
+
+msgctxt "wizard.url.networkPacing.tooltips.off"
+msgid "Uses only the small baseline pauses Arroxy keeps for media and subtitles."
+msgstr "Arroxy가 미디어와 자막에 적용하는 최소한의 기본 대기만 사용합니다."
+
+msgctxt "wizard.url.networkPacing.units.seconds"
+msgid "sec"
+msgstr "초"
+
+msgctxt "wizard.url.openedLink.added"
+msgid "Link opened in Arroxy"
+msgstr "Arroxy에서 링크를 열었습니다"
+
+msgctxt "wizard.url.openedLink.replaced"
+msgid "Replaced with the link opened in Arroxy"
+msgstr "Arroxy에서 연 링크로 바꿨습니다"
+
+msgctxt "wizard.url.pasteLink"
+msgid "Paste link"
+msgstr "링크 붙여넣기"
+
+msgctxt "wizard.url.placeholder"
+msgid "https://..."
+msgstr "https://..."
+
+msgctxt "wizard.url.playlistProbeLimit.current"
+msgid "Current limit: {{count}} items"
+msgstr "현재 제한: {{count}}개 항목"
+
+msgctxt "wizard.url.playlistProbeLimit.custom"
+msgid "Custom…"
+msgstr "사용자 지정…"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogCancel"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogDescription"
+msgid "Use a whole number from {{min}} to {{max}}."
+msgstr "{{min}}부터 {{max}}까지의 정수를 사용하세요."
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogSave"
+msgid "Save limit"
+msgstr "제한 저장"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogTitle"
+msgid "Custom playlist scan limit"
+msgstr "사용자 지정 재생목록 분석 제한"
+
+msgctxt "wizard.url.playlistProbeLimit.customValue"
+msgid "Custom: {{count}} items"
+msgstr "사용자 지정: {{count}}개 항목"
+
+msgctxt "wizard.url.playlistProbeLimit.description"
+msgid "Maximum entries Arroxy loads when a playlist, channel, or search result is opened."
+msgstr "재생목록, 채널 또는 검색 결과를 열 때 Arroxy가 불러올 최대 항목 수입니다."
+
+msgctxt "wizard.url.playlistProbeLimit.invalid"
+msgid "Use a whole number from 1 to 5000"
+msgstr "1부터 5000까지의 정수를 사용하세요"
+
+msgctxt "wizard.url.playlistProbeLimit.label"
+msgid "Playlist items to scan"
+msgstr "분석할 재생목록 항목"
+
+msgctxt "wizard.url.playlistProbeLimit.option"
+msgid "{{count}} items"
+msgstr "{{count}}개 항목"
+
+msgctxt "wizard.url.playlistScope.appLimit"
+msgid "Use app limit: {{count}}"
+msgstr "앱 제한 사용: {{count}}"
+
+msgctxt "wizard.url.playlistScope.apply"
+msgid "Apply"
+msgstr "적용"
+
+msgctxt "wizard.url.playlistScope.applyError"
+msgid "Could not apply that playlist scope: {{message}}"
+msgstr "재생목록 범위를 적용할 수 없습니다: {{message}}"
+
+msgctxt "wizard.url.playlistScope.applyReload"
+msgid "Apply and reload"
+msgstr "적용 후 새로고침"
+
+msgctxt "wizard.url.playlistScope.cancel"
+msgid "Cancel"
+msgstr "취소"
+
+msgctxt "wizard.url.playlistScope.change"
+msgid "Change"
+msgstr "변경"
+
+msgctxt "wizard.url.playlistScope.dialogDescription"
+msgid "Choose what Arroxy loads for this playlist."
+msgstr "이 재생목록에서 Arroxy가 불러올 범위를 선택하세요."
+
+msgctxt "wizard.url.playlistScope.dialogTitle"
+msgid "Playlist scope"
+msgstr "재생목록 범위"
+
+msgctxt "wizard.url.playlistScope.emptyTitle"
+msgid "No videos in that scope"
+msgstr "해당 범위에 동영상이 없습니다"
+
+msgctxt "wizard.url.playlistScope.first"
+msgid "First"
+msgstr "처음"
+
+msgctxt "wizard.url.playlistScope.invalid"
+msgid "Use whole item numbers from 1 to {{max}}, with the start no higher than the end."
+msgstr "1부터 {{max}}까지의 정수를 입력하세요. 시작 번호는 끝 번호보다 클 수 없습니다."
+
+msgctxt "wizard.url.playlistScope.itemsLabel"
+msgid "Items to load"
+msgstr "불러올 항목"
+
+msgctxt "wizard.url.playlistScope.label"
+msgid "Playlist scope"
+msgstr "재생목록 범위"
+
+msgctxt "wizard.url.playlistScope.range"
+msgid "Range"
+msgstr "범위"
+
+msgctxt "wizard.url.playlistScope.reloading"
+msgid "Reloading..."
+msgstr "새로고침 중..."
+
+msgctxt "wizard.url.playlistScope.reset"
+msgid "Reset"
+msgstr "재설정"
+
+msgctxt "wizard.url.playlistScope.summaryAppLimit"
+msgid "Load first items: {{count}}"
+msgstr "처음 {{count}}개 항목 불러오기"
+
+msgctxt "wizard.url.playlistScope.summaryFirst"
+msgid "Load first items: {{count}}"
+msgstr "처음 {{count}}개 항목 불러오기"
+
+msgctxt "wizard.url.playlistScope.summaryRange"
+msgid "Load items {{from}}-{{to}}"
+msgstr "항목 {{from}}-{{to}} 불러오기"
+
+msgctxt "wizard.url.playlistScope.to"
+msgid "to"
+msgstr "~"
+
+msgctxt "wizard.url.profile.activeLabel"
+msgid "Active profile"
+msgstr "활성 프로필"
+
+msgctxt "wizard.url.profile.badgeBuiltIn"
+msgid "Built-in"
+msgstr "기본 제공"
+
+msgctxt "wizard.url.profile.badgeCustom"
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgctxt "wizard.url.profile.badgeDisabled"
+msgid "Hidden"
+msgstr "숨김"
+
+msgctxt "wizard.url.profile.badgeModified"
+msgid "Modified"
+msgstr "수정됨"
+
+msgctxt "wizard.url.profile.builtinName.audio-only"
+msgid "Audio only"
+msgstr "오디오만"
+
+msgctxt "wizard.url.profile.builtinName.balanced"
+msgid "Balanced 720p"
+msgstr "균형 720p"
+
+msgctxt "wizard.url.profile.builtinName.best-1440"
+msgid "QHD 1440p"
+msgstr "QHD 1440p"
+
+msgctxt "wizard.url.profile.builtinName.best-2160"
+msgid "4K UHD 2160p"
+msgstr "4K UHD 2160p"
+
+msgctxt "wizard.url.profile.builtinName.best-quality"
+msgid "Best available"
+msgstr "최고 품질"
+
+msgctxt "wizard.url.profile.builtinName.hd-1080"
+msgid "Full HD 1080p"
+msgstr "Full HD 1080p"
+
+msgctxt "wizard.url.profile.builtinName.low-144"
+msgid "Lowest 144p"
+msgstr "최저 화질 144p"
+
+msgctxt "wizard.url.profile.builtinName.low-240"
+msgid "Low data 240p"
+msgstr "데이터 절약 240p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-1080"
+msgid "Smart TV 1080p"
+msgstr "스마트 TV 1080p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-480"
+msgid "Smart TV 480p"
+msgstr "스마트 TV 480p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-720"
+msgid "Smart TV 720p"
+msgstr "스마트 TV 720p"
+
+msgctxt "wizard.url.profile.builtinName.small-file"
+msgid "Small file 480p"
+msgstr "작은 파일 480p"
+
+msgctxt "wizard.url.profile.builtinName.subtitles-only"
+msgid "Subtitles only"
+msgstr "자막만"
+
+msgctxt "wizard.url.profile.changeGlobalDestination"
+msgid "Change global destination"
+msgstr "전역 대상 변경"
+
+msgctxt "wizard.url.profile.destinationDetail.global"
+msgid "Using global destination"
+msgstr "전역 대상 사용 중"
+
+msgctxt "wizard.url.profile.destinationDetail.globalSubfolder"
+msgid "Using global destination + profile subfolder"
+msgstr "전역 대상 + 프로필 하위 폴더 사용 중"
+
+msgctxt "wizard.url.profile.destinationDetail.override"
+msgid "Using profile override"
+msgstr "프로필 재정의 사용 중"
+
+msgctxt "wizard.url.profile.destinationDetail.overrideSubfolder"
+msgid "Using profile override + profile subfolder"
+msgstr "프로필 재정의 + 프로필 하위 폴더 사용 중"
+
+msgctxt "wizard.url.profile.destinationEditHint"
+msgid "To change where it saves, edit the profile."
+msgstr "저장 위치를 바꾸려면 프로필을 편집하세요."
+
+msgctxt "wizard.url.profile.destinationFallback"
+msgid "Destination"
+msgstr "대상"
+
+msgctxt "wizard.url.profile.edit"
+msgid "Edit"
+msgstr "편집"
+
+msgctxt "wizard.url.profile.editActive"
+msgid "Edit active profile"
+msgstr "활성 프로필 편집"
+
+msgctxt "wizard.url.profile.enableHint"
+msgid "Hidden profiles stay here but disappear from every profile picker."
+msgstr "숨긴 프로필은 여기에 남아 있지만 모든 프로필 선택기에서는 사라집니다."
+
+msgctxt "wizard.url.profile.enableToggleAria"
+msgid "Show profile in pickers: {{profileName}}"
+msgstr "선택기에 프로필 표시: {{profileName}}"
+
+msgctxt "wizard.url.profile.lastEnabledHint"
+msgid "Keep at least one profile available."
+msgstr "사용 가능한 프로필을 하나 이상 유지하세요."
+
+msgctxt "wizard.url.profile.manageProfiles"
+msgid "Manage profiles"
+msgstr "프로필 관리"
+
+msgctxt "wizard.url.profile.menuDescription"
+msgid "Change the active profile for Quick Download, Bulk URLs, and playlists."
+msgstr "빠른 다운로드, URL 일괄 추가 및 재생목록에 사용할 활성 프로필을 변경합니다."
+
+msgctxt "wizard.url.profile.menuTitle"
+msgid "Switch profile"
+msgstr "프로필 전환"
+
+msgctxt "wizard.url.profile.movableProfile"
+msgid "movable profile"
+msgstr "이동 가능한 프로필"
+
+msgctxt "wizard.url.profile.moveCancelled"
+msgid "Move cancelled. {{profileName}} stays in position {{position}} of {{count}}."
+msgstr "이동이 취소되었습니다. {{profileName}} 프로필은 {{count}}개 중 {{position}}번째 위치에 그대로 있습니다."
+
+msgctxt "wizard.url.profile.moveDropped"
+msgid "Dropped {{profileName}} in position {{position}} of {{count}}."
+msgstr "{{profileName}} 프로필을 {{count}}개 중 {{position}}번째 위치에 놓았습니다."
+
+msgctxt "wizard.url.profile.moveHandleAria"
+msgid "Move {{profileName}}"
+msgstr "{{profileName}} 이동"
+
+msgctxt "wizard.url.profile.moveInstructions"
+msgid "To move a profile, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "프로필을 이동하려면 Space 또는 Enter 키를 누르고, 방향키로 이동한 다음 Space 또는 Enter 키를 눌러 놓으세요. 취소하려면 Esc 키를 누르세요."
+
+msgctxt "wizard.url.profile.moveOver"
+msgid "{{profileName}} is over position {{position}} of {{count}}."
+msgstr "{{profileName}} 프로필이 {{count}}개 중 {{position}}번째 위치 위에 있습니다."
+
+msgctxt "wizard.url.profile.movePickedUp"
+msgid "Picked up {{profileName}}. It is in position {{position}} of {{count}}."
+msgstr "{{profileName}} 프로필을 집었습니다. {{count}}개 중 {{position}}번째 위치입니다."
+
+msgctxt "wizard.url.profile.newProfile"
+msgid "New profile"
+msgstr "새 프로필"
+
+msgctxt "wizard.url.profile.outputMissing"
+msgid "This profile saves to a folder that isn't set. Choose a folder in the profile, or set it back to the default."
+msgstr "이 프로필이 저장할 폴더가 설정되지 않았습니다. 프로필에서 폴더를 선택하거나 기본값으로 되돌리세요."
+
+msgctxt "wizard.url.profile.panelDescription"
+msgid "Create, select, edit, or remove reusable download setups."
+msgstr "재사용 가능한 다운로드 설정을 만들고 선택하고 편집하거나 제거합니다."
+
+msgctxt "wizard.url.profile.panelTitle"
+msgid "Download Profiles"
+msgstr "다운로드 프로필"
+
+msgctxt "wizard.url.profile.remove"
+msgid "Remove"
+msgstr "제거"
+
+msgctxt "wizard.url.profile.reorderHint"
+msgid "Drag a profile to move it. Every profile picker follows this order."
+msgstr "프로필을 드래그하여 이동하세요. 모든 프로필 선택기가 이 순서를 따릅니다."
+
+msgctxt "wizard.url.profile.reset"
+msgid "Reset"
+msgstr "재설정"
+
+msgctxt "wizard.url.profile.savesTo"
+msgid "Saves to"
+msgstr "저장 위치"
+
+msgctxt "wizard.url.profile.switchAria"
+msgid "Switch download profile: {{profileName}}"
+msgstr "다운로드 프로필 전환: {{profileName}}"
+
+msgctxt "wizard.url.profile.switchTitle"
+msgid "Switch download profile"
+msgstr "다운로드 프로필 전환"
+
+msgctxt "wizard.url.proxy.clear"
+msgid "Clear"
+msgstr "지우기"
+
+msgctxt "wizard.url.proxy.description"
+msgid "Route traffic through a proxy server."
+msgstr "프록시 서버를 통해 트래픽을 라우팅합니다."
+
+msgctxt "wizard.url.proxy.label"
+msgid "Proxy URL"
+msgstr "프록시 URL"
+
+msgctxt "wizard.url.proxy.placeholder"
+msgid "http://host:port"
+msgstr "http://host:port"
+
+msgctxt "wizard.url.quickDownload"
+msgid "Quick Download"
+msgstr "빠른 다운로드"
+
+msgctxt "wizard.url.quickDownloadTooltip"
+msgid "Will download using: {{profileName}}"
+msgstr "다음 프로필로 다운로드: {{profileName}}"
+
+msgctxt "wizard.url.quickFailed"
+msgid "Couldn't add this one: {{error}}"
+msgstr "이 항목을 추가할 수 없습니다: {{error}}"
+
+msgctxt "wizard.url.quickPrepareFailed"
+msgid "Queue item could not be prepared"
+msgstr "대기열 항목을 준비할 수 없습니다"
+
+msgctxt "wizard.url.quickPreparing"
+msgid "Preparing"
+msgstr "준비 중"
+
+msgctxt "wizard.url.quickProbeFailed"
+msgid "Probe failed"
+msgstr "분석 실패"
+
+msgctxt "wizard.url.quickSingleOnly"
+msgid "Paste a video, playlist, channel, or search URL to get started."
+msgstr "시작하려면 동영상, 재생목록, 채널 또는 검색 URL을 붙여넣으세요."
+
+msgctxt "wizard.url.reports.toggle"
+msgid "Send anonymous heartbeat and setup reports"
+msgstr "익명 하트비트와 설정 보고서 보내기"
+
+msgctxt "wizard.url.reports.toggleDescription"
+msgid "No tracking. Once a day, an anonymous heartbeat sends the app version, install channel, OS, language, country and roughly how long ago Arroxy was installed, so we can count active and new users. When Arroxy sets up or updates its download engine or media tools, it also reports whether that worked and roughly how long it took. No IDs, URLs, video titles or filenames."
+msgstr "추적은 없습니다. 하루에 한 번 익명 하트비트로 앱 버전, 설치 방식, OS, 언어, 국가, Arroxy를 설치한 지 대략 얼마나 되었는지를 보내 활성 사용자와 신규 사용자 수를 셉니다. Arroxy가 다운로드 엔진이나 미디어 도구를 설정하거나 업데이트할 때도 성공 여부와 대략적인 소요 시간을 보고합니다. ID, URL, 동영상 제목, 파일 이름은 포함하지 않습니다."
+
+msgctxt "wizard.url.settings.behaviorDescription"
+msgid "Global behavior that affects profile-driven downloads too."
+msgstr "프로필 기반 다운로드에도 영향을 주는 전역 동작입니다."
+
+msgctxt "wizard.url.settings.behaviorHeading"
+msgid "Download behavior"
+msgstr "다운로드 동작"
+
+msgctxt "wizard.url.settings.inputHeading"
+msgid "Input"
+msgstr "입력"
+
+msgctxt "wizard.url.style.aurora.description"
+msgid "Glass panels over a moving sky. Needs graphics acceleration."
+msgstr "움직이는 하늘 위에 유리 패널이 떠 있는 스타일입니다. 그래픽 가속이 필요합니다."
+
+msgctxt "wizard.url.style.aurora.label"
+msgid "Aurora"
+msgstr "오로라"
+
+msgctxt "wizard.url.style.minimal.description"
+msgid "Solid, quiet surfaces. Runs light on any computer."
+msgstr "단단하고 차분한 화면입니다. 어떤 컴퓨터에서도 가볍게 실행됩니다."
+
+msgctxt "wizard.url.style.minimal.label"
+msgid "Minimal"
+msgstr "미니멀"
+
+msgctxt "wizard.url.style.modeDescription"
+msgid "Both styles come in light and dark."
+msgstr "두 스타일 모두 라이트와 다크를 지원합니다."
+
+msgctxt "wizard.url.style.modeLabel"
+msgid "Style"
+msgstr "스타일"
+
+msgctxt "wizard.url.style.panelDescription"
+msgid "How Arroxy looks. Switch between light and dark in the footer."
+msgstr "Arroxy의 모양을 설정합니다. 라이트와 다크는 하단 바에서 바꿀 수 있습니다."
+
+msgctxt "wizard.url.style.panelTitle"
+msgid "Appearance"
+msgstr "화면 스타일"
+
+msgctxt "wizard.url.style.unavailableNotice"
+msgid "{{style}} needs graphics acceleration, which isn't available right now, so Arroxy is showing {{fallback}}."
+msgstr "{{style}}에는 그래픽 가속이 필요한데 지금은 사용할 수 없어서, Arroxy가 {{fallback}}을(를) 표시하고 있습니다."
+
+msgctxt "wizard.url.tabs.profiles"
+msgid "Profiles"
+msgstr "프로필"
+
+msgctxt "wizard.url.tabs.settings"
+msgid "Settings"
+msgstr "설정"
+
+msgctxt "wizard.url.thisVideo"
+msgid "This video"
+msgstr "이 동영상만"
+
+msgctxt "wizard.url.thisVideoTooltip"
+msgid "Downloads just this video with {{profileName}}"
+msgstr "{{profileName}} 프로필로 이 동영상만 다운로드합니다"

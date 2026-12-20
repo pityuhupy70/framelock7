@@ -1,0 +1,5758 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arroxy\n"
+"Report-Msgid-Bugs-To: https://github.com/antonio-orionus/Arroxy/issues\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "about.button"
+msgid "About"
+msgstr "О программе"
+
+msgctxt "about.githubLink"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "about.licenseLine"
+msgid "GPLv3 · by Antonio Orionus"
+msgstr "GPLv3 · автор: Antonio Orionus"
+
+msgctxt "about.openTitle"
+msgid "About Arroxy"
+msgstr "О программе Arroxy"
+
+msgctxt "about.tagline"
+msgid "Fast, friendly downloader for YouTube and 2000+ other sites."
+msgstr "Быстрый и удобный загрузчик для YouTube и ещё 2000+ сайтов."
+
+msgctxt "about.thirdPartyNotices"
+msgid "View third-party notices"
+msgstr "Просмотреть уведомления о сторонних компонентах"
+
+msgctxt "about.websiteLink"
+msgid "Website"
+msgstr "Сайт"
+
+msgctxt "aiUpscaled.allow"
+msgid "Allow"
+msgstr "Разрешать"
+
+msgctxt "aiUpscaled.allowedSummary"
+msgid "AI-upscaled allowed"
+msgstr "Разрешены потоки, увеличенные ИИ"
+
+msgctxt "aiUpscaled.description"
+msgid "YouTube offers some old videos in sizes it made with AI. Skip keeps the original streams; you can still pick an upscaled one by hand."
+msgstr "YouTube предлагает некоторые старые видео в размерах, созданных с помощью ИИ. «Пропускать» оставляет исходные потоки; увеличенный поток всё равно можно выбрать вручную."
+
+msgctxt "aiUpscaled.label"
+msgid "AI-upscaled streams"
+msgstr "Потоки, увеличенные ИИ"
+
+msgctxt "aiUpscaled.skip"
+msgid "Skip"
+msgstr "Пропускать"
+
+msgctxt "app.feedback"
+msgid "Feedback"
+msgstr "Обратная связь"
+
+msgctxt "app.feedbackNudge"
+msgid "Enjoying Arroxy? I'd love to hear from you! 💬"
+msgstr "Нравится Arroxy? Я бы хотел услышать твой отзыв! 💬"
+
+msgctxt "app.logs"
+msgid "Logs"
+msgstr "Журналы"
+
+msgctxt "app.saveDiagnostics"
+msgid "Save diagnostics file"
+msgstr "Сохранить файл диагностики"
+
+msgctxt "app.saveDiagnosticsDescription"
+msgid "Puts your logs and app details into one file in Downloads, ready to attach to a GitHub issue. Your user folder name is removed; video links and titles stay."
+msgstr "Собирает журналы и сведения о приложении в один файл в папке «Загрузки», готовый к прикреплению к issue на GitHub. Имя папки пользователя удаляется; ссылки и названия видео сохраняются."
+
+msgctxt "app.styleHint"
+msgid "New: choose Aurora or Minimal here"
+msgstr "Новое: выберите Aurora или Минимализм здесь"
+
+msgctxt "app.theme"
+msgid "Theme"
+msgstr "Тема"
+
+msgctxt "app.zoomIn"
+msgid "Zoom in"
+msgstr "Увеличить"
+
+msgctxt "app.zoomOut"
+msgid "Zoom out"
+msgstr "Уменьшить"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr "Назад"
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr "Отменить"
+
+msgctxt "common.close"
+msgid "Close"
+msgstr "Закрыть"
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr "Продолжить"
+
+msgctxt "common.loading"
+msgid "Loading"
+msgstr "Загрузка…"
+
+msgctxt "common.retry"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "common.startOver"
+msgid "Start over"
+msgstr "Начать заново"
+
+msgctxt "dialogs.closeToTray.detail"
+msgid "Arroxy keeps running and finishes active downloads. Change this later in Advanced settings."
+msgstr "Arroxy продолжит работу и завершит активные загрузки. Изменить в расширенных настройках."
+
+msgctxt "dialogs.closeToTray.hide"
+msgid "Hide to tray"
+msgstr "Скрыть в трей"
+
+msgctxt "dialogs.closeToTray.message"
+msgid "Hide Arroxy to the system tray when closing?"
+msgstr "Скрывать Arroxy в системный трей при закрытии?"
+
+msgctxt "dialogs.closeToTray.quit"
+msgid "Quit"
+msgstr "Выйти"
+
+msgctxt "dialogs.closeToTray.remember"
+msgid "Don't ask again"
+msgstr "Больше не спрашивать"
+
+msgctxt "dialogs.quitWithActiveDownloads.continueDetail"
+msgid "Your queue is kept, and downloads pick up where they stopped the next time you open Arroxy."
+msgstr "Очередь сохранится, а загрузки продолжатся с того места, где остановились, при следующем запуске Arroxy."
+
+msgctxt "dialogs.quitWithActiveDownloads.keep"
+msgid "Keep Downloading"
+msgstr "Продолжить загрузку"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "dialogs.quitWithActiveDownloads.message_few"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}} загрузки идут"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "dialogs.quitWithActiveDownloads.message_many"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}} загрузок идёт"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "dialogs.quitWithActiveDownloads.message_one"
+msgid "{{count}} download in progress"
+msgstr "{{count}} загрузка идёт"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "dialogs.quitWithActiveDownloads.message_other"
+msgid "{{count}} downloads in progress"
+msgstr "{{count}} загрузок идёт"
+
+msgctxt "dialogs.quitWithActiveDownloads.quit"
+msgid "Quit"
+msgstr "Выйти"
+
+msgctxt "dialogs.rendererCrashed.detail"
+msgid "The renderer process crashed ({{reason}}). Reload to try again."
+msgstr "Процесс отрисовки завершился аварийно ({{reason}}). Перезагрузи, чтобы попробовать снова."
+
+msgctxt "dialogs.rendererCrashed.message"
+msgid "Arroxy encountered a problem"
+msgstr "Arroxy столкнулся с проблемой"
+
+msgctxt "dialogs.rendererCrashed.quit"
+msgid "Quit"
+msgstr "Выйти"
+
+msgctxt "dialogs.rendererCrashed.reload"
+msgid "Reload"
+msgstr "Перезагрузить"
+
+msgctxt "donate.copied"
+msgid "Copied!"
+msgstr "Скопировано!"
+
+msgctxt "donate.copyAddress"
+msgid "Copy address"
+msgstr "Копировать адрес"
+
+msgctxt "donate.description"
+msgid "Arroxy is free and open-source, with no ads or paid tier. Donations are optional and buy no influence over the roadmap."
+msgstr "Arroxy бесплатный и с открытым исходным кодом, без рекламы и платных тарифов. Пожертвования добровольны и не дают влияния на дорожную карту."
+
+msgctxt "donate.footerLabel"
+msgid "Donate"
+msgstr "Донат"
+
+msgctxt "donate.footerTooltip"
+msgid "Support Arroxy"
+msgstr "Поддержать Arroxy"
+
+msgctxt "donate.qrAlt"
+msgid "{{coin}} donation address QR code"
+msgstr "QR-код адреса для пожертвований {{coin}}"
+
+msgctxt "donate.title"
+msgid "Support Arroxy"
+msgstr "Поддержать Arroxy"
+
+msgctxt "donate.warning"
+msgid "Crypto payments are irreversible. Send only on the network shown, and compare the whole address."
+msgstr "Криптоплатежи необратимы. Отправляйте только по указанной сети и сверяйте адрес целиком."
+
+msgctxt "errors.noSubtitlesIn"
+msgid "This video has no subtitles in {{languages}}."
+msgstr "В этом видео нет субтитров на языках: {{languages}}."
+
+msgctxt "errors.ytdlp.ageRestricted"
+msgid "This video is age-restricted and cannot be downloaded without a signed-in account."
+msgstr "У этого видео возрастное ограничение — без авторизации скачать нельзя."
+
+msgctxt "errors.ytdlp.botBlock"
+msgid "The site's bot protection stopped this download. Wait a while and try again, or download fewer videos at once. If it keeps failing, this may be a temporary site-side change — Arroxy updates its download engine on launch, so the fix lands automatically once it ships."
+msgstr "Защита сайта от ботов остановила эту загрузку. Подожди немного и попробуй снова или скачивай меньше видео одновременно. Если ошибка повторяется, возможно, это временное изменение на стороне сайта — Arroxy обновляет движок загрузки при запуске, так что исправление появится само, как только оно выйдет."
+
+msgctxt "errors.ytdlp.chunkTransferFailure"
+msgid "The server kept cutting the download mid-stream, and Arroxy gave up after retrying. This usually hits the largest video formats (4K HDR / high-bitrate VP9). Retry, switch network/VPN, or pick a lower-resolution format."
+msgstr "Сервер постоянно обрывал загрузку на полпути, и Arroxy сдался после нескольких попыток. Чаще всего это случается с самыми тяжёлыми форматами (4K HDR / высокобитрейтный VP9). Попробуй повторить, сменить сеть или VPN, либо выбери формат с меньшим разрешением."
+
+msgctxt "errors.ytdlp.drmProtected"
+msgid "This video is DRM-protected. Arroxy can't remove DRM, so the file can't be downloaded."
+msgstr "Это видео защищено DRM. Arroxy не может снять DRM-защиту, поэтому файл нельзя скачать."
+
+msgctxt "errors.ytdlp.formatUnavailable"
+msgid "This video no longer offers the format you picked. Paste the link again and pick from the formats it offers now."
+msgstr "Это видео больше не предлагает выбранный тобой формат. Вставь ссылку ещё раз и выбери один из форматов, доступных сейчас."
+
+msgctxt "errors.ytdlp.geoBlocked"
+msgid "This video is not available in your region."
+msgstr "Это видео недоступно в твоём регионе."
+
+msgctxt "errors.ytdlp.ipBlock"
+msgid "The site is blocking requests from this connection. Try again later."
+msgstr "Сайт блокирует запросы с этого подключения. Попробуй позже."
+
+msgctxt "errors.ytdlp.loginRequired"
+msgid "This video needs a signed-in account."
+msgstr "Для этого видео нужен аккаунт с выполненным входом."
+
+msgctxt "errors.ytdlp.missingDependency"
+msgid "Arroxy could not find FFmpeg or FFprobe. Run setup again or set an FFmpeg location, then retry the download."
+msgstr "Arroxy не нашёл FFmpeg или FFprobe. Запусти настройку ещё раз или укажи расположение FFmpeg, затем повтори загрузку."
+
+msgctxt "errors.ytdlp.network"
+msgid "Network error. Check your connection and retry."
+msgstr "Сетевая ошибка. Проверь подключение и повтори попытку."
+
+msgctxt "errors.ytdlp.noSubtitles"
+msgid "This video has no subtitles in the requested languages."
+msgstr "В этом видео нет субтитров на запрошенных языках."
+
+msgctxt "errors.ytdlp.outOfDiskSpace"
+msgid "Not enough disk space. Free up space and retry."
+msgstr "Недостаточно места на диске. Освободи место и повтори попытку."
+
+msgctxt "errors.ytdlp.outputNotWritable"
+msgid "Arroxy can't write to the download folder. It may be read-only, on a locked drive, or blocked by your system's privacy settings. Choose another folder or allow access, then retry."
+msgstr "Arroxy не может записывать в папку загрузок. Возможно, она доступна только для чтения, находится на заблокированном диске или заблокирована настройками конфиденциальности системы. Выбери другую папку или разреши доступ и повтори попытку."
+
+msgctxt "errors.ytdlp.parse"
+msgid "Couldn't parse the response from the site. The site may have changed how it serves videos. Arroxy updates its download engine on launch — retry in a few minutes once the fix ships."
+msgstr "Не удалось разобрать ответ сайта. Возможно, сайт изменил способ выдачи видео. Arroxy обновляет движок загрузки при запуске — повтори попытку через несколько минут, как только выйдет исправление."
+
+msgctxt "errors.ytdlp.postprocessFailure"
+msgid "The download finished, but post-processing (merge / mux / convert) failed. Often this is a transient ffmpeg issue — retry, and if it persists try a different format combination."
+msgstr "Загрузка завершилась, но пост-обработка (склейка / mux / конвертация) закончилась ошибкой. Обычно это временная проблема ffmpeg — повтори попытку, а если ошибка не уходит, попробуй другое сочетание форматов."
+
+msgctxt "errors.ytdlp.rateLimit"
+msgid "The site is rate-limiting requests from this connection."
+msgstr "Сайт ограничивает запросы с этого подключения."
+
+msgctxt "errors.ytdlp.unavailable"
+msgid "This video is unavailable — it may be private, deleted, or region-locked."
+msgstr "Видео недоступно — оно может быть приватным, удалённым или ограниченным по региону."
+
+msgctxt "errors.ytdlp.unknown"
+msgid "Download failed. See the raw output below."
+msgstr "Загрузка не удалась. Смотри необработанный вывод ниже."
+
+msgctxt "errors.ytdlp.unsupportedUrl"
+msgid "Arroxy doesn't support this URL. Try a link from a different site."
+msgstr "Arroxy не поддерживает эту ссылку. Попробуй ссылку с другого сайта."
+
+msgctxt "explore.error.loadBody"
+msgid "Check your connection, then try again."
+msgstr "Проверь подключение и повтори попытку."
+
+msgctxt "explore.error.loadTitle"
+msgid "This page didn't load"
+msgstr "Страница не загрузилась"
+
+msgctxt "explore.error.openSettings"
+msgid "Open Settings"
+msgstr "Открыть настройки"
+
+msgctxt "explore.error.proxyBody"
+msgid "Check the proxy in Settings, then try again."
+msgstr "Проверь прокси в настройках и повтори попытку."
+
+msgctxt "explore.error.proxyTitle"
+msgid "Explore can't connect through your proxy"
+msgstr "«Обзор» не может подключиться через твой прокси"
+
+msgctxt "explore.error.retry"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "explore.linkCallout.body"
+msgid "Right-click any video, playlist or channel link on the page to download it with your active profile, pick another profile, or open the step-by-step flow."
+msgstr "Нажми правой кнопкой мыши на любую ссылку на видео, плейлист или канал на странице, чтобы скачать его с активным профилем, выбрать другой профиль или открыть интерактивную загрузку."
+
+msgctxt "explore.linkCallout.title"
+msgid "Right-click a link to download it"
+msgstr "Нажми правой кнопкой на ссылку, чтобы скачать"
+
+msgctxt "explore.linkMenu.background.album"
+msgid "Download the album in the background"
+msgstr "Скачать альбом в фоне"
+
+msgctxt "explore.linkMenu.background.liked"
+msgid "Download your liked videos in the background"
+msgstr "Скачать понравившиеся видео в фоне"
+
+msgctxt "explore.linkMenu.background.mix"
+msgid "Download the Mix in the background"
+msgstr "Скачать Микс в фоне"
+
+msgctxt "explore.linkMenu.background.playlist"
+msgid "Download the playlist in the background"
+msgstr "Скачать плейлист в фоне"
+
+msgctxt "explore.linkMenu.background.uploads"
+msgid "Download the uploads in the background"
+msgstr "Скачать видео канала в фоне"
+
+msgctxt "explore.linkMenu.background.watchLater"
+msgid "Download Watch later in the background"
+msgstr "Скачать «Смотреть позже» в фоне"
+
+msgctxt "explore.linkMenu.copyLink"
+msgid "Copy link"
+msgstr "Скопировать ссылку"
+
+msgctxt "explore.linkMenu.downloadFirst"
+msgid "Download the first {{count}}"
+msgstr "Скачать первые {{count}}"
+
+msgctxt "explore.linkMenu.downloadThisVideo"
+msgid "Download this video · {{profileName}}"
+msgstr "Скачать это видео · {{profileName}}"
+
+msgctxt "explore.linkMenu.downloadWith"
+msgid "Download with"
+msgstr "Скачать с профилем"
+
+msgctxt "explore.linkMenu.fromList.album"
+msgid "From this album"
+msgstr "Из этого альбома"
+
+msgctxt "explore.linkMenu.fromList.liked"
+msgid "From your liked videos"
+msgstr "Из понравившихся видео"
+
+msgctxt "explore.linkMenu.fromList.mix"
+msgid "From this Mix"
+msgstr "Из этого Микса"
+
+msgctxt "explore.linkMenu.fromList.playlist"
+msgid "From this playlist"
+msgstr "Из этого плейлиста"
+
+msgctxt "explore.linkMenu.fromList.uploads"
+msgid "From this channel’s uploads"
+msgstr "Из видео этого канала"
+
+msgctxt "explore.linkMenu.fromList.watchLater"
+msgid "From Watch later"
+msgstr "Из «Смотреть позже»"
+
+msgctxt "explore.linkMenu.interactive"
+msgid "Interactive Download…"
+msgstr "Интерактивная загрузка…"
+
+msgctxt "explore.linkMenu.thisVideoWith"
+msgid "This video with"
+msgstr "Это видео с профилем"
+
+msgctxt "explore.newBadge"
+msgid "New"
+msgstr "Новое"
+
+msgctxt "explore.notice.body"
+msgid "Find a video on YouTube or any other site and download it from here — no copying links. Sign in to a site here to download videos that need an account."
+msgstr "Находи видео на YouTube или любом другом сайте и скачивай прямо отсюда — без копирования ссылок. Войди на сайт здесь, чтобы скачивать видео, для которых нужен аккаунт."
+
+msgctxt "explore.notice.continue"
+msgid "Continue"
+msgstr "Продолжить"
+
+msgctxt "explore.notice.riskBody"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts used with download tools like Arroxy. Use an account you can afford to lose, not your main one."
+msgstr "Такие сайты, как YouTube, могут пометить — и иногда забанить — аккаунты, которые используются с инструментами загрузки вроде Arroxy. Используй аккаунт, которого не жалко потерять, а не основной."
+
+msgctxt "explore.notice.riskTitle"
+msgid "Sign in with a secondary account"
+msgstr "Входи через дополнительный аккаунт"
+
+msgctxt "explore.notice.title"
+msgid "Browse the web right inside Arroxy"
+msgstr "Просматривай сайты прямо в Arroxy"
+
+msgctxt "explore.nudge.browser"
+msgid "Downloads use your browser's cookies, not your Explore sign-in."
+msgstr "Для загрузок используются cookies твоего браузера, а не вход через «Обзор»."
+
+msgctxt "explore.nudge.file"
+msgid "Downloads use your cookies file, not your Explore sign-in."
+msgstr "Для загрузок используется твой файл cookies, а не вход через «Обзор»."
+
+msgctxt "explore.nudge.notNow"
+msgid "Not now"
+msgstr "Не сейчас"
+
+msgctxt "explore.nudge.off"
+msgid "Cookies are off, so downloads don't use your Explore sign-in."
+msgstr "Cookies отключены, поэтому загрузки не используют вход через «Обзор»."
+
+msgctxt "explore.nudge.useExplore"
+msgid "Use Explore sign-in"
+msgstr "Использовать вход через «Обзор»"
+
+msgctxt "explore.settings.description"
+msgid "Browse YouTube or any other site inside Arroxy, and sign in for videos that need an account."
+msgstr "Просматривай YouTube или любой другой сайт в Arroxy и входи, чтобы скачивать видео, для которых нужен аккаунт."
+
+msgctxt "explore.settings.idleUnload"
+msgid "Free memory while away"
+msgstr "Освобождать память в фоне"
+
+msgctxt "explore.settings.idleUnloadDescription"
+msgid "After 5 minutes on another tab, closes the YouTube home or search page. Coming back reloads it, which takes a few seconds."
+msgstr "Через 5 минут на другой вкладке закрывает главную страницу или страницу поиска YouTube. При возвращении она загружается заново, это занимает несколько секунд."
+
+msgctxt "explore.settings.searchEngine"
+msgid "Search engine"
+msgstr "Поисковая система"
+
+msgctxt "explore.settings.searchEngineDescription"
+msgid "Where text typed in the address bar is searched. Links open as typed."
+msgstr "Где ищется текст, введённый в адресной строке. Ссылки открываются как введены."
+
+msgctxt "explore.settings.showTab"
+msgid "Show the Explore tab"
+msgstr "Показывать вкладку «Обзор»"
+
+msgctxt "explore.settings.showTabDescription"
+msgid "Turning it off also stops downloads from using your Explore sign-in."
+msgstr "Если отключить, загрузки тоже перестанут использовать вход через «Обзор»."
+
+msgctxt "explore.settings.signOut"
+msgid "Sign out of Explore"
+msgstr "Выйти из аккаунта в «Обзоре»"
+
+msgctxt "explore.settings.signOutConfirm"
+msgid "Sign out"
+msgstr "Выйти"
+
+msgctxt "explore.settings.signOutConfirmBody"
+msgid "This clears your sign-ins and browsing data in Explore, on every site. Downloads that need an account will fail until you sign in again."
+msgstr "Это удалит твои входы и данные просмотров в «Обзоре» на всех сайтах. Загрузки, для которых нужен аккаунт, будут завершаться ошибкой, пока ты снова не войдёшь."
+
+msgctxt "explore.settings.signOutConfirmTitle"
+msgid "Sign out of Explore?"
+msgstr "Выйти из аккаунта в «Обзоре»?"
+
+msgctxt "explore.settings.signOutDescription"
+msgid "Clears your sign-ins and browsing data in Explore, on every site."
+msgstr "Удаляет твои входы и данные просмотров в «Обзоре» на всех сайтах."
+
+msgctxt "explore.settings.title"
+msgid "Explore"
+msgstr "Обзор"
+
+msgctxt "explore.tabLabel"
+msgid "Explore"
+msgstr "Обзор"
+
+msgctxt "explore.toolbar.adBlock.accountNote"
+msgid "YouTube may push back on ad blockers for signed-in accounts."
+msgstr "YouTube может сопротивляться блокировщикам рекламы для аккаунтов с выполненным входом."
+
+msgctxt "explore.toolbar.adBlock.aria"
+msgid "Ad blocker"
+msgstr "Блокировщик рекламы"
+
+msgctxt "explore.toolbar.adBlock.off"
+msgid "Ad blocker: off — click to turn on"
+msgstr "Блокировщик рекламы: выкл. — нажми, чтобы включить"
+
+msgctxt "explore.toolbar.adBlock.on"
+msgid "Ad blocker: on — click to turn off"
+msgstr "Блокировщик рекламы: вкл. — нажми, чтобы выключить"
+
+msgctxt "explore.toolbar.adBlock.starting"
+msgid "Ad blocker: starting — click to turn off"
+msgstr "Блокировщик рекламы: запускается — нажми, чтобы выключить"
+
+msgctxt "explore.toolbar.adBlock.unavailable"
+msgid "Ad blocker: unavailable, its filter lists couldn't be downloaded — click to turn off"
+msgstr "Блокировщик рекламы: недоступен, не удалось загрузить его списки фильтров — нажми, чтобы выключить"
+
+msgctxt "explore.toolbar.addressAria"
+msgid "Address"
+msgstr "Адрес"
+
+msgctxt "explore.toolbar.addressPlaceholder"
+msgid "Search {{engine}} or open any site (Vimeo, Instagram…)"
+msgstr "Ищи в {{engine}} или открой любой сайт (Vimeo, Instagram…)"
+
+msgctxt "explore.toolbar.aria"
+msgid "Explore browser controls"
+msgstr "Элементы управления браузером в «Обзоре»"
+
+msgctxt "explore.toolbar.back"
+msgid "Back"
+msgstr "Назад"
+
+msgctxt "explore.toolbar.compactLayout"
+msgid "Compact layout"
+msgstr "Компактный вид"
+
+msgctxt "explore.toolbar.download"
+msgid "Download"
+msgstr "Скачать"
+
+msgctxt "explore.toolbar.downloadWithProfile"
+msgid "Download · {{profileName}}"
+msgstr "Скачать · {{profileName}}"
+
+msgctxt "explore.toolbar.forward"
+msgid "Forward"
+msgstr "Вперёд"
+
+msgctxt "explore.toolbar.fullLayout"
+msgid "Show full layout"
+msgstr "Показать полный вид"
+
+msgctxt "explore.toolbar.grabUnavailable"
+msgid "Open a video, playlist, or channel to download it"
+msgstr "Открой видео, плейлист или канал, чтобы скачать его"
+
+msgctxt "explore.toolbar.home"
+msgid "YouTube home"
+msgstr "Главная YouTube"
+
+msgctxt "explore.toolbar.interactiveHint"
+msgid "Interactive Download: choose format, subtitles and more…"
+msgstr "Интерактивная загрузка: выбрать формат, субтитры и другое…"
+
+msgctxt "explore.toolbar.refusedHint"
+msgid "Explore can't open that address."
+msgstr "«Обзор» не может открыть этот адрес."
+
+msgctxt "explore.toolbar.reload"
+msgid "Reload"
+msgstr "Перезагрузить"
+
+msgctxt "explore.toolbar.searchTooLong"
+msgid "That search is too long."
+msgstr "Слишком длинный запрос."
+
+msgctxt "explore.toolbar.thisVideo"
+msgid "This video"
+msgstr "Это видео"
+
+msgctxt "explore.toolbar.thisVideoHint"
+msgid "Download just this video with {{profileName}}"
+msgstr "Скачать только это видео с профилем «{{profileName}}»"
+
+msgctxt "explore.toolbar.zoom.hint"
+msgid "Page zoom: {{percent}}%"
+msgstr "Масштаб страницы: {{percent}}%"
+
+msgctxt "explore.toolbar.zoom.in"
+msgid "Zoom in"
+msgstr "Увеличить"
+
+msgctxt "explore.toolbar.zoom.label"
+msgid "Page zoom"
+msgstr "Масштаб страницы"
+
+msgctxt "explore.toolbar.zoom.out"
+msgid "Zoom out"
+msgstr "Уменьшить"
+
+msgctxt "explore.toolbar.zoom.percent"
+msgid "Zoom percent"
+msgstr "Масштаб в процентах"
+
+msgctxt "explore.toolbar.zoom.reset"
+msgid "Reset zoom to 100%"
+msgstr "Сбросить масштаб до 100%"
+
+msgctxt "filenameTemplate.description"
+msgid "Choose how downloaded files are named. Click a token to insert it. Use / to sort downloads into folders."
+msgstr "Выберите, как называются загруженные файлы. Нажмите на токен, чтобы вставить его. Используйте /, чтобы раскладывать загрузки по папкам."
+
+msgctxt "filenameTemplate.error.empty"
+msgid "Enter a filename template."
+msgstr "Введите шаблон имени файла."
+
+msgctxt "filenameTemplate.error.empty-segment"
+msgid "Remove the extra / — every folder needs a name."
+msgstr "Удалите лишний / — у каждой папки должно быть имя."
+
+msgctxt "filenameTemplate.error.forbidden-char"
+msgid "Remove characters that aren't allowed in filenames: \\ : * ? \" < > |"
+msgstr "Удалите символы, недопустимые в именах файлов: \\ : * ? \" < > |"
+
+msgctxt "filenameTemplate.error.invalid-segment"
+msgid "That folder name isn't allowed. Avoid . and .. and reserved names like CON."
+msgstr "Такое имя папки недопустимо. Избегайте . и .. и зарезервированных имён вроде CON."
+
+msgctxt "filenameTemplate.error.no-unique-token"
+msgid "Add {title} or {id} to the filename so each download gets its own name."
+msgstr "Добавьте {title} или {id} в имя файла, чтобы у каждой загрузки было своё имя."
+
+msgctxt "filenameTemplate.error.resolution-in-dir"
+msgid "{resolution} can't name a folder — the quality isn't known until the download starts."
+msgstr "{resolution} не может быть именем папки — качество известно только после начала загрузки."
+
+msgctxt "filenameTemplate.error.stray-brace"
+msgid "Unmatched { or } — wrap tokens like {title}."
+msgstr "Незакрытая { или } — пишите элементы как {title}."
+
+msgctxt "filenameTemplate.error.too-long"
+msgid "Template is too long."
+msgstr "Шаблон слишком длинный."
+
+msgctxt "filenameTemplate.error.unknown-token"
+msgid "Unknown token {{token}}."
+msgstr "Неизвестный элемент {{token}}."
+
+msgctxt "filenameTemplate.idEndingWarning"
+msgid "End the name with [{id}] so Arroxy can detect already-downloaded playlist items and generate .m3u playlists."
+msgstr "Заверши имя на [{id}], чтобы Arroxy мог находить уже загруженные элементы плейлиста и создавать плейлисты .m3u."
+
+msgctxt "filenameTemplate.label"
+msgid "Filename template"
+msgstr "Шаблон имени файла"
+
+msgctxt "filenameTemplate.m3uDisabledIdEnding"
+msgid "Unavailable because your filename template either doesn't end with [{id}] or sorts downloads into folders."
+msgstr "Недоступно, потому что шаблон имени файла либо не заканчивается на [{id}], либо раскладывает загрузки по папкам."
+
+msgctxt "filenameTemplate.previewPlaylist"
+msgid "In a playlist"
+msgstr "В плейлисте"
+
+msgctxt "filenameTemplate.previewSingle"
+msgid "Single video"
+msgstr "Одно видео"
+
+msgctxt "filenameTemplate.profileOverrideDescription"
+msgid "Leave empty to inherit the global template."
+msgstr "Оставьте пустым, чтобы использовать общий шаблон."
+
+msgctxt "filenameTemplate.profileOverrideLabel"
+msgid "Filename template"
+msgstr "Шаблон имени файла"
+
+msgctxt "fileType.auto"
+msgid "Auto"
+msgstr "Авто"
+
+msgctxt "fileType.autoValue"
+msgid "Auto (.{{ext}})"
+msgstr "Авто (.{{ext}})"
+
+msgctxt "fileType.description.auto"
+msgid "The picked streams decide the file type."
+msgstr "Тип файла определяют выбранные потоки."
+
+msgctxt "fileType.description.mkv"
+msgid "Holds any codec. Some TVs and phones can't open it."
+msgstr "Вмещает любой кодек. Некоторые телевизоры и телефоны его не откроют."
+
+msgctxt "fileType.description.mp4"
+msgid "Plays almost everywhere. VP9 in an MP4 won't play video in QuickTime."
+msgstr "Воспроизводится почти везде. VP9 в файле MP4 не покажет видео в QuickTime."
+
+msgctxt "fileType.description.webm"
+msgid "Open format for browsers. Holds only VP9 or AV1 with Opus."
+msgstr "Открытый формат для браузеров. Вмещает только VP9 или AV1 с Opus."
+
+msgctxt "fileType.mkv"
+msgid "MKV"
+msgstr "MKV"
+
+msgctxt "fileType.mp4"
+msgid "MP4"
+msgstr "MP4"
+
+msgctxt "fileType.mp4CaveatAv1"
+msgid "AV1 in an MP4 needs a recent Mac to play in QuickTime. H.264 plays everywhere."
+msgstr "AV1 в файле MP4 воспроизводится в QuickTime только на новых Mac. H.264 воспроизводится везде."
+
+msgctxt "fileType.mp4CaveatVp9"
+msgid "VP9 in an MP4 won't play video in QuickTime. H.264 plays everywhere."
+msgstr "VP9 в файле MP4 не покажет видео в QuickTime. H.264 воспроизводится везде."
+
+msgctxt "fileType.profileMark"
+msgid "Profile"
+msgstr "Профиль"
+
+msgctxt "fileType.smartTvNoWebm"
+msgid "WebM isn't offered with Smart TV: it can't hold H.264."
+msgstr "WebM недоступен для Смарт-ТВ: он не вмещает H.264."
+
+msgctxt "fileType.webm"
+msgid "WebM"
+msgstr "WebM"
+
+msgctxt "fileType.webmBlocked"
+msgid "WebM can't hold {{codec}}. Choose MKV or MP4."
+msgstr "WebM не вмещает {{codec}}. Выберите MKV или MP4."
+
+msgctxt "formatLabel.audioFallback"
+msgid "Audio"
+msgstr "Аудио"
+
+msgctxt "formatLabel.audioOnlyDot"
+msgid "Audio only · {{audio}}"
+msgstr "Только аудио · {{audio}}"
+
+msgctxt "formatLabel.videoDot"
+msgid "{{resolution}} · {{audio}}"
+msgstr "{{resolution}} · {{audio}}"
+
+msgctxt "hdrPreference.auto"
+msgid "Auto"
+msgstr "Авто"
+
+msgctxt "hdrPreference.description"
+msgid "Auto picks HDR when this screen can show it, otherwise SDR. HDR looks washed out on regular screens."
+msgstr "Авто выбирает HDR, если этот экран может его показать, иначе SDR. На обычных экранах HDR выглядит блёклым."
+
+msgctxt "hdrPreference.hdr"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "hdrPreference.label"
+msgid "HDR video"
+msgstr "Видео HDR"
+
+msgctxt "hdrPreference.sdr"
+msgid "SDR"
+msgstr "SDR"
+
+msgctxt "language.label"
+msgid "Language"
+msgstr "Язык"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.exploreSignInRetrying_few"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "Вход через Explore выполнен — повторяем {{count}} ссылки"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.exploreSignInRetrying_many"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "Вход через Explore выполнен — повторяем {{count}} ссылок"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.exploreSignInRetrying_one"
+msgid "Signed in with Explore — retrying 1 link"
+msgstr "Вход через «Обзор» выполнен — повторяем 1 ссылку"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.exploreSignInRetrying_other"
+msgid "Signed in with Explore — retrying {{count}} links"
+msgstr "Вход через «Обзор» выполнен — повторяем ссылки: {{count}}"
+
+msgctxt "notifications.exploreSignOutFailed"
+msgid "Could not sign out of Explore. Try again."
+msgstr "Не удалось выйти из аккаунта в «Обзоре». Повтори попытку."
+
+msgctxt "notifications.filenameFolderTooDeep"
+msgid "This folder is too deep for your system. The download may still fail — pick a shorter folder."
+msgstr "Эта папка вложена слишком глубоко для вашей системы. Загрузка всё равно может не удаться — выберите папку короче."
+
+msgctxt "notifications.filenameTemplateCannotFit"
+msgid "This video's name can't fit every part of your template, so the default name was used."
+msgstr "Название этого видео не помещается во все части шаблона, поэтому использовано имя по умолчанию."
+
+msgctxt "notifications.folderSelectFailed"
+msgid "Could not open the folder picker."
+msgstr "Не удалось открыть выбор папки."
+
+msgctxt "notifications.hotkey.alreadyQueued"
+msgid "Already in the queue — no copy added"
+msgstr "Уже в очереди — копия не добавлена"
+
+msgctxt "notifications.hotkey.cookiesSetup"
+msgid "Finish setting up cookies in Arroxy, then try again"
+msgstr "Закончи настройку cookies в Arroxy и повтори"
+
+msgctxt "notifications.hotkey.invalidClipboard"
+msgid "No link on your clipboard — copy one first"
+msgstr "В буфере обмена нет ссылки — скопируйте её сначала"
+
+msgctxt "notifications.hotkey.multipleUrls"
+msgid "Multiple links copied — use Bulk URLs in Arroxy"
+msgstr "Скопировано несколько ссылок — используйте «Массовые URL» в Arroxy"
+
+msgctxt "notifications.hotkey.needsReview"
+msgid "That link needs your choice — see Downloads in Arroxy"
+msgstr "Для этой ссылки нужен твой выбор — открой «Загрузки» в Arroxy"
+
+msgctxt "notifications.hotkey.queued"
+msgid "Download queued from clipboard"
+msgstr "Загрузка добавлена из буфера обмена"
+
+msgctxt "notifications.hotkey.submissionFailed"
+msgid "Could not add that link — try again in Arroxy"
+msgstr "Не удалось добавить эту ссылку — попробуйте снова в Arroxy"
+
+msgctxt "notifications.playlistFolderRejected"
+msgid "That folder can't be used for this playlist."
+msgstr "Эту папку нельзя использовать для этого плейлиста."
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.queue.skippedAlreadyQueued_few"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "Пропущено видео, уже находящихся в очереди: {{count}}"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.queue.skippedAlreadyQueued_many"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "Пропущено видео, уже находящихся в очереди: {{count}}"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.queue.skippedAlreadyQueued_one"
+msgid "{{count}} video is already in the queue — skipped"
+msgstr "{{count}} видео уже в очереди — пропущено"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.queue.skippedAlreadyQueued_other"
+msgid "{{count}} videos are already in the queue — skipped"
+msgstr "Пропущено видео, уже находящихся в очереди: {{count}}"
+
+msgctxt "notifications.quickDownload.added"
+msgid "Added: {{title}}"
+msgstr "Добавлено: {{title}}"
+
+msgctxt "notifications.quickDownload.alreadyQueued"
+msgid "Already in the queue"
+msgstr "Уже в очереди"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.batchAdded_few"
+msgid "Added {{count}} links to Downloads"
+msgstr "Добавлено {{count}} ссылки в «Загрузки»"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.batchAdded_many"
+msgid "Added {{count}} links to Downloads"
+msgstr "Добавлено {{count}} ссылок в «Загрузки»"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.batchAdded_one"
+msgid "Added {{count}} link to Downloads"
+msgstr "Добавлена {{count}} ссылка в «Загрузки»"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.batchAdded_other"
+msgid "Added {{count}} links to Downloads"
+msgstr "Добавлено {{count}} ссылки в «Загрузки»"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_few"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} уже в очереди"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_many"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} уже в очереди"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_one"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} уже в очереди"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.batchAlreadyQueued_other"
+msgid "{{count}} already in the queue"
+msgstr "{{count}} уже в очереди"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.batchNoneAdded_few"
+msgid "{{count}} links couldn't be added"
+msgstr "{{count}} ссылки не удалось добавить"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.batchNoneAdded_many"
+msgid "{{count}} links couldn't be added"
+msgstr "{{count}} ссылок не удалось добавить"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.batchNoneAdded_one"
+msgid "{{count}} link couldn't be added"
+msgstr "{{count}} ссылку не удалось добавить"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.batchNoneAdded_other"
+msgid "{{count}} links couldn't be added"
+msgstr "{{count}} ссылки не удалось добавить"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.batchNotAdded_few"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} не удалось добавить"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.batchNotAdded_many"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} не удалось добавить"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.batchNotAdded_one"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} не удалось добавить"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.batchNotAdded_other"
+msgid "{{count}} couldn't be added"
+msgstr "{{count}} не удалось добавить"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.chooseFromList_few"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "{{count}} видео в этом списке — выбери, что скачать"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.chooseFromList_many"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "{{count}} видео в этом списке — выбери, что скачать"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.chooseFromList_one"
+msgid "{{count}} video in this list — choose what to download"
+msgstr "{{count}} видео в этом списке — выбери, что скачать"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.chooseFromList_other"
+msgid "{{count}} videos in this list — choose what to download"
+msgstr "{{count}} видео в этом списке — выбери, что скачать"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "notifications.quickDownload.chooseHowMany_few"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ видео — выбери, сколько скачать"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "notifications.quickDownload.chooseHowMany_many"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ видео — выбери, сколько скачать"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "notifications.quickDownload.chooseHowMany_one"
+msgid "{{count}}+ video — choose how many"
+msgstr "{{count}}+ видео — выбери, сколько скачать"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "notifications.quickDownload.chooseHowMany_other"
+msgid "{{count}}+ videos — choose how many"
+msgstr "{{count}}+ видео — выбери, сколько скачать"
+
+msgctxt "notifications.quickDownload.failed"
+msgid "Couldn't prepare {{title}}"
+msgstr "Не удалось подготовить {{title}}"
+
+msgctxt "notifications.quickDownload.notAdded"
+msgid "Couldn't add that link — try again"
+msgstr "Не удалось добавить ссылку — попробуй ещё раз"
+
+msgctxt "notifications.quickDownload.view"
+msgid "View"
+msgstr "Показать"
+
+msgctxt "notifications.settingsSaveFailed"
+msgid "Could not save your settings."
+msgstr "Не удалось сохранить настройки."
+
+msgctxt "notifications.shellActionFailed"
+msgid "Could not open that."
+msgstr "Не удалось это открыть."
+
+msgctxt "notifications.warmupFailed"
+msgid "Setup did not finish. Some downloads may fail until it does."
+msgstr "Настройка не завершена. Некоторые загрузки могут не работать, пока она не завершится."
+
+msgctxt "playlistPresets.audioFormat.best"
+msgid "Audio (best)"
+msgstr "Аудио (лучшее)"
+
+msgctxt "playlistPresets.audioFormat.m4a"
+msgid "M4A"
+msgstr "M4A"
+
+msgctxt "playlistPresets.audioFormat.mp3"
+msgid "MP3"
+msgstr "MP3"
+
+msgctxt "playlistPresets.audioFormat.opus"
+msgid "Opus"
+msgstr "Opus"
+
+msgctxt "playlistPresets.audioFormatBitrate"
+msgid "Audio ({{format}} {{kbps}}K)"
+msgstr "Аудио ({{format}} {{kbps}}K)"
+
+msgctxt "playlistPresets.audioFormatDesc.best"
+msgid "Native best audio, no re-encode"
+msgstr "Лучшее исходное аудио, без перекодирования"
+
+msgctxt "playlistPresets.audioFormatDesc.m4a"
+msgid "Convert to M4A (AAC)"
+msgstr "Преобразовать в M4A (AAC)"
+
+msgctxt "playlistPresets.audioFormatDesc.mp3"
+msgid "Convert to MP3"
+msgstr "Преобразовать в MP3"
+
+msgctxt "playlistPresets.audioFormatDesc.opus"
+msgid "Convert to Opus"
+msgstr "Преобразовать в Opus"
+
+msgctxt "playlistPresets.mp4Cap"
+msgid "H.264 above 1080p is not available on YouTube — capped to 1080p automatically"
+msgstr "H.264 выше 1080p недоступен на YouTube — автоматически ограничивается 1080p"
+
+msgctxt "playlistPresets.subtitles.deliveryHeading"
+msgid "Save as"
+msgstr "Сохранить как"
+
+msgctxt "playlistPresets.subtitles.deliveryLoose"
+msgid "Directly in the save folder"
+msgstr "Прямо в папке сохранения"
+
+msgctxt "playlistPresets.subtitles.languages"
+msgid "Languages"
+msgstr "Языки"
+
+msgctxt "playlistPresets.subtitles.languagesRequired"
+msgid "Choose at least one language to continue."
+msgstr "Выберите хотя бы один язык, чтобы продолжить."
+
+msgctxt "playlistPresets.subtitles.note"
+msgid "Only subtitle files are saved for each video — no video or audio is downloaded."
+msgstr "Для каждого видео сохраняются только файлы субтитров — видео и аудио не загружаются."
+
+msgctxt "playlistPresets.subtitles.source"
+msgid "Source"
+msgstr "Источник"
+
+msgctxt "playlistPresets.tier.1080"
+msgid "Up to 1080p"
+msgstr "До 1080p"
+
+msgctxt "playlistPresets.tier.144"
+msgid "Up to 144p"
+msgstr "До 144p"
+
+msgctxt "playlistPresets.tier.1440"
+msgid "Up to 1440p"
+msgstr "До 1440p"
+
+msgctxt "playlistPresets.tier.2160"
+msgid "Up to 4K"
+msgstr "До 4K"
+
+msgctxt "playlistPresets.tier.240"
+msgid "Up to 240p"
+msgstr "До 240p"
+
+msgctxt "playlistPresets.tier.360"
+msgid "Up to 360p"
+msgstr "До 360p"
+
+msgctxt "playlistPresets.tier.480"
+msgid "Up to 480p"
+msgstr "До 480p"
+
+msgctxt "playlistPresets.tier.720"
+msgid "Up to 720p"
+msgstr "До 720p"
+
+msgctxt "playlistPresets.tier.best"
+msgid "Best quality"
+msgstr "Лучшее качество"
+
+msgctxt "playlistPresets.tierDesc.1080"
+msgid "Capped at 1080p, falls back to lower per item"
+msgstr "Ограничено 1080p, понижается отдельно для каждого элемента"
+
+msgctxt "playlistPresets.tierDesc.144"
+msgid "Smallest possible files"
+msgstr "Наименьшие возможные файлы"
+
+msgctxt "playlistPresets.tierDesc.1440"
+msgid "Capped at 2K, falls back to lower per item"
+msgstr "Ограничено 2K, понижается отдельно для каждого элемента"
+
+msgctxt "playlistPresets.tierDesc.2160"
+msgid "Capped at 2160p, falls back to lower per item"
+msgstr "Ограничено 2160p, понижается отдельно для каждого элемента"
+
+msgctxt "playlistPresets.tierDesc.240"
+msgid "Very small files, low quality"
+msgstr "Очень маленькие файлы, низкое качество"
+
+msgctxt "playlistPresets.tierDesc.360"
+msgid "Small files for tight bandwidth"
+msgstr "Небольшие файлы для ограниченного трафика"
+
+msgctxt "playlistPresets.tierDesc.480"
+msgid "Low bandwidth"
+msgstr "Для медленного интернета"
+
+msgctxt "playlistPresets.tierDesc.720"
+msgid "Smaller files, broad compatibility"
+msgstr "Меньшие файлы, широкая совместимость"
+
+msgctxt "playlistPresets.tierDesc.best"
+msgid "Highest available video + audio per item"
+msgstr "Лучшее доступное видео + аудио для каждого элемента"
+
+msgctxt "playlistPresets.type.audio"
+msgid "Audio"
+msgstr "Аудио"
+
+msgctxt "playlistPresets.type.subtitles"
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgctxt "playlistPresets.type.video"
+msgid "Video"
+msgstr "Видео"
+
+msgctxt "playlistPresets.videoFormat.best"
+msgid "Best native"
+msgstr "Лучший исходный формат"
+
+msgctxt "playlistPresets.videoFormat.mp4"
+msgid "Smart TV H.264 MP4"
+msgstr "Смарт-ТВ H.264 MP4"
+
+msgctxt "playlistPresets.videoFormatDesc.best"
+msgid "Best available container and codecs per item"
+msgstr "Самый высокий доступный кодек для каждого элемента"
+
+msgctxt "playlistPresets.videoFormatDesc.mp4"
+msgid "Prefer H.264 video + AAC audio in MP4 when possible"
+msgstr "Предпочтительно H.264 + AAC, контейнер MP4 · по возможности"
+
+msgctxt "queue.artifact.companion"
+msgid "Companion"
+msgstr "Сопутствующий файл"
+
+msgctxt "queue.artifact.description"
+msgid "Description"
+msgstr "Описание"
+
+msgctxt "queue.artifact.media"
+msgid "Media"
+msgstr "Медиа"
+
+msgctxt "queue.artifact.missing"
+msgid "Missing"
+msgstr "Отсутствует"
+
+msgctxt "queue.artifact.subtitle"
+msgid "Subtitle"
+msgstr "Субтитр"
+
+msgctxt "queue.artifact.thumbnail"
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+msgctxt "queue.artifact.unknown"
+msgid "Artifact"
+msgstr "Файл"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "queue.attentionBadge_few"
+msgid "{{count}} downloads need your attention"
+msgstr "Требуют внимания: {{count}}"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "queue.attentionBadge_many"
+msgid "{{count}} downloads need your attention"
+msgstr "Требуют внимания: {{count}}"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "queue.attentionBadge_one"
+msgid "{{count}} download needs your attention"
+msgstr "Требуют внимания: {{count}}"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "queue.attentionBadge_other"
+msgid "{{count}} downloads need your attention"
+msgstr "Требуют внимания: {{count}}"
+
+msgctxt "queue.autoRemoveCompleted.hint"
+msgid "Remove each download from the list a few seconds after it finishes. Files stay in your folder."
+msgstr "Убирает каждую загрузку из списка через несколько секунд после завершения. Файлы остаются в вашей папке."
+
+msgctxt "queue.autoRemoveCompleted.label"
+msgid "Auto-clear done"
+msgstr "Очищать по завершении"
+
+msgctxt "queue.cancelAllTitle"
+msgid "Cancel all active and pending downloads"
+msgstr "Отменить все активные и ожидающие загрузки"
+
+msgctxt "queue.choice.all"
+msgid "All videos"
+msgstr "Все видео"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "queue.choice.cappedBody_few"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "В этом плейлисте больше {{count}} видео. Скачай все, первые {{count}} или выбери при просмотре."
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "queue.choice.cappedBody_many"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "В этом плейлисте больше {{count}} видео. Скачай все, первые {{count}} или выбери при просмотре."
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "queue.choice.cappedBody_one"
+msgid "More than {{count}} video in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "В этом плейлисте больше {{count}} видео. Скачай все, первые {{count}} или выбери при просмотре."
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "queue.choice.cappedBody_other"
+msgid "More than {{count}} videos in this playlist. Download them all, the first {{count}}, or pick in a review."
+msgstr "В этом плейлисте больше {{count}} видео. Скачай все, первые {{count}} или выбери при просмотре."
+
+msgctxt "queue.choice.first"
+msgid "First {{count}}"
+msgstr "Первые {{count}}"
+
+msgctxt "queue.choice.list.album"
+msgid "The album"
+msgstr "Альбом"
+
+msgctxt "queue.choice.list.liked"
+msgid "Liked videos"
+msgstr "Понравившиеся видео"
+
+msgctxt "queue.choice.list.mix"
+msgid "The Mix"
+msgstr "Микс"
+
+msgctxt "queue.choice.list.playlist"
+msgid "The playlist"
+msgstr "Плейлист"
+
+msgctxt "queue.choice.list.uploads"
+msgid "All the uploads"
+msgstr "Все видео канала"
+
+msgctxt "queue.choice.list.watchLater"
+msgid "Watch later"
+msgstr "«Смотреть позже»"
+
+msgctxt "queue.choice.pick"
+msgid "Pick from it…"
+msgstr "Выбрать из него…"
+
+msgctxt "queue.choice.review"
+msgid "Review"
+msgstr "Просмотр"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "queue.choice.uncappedBody_few"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "Эта ссылка — список из {{count}} видео. Скачай все или выбери при просмотре."
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "queue.choice.uncappedBody_many"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "Эта ссылка — список из {{count}} видео. Скачай все или выбери при просмотре."
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "queue.choice.uncappedBody_one"
+msgid "This link is a list of {{count}} video. Download it, or pick in a review."
+msgstr "Эта ссылка — список из {{count}} видео. Скачай его или выбери при просмотре."
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "queue.choice.uncappedBody_other"
+msgid "This link is a list of {{count}} videos. Download them all, or pick in a review."
+msgstr "Эта ссылка — список из {{count}} видео. Скачай все или выбери при просмотре."
+
+msgctxt "queue.choice.video"
+msgid "This video"
+msgstr "Это видео"
+
+msgctxt "queue.choice.videoOrList.album"
+msgid "This link is a video in an album. Download just the video, or the album?"
+msgstr "Эта ссылка ведёт на видео из альбома. Скачать только видео или весь альбом?"
+
+msgctxt "queue.choice.videoOrList.liked"
+msgid "This link is a video in your liked videos. Download just the video, or all your liked videos?"
+msgstr "Эта ссылка ведёт на видео из твоих понравившихся. Скачать только видео или все понравившиеся видео?"
+
+msgctxt "queue.choice.videoOrList.mix"
+msgid "This link is a video in a Mix. Download just the video, or the Mix?"
+msgstr "Эта ссылка ведёт на видео из Микса. Скачать только видео или весь Микс?"
+
+msgctxt "queue.choice.videoOrList.playlist"
+msgid "This link is a video in a playlist. Download just the video, or the playlist?"
+msgstr "Эта ссылка ведёт на видео из плейлиста. Скачать только видео или весь плейлист?"
+
+msgctxt "queue.choice.videoOrList.uploads"
+msgid "This link is a video in a channel's uploads. Download just the video, or all the uploads?"
+msgstr "Эта ссылка ведёт на видео канала. Скачать только видео или все видео канала?"
+
+msgctxt "queue.choice.videoOrList.watchLater"
+msgid "This link is a video in your Watch later list. Download just the video, or the whole list?"
+msgstr "Эта ссылка ведёт на видео из твоего списка «Смотреть позже». Скачать только видео или весь список?"
+
+msgctxt "queue.clearTitle"
+msgid "Clear completed downloads"
+msgstr "Очистить завершённые загрузки"
+
+msgctxt "queue.empty"
+msgid "Queued downloads will appear here"
+msgstr "Загрузки в очереди появятся здесь"
+
+msgctxt "queue.filterAll"
+msgid "All"
+msgstr "Все"
+
+msgctxt "queue.filtersLabel"
+msgid "Queue status filters"
+msgstr "Фильтры состояния очереди"
+
+msgctxt "queue.globalActionsLabel"
+msgid "All items"
+msgstr "Все элементы"
+
+msgctxt "queue.header"
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgctxt "queue.item.audioKept"
+msgid "Sound not removed"
+msgstr "Звук не удалён"
+
+msgctxt "queue.item.audioKeptSubtitlesFailed"
+msgid "Sound not removed · some subtitles failed"
+msgstr "Звук не удалён · часть субтитров не загрузилась"
+
+msgctxt "queue.item.cancel"
+msgid "Cancel"
+msgstr "Отменить"
+
+msgctxt "queue.item.defaultError"
+msgid "Download failed"
+msgstr "Не удалось загрузить"
+
+msgctxt "queue.item.openDestinationFolder"
+msgid "Open destination folder"
+msgstr "Открыть папку назначения"
+
+msgctxt "queue.item.pause"
+msgid "Pause"
+msgstr "Пауза"
+
+msgctxt "queue.item.pendingOnly"
+msgid "Pending only"
+msgstr "Только ожидающие"
+
+msgctxt "queue.item.pullNow"
+msgid "Pull now — skip the queue"
+msgstr "Загрузить сейчас — пропустить очередь"
+
+msgctxt "queue.item.qualityLimited"
+msgid "Limited to {{height}}p"
+msgstr "Ограничено {{height}}p"
+
+msgctxt "queue.item.qualityLimitedSubtitlesFailed"
+msgid "Limited to {{height}}p · some subtitles failed"
+msgstr "Ограничено {{height}}p · часть субтитров не загрузилась"
+
+msgctxt "queue.item.remove"
+msgid "Remove"
+msgstr "Удалить"
+
+msgctxt "queue.item.resume"
+msgid "Resume"
+msgstr "Продолжить"
+
+msgctxt "queue.item.retry"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "queue.item.retryingSoon"
+msgid "retrying automatically (attempt {{attempt}})"
+msgstr "автоматический повтор (попытка {{attempt}})"
+
+msgctxt "queue.item.setLocation"
+msgid "Set location"
+msgstr "Задать расположение"
+
+msgctxt "queue.item.setLocationHint"
+msgid "Select pending items to set location."
+msgstr "Выберите ожидающие элементы, чтобы задать расположение."
+
+msgctxt "queue.item.statusCancelled"
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgctxt "queue.item.statusDone"
+msgid "Done"
+msgstr "Готово"
+
+msgctxt "queue.item.statusError"
+msgid "Error"
+msgstr "Ошибка"
+
+msgctxt "queue.item.statusHeld"
+msgid "Held"
+msgstr "Удержано"
+
+msgctxt "queue.item.statusNeedsChoice"
+msgid "Needs your choice"
+msgstr "Нужен твой выбор"
+
+msgctxt "queue.item.statusPaused"
+msgid "Paused"
+msgstr "Пауза"
+
+msgctxt "queue.item.statusPending"
+msgid "Waiting"
+msgstr "Ожидание"
+
+msgctxt "queue.item.statusProbing"
+msgid "Fetching details"
+msgstr "Получение сведений"
+
+msgctxt "queue.item.statusRunning"
+msgid "Downloading"
+msgstr "Загрузка"
+
+msgctxt "queue.item.subtitleLanguagesMissing"
+msgid "No subtitles in {{languages}}"
+msgstr "Нет субтитров на языках: {{languages}}"
+
+msgctxt "queue.item.waitingForSite"
+msgid "Waits for {{site}} until {{time}}"
+msgstr "Ждёт {{site}} до {{time}}"
+
+msgctxt "queue.item.waitingHint"
+msgid "{{site}} is rate-limiting this connection. Arroxy fetches this link's details after {{time}}, so the limit can clear."
+msgstr "{{site}} ограничивает запросы с этого подключения. Arroxy получит сведения об этой ссылке после {{time}}, чтобы ограничение успело сняться."
+
+msgctxt "queue.listOffer.dismiss"
+msgid "Dismiss"
+msgstr "Закрыть"
+
+msgctxt "queue.listOffer.from.album"
+msgid "From an album"
+msgstr "Из альбома"
+
+msgctxt "queue.listOffer.from.liked"
+msgid "From your liked videos"
+msgstr "Из понравившихся видео"
+
+msgctxt "queue.listOffer.from.mix"
+msgid "From a Mix"
+msgstr "Из Микса"
+
+msgctxt "queue.listOffer.from.playlist"
+msgid "From a playlist"
+msgstr "Из плейлиста"
+
+msgctxt "queue.listOffer.from.uploads"
+msgid "From a channel's uploads"
+msgstr "Из видео канала"
+
+msgctxt "queue.listOffer.from.watchLater"
+msgid "From Watch later"
+msgstr "Из «Смотреть позже»"
+
+msgctxt "queue.listOffer.get.album"
+msgid "Get the whole album"
+msgstr "Скачать весь альбом"
+
+msgctxt "queue.listOffer.get.liked"
+msgid "Get all liked videos"
+msgstr "Скачать все понравившиеся видео"
+
+msgctxt "queue.listOffer.get.mix"
+msgid "Get the whole Mix"
+msgstr "Скачать весь Микс"
+
+msgctxt "queue.listOffer.get.playlist"
+msgid "Get the whole playlist"
+msgstr "Скачать весь плейлист"
+
+msgctxt "queue.listOffer.get.uploads"
+msgid "Get all uploads"
+msgstr "Скачать все видео канала"
+
+msgctxt "queue.listOffer.get.watchLater"
+msgid "Get all of Watch later"
+msgstr "Скачать весь список «Смотреть позже»"
+
+msgctxt "queue.listOffer.hint"
+msgid "Adds the list as its own row. This video is left out."
+msgstr "Список добавится отдельной строкой. Это видео в него не войдёт."
+
+msgctxt "queue.pauseAllTitle"
+msgid "Pause every active download and stop new ones from starting"
+msgstr "Приостановить все активные загрузки"
+
+msgctxt "queue.pausedBanner"
+msgid "The queue is paused — waiting items won't start until you resume it"
+msgstr "Очередь на паузе — ожидающие загрузки не начнутся, пока вы её не возобновите"
+
+msgctxt "queue.resumeAllTitle"
+msgid "Resume paused downloads and let the queue keep going"
+msgstr "Возобновить приостановленные загрузки и продолжить очередь"
+
+msgctxt "queue.resumeQueueAction"
+msgid "Resume queue"
+msgstr "Возобновить очередь"
+
+msgctxt "queue.selectedActionsLabel"
+msgid "Selected items"
+msgstr "Выбранные элементы"
+
+msgctxt "queue.selectionSummary"
+msgid "{{selected}} selected · {{total}} total"
+msgstr "{{selected}} выбрано · всего {{total}}"
+
+msgctxt "queue.tabLabel"
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgctxt "queue.table.added"
+msgid "Added"
+msgstr "Добавлено"
+
+msgctxt "queue.table.artifacts"
+msgid "Artifacts"
+msgstr "Файлы"
+
+msgctxt "queue.table.columnDropped"
+msgid "Dropped the {{column}} column."
+msgstr "Столбец «{{column}}» отпущен."
+
+msgctxt "queue.table.columnMoveCancelled"
+msgid "Moving the {{column}} column was cancelled."
+msgstr "Перемещение столбца «{{column}}» отменено."
+
+msgctxt "queue.table.columnMovedOver"
+msgid "The {{column}} column is over {{target}}."
+msgstr "Столбец «{{column}}» находится над столбцом «{{target}}»."
+
+msgctxt "queue.table.columnPickedUp"
+msgid "Picked up the {{column}} column."
+msgstr "Столбец «{{column}}» взят."
+
+msgctxt "queue.table.columns"
+msgid "Columns"
+msgstr "Столбцы"
+
+msgctxt "queue.table.finished"
+msgid "Finished"
+msgstr "Завершено"
+
+msgctxt "queue.table.format"
+msgid "Format"
+msgstr "Формат"
+
+msgctxt "queue.table.hideArtifactsFor"
+msgid "Hide artifacts for {{title}}"
+msgstr "Скрыть файлы для {{title}}"
+
+msgctxt "queue.table.movableColumn"
+msgid "movable column"
+msgstr "перемещаемый столбец"
+
+msgctxt "queue.table.moveColumnInstructions"
+msgid "To move a column, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "Чтобы переместить столбец, нажмите пробел или Enter, переместите его стрелками, затем снова нажмите пробел или Enter, чтобы отпустить его. Для отмены нажмите Escape."
+
+msgctxt "queue.table.notAvailable"
+msgid "—"
+msgstr "—"
+
+msgctxt "queue.table.outputTarget"
+msgid "Output target"
+msgstr "Папка назначения"
+
+msgctxt "queue.table.progress"
+msgid "Progress"
+msgstr "Прогресс"
+
+msgctxt "queue.table.resetColumns"
+msgid "Reset columns"
+msgstr "Сбросить столбцы"
+
+msgctxt "queue.table.resizeColumn"
+msgid "Resize {{column}} column"
+msgstr "Изменить ширину столбца «{{column}}»"
+
+msgctxt "queue.table.showArtifactsFor"
+msgid "Show artifacts for {{title}}"
+msgstr "Показать файлы для {{title}}"
+
+msgctxt "queue.table.size"
+msgid "Size"
+msgstr "Размер"
+
+msgctxt "queue.table.sortBy"
+msgid "Sort by {{label}}"
+msgstr "Сортировать по {{label}}"
+
+msgctxt "queue.table.status"
+msgid "Status"
+msgstr "Статус"
+
+msgctxt "queue.table.title"
+msgid "Title"
+msgstr "Название"
+
+msgctxt "queue.tabTip"
+msgid "Downloads live in the Downloads tab now — open it anytime to track progress."
+msgstr "Загрузки теперь находятся во вкладке «Загрузки» — открывай её в любой момент, чтобы следить за прогрессом."
+
+msgctxt "releaseNotes.continue"
+msgid "Continue"
+msgstr "Продолжить"
+
+msgctxt "releaseNotes.description"
+msgid "You're running a fresh update. Here are the highlights."
+msgstr "Вы используете свежее обновление. Вот основные изменения."
+
+msgctxt "releaseNotes.fullNotes"
+msgid "Full release notes ↗"
+msgstr "Полные заметки к выпуску ↗"
+
+msgctxt "releaseNotes.title"
+msgid "What's new in Arroxy {{version}}"
+msgstr "Что нового в Arroxy {{version}}"
+
+msgctxt "repair.actions.cancel"
+msgid "Cancel"
+msgstr "Отменить"
+
+msgctxt "repair.actions.chooseExecutable"
+msgid "Choose executable"
+msgstr "Выбрать исполняемый файл"
+
+msgctxt "repair.actions.installWithHomebrew"
+msgid "Install with Homebrew"
+msgstr "Установить через Homebrew"
+
+msgctxt "repair.actions.installWithWinget"
+msgid "Install with WinGet"
+msgstr "Установить через WinGet"
+
+msgctxt "repair.actions.openDependencyFolder"
+msgid "Open dependency folder"
+msgstr "Открыть папку с зависимостями"
+
+msgctxt "repair.actions.resetToDefault"
+msgid "Reset to default"
+msgstr "Сбросить по умолчанию"
+
+msgctxt "repair.actions.retrySetup"
+msgid "Try again"
+msgstr "Попробовать снова"
+
+msgctxt "repair.actions.viewSetupLog"
+msgid "View setup log"
+msgstr "Посмотреть журнал настройки"
+
+msgctxt "repair.causes.badExitCode.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "Попробуй снова. Если не получится, выбери рабочую копию ниже."
+
+msgctxt "repair.causes.badExitCode.title"
+msgid "A tool isn't working right"
+msgstr "Один из инструментов работает неправильно"
+
+msgctxt "repair.causes.blockedOrQuarantined.body"
+msgid "Allow Arroxy in your antivirus or SmartScreen, then try again."
+msgstr "Разреши Arroxy в антивирусе или SmartScreen и попробуй снова."
+
+msgctxt "repair.causes.blockedOrQuarantined.title"
+msgid "Your antivirus blocked a tool"
+msgstr "Антивирус заблокировал инструмент"
+
+msgctxt "repair.causes.downloadFailed.body"
+msgid "Check your internet connection, then try again."
+msgstr "Проверь подключение к интернету и попробуй снова."
+
+msgctxt "repair.causes.downloadFailed.title"
+msgid "Couldn't download what Arroxy needs"
+msgstr "Не удалось скачать то, что нужно Arroxy"
+
+msgctxt "repair.causes.extractFailed.body"
+msgid "Try again to download it fresh."
+msgstr "Попробуй снова, чтобы скачать заново."
+
+msgctxt "repair.causes.extractFailed.title"
+msgid "A download arrived damaged"
+msgstr "Загруженный файл оказался повреждён"
+
+msgctxt "repair.causes.hashFailed.body"
+msgid "Try again to download it fresh."
+msgstr "Попробуй снова, чтобы скачать заново."
+
+msgctxt "repair.causes.hashFailed.title"
+msgid "A download didn't match its checksum"
+msgstr "Загрузка не прошла проверку контрольной суммы"
+
+msgctxt "repair.causes.pairIncomplete.body"
+msgid "Choose both below, or reset them to default."
+msgstr "Выбери оба ниже или сбрось их по умолчанию."
+
+msgctxt "repair.causes.pairIncomplete.title"
+msgid "FFmpeg and FFprobe have to be set together"
+msgstr "FFmpeg и FFprobe нужно задавать вместе"
+
+msgctxt "repair.causes.permissionDenied.body"
+msgid "Try again. If it keeps failing, choose a copy you trust below."
+msgstr "Попробуй снова. Если не получится, выбери надёжную копию ниже."
+
+msgctxt "repair.causes.permissionDenied.title"
+msgid "Your system won't let Arroxy run a tool"
+msgstr "Система не разрешает Arroxy запустить инструмент"
+
+msgctxt "repair.causes.spawnFailed.body"
+msgid "Try again. If it keeps failing, choose a working copy below."
+msgstr "Попробуй снова. Если не получится, выбери рабочую копию ниже."
+
+msgctxt "repair.causes.spawnFailed.title"
+msgid "A tool is missing or won't start"
+msgstr "Инструмент не найден или не запускается"
+
+msgctxt "repair.causes.timeout.body"
+msgid "This is often a security scan on first run. Try again."
+msgstr "Часто это проверка безопасности при первом запуске. Попробуй снова."
+
+msgctxt "repair.causes.timeout.title"
+msgid "A tool took too long to respond"
+msgstr "Инструмент слишком долго не отвечал"
+
+msgctxt "repair.causes.unknown.body"
+msgid "Try again, or open the setup log for details."
+msgstr "Попробуй снова или открой журнал настройки, чтобы узнать подробности."
+
+msgctxt "repair.causes.unknown.title"
+msgid "Something went wrong during setup"
+msgstr "Что-то пошло не так при настройке"
+
+msgctxt "repair.deps.ffmpeg"
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+msgctxt "repair.deps.ffprobe"
+msgid "FFprobe"
+msgstr "FFprobe"
+
+msgctxt "repair.deps.ytDlp"
+msgid "yt-dlp"
+msgstr "yt-dlp"
+
+msgctxt "repair.groups.engine"
+msgid "Download engine"
+msgstr "Движок загрузки"
+
+msgctxt "repair.groups.media"
+msgid "Media tools"
+msgstr "Медиаинструменты"
+
+msgctxt "repair.installing.homebrew"
+msgid "Installing with Homebrew… This can take a few minutes."
+msgstr "Установка через Homebrew… Это может занять несколько минут."
+
+msgctxt "repair.installing.winget"
+msgid "Installing with WinGet… This can take a few minutes."
+msgstr "Установка через WinGet… Это может занять несколько минут."
+
+msgctxt "repair.manual.intro"
+msgid "Point Arroxy at copies you already have, or install them another way."
+msgstr "Укажи Arroxy копии, которые у тебя уже есть, или установи их другим способом."
+
+msgctxt "repair.manual.linuxHint"
+msgid "You can also install yt-dlp and ffmpeg with your package manager, then click Try again."
+msgstr "Ещё можно установить yt-dlp и ffmpeg через менеджер пакетов, а потом нажать «Попробовать снова»."
+
+msgctxt "repair.manual.toggle"
+msgid "Set it up manually"
+msgstr "Настроить вручную"
+
+msgctxt "repair.stopped.body"
+msgid "Try again, or point Arroxy at tools you already have below."
+msgstr "Попробуй снова или укажи ниже инструменты, которые у тебя уже есть."
+
+msgctxt "repair.stopped.title"
+msgid "Setup stopped"
+msgstr "Настройка остановлена"
+
+msgctxt "repair.title"
+msgid "Setup needs your help"
+msgstr "Настройке нужна твоя помощь"
+
+msgctxt "selectionOrder.editorTitle"
+msgid "How this profile picks"
+msgstr "Как выбирает этот профиль"
+
+msgctxt "selectionOrder.rank.aacFileType.label"
+msgid "AAC audio"
+msgstr "Аудио AAC"
+
+msgctxt "selectionOrder.rank.aacFileType.reason"
+msgid "fits MP4 players"
+msgstr "подходит для проигрывателей MP4"
+
+msgctxt "selectionOrder.rank.aacSmartTv.label"
+msgid "AAC audio"
+msgstr "Аудио AAC"
+
+msgctxt "selectionOrder.rank.aacSmartTv.reason"
+msgid "plays everywhere"
+msgstr "воспроизводится везде"
+
+msgctxt "selectionOrder.rank.codec.label"
+msgid "AV1, then VP9, then H.264"
+msgstr "AV1, затем VP9, затем H.264"
+
+msgctxt "selectionOrder.rank.codec.reason"
+msgid "sharpest at a given size"
+msgstr "самый чёткий при том же размере"
+
+msgctxt "selectionOrder.rank.codecH264First.label"
+msgid "H.264, then VP9, then AV1"
+msgstr "H.264, затем VP9, затем AV1"
+
+msgctxt "selectionOrder.rank.codecH264First.reason"
+msgid "this profile's codec"
+msgstr "кодек этого профиля"
+
+msgctxt "selectionOrder.rank.codecVp9First.label"
+msgid "VP9, then H.264, then AV1"
+msgstr "VP9, затем H.264, затем AV1"
+
+msgctxt "selectionOrder.rank.codecVp9First.reason"
+msgid "this profile's codec"
+msgstr "кодек этого профиля"
+
+msgctxt "selectionOrder.rank.fps.label"
+msgid "Highest frame rate"
+msgstr "Максимальная частота кадров"
+
+msgctxt "selectionOrder.rank.fps.reason"
+msgid "smoother motion"
+msgstr "плавнее движение"
+
+msgctxt "selectionOrder.rank.h264.label"
+msgid "H.264 video"
+msgstr "Видео H.264"
+
+msgctxt "selectionOrder.rank.h264.reason"
+msgid "plays on every device"
+msgstr "играет на любом устройстве"
+
+msgctxt "selectionOrder.rank.hdrFirst.label"
+msgid "HDR before SDR"
+msgstr "HDR перед SDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reason"
+msgid "richer colour on HDR screens"
+msgstr "более насыщенные цвета на экранах HDR"
+
+msgctxt "selectionOrder.rank.hdrFirst.reasonScreen"
+msgid "this screen shows HDR"
+msgstr "этот экран показывает HDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.label"
+msgid "SDR before HDR"
+msgstr "SDR перед HDR"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reason"
+msgid "looks right on any screen"
+msgstr "выглядит правильно на любом экране"
+
+msgctxt "selectionOrder.rank.hdrSdrFirst.reasonScreen"
+msgid "this screen isn't HDR"
+msgstr "этот экран не показывает HDR"
+
+msgctxt "selectionOrder.rank.mp4Streams.label"
+msgid "MP4 streams"
+msgstr "Потоки MP4"
+
+msgctxt "selectionOrder.rank.mp4Streams.reason"
+msgid "ready for an MP4 file"
+msgstr "готовы для файла MP4"
+
+msgctxt "selectionOrder.rank.nativeCompatible.label"
+msgid "Stereo audio"
+msgstr "Стереозвук"
+
+msgctxt "selectionOrder.rank.nativeSource.profile"
+msgid "this profile"
+msgstr "этот профиль"
+
+msgctxt "selectionOrder.rank.nativeSource.settings"
+msgid "from Settings"
+msgstr "из настроек"
+
+msgctxt "selectionOrder.rank.nativeSurround.label"
+msgid "Surround audio when offered"
+msgstr "Объёмный звук, если доступен"
+
+msgctxt "selectionOrder.rank.opus.label"
+msgid "Opus audio"
+msgstr "Аудио Opus"
+
+msgctxt "selectionOrder.rank.opus.reason"
+msgid "fits WebM"
+msgstr "подходит для WebM"
+
+msgctxt "selectionOrder.rank.original.label"
+msgid "Original streams, not AI-upscaled ones"
+msgstr "Исходные потоки, а не увеличенные ИИ"
+
+msgctxt "selectionOrder.rank.original.reason"
+msgid "an upscaled copy is taller but adds no real detail"
+msgstr "увеличенная копия выше, но не добавляет реальных деталей"
+
+msgctxt "selectionOrder.rank.protocol.label"
+msgid "Direct downloads before streamed copies"
+msgstr "Сначала прямые загрузки, затем потоковые копии"
+
+msgctxt "selectionOrder.rank.protocol.reason"
+msgid "the same picture, downloaded faster"
+msgstr "то же изображение, загружается быстрее"
+
+msgctxt "selectionOrder.rank.resolution.label"
+msgid "Up to {{tier}}p"
+msgstr "До {{tier}}p"
+
+msgctxt "selectionOrder.rank.resolution.reason"
+msgid "your limit"
+msgstr "ваш лимит"
+
+msgctxt "selectionOrder.rank.resolutionBest.label"
+msgid "Highest resolution"
+msgstr "Максимальное разрешение"
+
+msgctxt "selectionOrder.rank.resolutionBest.reason"
+msgid "no limit set"
+msgstr "без ограничений"
+
+msgctxt "selectionOrder.rank.sitePreference.label"
+msgid "Streams the site does not mark down"
+msgstr "Потоки, которые сайт не помечает как худшие"
+
+msgctxt "selectionOrder.rank.sitePreference.reason"
+msgid "skips damaged, watermarked and fallback copies"
+msgstr "пропускает повреждённые, с водяными знаками и резервные копии"
+
+msgctxt "selectionOrder.rank.size.label"
+msgid "Larger file"
+msgstr "Файл побольше"
+
+msgctxt "selectionOrder.rank.size.reason"
+msgid "more detail at the same settings"
+msgstr "больше деталей при тех же настройках"
+
+msgctxt "selectionOrder.rank.source.label"
+msgid "Enhanced-bitrate streams first"
+msgstr "Сначала потоки с повышенным битрейтом"
+
+msgctxt "selectionOrder.rank.source.reason"
+msgid "more detail at the same resolution"
+msgstr "больше деталей при том же разрешении"
+
+msgctxt "selectionOrder.summary.fileType.auto"
+msgid "file type from the streams"
+msgstr "тип файла по потокам"
+
+msgctxt "selectionOrder.summary.fileType.explicit"
+msgid "saves as .{{ext}}"
+msgstr "сохранится как .{{ext}}"
+
+msgctxt "selectionOrder.summary.goal.bestPicture"
+msgid "best picture"
+msgstr "лучшая картинка"
+
+msgctxt "selectionOrder.summary.goal.smartTv"
+msgid "plays on any device"
+msgstr "играет на любом устройстве"
+
+msgctxt "selectionOrder.whyLabel"
+msgid "Why this one?"
+msgstr "Почему этот?"
+
+msgctxt "selectionOrder.whyTitle"
+msgid "Why the profile picked this"
+msgstr "Почему профиль выбрал это"
+
+msgctxt "share.copied"
+msgid "Copied!"
+msgstr "Скопировано!"
+
+msgctxt "share.copyLink"
+msgid "Copy link"
+msgstr "Скопировать ссылку"
+
+msgctxt "share.defaultMessage"
+msgid ""
+"Arroxy — free, open-source video downloader for Windows, macOS & Linux. Works with YouTube, Vimeo, Twitch, and 2000+ sites.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+msgstr ""
+"Arroxy — бесплатный загрузчик видео с открытым исходным кодом для Windows, macOS и Linux. Работает с YouTube, Vimeo, Twitch и более 2000 сайтов.\n"
+"4K · HDR · MP3 · Shorts · Subtitles · SponsorBlock"
+
+msgctxt "share.description"
+msgid "Arroxy is free and open-source. Sharing helps more people discover it."
+msgstr "Arroxy — бесплатный проект с открытым кодом. Рекомендуя его, ты помогаешь другим узнать о нём."
+
+msgctxt "share.footerLabel"
+msgid "Share"
+msgstr "Поделиться"
+
+msgctxt "share.footerTooltip"
+msgid "Share Arroxy"
+msgstr "Поделиться Arroxy"
+
+msgctxt "share.shareAction"
+msgid "Share Arroxy"
+msgstr "Поделиться Arroxy"
+
+msgctxt "share.title"
+msgid "Share Arroxy"
+msgstr "Поделиться Arroxy"
+
+msgctxt "splash.cancel"
+msgid "Having trouble? Set it up manually"
+msgstr "Не получается? Настроить вручную"
+
+msgctxt "splash.greeting"
+msgid "Hey, welcome back!"
+msgstr "Привет, с возвращением!"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "splash.setup.left.minutes_few"
+msgid "about {{count}} min left"
+msgstr "осталось около {{count}} мин"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "splash.setup.left.minutes_many"
+msgid "about {{count}} min left"
+msgstr "осталось около {{count}} мин"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "splash.setup.left.minutes_one"
+msgid "about {{count}} min left"
+msgstr "осталось около {{count}} мин"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "splash.setup.left.minutes_other"
+msgid "about {{count}} min left"
+msgstr "осталось около {{count}} мин"
+
+msgctxt "splash.setup.left.underMinute"
+msgid "less than a minute left"
+msgstr "осталось меньше минуты"
+
+msgctxt "splash.setup.stage.checking"
+msgid "Checking everything works"
+msgstr "Проверяем, что всё работает"
+
+msgctxt "splash.setup.stage.connecting"
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgctxt "splash.setup.stage.unpacking"
+msgid "Unpacking the media tools"
+msgstr "Распаковываем медиаинструменты"
+
+msgctxt "splash.setup.stage.unpackingEngine"
+msgid "Unpacking the download engine"
+msgstr "Распаковываем движок загрузки"
+
+msgctxt "splash.setup.title.both"
+msgid "Updating Arroxy's tools"
+msgstr "Обновление инструментов Arroxy"
+
+msgctxt "splash.setup.title.engine"
+msgid "Updating the download engine"
+msgstr "Обновление движка загрузки"
+
+msgctxt "splash.setup.title.firstRun"
+msgid "First-time setup"
+msgstr "Первая настройка"
+
+msgctxt "splash.setup.title.media"
+msgid "Updating the media tools"
+msgstr "Обновление медиаинструментов"
+
+msgctxt "splash.verifyFirstCheck"
+msgid "First check of this version — this one is slow. Usually about a minute."
+msgstr "Первая проверка этой версии — она медленная. Обычно занимает около минуты."
+
+msgctxt "splash.verifying"
+msgid "Checking {{binary}}…"
+msgstr "Проверка {{binary}}…"
+
+msgctxt "splash.warmup"
+msgid "Preparing downloads…"
+msgstr "Подготовка загрузок…"
+
+msgctxt "splash.warmupFailedNoDiag"
+msgid "Setup failed. Open the setup log for details."
+msgstr "Настройка завершилась ошибкой. Открой журнал настройки для подробностей."
+
+msgctxt "status.audioKept"
+msgid "Video saved with its sound — the audio could not be removed"
+msgstr "Видео сохранено со звуком — не удалось убрать звук"
+
+msgctxt "status.audioKeptSubtitlesFailed"
+msgid "Video saved with its sound — the audio could not be removed, and some subtitles could not be downloaded"
+msgstr "Видео сохранено со звуком — не удалось убрать звук, и некоторые субтитры не загрузились"
+
+msgctxt "status.cancelled"
+msgid "Download cancelled"
+msgstr "Загрузка отменена"
+
+msgctxt "status.complete"
+msgid "Download complete"
+msgstr "Загрузка завершена"
+
+msgctxt "status.convertingVideo"
+msgid "Converting video…"
+msgstr "Конвертация видео…"
+
+msgctxt "status.diskSpaceInsufficient"
+msgid "Not enough disk space — need {{required}}, only {{free}} available"
+msgstr "Недостаточно места на диске — нужно {{required}}, доступно только {{free}}"
+
+msgctxt "status.downloadingBinary"
+msgid "Downloading {{name}} binary…"
+msgstr "Загрузка бинарника {{name}}…"
+
+msgctxt "status.downloadingMedia"
+msgid "Downloading video & audio…"
+msgstr "Загрузка видео и аудио…"
+
+msgctxt "status.embeddingMetadata"
+msgid "Embedding metadata…"
+msgstr "Встраивание метаданных…"
+
+msgctxt "status.exploreSignedOut"
+msgid "Signed out of Explore — sign in again"
+msgstr "Выполнен выход из аккаунта в «Обзоре» — войди снова"
+
+msgctxt "status.extractingAudio"
+msgid "Converting audio…"
+msgstr "Конвертация аудио…"
+
+msgctxt "status.fetchingSponsorBlock"
+msgid "Contacting SponsorBlock…"
+msgstr "Подключение к SponsorBlock…"
+
+msgctxt "status.fetchingSubtitles"
+msgid "Fetching subtitles…"
+msgstr "Получение субтитров…"
+
+msgctxt "status.mergingFormats"
+msgid "Merging audio and video…"
+msgstr "Объединение аудио и видео…"
+
+msgctxt "status.mintingToken"
+msgid "Preparing YouTube download…"
+msgstr "Подготовка загрузки с YouTube…"
+
+msgctxt "status.movingFiles"
+msgid "Moving files…"
+msgstr "Перемещение файлов…"
+
+msgctxt "status.noSubtitles"
+msgid "No subtitles in {{languages}}"
+msgstr "Нет субтитров на языках: {{languages}}"
+
+msgctxt "status.outputNotWritable"
+msgid "Can't save to {{dir}} — Arroxy isn't allowed to write there"
+msgstr "Не удаётся сохранить в {{dir}} — Arroxy не разрешено туда записывать"
+
+msgctxt "status.preparingBinaries"
+msgid "Preparing binaries…"
+msgstr "Подготовка бинарников…"
+
+msgctxt "status.qualityLimited"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download. Trying again later may help."
+msgstr "Сохранено в {{height}}p — YouTube не отдал более высокое качество для этой загрузки. Может помочь повторная попытка позже."
+
+msgctxt "status.qualityLimitedSubtitlesFailed"
+msgid "Saved at {{height}}p — YouTube withheld higher qualities for this download, and some subtitles could not be downloaded. Trying again later may help."
+msgstr "Сохранено в {{height}}p — YouTube не отдал более высокое качество для этой загрузки, и некоторые субтитры не загрузились. Может помочь повторная попытка позже."
+
+msgctxt "status.remintingToken"
+msgid "Preparing YouTube download again…"
+msgstr "Повторная подготовка загрузки с YouTube…"
+
+msgctxt "status.retryingSponsorBlock"
+msgid "SponsorBlock unavailable, retrying ({{attempt}}/{{total}})…"
+msgstr "SponsorBlock недоступен, повтор попытки ({{attempt}}/{{total}})…"
+
+msgctxt "status.retryingTransfer"
+msgid "Connection stalled, retrying ({{attempt}}/{{total}})…"
+msgstr "Соединение зависло, повтор ({{attempt}}/{{total}})…"
+
+msgctxt "status.signingInWithExplore"
+msgid "Signing in with your Explore account…"
+msgstr "Вход через твой аккаунт в «Обзоре»…"
+
+msgctxt "status.sleepingBetweenRequests"
+msgid "Waiting {{seconds}}s to avoid rate limits…"
+msgstr "Ожидание {{seconds}}с во избежание лимитов…"
+
+msgctxt "status.startingYtdlp"
+msgid "Starting the download engine…"
+msgstr "Запуск движка загрузки…"
+
+msgctxt "status.subtitleLanguagesMissing"
+msgid "This video has no subtitles in {{languages}}. The video was saved without them."
+msgstr "В этом видео нет субтитров на языках: {{languages}}. Видео сохранено без них."
+
+msgctxt "status.subtitleLanguagesMissingOthersSaved"
+msgid "This video has no subtitles in {{languages}}. The other languages were saved."
+msgstr "В этом видео нет субтитров на языках: {{languages}}. Остальные языки сохранены."
+
+msgctxt "status.subtitlesFailed"
+msgid "Video saved — some subtitles could not be downloaded"
+msgstr "Видео сохранено — некоторые субтитры не загрузились"
+
+msgctxt "status.unknownStartupFailure"
+msgid "Unknown download startup failure"
+msgstr "Неизвестная ошибка при запуске загрузки"
+
+msgctxt "status.usedExtractorFallback"
+msgid "Downloaded with relaxed extractor — set up a cookies.txt for more reliable downloads"
+msgstr "Загружено с упрощённым экстрактором — настрой cookies.txt для более стабильных загрузок"
+
+msgctxt "status.ytdlpExitCode"
+msgid "The download engine exited with code {{code}}"
+msgstr "Движок загрузки завершился с кодом {{code}}"
+
+msgctxt "status.ytdlpProcessError"
+msgid "Download engine error: {{error}}"
+msgstr "Ошибка движка загрузки: {{error}}"
+
+msgctxt "theme.dark"
+msgid "Dark mode"
+msgstr "Тёмная тема"
+
+msgctxt "theme.light"
+msgid "Light mode"
+msgstr "Светлая тема"
+
+msgctxt "theme.system"
+msgid "System default"
+msgstr "Системная"
+
+msgctxt "titleBar.close"
+msgid "Close"
+msgstr "Закрыть"
+
+msgctxt "titleBar.maximize"
+msgid "Maximize"
+msgstr "Развернуть"
+
+msgctxt "titleBar.minimize"
+msgid "Minimize"
+msgstr "Свернуть"
+
+msgctxt "titleBar.restore"
+msgid "Restore"
+msgstr "Восстановить"
+
+msgctxt "tray.menu.downloadFromClipboard"
+msgid "Download from clipboard"
+msgstr "Скачать из буфера обмена"
+
+msgctxt "tray.menu.open"
+msgid "Open Arroxy"
+msgstr "Открыть Arroxy"
+
+msgctxt "tray.menu.quit"
+msgid "Quit Arroxy"
+msgstr "Выйти из Arroxy"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "tray.menu.statusActive_few"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}} загружаются · {{percent}}%"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "tray.menu.statusActive_many"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}} загружаются · {{percent}}%"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "tray.menu.statusActive_one"
+msgid "1 downloading · {{percent}}%"
+msgstr "1 загружается · {{percent}}%"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "tray.menu.statusActive_other"
+msgid "{{count}} downloading · {{percent}}%"
+msgstr "{{count}} загружаются · {{percent}}%"
+
+msgctxt "tray.menu.statusIdle"
+msgid "Idle"
+msgstr "Ожидание"
+
+msgctxt "tray.tooltip"
+msgid "Arroxy"
+msgstr "Arroxy"
+
+msgctxt "update.copied"
+msgid "Copied command to clipboard"
+msgstr "Команда скопирована в буфер обмена"
+
+msgctxt "update.copy"
+msgid "Copy command to clipboard"
+msgstr "Скопировать команду в буфер обмена"
+
+msgctxt "update.dismiss"
+msgid "Dismiss update banner"
+msgstr "Закрыть уведомление об обновлении"
+
+msgctxt "update.download"
+msgid "Download ↗"
+msgstr "Скачать ↗"
+
+msgctxt "update.downloadDmg"
+msgid "Download DMG ↗"
+msgstr "Скачать DMG ↗"
+
+msgctxt "update.downloading"
+msgid "Downloading…"
+msgstr "Загрузка…"
+
+msgctxt "update.install"
+msgid "Install & Restart"
+msgstr "Установить и перезапустить"
+
+msgctxt "update.installFailed"
+msgid "Update failed"
+msgstr "Ошибка обновления"
+
+msgctxt "update.message.generic"
+msgid "Arroxy {{version}} is available — you have {{currentVersion}}."
+msgstr "Arroxy {{version}} доступна — у вас {{currentVersion}}."
+
+msgctxt "update.message.homebrew"
+msgid "Arroxy {{version}} is available — update with Homebrew."
+msgstr "Arroxy {{version}} доступна — обновите через Homebrew."
+
+msgctxt "update.message.macosDirect"
+msgid "Arroxy {{version}} is available — download the new DMG."
+msgstr "Arroxy {{version}} доступна — скачайте новый DMG."
+
+msgctxt "update.message.macosDirectHomebrew"
+msgid "Arroxy {{version}} is available — download the DMG or switch to Homebrew."
+msgstr "Arroxy {{version}} доступна — скачайте DMG или перейдите на Homebrew."
+
+msgctxt "update.message.portable"
+msgid "Arroxy {{version}} is available — download the new build."
+msgstr "Arroxy {{version}} доступна — скачайте новую сборку."
+
+msgctxt "update.retry"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "update.runAndRestart"
+msgid "Run & Restart"
+msgstr "Выполнить и перезапустить"
+
+msgctxt "update.upgrading"
+msgid "Upgrading…"
+msgstr "Обновление…"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "videoCard.chapters_few"
+msgid "{{count}} chapters"
+msgstr "{{count}} главы"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "videoCard.chapters_many"
+msgid "{{count}} chapters"
+msgstr "{{count}} глав"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "videoCard.chapters_one"
+msgid "{{count}} chapter"
+msgstr "{{count}} глава"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "videoCard.chapters_other"
+msgid "{{count}} chapters"
+msgstr "{{count}} глав"
+
+msgctxt "videoCard.titlePlaceholder"
+msgid "Loading…"
+msgstr "Загрузка…"
+
+msgctxt "videoCodec.auto"
+msgid "Auto"
+msgstr "Авто"
+
+msgctxt "videoCodec.description"
+msgid "Which codec to take first among streams of the same height. Auto keeps yt-dlp's own order, which favours AV1, the smallest; H.264 plays on older TVs and phones."
+msgstr "Какой кодек брать первым среди потоков одной высоты. «Авто» сохраняет собственный порядок yt-dlp, который отдаёт предпочтение AV1, самому компактному; H.264 воспроизводится на старых телевизорах и телефонах."
+
+msgctxt "videoCodec.h264"
+msgid "H.264 first"
+msgstr "Сначала H.264"
+
+msgctxt "videoCodec.label"
+msgid "Video codec"
+msgstr "Видеокодек"
+
+msgctxt "videoCodec.smartTv"
+msgid "Smart TV always takes H.264."
+msgstr "Смарт-ТВ всегда берёт H.264."
+
+msgctxt "videoCodec.vp9"
+msgid "VP9 first"
+msgstr "Сначала VP9"
+
+msgctxt "wizard.bulk.acceptedCount"
+msgid "Ready"
+msgstr "Готово"
+
+msgctxt "wizard.bulk.description"
+msgid "Paste video, playlist, channel, search, or audio URLs. Arroxy will clean duplicates before queueing."
+msgstr "Вставьте URL видео, плейлиста, канала, поиска или аудио. Arroxy очистит дубликаты перед добавлением в очередь."
+
+msgctxt "wizard.bulk.emptyPreview"
+msgid "Paste one or more URLs to preview the batch."
+msgstr "Вставьте один или несколько URL, чтобы просмотреть пакет."
+
+msgctxt "wizard.bulk.ignoredCount"
+msgid "Ignored"
+msgstr "Пропущено"
+
+msgctxt "wizard.bulk.needsAtLeastOne"
+msgid "Add at least one supported URL to continue."
+msgstr "Добавьте хотя бы один поддерживаемый URL, чтобы продолжить."
+
+msgctxt "wizard.bulk.reject.duplicate"
+msgid "Duplicate"
+msgstr "Дубликат"
+
+msgctxt "wizard.bulk.textareaLabel"
+msgid "URL list"
+msgstr "Список URL"
+
+msgctxt "wizard.bulk.textareaPlaceholder"
+msgid ""
+"https://example.com/video-1\n"
+"https://example.com/video-2\n"
+"https://example.com/video-3"
+msgstr ""
+"https://video.example/one\n"
+"https://video.example/two\n"
+"https://video.example/three"
+
+msgctxt "wizard.bulk.title"
+msgid "Bulk URLs"
+msgstr "Массовые URL"
+
+msgctxt "wizard.confirm.addToQueue"
+msgid "+ Queue"
+msgstr "+ В очередь"
+
+msgctxt "wizard.confirm.addToQueueTooltip"
+msgid "Adds to the queue — starts when the active download finishes"
+msgstr "Стартует, когда завершатся другие загрузки — на полной скорости"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.confirm.itemsValue_few"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{count}} из {{total}} видео"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.confirm.itemsValue_many"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{count}} из {{total}} видео"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.confirm.itemsValue_one"
+msgid "{{count}} of {{total}} video"
+msgstr "{{count}} из {{total}} видео"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.confirm.itemsValue_other"
+msgid "{{count}} of {{total}} videos"
+msgstr "{{count}} из {{total}} видео"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.confirm.itemsValueAudio_few"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{count}} из {{total}} треков"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.confirm.itemsValueAudio_many"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{count}} из {{total}} треков"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.confirm.itemsValueAudio_one"
+msgid "{{count}} of {{total}} track"
+msgstr "{{count}} из {{total}} трека"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.confirm.itemsValueAudio_other"
+msgid "{{count}} of {{total}} tracks"
+msgstr "{{count}} из {{total}} треков"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.confirm.itemsValueBulk_few"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{count}} из {{total}} URL"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.confirm.itemsValueBulk_many"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{count}} из {{total}} URL"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.confirm.itemsValueBulk_one"
+msgid "{{count}} of {{total}} URL"
+msgstr "{{count}} из {{total}} URL"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.confirm.itemsValueBulk_other"
+msgid "{{count}} of {{total}} URLs"
+msgstr "{{count}} из {{total}} URL"
+
+msgctxt "wizard.confirm.labelAudio"
+msgid "Audio"
+msgstr "Аудио"
+
+msgctxt "wizard.confirm.labelBulk"
+msgid "Batch"
+msgstr "Массовые URL"
+
+msgctxt "wizard.confirm.labelItems"
+msgid "Items"
+msgstr "Видео"
+
+msgctxt "wizard.confirm.labelPlaylist"
+msgid "Playlist"
+msgstr "Плейлист"
+
+msgctxt "wizard.confirm.labelPreset"
+msgid "Preset"
+msgstr "Пресет"
+
+msgctxt "wizard.confirm.labelSaveTo"
+msgid "Save to"
+msgstr "Папка"
+
+msgctxt "wizard.confirm.labelSize"
+msgid "Size"
+msgstr "Размер"
+
+msgctxt "wizard.confirm.labelSubtitles"
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgctxt "wizard.confirm.labelVideo"
+msgid "Video"
+msgstr "Видео"
+
+msgctxt "wizard.confirm.landIn"
+msgid "Your file will land in"
+msgstr "Файл будет сохранён в"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.confirm.landInMultiProfile_few"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "Они попадут в {{count}} места назначения ниже"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.confirm.landInMultiProfile_many"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "Они попадут в {{count}} мест назначения ниже"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.confirm.landInMultiProfile_one"
+msgid "It'll land in the destination below"
+msgstr "Он попадёт в место назначения ниже"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.confirm.landInMultiProfile_other"
+msgid "They'll land in the {{count}} destinations below"
+msgstr "Они попадут в {{count}} места назначения ниже"
+
+msgctxt "wizard.confirm.nothingToDownload"
+msgid "The Subtitles only profile is active but no subtitle language is selected — nothing will be downloaded."
+msgstr "Активен профиль «Только субтитры», но язык субтитров не выбран — ничего не будет скачано."
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.confirm.profileBreakdownCount_few"
+msgid "{{count}} items"
+msgstr "{{count}} элемента"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.confirm.profileBreakdownCount_many"
+msgid "{{count}} items"
+msgstr "{{count}} элементов"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.confirm.profileBreakdownCount_one"
+msgid "{{count}} item"
+msgstr "{{count}} элемент"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.confirm.profileBreakdownCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} элементов"
+
+msgctxt "wizard.confirm.profileBreakdownHeading"
+msgid "Profiles in this batch"
+msgstr "Профили в этой партии"
+
+msgctxt "wizard.confirm.pullIt"
+msgid "Pull it! ↓"
+msgstr "Качаем! ↓"
+
+msgctxt "wizard.confirm.pullItTooltip"
+msgid "Skips the queue — starts now, runs alongside other active downloads"
+msgstr "Запускается сразу — параллельно с другими активными загрузками"
+
+msgctxt "wizard.confirm.readyHeadline"
+msgid "Ready to pull it in!"
+msgstr "Готово к загрузке!"
+
+msgctxt "wizard.confirm.sizeUnknown"
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgctxt "wizard.confirm.subtitleEmbedAudioOnly"
+msgid "Subtitle embed changed to sidecar — audio tracks do not support embedded subtitle streams."
+msgstr "Subtitle embed заменён на sidecar — аудиодорожки не поддерживают встроенные потоки субтитров."
+
+msgctxt "wizard.confirm.subtitleEmbedForcesMkv"
+msgid "Subtitles inside the video need an MKV file, so this download saves as .mkv."
+msgstr "Субтитры внутри видео требуют файла MKV, поэтому загрузка сохранится как .mkv."
+
+msgctxt "wizard.confirm.subtitlesNone"
+msgid "—"
+msgstr "—"
+
+msgctxt "wizard.confirm.thumbnailEmbedNotSupported"
+msgid "Thumbnail embed skipped — output container does not support it."
+msgstr "Thumbnail embed пропущен — выходной container не поддерживает это."
+
+msgctxt "wizard.folder.custom"
+msgid "Custom…"
+msgstr "Выбрать…"
+
+msgctxt "wizard.folder.desktop"
+msgid "Desktop"
+msgstr "Рабочий стол"
+
+msgctxt "wizard.folder.documents"
+msgid "Documents"
+msgstr "Документы"
+
+msgctxt "wizard.folder.downloads"
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgctxt "wizard.folder.heading"
+msgid "Save to"
+msgstr "Сохранить в"
+
+msgctxt "wizard.folder.home"
+msgid "Home"
+msgstr "Домашняя папка"
+
+msgctxt "wizard.folder.music"
+msgid "Music"
+msgstr "Музыка"
+
+msgctxt "wizard.folder.pictures"
+msgid "Pictures"
+msgstr "Изображения"
+
+msgctxt "wizard.folder.subfolder.invalid"
+msgid "Folder name has invalid characters"
+msgstr "Имя папки содержит недопустимые символы"
+
+msgctxt "wizard.folder.subfolder.placeholder"
+msgid "e.g. lectures"
+msgstr "например, лекции"
+
+msgctxt "wizard.folder.subfolder.toggle"
+msgid "Save inside subfolder"
+msgstr "Сохранить во вложенной папке"
+
+msgctxt "wizard.folder.videos"
+msgid "Movies"
+msgstr "Видео"
+
+msgctxt "wizard.formats.audio"
+msgid "Audio"
+msgstr "Аудио"
+
+msgctxt "wizard.formats.audioLanguage"
+msgid "Audio language"
+msgstr "Язык аудио"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.formats.audioLanguageCount_few"
+msgid "{{count}} languages"
+msgstr "Языков: {{count}}"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.formats.audioLanguageCount_many"
+msgid "{{count}} languages"
+msgstr "Языков: {{count}}"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.formats.audioLanguageCount_one"
+msgid "{{count}} language"
+msgstr "Языков: {{count}}"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.formats.audioLanguageCount_other"
+msgid "{{count}} languages"
+msgstr "Языков: {{count}}"
+
+msgctxt "wizard.formats.bitrateValue"
+msgid "Bitrate {{bitrate}}"
+msgstr "Битрейт: {{bitrate}}"
+
+msgctxt "wizard.formats.botWall.bodyDisabled"
+msgid "Cookies are configured but turned off. Enable them and retry to get the full list, or change network and retry."
+msgstr "Cookies настроены, но отключены. Включи их и повтори, чтобы получить полный список, или смени сеть и повтори."
+
+msgctxt "wizard.formats.botWall.bodyEnabled"
+msgid "Even with cookies, YouTube limited this probe. Try again later or switch network."
+msgstr "Даже с cookies YouTube ограничил этот запрос. Попробуй позже или смени сеть."
+
+msgctxt "wizard.formats.botWall.bodyExplore"
+msgid "YouTube limited this request. Try again later or switch network."
+msgstr "YouTube ограничил этот запрос. Попробуй позже или смени сеть."
+
+msgctxt "wizard.formats.botWall.bodyUnconfigured"
+msgid "The format list may be incomplete. Set up cookies in advanced settings, or change network and retry."
+msgstr "Список форматов может быть неполным. Настрой cookies в расширенных настройках или смени сеть и повтори попытку."
+
+msgctxt "wizard.formats.botWall.enableRetryCta"
+msgid "Enable cookies and retry"
+msgstr "Включить cookies и повторить"
+
+msgctxt "wizard.formats.botWall.heading"
+msgid "Probe was limited"
+msgstr "YouTube ограничил этот запрос"
+
+msgctxt "wizard.formats.botWall.retryCta"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "wizard.formats.convert.bitrate"
+msgid "Bitrate"
+msgstr "Битрейт"
+
+msgctxt "wizard.formats.convert.bitrateCopyHint"
+msgid "A source that is already {{target}} keeps its own stream and bitrate: it is copied, not re-encoded."
+msgstr "Источник, который уже в формате {{target}}, сохраняет свой поток и битрейт: он копируется, а не перекодируется."
+
+msgctxt "wizard.formats.convert.copyLabel"
+msgid "{{target}} {{bitrate}} kbps, no re-encode"
+msgstr "{{target}} {{bitrate}} kbps, без перекодирования"
+
+msgctxt "wizard.formats.convert.copyLabelNoBitrate"
+msgid "{{target}}, no re-encode"
+msgstr "{{target}}, без перекодирования"
+
+msgctxt "wizard.formats.convert.copyNote"
+msgid "{{kbps}} kbps, as the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "{{kbps}} кбит/с, как в источнике: поток уже в формате {{target}}, поэтому он копируется, а не перекодируется"
+
+msgctxt "wizard.formats.convert.copyNoteNoBitrate"
+msgid "As the source has it: the stream is already {{target}}, so it is copied, not re-encoded"
+msgstr "Как в источнике: поток уже в формате {{target}}, поэтому он копируется, а не перекодируется"
+
+msgctxt "wizard.formats.convert.label"
+msgid "Convert"
+msgstr "Конвертировать"
+
+msgctxt "wizard.formats.convert.lossyLabel"
+msgid "{{target}} {{bitrate}} kbps"
+msgstr "{{target}} {{bitrate}} kbps"
+
+msgctxt "wizard.formats.convert.sourceKbps"
+msgid "Source is {{kbps}} kbps"
+msgstr "Источник: {{kbps}} кбит/с"
+
+msgctxt "wizard.formats.convert.wavLabel"
+msgid "WAV (uncompressed)"
+msgstr "WAV (без сжатия)"
+
+msgctxt "wizard.formats.cookiesError.currentModeBrowser"
+msgid "Browser"
+msgstr "Браузер"
+
+msgctxt "wizard.formats.cookiesError.currentModeExplore"
+msgid "Explore sign-in"
+msgstr "Вход через «Обзор»"
+
+msgctxt "wizard.formats.cookiesError.currentModeFile"
+msgid "File"
+msgstr "Файл"
+
+msgctxt "wizard.formats.cookiesError.currentModeLabel"
+msgid "Cookies source"
+msgstr "Источник cookies"
+
+msgctxt "wizard.formats.cookiesError.dpapi.docsLinkLabel"
+msgid "yt-dlp docs (issue #10927)"
+msgstr "Документация yt-dlp (issue #10927)"
+
+msgctxt "wizard.formats.cookiesError.dpapi.explanation"
+msgid "Chrome 127 and newer encrypts cookies in a way other apps can't read on Windows. Try one of the workarounds below."
+msgstr "Chrome 127 и новее шифрует cookies так, что другие приложения не могут их прочитать в Windows. Попробуй одно из решений ниже."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileBody"
+msgid "Export cookies from Chrome with a browser extension, then switch this app to File mode and pick the exported file."
+msgstr "Экспортируй cookies из Chrome с помощью браузерного расширения, затем переключи это приложение в режим «Файл» и выбери экспортированный файл."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFileLabel"
+msgid "Export cookies.txt"
+msgstr "Экспортировать cookies.txt"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxBody"
+msgid "Firefox doesn't use App-Bound Encryption. Open cookies settings and pick Firefox from the browser list."
+msgstr "Firefox не использует App-Bound Encryption. Открой настройки cookies и выбери Firefox из списка браузеров."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixFirefoxLabel"
+msgid "Switch to Firefox"
+msgstr "Перейти на Firefox"
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeBody"
+msgid "Add --disable-features=LockProfileCookieDatabase to Chrome's launch shortcut. Warning: this invalidates previously encrypted cookies, so you'll be signed out of every site and need to log in again."
+msgstr "Добавь --disable-features=LockProfileCookieDatabase в ярлык запуска Chrome. Внимание: это аннулирует ранее зашифрованные cookies, поэтому ты выйдешь из всех сайтов и придётся войти заново."
+
+msgctxt "wizard.formats.cookiesError.dpapi.fixUnsafeLabel"
+msgid "Launch Chrome with App-Bound Encryption disabled"
+msgstr "Запустить Chrome с отключённым App-Bound Encryption"
+
+msgctxt "wizard.formats.cookiesError.dpapi.heading"
+msgid "Chrome cookies blocked by Windows encryption"
+msgstr "Cookies Chrome заблокированы шифрованием Windows"
+
+msgctxt "wizard.formats.cookiesError.explanationBrowser"
+msgid "Cookies are read directly from the browser. If the browser is currently running, its cookie database may be locked (Chromium-family). The browser must also be signed in to YouTube. Try closing the browser, switching to a different browser, switching to File mode, or turning cookies off."
+msgstr "Cookies читаются напрямую из браузера. Если браузер сейчас открыт, его база cookies может быть заблокирована (семейство Chromium). Браузер также должен быть авторизован на YouTube. Попробуй закрыть браузер, переключиться на другой браузер, перейти в режим «Файл» или отключить cookies."
+
+msgctxt "wizard.formats.cookiesError.explanationFile"
+msgid "Your cookies file might be empty, expired, or in the wrong format (Arroxy needs a Netscape cookies.txt file). Try re-exporting cookies, picking a different file, switching to Browser mode, or turning cookies off."
+msgstr "Файл cookies может быть пустым, устаревшим или в неверном формате (Arroxy нужен файл Netscape cookies.txt). Попробуй заново экспортировать cookies, выбрать другой файл, переключиться в режим «Браузер» или отключить cookies."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.body"
+msgid "Sign in with Explore and Arroxy will retry it."
+msgstr "Войди через «Обзор», и Arroxy повторит попытку."
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.cta"
+msgid "Sign in with Explore"
+msgstr "Войти через «Обзор»"
+
+msgctxt "wizard.formats.cookiesError.exploreOffer.heading"
+msgid "This video may need a YouTube account"
+msgstr "Для этого видео может понадобиться аккаунт YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.body"
+msgid "Arroxy already tried it signed in through Explore, so signing in again won't help. The site may be having trouble, or this account can't open it. Try again later."
+msgstr "Arroxy уже попробовал с твоим входом в «Обзоре», так что повторный вход не поможет. Возможно, у сайта проблемы или у этого аккаунта нет доступа. Повтори попытку позже."
+
+msgctxt "wizard.formats.cookiesError.exploreRefused.heading"
+msgid "The site refused this even with your Explore sign-in"
+msgstr "Сайт отказал, даже когда выполнен вход в «Обзоре»"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.body"
+msgid "You're signed in to Explore, but downloads aren't using that sign-in right now."
+msgstr "Вход в «Обзоре» выполнен, но сейчас загрузки не используют этот вход."
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.cta"
+msgid "Use my Explore sign-in and retry"
+msgstr "Использовать вход через «Обзор» и повторить"
+
+msgctxt "wizard.formats.cookiesError.exploreReuse.heading"
+msgid "This video may need a YouTube account"
+msgstr "Для этого видео может понадобиться аккаунт YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.body"
+msgid "If this video needs an account, Arroxy uses your Explore sign-in automatically. It may be unavailable for another reason."
+msgstr "Если для этого видео нужен аккаунт, Arroxy автоматически использует твой вход через «Обзор». Возможно, оно недоступно по другой причине."
+
+msgctxt "wizard.formats.cookiesError.exploreSignedIn.heading"
+msgid "Signed in to Explore"
+msgstr "Вход в «Обзоре» выполнен"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.body"
+msgid "If this video needs a YouTube account, sign in in Explore and retry. Arroxy uses that sign-in only when a download needs it."
+msgstr "Если для этого видео нужен аккаунт YouTube, войди в «Обзоре» и повтори попытку. Arroxy использует этот вход, только когда он нужен для загрузки."
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.cta"
+msgid "Sign in in Explore"
+msgstr "Войти в «Обзоре»"
+
+msgctxt "wizard.formats.cookiesError.exploreSignIn.heading"
+msgid "This video may need a YouTube account"
+msgstr "Для этого видео может понадобиться аккаунт YouTube"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.heading"
+msgid "This link may need an account on {{host}}"
+msgstr "Для этой ссылки может понадобиться аккаунт на сайте {{host}}"
+
+msgctxt "wizard.formats.cookiesError.exploreSite.offerBody"
+msgid "Sign in to {{host}} with Explore, then try again."
+msgstr "Войди на сайт {{host}} через «Обзор» и повтори попытку."
+
+msgctxt "wizard.formats.cookiesError.exploreSite.signInBody"
+msgid "Sign in to {{host}} in Explore, then try again. Arroxy uses that sign-in only when a download needs it."
+msgstr "Войди на сайт {{host}} в «Обзоре» и повтори попытку. Arroxy использует этот вход, только когда он нужен для загрузки."
+
+msgctxt "wizard.formats.cookiesError.heading"
+msgid "Cookies might be the cause"
+msgstr "Возможная причина — cookies"
+
+msgctxt "wizard.formats.cookiesError.needsCookies.body"
+msgid "Arroxy couldn't access this video without authentication. Configure cookies in advanced settings — point them at a browser you're already signed in to, or import a cookies.txt file."
+msgstr "Arroxy не смог получить доступ к этому видео без аутентификации. Настрой cookies в расширенных настройках — укажи браузер, в котором ты уже вошёл, или импортируй файл cookies.txt."
+
+msgctxt "wizard.formats.cookiesError.needsCookies.heading"
+msgid "This site requires sign-in"
+msgstr "Этот сайт требует авторизации"
+
+msgctxt "wizard.formats.cookiesError.openSettingsCta"
+msgid "Open cookies settings"
+msgstr "Открыть настройки cookies"
+
+msgctxt "wizard.formats.cookiesError.otherCookiesCta"
+msgid "Use a cookies file or browser instead…"
+msgstr "Использовать файл cookies или браузер…"
+
+msgctxt "wizard.formats.drc.description"
+msgid "Quieter loud parts and louder quiet ones, for speakers and noisy rooms."
+msgstr "Громкие места тише, тихие — громче. Для колонок и шумных помещений."
+
+msgctxt "wizard.formats.drc.label"
+msgid "Even out loudness (DRC)"
+msgstr "Выровнять громкость (DRC)"
+
+msgctxt "wizard.formats.drc.tag"
+msgid "Even loudness"
+msgstr "Ровная громкость"
+
+msgctxt "wizard.formats.fit.mp4Unavailable"
+msgid "Your profile is Smart TV (H.264). This video doesn't offer H.264, so the closest stream is selected."
+msgstr "Ваш профиль: Смарт-ТВ (H.264). В этом видео нет H.264, поэтому выбран ближайший поток."
+
+msgctxt "wizard.formats.fit.noVideo"
+msgid "This link has no video, so audio is selected."
+msgstr "В этой ссылке нет видео, поэтому выбрано аудио."
+
+msgctxt "wizard.formats.fit.subtitlesMissing"
+msgid "Your profile asks for subtitles in {{languages}}. This video doesn't have them."
+msgstr "Профиль запрашивает субтитры на языках: {{languages}}. В этом видео их нет."
+
+msgctxt "wizard.formats.fit.tierAbove"
+msgid "Your profile asks for {{wanted}}p. This video has nothing that small, so {{picked}}p is selected."
+msgstr "Профиль запрашивает {{wanted}}p. В этом видео нет такого низкого качества, поэтому выбрано {{picked}}p."
+
+msgctxt "wizard.formats.fit.tierAbovePassedOver"
+msgid "Your profile asks for {{wanted}}p. The smaller streams this video has don't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "Профиль запрашивает {{wanted}}p. Меньшие потоки этого видео не подходят под остальные настройки профиля, поэтому выбрано {{picked}}p."
+
+msgctxt "wizard.formats.fit.tierBelowTakeable"
+msgid "Your profile asks for {{wanted}}p. This video has no {{wanted}}p it can take, so {{picked}}p is selected."
+msgstr "Профиль запрашивает {{wanted}}p. Подходящего {{wanted}}p в этом видео нет, поэтому выбрано {{picked}}p."
+
+msgctxt "wizard.formats.fit.tierPassedOverAiUpscaled"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p is AI-upscaled, so the original {{picked}}p is selected."
+msgstr "Профиль запрашивает {{wanted}}p. {{wanted}}p в этом видео получено ИИ-апскейлом, поэтому выбрано исходное {{picked}}p."
+
+msgctxt "wizard.formats.fit.tierPassedOverH264"
+msgid "Your profile asks for {{wanted}}p in H.264. This video has {{wanted}}p only in other codecs, so {{picked}}p in H.264 is selected."
+msgstr "Профиль запрашивает {{wanted}}p в H.264. В этом видео {{wanted}}p есть только в других кодеках, поэтому выбрано {{picked}}p в H.264."
+
+msgctxt "wizard.formats.fit.tierPassedOverProfile"
+msgid "Your profile asks for {{wanted}}p. This video's {{wanted}}p doesn't fit the rest of your profile, so {{picked}}p is selected."
+msgstr "Профиль запрашивает {{wanted}}p. {{wanted}}p в этом видео не подходит под остальные настройки профиля, поэтому выбрано {{picked}}p."
+
+msgctxt "wizard.formats.fit.webmUnavailable"
+msgid "Your profile asks for WebM. This video's picked streams include {{codec}}, which WebM can't hold, so the file type is Auto."
+msgstr "Ваш профиль требует WebM. Среди выбранных потоков этого видео есть {{codec}}, а WebM его не вмещает, поэтому тип файла: Авто."
+
+msgctxt "wizard.formats.footer.addToQueue"
+msgid "Add to queue without starting"
+msgstr "Добавить в очередь без запуска"
+
+msgctxt "wizard.formats.footer.download"
+msgid "Download"
+msgstr "Скачать"
+
+msgctxt "wizard.formats.footer.moreActions"
+msgid "More download options"
+msgstr "Другие параметры загрузки"
+
+msgctxt "wizard.formats.footer.subtitlesRequired"
+msgid "Choose at least one subtitle language."
+msgstr "Выберите хотя бы один язык субтитров."
+
+msgctxt "wizard.formats.keepAudio"
+msgid "Keep as-is"
+msgstr "Оставить как есть"
+
+msgctxt "wizard.formats.keepAudioMeta"
+msgid "Built-in audio"
+msgstr "Встроенное аудио"
+
+msgctxt "wizard.formats.kind.audio"
+msgid "Audio only"
+msgstr "Только аудио"
+
+msgctxt "wizard.formats.kind.label"
+msgid "What to download"
+msgstr "Что загрузить"
+
+msgctxt "wizard.formats.kind.subtitles"
+msgid "Subtitles only"
+msgstr "Только субтитры"
+
+msgctxt "wizard.formats.kind.video"
+msgid "Video + audio"
+msgstr "Видео + аудио"
+
+msgctxt "wizard.formats.kind.videoOnly"
+msgid "Video, no audio"
+msgstr "Видео, без аудио"
+
+msgctxt "wizard.formats.loadingAria"
+msgid "Loading formats"
+msgstr "Загрузка форматов"
+
+msgctxt "wizard.formats.loadingHint"
+msgid "Please wait until probing finishes — playlists and searches can take a while."
+msgstr "Подождите, пока завершится проверка — плейлисты и поиски могут занять некоторое время."
+
+msgctxt "wizard.formats.marker.aiDubbed"
+msgid "AI dubbed"
+msgstr "Дубляж ИИ"
+
+msgctxt "wizard.formats.marker.aiUpscaled"
+msgid "AI upscaled"
+msgstr "Увеличено ИИ"
+
+msgctxt "wizard.formats.marker.audioDescription"
+msgid "Audio description"
+msgstr "Аудиоописание"
+
+msgctxt "wizard.formats.marker.damaged"
+msgid "Damaged"
+msgstr "Повреждено"
+
+msgctxt "wizard.formats.marker.enhancedBitrate"
+msgid "Enhanced bitrate"
+msgstr "Повышенный битрейт"
+
+msgctxt "wizard.formats.marker.original"
+msgid "Original"
+msgstr "Оригинал"
+
+msgctxt "wizard.formats.marker.spatialAudio"
+msgid "Spatial audio"
+msgstr "Пространственный звук"
+
+msgctxt "wizard.formats.marker.vr"
+msgid "360° / VR"
+msgstr "360° / VR"
+
+msgctxt "wizard.formats.marker.watermarked"
+msgid "Watermarked"
+msgstr "С водяным знаком"
+
+msgctxt "wizard.formats.noAudio"
+msgid "No audio"
+msgstr "Без аудио"
+
+msgctxt "wizard.formats.profile.calloutBody"
+msgid "Your active profile pre-selects the streams for you. Switch profiles from the menu, or use the pencil to tune one without leaving this download."
+msgstr "Активный профиль заранее выбирает потоки за тебя. Переключай профили в меню или настраивай профиль карандашом, не выходя из этой загрузки."
+
+msgctxt "wizard.formats.profile.calloutTitle"
+msgid "Formats start from your profile"
+msgstr "Форматы выбираются по твоему профилю"
+
+msgctxt "wizard.formats.profile.closestTag"
+msgid "Closest to profile"
+msgstr "Ближайшее к профилю"
+
+msgctxt "wizard.formats.profile.edit"
+msgid "Edit {{name}}"
+msgstr "Изменить «{{name}}»"
+
+msgctxt "wizard.formats.profile.keepEdits"
+msgid "Keep my changes"
+msgstr "Оставить мои изменения"
+
+msgctxt "wizard.formats.profile.menuDescription"
+msgid "For this download only. Your default profile stays as it is."
+msgstr "Только для этой загрузки. Профиль по умолчанию не изменится."
+
+msgctxt "wizard.formats.profile.preselected"
+msgid "Pre-selected from"
+msgstr "Выбрано по профилю"
+
+msgctxt "wizard.formats.profile.resetAll"
+msgid "Reset all"
+msgstr "Сбросить всё"
+
+msgctxt "wizard.formats.profile.switchBody"
+msgid "You changed {{areas}} for this download. “{{profile}}” picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "Для этой загрузки изменено: {{areas}}. «{{profile}}» в любом случае выберет видео и аудио. Оставить остальные изменения или сбросить всё к профилю?"
+
+msgctxt "wizard.formats.profile.switchTitle"
+msgid "Switch profile?"
+msgstr "Переключить профиль?"
+
+msgctxt "wizard.formats.profile.tag"
+msgid "Profile"
+msgstr "Профиль"
+
+msgctxt "wizard.formats.profile.updatedBody"
+msgid "You changed {{areas}} for this download. The updated profile picks the video and audio either way. Keep your other changes, or reset everything to the profile?"
+msgstr "Для этой загрузки изменено: {{areas}}. Обновлённый профиль в любом случае выберет видео и аудио. Оставить остальные изменения или сбросить всё к профилю?"
+
+msgctxt "wizard.formats.profile.updatedTitle"
+msgid "Use the updated profile?"
+msgstr "Использовать обновлённый профиль?"
+
+msgctxt "wizard.formats.quality.high"
+msgid "High quality"
+msgstr "Высокое качество"
+
+msgctxt "wizard.formats.quality.low"
+msgid "Low quality"
+msgstr "Низкое качество"
+
+msgctxt "wizard.formats.quality.medium"
+msgid "Medium quality"
+msgstr "Среднее качество"
+
+msgctxt "wizard.formats.rateLimit.heading"
+msgid "{{site}} is rate-limiting this connection"
+msgstr "{{site}} ограничивает запросы с этого подключения"
+
+msgctxt "wizard.formats.rateLimit.leadDegraded"
+msgid "The format list may be incomplete."
+msgstr "Список форматов может быть неполным."
+
+msgctxt "wizard.formats.rateLimit.leadFailed"
+msgid "{{site}} turned this request away for now."
+msgstr "{{site}} пока отклонил этот запрос."
+
+msgctxt "wizard.formats.rateLimit.retryCta"
+msgid "Retry"
+msgstr "Повторить"
+
+msgctxt "wizard.formats.rateLimit.sessionNote"
+msgid "{{site}} can keep this limit for up to an hour."
+msgstr "{{site}} может держать это ограничение до часа."
+
+msgctxt "wizard.formats.rateLimit.tryNowCta"
+msgid "Try now"
+msgstr "Попробовать сейчас"
+
+msgctxt "wizard.formats.rateLimit.waitOver"
+msgid "The wait is over, so you can try again."
+msgstr "Ожидание закончилось, можно попробовать снова."
+
+msgctxt "wizard.formats.rateLimit.waitUntil"
+msgid "Arroxy waits until {{time}} before asking {{site}} again, so the limit can clear."
+msgstr "Arroxy ждёт до {{time}}, прежде чем снова обратиться к {{site}}, чтобы ограничение успело сняться."
+
+msgctxt "wizard.formats.resolutionUnknown"
+msgid "Unknown resolution"
+msgstr "Размер неизвестен"
+
+msgctxt "wizard.formats.savesAs.label"
+msgid "Saves as"
+msgstr "Сохранить как"
+
+msgctxt "wizard.formats.savesAs.reset"
+msgid "WebM can't hold {{codec}}, so the file type went back to Auto."
+msgstr "WebM не вмещает {{codec}}, поэтому тип файла вернулся к Авто."
+
+msgctxt "wizard.formats.savesAs.value"
+msgid "Saves as .{{ext}}"
+msgstr "сохраняется как .{{ext}}"
+
+msgctxt "wizard.formats.sizeUnknown"
+msgid "Size unknown"
+msgstr "Размер неизвестен"
+
+msgctxt "wizard.formats.skipToConfirm"
+msgid "Skip to confirm"
+msgstr "Перейти к подтверждению"
+
+msgctxt "wizard.formats.skipToConfirmTooltip"
+msgid "Uses your saved preferences for all remaining steps. To change a setting, continue step by step instead — your choice will be saved for next time."
+msgstr "Использует сохранённые настройки для всех оставшихся шагов. Чтобы изменить параметр, продолжайте пошагово — ваш выбор будет сохранён на следующий раз."
+
+msgctxt "wizard.formats.sniffing"
+msgid "Sniffing out the best formats for you…"
+msgstr "Ищу для тебя лучшие форматы…"
+
+msgctxt "wizard.formats.total"
+msgid "Total"
+msgstr "Всего"
+
+msgctxt "wizard.formats.video"
+msgid "Video"
+msgstr "Видео"
+
+msgctxt "wizard.formats.withAudio"
+msgid "with audio"
+msgstr "с аудио"
+
+msgctxt "wizard.listPrompt.backgroundHint"
+msgid "With {{profileName}}. If it has more than {{count}} videos, Downloads asks how many."
+msgstr "С профилем «{{profileName}}». Если в списке больше {{count}} видео, «Загрузки» спросят, сколько скачать."
+
+msgctxt "wizard.listPrompt.backgroundLabel"
+msgid "Download in the background"
+msgstr "Скачать в фоне"
+
+msgctxt "wizard.listPrompt.escOnly"
+msgid "Esc cancels."
+msgstr "Esc — отмена."
+
+msgctxt "wizard.listPrompt.firstHint"
+msgid "Exactly the first {{count}}, with {{profileName}}."
+msgstr "Ровно первые {{count}}, с профилем «{{profileName}}»."
+
+msgctxt "wizard.listPrompt.firstLabel"
+msgid "Download the first"
+msgstr "Скачать первые"
+
+msgctxt "wizard.listPrompt.interactiveHint"
+msgid "Pick from the first {{count}} videos (or change the count on the next step), then set up the download."
+msgstr "Выбери из первых {{count}} видео (или измени число на следующем шаге), затем настрой загрузку."
+
+msgctxt "wizard.listPrompt.interactiveLabel"
+msgid "Interactive download…"
+msgstr "Интерактивная загрузка…"
+
+msgctxt "wizard.listPrompt.limitHint"
+msgid "How many videos to take from the list: the first option asks past it, the second takes exactly that many. The same as Settings › Playlist items to scan."
+msgstr "Сколько видео брать из списка: первый вариант спрашивает при превышении, второй берёт ровно столько. То же, что Настройки › Элементов плейлиста для сканирования."
+
+msgctxt "wizard.listPrompt.limitLabel"
+msgid "Limit"
+msgstr "Лимит"
+
+msgctxt "wizard.listPrompt.mixNote"
+msgid "A Mix changes every time you open it."
+msgstr "Микс меняется при каждом открытии."
+
+msgctxt "wizard.listPrompt.pickLoadAfter"
+msgid "to pick from."
+msgstr "для выбора."
+
+msgctxt "wizard.listPrompt.pickLoadBefore"
+msgid "Load the first"
+msgstr "Загрузить первые"
+
+msgctxt "wizard.listPrompt.pickLoadNote"
+msgid "You can change it on the next step."
+msgstr "Это можно изменить на следующем шаге."
+
+msgctxt "wizard.listPrompt.pickTitle.album"
+msgid "Pick from this album"
+msgstr "Выбрать из этого альбома"
+
+msgctxt "wizard.listPrompt.pickTitle.liked"
+msgid "Pick from your liked videos"
+msgstr "Выбрать из понравившихся видео"
+
+msgctxt "wizard.listPrompt.pickTitle.mix"
+msgid "Pick from this Mix"
+msgstr "Выбрать из этого Микса"
+
+msgctxt "wizard.listPrompt.pickTitle.playlist"
+msgid "Pick from this playlist"
+msgstr "Выбрать из этого плейлиста"
+
+msgctxt "wizard.listPrompt.pickTitle.uploads"
+msgid "Pick from this channel’s uploads"
+msgstr "Выбрать из видео этого канала"
+
+msgctxt "wizard.listPrompt.pickTitle.watchLater"
+msgid "Pick from Watch later"
+msgstr "Выбрать из «Смотреть позже»"
+
+msgctxt "wizard.listPrompt.title.album"
+msgid "Download from this album"
+msgstr "Скачать из этого альбома"
+
+msgctxt "wizard.listPrompt.title.liked"
+msgid "Download from your liked videos"
+msgstr "Скачать из понравившихся видео"
+
+msgctxt "wizard.listPrompt.title.mix"
+msgid "Download from this Mix"
+msgstr "Скачать из этого Микса"
+
+msgctxt "wizard.listPrompt.title.playlist"
+msgid "Download from this playlist"
+msgstr "Скачать из этого плейлиста"
+
+msgctxt "wizard.listPrompt.title.uploads"
+msgid "Download from this channel's uploads"
+msgstr "Скачать видео этого канала"
+
+msgctxt "wizard.listPrompt.title.watchLater"
+msgid "Download from Watch later"
+msgstr "Скачать из «Смотреть позже»"
+
+msgctxt "wizard.listPrompt.videoHint"
+msgid "Only the video you opened, with {{profileName}}. The list isn't loaded."
+msgstr "Только открытое видео, с профилем «{{profileName}}». Список не загружается."
+
+msgctxt "wizard.listPrompt.videoLabel"
+msgid "Just this video"
+msgstr "Только это видео"
+
+msgctxt "wizard.listPrompt.videoPickHint"
+msgid "Set up only the video you opened. The list isn't loaded."
+msgstr "Настроить только открытое видео. Список не загружается."
+
+msgctxt "wizard.listPrompt.withProfile"
+msgid "With {{profileName}}"
+msgstr "С профилем «{{profileName}}»"
+
+msgctxt "wizard.output.embedChapters.description"
+msgid "Chapter markers navigable in any modern player."
+msgstr "Маркеры глав, доступные для навигации в любом современном плеере."
+
+msgctxt "wizard.output.embedChapters.label"
+msgid "Embed chapters"
+msgstr "Встроить главы"
+
+msgctxt "wizard.output.embedChapters.short"
+msgid "Chapters"
+msgstr "Главы"
+
+msgctxt "wizard.output.embedMetadata.description"
+msgid "Title, artist, description, and upload date written into the file."
+msgstr "Название, исполнитель, описание и дата загрузки записываются в файл."
+
+msgctxt "wizard.output.embedMetadata.label"
+msgid "Embed metadata"
+msgstr "Встроить метаданные"
+
+msgctxt "wizard.output.embedMetadata.short"
+msgid "Metadata"
+msgstr "Метаданные"
+
+msgctxt "wizard.output.embedThumbnail.description"
+msgid "Cover art inside the file. WebM video will be remuxed to MKV; skipped when subtitles are embedded."
+msgstr "Обложка внутри файла. WebM-видео будет перемуксировано в MKV; пропускается при встраивании субтитров."
+
+msgctxt "wizard.output.embedThumbnail.label"
+msgid "Embed thumbnail"
+msgstr "Встроить обложку"
+
+msgctxt "wizard.output.embedThumbnail.short"
+msgid "Cover art"
+msgstr "Обложка"
+
+msgctxt "wizard.output.writeDescription.description"
+msgid "Saves the video description as a .description text file next to the download."
+msgstr "Сохраняет описание видео как файл .description рядом с загрузкой."
+
+msgctxt "wizard.output.writeDescription.label"
+msgid "Save description"
+msgstr "Сохранить описание"
+
+msgctxt "wizard.output.writeDescription.short"
+msgid "Description file"
+msgstr "Файл описания"
+
+msgctxt "wizard.output.writeM3u.description"
+msgid "Save an .m3u playlist alongside the videos so they open in order in your media player."
+msgstr "Сохраняет .m3u рядом с видео, чтобы медиаплеер открывал их по порядку."
+
+msgctxt "wizard.output.writeM3u.label"
+msgid "Generate .m3u playlist file"
+msgstr "Создать файл плейлиста .m3u"
+
+msgctxt "wizard.output.writeThumbnail.description"
+msgid "Saves the thumbnail as a .jpg image file next to the download."
+msgstr "Сохраняет превью как файл .jpg рядом с загрузкой."
+
+msgctxt "wizard.output.writeThumbnail.label"
+msgid "Save thumbnail"
+msgstr "Сохранить превью"
+
+msgctxt "wizard.output.writeThumbnail.short"
+msgid "Thumbnail file"
+msgstr "Файл превью"
+
+msgctxt "wizard.part.calloutBody"
+msgid "Switch to Part on the video card to pick a start and end, or a chapter, and download only that stretch."
+msgstr "Переключитесь на «Фрагмент» на карточке видео, выберите начало и конец или главу и скачайте только этот отрезок."
+
+msgctxt "wizard.part.calloutTitle"
+msgid "Download just part of a video"
+msgstr "Скачайте только фрагмент видео"
+
+msgctxt "wizard.part.chapters"
+msgid "Chapters"
+msgstr "Главы"
+
+msgctxt "wizard.part.chapterUntitled"
+msgid "Chapter {{number}}"
+msgstr "Глава {{number}}"
+
+msgctxt "wizard.part.connectionsNote"
+msgid "A part downloads through ffmpeg, so your download connections and pacing settings don't apply to it."
+msgstr "Фрагмент скачивается через ffmpeg, поэтому настройки подключений загрузки и темпа на него не действуют."
+
+msgctxt "wizard.part.downloadBlocked"
+msgid "Fix the start and end of the part first."
+msgstr "Сначала исправьте начало и конец фрагмента."
+
+msgctxt "wizard.part.end"
+msgid "End"
+msgstr "Конец"
+
+msgctxt "wizard.part.error.endBeyondDuration"
+msgid "The video ends at {{duration}}."
+msgstr "Видео заканчивается на {{duration}}."
+
+msgctxt "wizard.part.error.endInvalid"
+msgid "Enter the end as h:mm:ss, m:ss or seconds."
+msgstr "Укажите конец в формате h:mm:ss, m:ss или секундами."
+
+msgctxt "wizard.part.error.startInvalid"
+msgid "Enter the start as h:mm:ss, m:ss or seconds."
+msgstr "Укажите начало в формате h:mm:ss, m:ss или секундами."
+
+msgctxt "wizard.part.error.startNotBeforeEnd"
+msgid "The start must come before the end."
+msgstr "Начало должно быть раньше конца."
+
+msgctxt "wizard.part.exactCut.hint"
+msgid "Off: each cut lands on the nearest keyframe, which can be a few seconds from the time you typed."
+msgstr "Выкл.: каждый разрез приходится на ближайший ключевой кадр, который может отстоять на несколько секунд от введённого времени."
+
+msgctxt "wizard.part.exactCut.label"
+msgid "Exact cut (re-encodes, slower)"
+msgstr "Точная обрезка (перекодирование, медленнее)"
+
+msgctxt "wizard.part.length"
+msgid "{{length}} of {{duration}}"
+msgstr "{{length}} из {{duration}}"
+
+msgctxt "wizard.part.part"
+msgid "Part"
+msgstr "Фрагмент"
+
+msgctxt "wizard.part.rangeLabel"
+msgid "Part of the video"
+msgstr "Фрагмент видео"
+
+msgctxt "wizard.part.start"
+msgid "Start"
+msgstr "Начало"
+
+msgctxt "wizard.part.subtitlesFullLength"
+msgid "whole video"
+msgstr "всё видео"
+
+msgctxt "wizard.part.summary"
+msgid "Part {{start}}–{{end}}"
+msgstr "Фрагмент {{start}}–{{end}}"
+
+msgctxt "wizard.part.switchLabel"
+msgid "How much of the video"
+msgstr "Какая часть видео"
+
+msgctxt "wizard.part.timeHint"
+msgid "h:mm:ss, m:ss or seconds"
+msgstr "h:mm:ss, m:ss или секунды"
+
+msgctxt "wizard.part.totalEstimate"
+msgid "Part, estimated"
+msgstr "Фрагмент, оценка"
+
+msgctxt "wizard.part.unavailableDuration"
+msgid "This video doesn't report its length, so it can only be downloaded whole."
+msgstr "Это видео не сообщает свою длительность, поэтому его можно скачать только целиком."
+
+msgctxt "wizard.part.unavailableSubtitles"
+msgid "Subtitles always cover the whole video."
+msgstr "Субтитры всегда охватывают всё видео."
+
+msgctxt "wizard.part.urlStart"
+msgid "Your link starts at {{time}}"
+msgstr "Ваша ссылка начинается с {{time}}"
+
+msgctxt "wizard.part.useUrlStart"
+msgid "Use as start"
+msgstr "Использовать как начало"
+
+msgctxt "wizard.part.whole"
+msgid "Whole video"
+msgstr "Всё видео"
+
+msgctxt "wizard.part.wholeTrack"
+msgid "Whole track"
+msgstr "Весь трек"
+
+msgctxt "wizard.playlist.allRemovedDescription"
+msgid "Restore them to continue."
+msgstr "Восстановите их, чтобы продолжить."
+
+msgctxt "wizard.playlist.allRemovedTitle"
+msgid "Every item was removed"
+msgstr "Все элементы удалены"
+
+msgctxt "wizard.playlist.alreadyDownloaded"
+msgid "Already downloaded"
+msgstr "Уже скачано"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.bulkCappedDesc_few"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "В них больше видео. Чтобы выбрать, сколько скачать, вставь каждую ссылку отдельно."
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.bulkCappedDesc_many"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "В них больше видео. Чтобы выбрать, сколько скачать, вставь каждую ссылку отдельно."
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.bulkCappedDesc_one"
+msgid "It has more. To choose how many, paste its link on its own."
+msgstr "В нём больше видео. Чтобы выбрать, сколько скачать, вставь его ссылку отдельно."
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.bulkCappedDesc_other"
+msgid "They have more. To choose how many, paste each link on its own."
+msgstr "В них больше видео. Чтобы выбрать, сколько скачать, вставь каждую ссылку отдельно."
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.bulkCappedTitle_few"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} списка ограничены {{limit}} видео в каждом"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.bulkCappedTitle_many"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} списков ограничены {{limit}} видео в каждом"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.bulkCappedTitle_one"
+msgid "“{{title}}” is cut at {{limit}} videos"
+msgstr "«{{title}}» ограничен {{limit}} видео"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.bulkCappedTitle_other"
+msgid "{{count}} lists are cut at {{limit}} videos each"
+msgstr "{{count}} списка ограничены {{limit}} видео в каждом"
+
+msgctxt "wizard.playlist.bulkHeading"
+msgid "Bulk URLs"
+msgstr "Массовые URL"
+
+msgctxt "wizard.playlist.bulkMetadataOptional"
+msgid "No need to wait — files queued now still get their real names when they download."
+msgstr "Ждать не нужно — файлы, добавленные в очередь сейчас, всё равно получат настоящие имена при скачивании."
+
+msgctxt "wizard.playlist.bulkMetadataResolving"
+msgid "Fetching video details… {{done}}/{{total}}"
+msgstr "Получение сведений о видео… {{done}}/{{total}}"
+
+msgctxt "wizard.playlist.bulkRowFailed"
+msgid "Details unavailable"
+msgstr "Сведения недоступны"
+
+msgctxt "wizard.playlist.bulkRowResolving"
+msgid "Fetching details"
+msgstr "Получение сведений"
+
+msgctxt "wizard.playlist.bulkRowWaiting"
+msgid "Waiting"
+msgstr "Ожидание"
+
+msgctxt "wizard.playlist.durationUnknown"
+msgid "live"
+msgstr "прямой эфир"
+
+msgctxt "wizard.playlist.heading"
+msgid "Playlist items"
+msgstr "Элементы Playlist"
+
+msgctxt "wizard.playlist.headingGeneric"
+msgid "Videos to download"
+msgstr "Видео для загрузки"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.itemCount_few"
+msgid "{{count}} videos"
+msgstr "{{count}} видео"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.itemCount_many"
+msgid "{{count}} videos"
+msgstr "{{count}} видео"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.itemCount_one"
+msgid "{{count}} video"
+msgstr "{{count}} видео"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.itemCount_other"
+msgid "{{count}} videos"
+msgstr "{{count}} видео"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.itemCountAudio_few"
+msgid "{{count}} tracks"
+msgstr "{{count}} трека"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.itemCountAudio_many"
+msgid "{{count}} tracks"
+msgstr "{{count}} треков"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.itemCountAudio_one"
+msgid "{{count}} track"
+msgstr "{{count}} трек"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.itemCountAudio_other"
+msgid "{{count}} tracks"
+msgstr "{{count}} треков"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.itemCountBulk_few"
+msgid "{{count}} URLs"
+msgstr "{{count}} ссылки"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.itemCountBulk_many"
+msgid "{{count}} URLs"
+msgstr "{{count}} ссылок"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.itemCountBulk_one"
+msgid "{{count}} URL"
+msgstr "{{count}} ссылка"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.itemCountBulk_other"
+msgid "{{count}} URLs"
+msgstr "{{count}} ссылок"
+
+msgctxt "wizard.playlist.loadingItems"
+msgid "Fetching playlist…"
+msgstr "Загрузка Playlist…"
+
+msgctxt "wizard.playlist.loadingItemsGeneric"
+msgid "Fetching videos…"
+msgstr "Получаем видео…"
+
+msgctxt "wizard.playlist.loadingLimitHint"
+msgid "Limited to first {{count}} items"
+msgstr "Ограничено первыми {{count}} элементами"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.loadingPagesFound_few"
+msgid "{{count}} pages found"
+msgstr "Найдено {{count}} страницы"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.loadingPagesFound_many"
+msgid "{{count}} pages found"
+msgstr "Найдено {{count}} страниц"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.loadingPagesFound_one"
+msgid "{{count}} page found"
+msgstr "Найдена {{count}} страница"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.loadingPagesFound_other"
+msgid "{{count}} pages found"
+msgstr "Найдено {{count}} страниц"
+
+msgctxt "wizard.playlist.loadingPhaseItems"
+msgid "Collecting videos"
+msgstr "Сбор видео"
+
+msgctxt "wizard.playlist.loadingPhasePages"
+msgid "Scanning channel pages"
+msgstr "Сканирование страниц канала"
+
+msgctxt "wizard.playlist.multiProfileEntry"
+msgid "Assign profiles per item"
+msgstr "Назначить профили по элементам"
+
+msgctxt "wizard.playlist.multiProfileEntryTooltip"
+msgid "Skips Quality, SponsorBlock, Output, and Save — assign a download profile per item instead"
+msgstr "Пропускает Качество, SponsorBlock, Вывод и Сохранить — вместо этого назначает профиль загрузки для каждого элемента"
+
+msgctxt "wizard.playlist.nestedPlaylistBadge"
+msgid "Playlist"
+msgstr "Плейлист"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.nestedPlaylistHint_few"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "{{count}} из них — плейлисты, а не видео. Вставляйте их ссылки по одной, чтобы скачать."
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.nestedPlaylistHint_many"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "{{count}} из них — плейлисты, а не видео. Вставляйте их ссылки по одной, чтобы скачать."
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.nestedPlaylistHint_one"
+msgid "{{count}} of these is a playlist, not a video — paste its link on its own to download it."
+msgstr "{{count}} из них — плейлист, а не видео. Вставьте его ссылку отдельно, чтобы скачать."
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.nestedPlaylistHint_other"
+msgid "{{count}} of these are playlists, not videos — paste their links one at a time to download them."
+msgstr "{{count}} из них — плейлисты, а не видео. Вставляйте их ссылки по одной, чтобы скачать."
+
+msgctxt "wizard.playlist.noSelection"
+msgid "Select at least one video to continue"
+msgstr "Выбери хотя бы одно видео, чтобы продолжить"
+
+msgctxt "wizard.playlist.probeLimitAlertDesc"
+msgid "Showing first {{count}} items. Increase the load limit to see more."
+msgstr "Arroxy нашёл более {{count}} элементов, поэтому текущий лимит сканирования скрывает остальные."
+
+msgctxt "wizard.playlist.probeLimitAlertTitle"
+msgid "Playlist scan is capped"
+msgstr "Сканирование плейлиста ограничено"
+
+msgctxt "wizard.playlist.probeLimitAlertTitleGeneric"
+msgid "Scan is capped"
+msgstr "Сканирование ограничено"
+
+msgctxt "wizard.playlist.rangeApply"
+msgid "Apply range"
+msgstr "Применить диапазон"
+
+msgctxt "wizard.playlist.rangeFrom"
+msgid "From"
+msgstr "С"
+
+msgctxt "wizard.playlist.rangeTo"
+msgid "To"
+msgstr "По"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.removedCount_few"
+msgid "{{count}} removed"
+msgstr "{{count}} удалено"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.removedCount_many"
+msgid "{{count}} removed"
+msgstr "{{count}} удалено"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.removedCount_one"
+msgid "{{count}} removed"
+msgstr "{{count}} удалено"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.removedCount_other"
+msgid "{{count}} removed"
+msgstr "{{count}} удалено"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.removeFromListCount_few"
+msgid "Remove {{count}} from list"
+msgstr "Удалить {{count}} из списка"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.removeFromListCount_many"
+msgid "Remove {{count}} from list"
+msgstr "Удалить {{count}} из списка"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.removeFromListCount_one"
+msgid "Remove {{count}} from list"
+msgstr "Удалить {{count}} из списка"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.removeFromListCount_other"
+msgid "Remove {{count}} from list"
+msgstr "Удалить {{count}} из списка"
+
+msgctxt "wizard.playlist.restore"
+msgid "Restore"
+msgstr "Восстановить"
+
+msgctxt "wizard.playlist.selectAll"
+msgid "Select all"
+msgstr "Выбрать все"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlist.selectedCount_few"
+msgid "{{count}} selected"
+msgstr "{{count}} выбрано"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlist.selectedCount_many"
+msgid "{{count}} selected"
+msgstr "{{count}} выбрано"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlist.selectedCount_one"
+msgid "{{count}} selected"
+msgstr "{{count}} выбрано"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlist.selectedCount_other"
+msgid "{{count}} selected"
+msgstr "{{count}} выбрано"
+
+msgctxt "wizard.playlist.selectNone"
+msgid "Select none"
+msgstr "Снять выбор"
+
+msgctxt "wizard.playlist.sortApi"
+msgid "Playlist order"
+msgstr "Порядок плейлиста"
+
+msgctxt "wizard.playlist.sortFetchingDates"
+msgid "Fetching upload dates…"
+msgstr "Загрузка дат публикации…"
+
+msgctxt "wizard.playlist.sortLabel"
+msgid "Sort"
+msgstr "Сортировка"
+
+msgctxt "wizard.playlist.sortUploadAsc"
+msgid "Oldest first"
+msgstr "Сначала старые"
+
+msgctxt "wizard.playlist.sortUploadDesc"
+msgid "Newest first"
+msgstr "Сначала новые"
+
+msgctxt "wizard.playlist.syncApply"
+msgid "Apply sync"
+msgstr "Применить синхронизацию"
+
+msgctxt "wizard.playlist.syncChange"
+msgid "Change folder…"
+msgstr "Изменить папку…"
+
+msgctxt "wizard.playlist.syncFoundDesc"
+msgid "{{n}} of these videos are already in {{dir}}. Sync to download only the new ones?"
+msgstr "{{n}} из этих видео уже есть в {{dir}}. Синхронизировать, чтобы скачать только новые?"
+
+msgctxt "wizard.playlist.syncFoundTitle"
+msgid "Already in folder"
+msgstr "Уже в папке"
+
+msgctxt "wizard.playlist.syncNoneDesc"
+msgid "No videos from this playlist were found in {{dir}}."
+msgstr "Видео из этого плейлиста не найдены в {{dir}}."
+
+msgctxt "wizard.playlist.syncNoneDescGeneric"
+msgid "No videos from this source were found in {{dir}}."
+msgstr "В {{dir}} не найдены видео из этого источника."
+
+msgctxt "wizard.playlist.syncNoneTitle"
+msgid "Nothing downloaded yet"
+msgstr "Пока ничего не скачано"
+
+msgctxt "wizard.playlist.syncScanning"
+msgid "Checking folder…"
+msgstr "Проверяем папку…"
+
+msgctxt "wizard.playlist.thumbnailAlt"
+msgid "Video thumbnail"
+msgstr "Превью видео"
+
+msgctxt "wizard.playlistPresets.heading"
+msgid "Pick quality for the batch"
+msgstr "Выбери качество для пакетной загрузки"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlistPresets.itemCount_few"
+msgid "{{count}} items"
+msgstr "{{count}} элемента"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlistPresets.itemCount_many"
+msgid "{{count}} items"
+msgstr "{{count}} элементов"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlistPresets.itemCount_one"
+msgid "{{count}} item"
+msgstr "{{count}} элемент"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlistPresets.itemCount_other"
+msgid "{{count}} items"
+msgstr "{{count}} элементов"
+
+msgctxt "wizard.playlistPresets.subhead"
+msgid "Each video resolves the chosen tier independently — heterogeneous playlists work without surprises."
+msgstr "Каждое видео независимо подбирает подходящий уровень качества — неоднородные плейлисты работают без сюрпризов."
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlistProfiles.assignTrigger_few"
+msgid "Assign to {{count}} videos"
+msgstr "Назначить для {{count}} видео"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlistProfiles.assignTrigger_many"
+msgid "Assign to {{count}} videos"
+msgstr "Назначить для {{count}} видео"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlistProfiles.assignTrigger_one"
+msgid "Assign to {{count}} video"
+msgstr "Назначить для {{count}} видео"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlistProfiles.assignTrigger_other"
+msgid "Assign to {{count}} videos"
+msgstr "Назначить для {{count}} видео"
+
+msgctxt "wizard.playlistProfiles.assignTriggerEmpty"
+msgid "Assign profile"
+msgstr "Назначить профиль"
+
+msgctxt "wizard.playlistProfiles.columnDuration"
+msgid "Duration"
+msgstr "Длительность"
+
+msgctxt "wizard.playlistProfiles.columnProfile"
+msgid "Profile"
+msgstr "Профиль"
+
+msgctxt "wizard.playlistProfiles.editProfile"
+msgid "Edit {{name}}"
+msgstr "Изменить {{name}}"
+
+msgctxt "wizard.playlistProfiles.empty"
+msgid "No items match this filter"
+msgstr "Нет элементов, соответствующих этому фильтру"
+
+msgctxt "wizard.playlistProfiles.filterChip"
+msgid "{{name}} · {{count}}"
+msgstr "{{name}} · {{count}}"
+
+msgctxt "wizard.playlistProfiles.filtersLabel"
+msgid "Profile filters"
+msgstr "Фильтры профилей"
+
+msgctxt "wizard.playlistProfiles.heading"
+msgid "Assign download profiles"
+msgstr "Назначить профили загрузки"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.playlistProfiles.menuDescription_few"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "Выберите профиль для выбранных видео ({{count}})."
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.playlistProfiles.menuDescription_many"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "Выберите профиль для выбранных видео ({{count}})."
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.playlistProfiles.menuDescription_one"
+msgid "Pick the profile for this video."
+msgstr "Выберите профиль для этого видео."
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.playlistProfiles.menuDescription_other"
+msgid "Pick the profile for these {{count}} videos."
+msgstr "Выберите профиль для выбранных видео ({{count}})."
+
+msgctxt "wizard.playlistProfiles.selectedSummary"
+msgid "{{selected}} of {{total}} selected"
+msgstr "Выбрано {{selected}} из {{total}}"
+
+msgctxt "wizard.profileEditor.action.changeGlobalShort"
+msgid "Change global"
+msgstr "Изменить общую папку"
+
+msgctxt "wizard.profileEditor.action.chooseFolder"
+msgid "Choose destination folder"
+msgstr "Выбрать папку назначения"
+
+msgctxt "wizard.profileEditor.action.chooseIcon"
+msgid "Choose profile icon"
+msgstr "Выбрать значок профиля"
+
+msgctxt "wizard.profileEditor.action.removeLanguage"
+msgid "Remove {{code}}"
+msgstr "Удалить {{code}}"
+
+msgctxt "wizard.profileEditor.action.reset"
+msgid "Reset profile"
+msgstr "Сбросить профиль"
+
+msgctxt "wizard.profileEditor.action.resetDisabledHint"
+msgid "This profile already uses built-in settings"
+msgstr "Этот профиль уже использует встроенные настройки"
+
+msgctxt "wizard.profileEditor.action.resetHint"
+msgid "Restore the built-in profile settings"
+msgstr "Восстановить встроенные настройки профиля"
+
+msgctxt "wizard.profileEditor.action.save"
+msgid "Save profile"
+msgstr "Сохранить профиль"
+
+msgctxt "wizard.profileEditor.action.setOverride"
+msgid "Set profile override"
+msgstr "Задать переопределение профиля"
+
+msgctxt "wizard.profileEditor.action.setOverrideShort"
+msgid "Set override"
+msgstr "Задать переопределение"
+
+msgctxt "wizard.profileEditor.action.useGlobalDefault"
+msgid "Use global default"
+msgstr "Использовать общее значение"
+
+msgctxt "wizard.profileEditor.action.useLanguageCode"
+msgid "Use language code “{{code}}”"
+msgstr "Использовать код языка «{{code}}»"
+
+msgctxt "wizard.profileEditor.advanced"
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgctxt "wizard.profileEditor.appSetting"
+msgid "Use app setting ({{value}})"
+msgstr "Настройка приложения ({{value}})"
+
+msgctxt "wizard.profileEditor.audioFormat.best"
+msgid "Best"
+msgstr "Лучшее"
+
+msgctxt "wizard.profileEditor.audioFormat.wav"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "wizard.profileEditor.audioQuality.128"
+msgid "Up to 128K"
+msgstr "До 128K"
+
+msgctxt "wizard.profileEditor.audioQuality.192"
+msgid "Up to 192K"
+msgstr "До 192K"
+
+msgctxt "wizard.profileEditor.audioQuality.320"
+msgid "Up to 320K"
+msgstr "До 320K"
+
+msgctxt "wizard.profileEditor.audioQuality.best"
+msgid "Best quality"
+msgstr "Лучшее качество"
+
+msgctxt "wizard.profileEditor.defaultName"
+msgid "New profile"
+msgstr "Новый профиль"
+
+msgctxt "wizard.profileEditor.destination.defaultFolder"
+msgid "Default downloads folder"
+msgstr "Папка загрузок по умолчанию"
+
+msgctxt "wizard.profileEditor.destination.defaultFolderWithSubfolder"
+msgid "Default downloads folder / {{subfolder}}"
+msgstr "Папка загрузок по умолчанию / {{subfolder}}"
+
+msgctxt "wizard.profileEditor.destination.global"
+msgid "Global destination"
+msgstr "Общее место сохранения"
+
+msgctxt "wizard.profileEditor.destination.globalActive"
+msgid "Active"
+msgstr "Используется"
+
+msgctxt "wizard.profileEditor.destination.globalInherited"
+msgid "Inherited"
+msgstr "Унаследовано"
+
+msgctxt "wizard.profileEditor.destination.override"
+msgid "Profile override"
+msgstr "Переопределение профиля"
+
+msgctxt "wizard.profileEditor.destination.overrideChoosing"
+msgid "Choose folder"
+msgstr "Выберите папку"
+
+msgctxt "wizard.profileEditor.destination.overrideNone"
+msgid "No override set"
+msgstr "Без переопределения"
+
+msgctxt "wizard.profileEditor.destination.overrideNoneNote"
+msgid "No override set. This profile uses the global destination above."
+msgstr "Переопределение не задано. Этот профиль использует общее место сохранения выше."
+
+msgctxt "wizard.profileEditor.destination.overrideSet"
+msgid "Overrides global"
+msgstr "Заменяет общее"
+
+msgctxt "wizard.profileEditor.destination.overrideSetNote"
+msgid "This profile saves to its own root before the subfolder is added."
+msgstr "Этот профиль сохраняет в собственную корневую папку, после чего добавляется вложенная папка."
+
+msgctxt "wizard.profileEditor.destination.resolved"
+msgid "Resolved destination"
+msgstr "Итоговое место сохранения"
+
+msgctxt "wizard.profileEditor.dialogDescription"
+msgid "One reusable setup for Quick Download, Bulk URLs, and playlists."
+msgstr "Одна многоразовая настройка для быстрой загрузки, списков ссылок и плейлистов."
+
+msgctxt "wizard.profileEditor.dialogTitle"
+msgid "Download Profile"
+msgstr "Профиль загрузки"
+
+msgctxt "wizard.profileEditor.error.changeGlobalDestination"
+msgid "Could not change global destination."
+msgstr "Не удалось изменить общее место сохранения."
+
+msgctxt "wizard.profileEditor.error.folderPicker"
+msgid "Could not open folder picker. Enter a path manually."
+msgstr "Не удалось открыть выбор папки. Введите путь вручную."
+
+msgctxt "wizard.profileEditor.error.reset"
+msgid "Could not reset profile settings."
+msgstr "Не удалось сбросить настройки профиля."
+
+msgctxt "wizard.profileEditor.error.save"
+msgid "Could not save profile settings."
+msgstr "Не удалось сохранить настройки профиля."
+
+msgctxt "wizard.profileEditor.field.delivery"
+msgid "Delivery"
+msgstr "Способ сохранения"
+
+msgctxt "wizard.profileEditor.field.fileType"
+msgid "File type"
+msgstr "Тип файла"
+
+msgctxt "wizard.profileEditor.field.goal"
+msgid "Optimize for"
+msgstr "Оптимизировать для"
+
+msgctxt "wizard.profileEditor.field.icon"
+msgid "Profile icon"
+msgstr "Значок профиля"
+
+msgctxt "wizard.profileEditor.field.languages"
+msgid "Languages"
+msgstr "Языки"
+
+msgctxt "wizard.profileEditor.field.name"
+msgid "Profile name"
+msgstr "Название профиля"
+
+msgctxt "wizard.profileEditor.field.nameAndIcon"
+msgid "Profile name and icon"
+msgstr "Название и значок профиля"
+
+msgctxt "wizard.profileEditor.field.nativeAudio"
+msgid "Native audio"
+msgstr "Исходное аудио"
+
+msgctxt "wizard.profileEditor.field.overridePath"
+msgid "Profile override path"
+msgstr "Путь переопределения профиля"
+
+msgctxt "wizard.profileEditor.field.quality"
+msgid "Quality"
+msgstr "Качество"
+
+msgctxt "wizard.profileEditor.field.resolution"
+msgid "Resolution"
+msgstr "Разрешение"
+
+msgctxt "wizard.profileEditor.field.source"
+msgid "Source"
+msgstr "Источник"
+
+msgctxt "wizard.profileEditor.field.subfolderName"
+msgid "Subfolder name"
+msgstr "Имя подпапки"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloads"
+msgid "Subtitle downloads"
+msgstr "Загрузка субтитров"
+
+msgctxt "wizard.profileEditor.field.subtitleDownloadsDescription"
+msgid "Profiles request language codes; availability is resolved for each URL."
+msgstr "Профили запрашивают коды языков; доступность определяется для каждой ссылки отдельно."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.description"
+msgid "Sharpest at a given size. Older TVs, QuickTime and some editors can't play it."
+msgstr "Самый чёткий при том же размере. Старые телевизоры, QuickTime и некоторые редакторы его не воспроизведут."
+
+msgctxt "wizard.profileEditor.goal.bestPicture.name"
+msgid "Best picture"
+msgstr "Лучшая картинка"
+
+msgctxt "wizard.profileEditor.goal.bestPicture.tag"
+msgid "AV1 · VP9"
+msgstr "AV1 · VP9"
+
+msgctxt "wizard.profileEditor.goal.smartTv.description"
+msgid "Plays on TVs, phones, WhatsApp, QuickTime and video editors. YouTube offers H.264 only up to 1080p."
+msgstr "Играет на телевизорах, телефонах, в WhatsApp, QuickTime и видеоредакторах. YouTube отдаёт H.264 только до 1080p."
+
+msgctxt "wizard.profileEditor.goal.smartTv.name"
+msgid "Smart TV"
+msgstr "Смарт-ТВ"
+
+msgctxt "wizard.profileEditor.goal.smartTv.tag"
+msgid "MP4 · H.264"
+msgstr "MP4 · H.264"
+
+msgctxt "wizard.profileEditor.icon.archive"
+msgid "Archive"
+msgstr "Архив"
+
+msgctxt "wizard.profileEditor.icon.audio"
+msgid "Audio"
+msgstr "Аудио"
+
+msgctxt "wizard.profileEditor.icon.captions"
+msgid "Captions"
+msgstr "Субтитры"
+
+msgctxt "wizard.profileEditor.icon.classes"
+msgid "Classes"
+msgstr "Занятия"
+
+msgctxt "wizard.profileEditor.icon.clip"
+msgid "Clip"
+msgstr "Клип"
+
+msgctxt "wizard.profileEditor.icon.controls"
+msgid "Controls"
+msgstr "Регуляторы"
+
+msgctxt "wizard.profileEditor.icon.download"
+msgid "Download"
+msgstr "Загрузка"
+
+msgctxt "wizard.profileEditor.icon.music"
+msgid "Music"
+msgstr "Музыка"
+
+msgctxt "wizard.profileEditor.icon.podcast"
+msgid "Podcast"
+msgstr "Подкаст"
+
+msgctxt "wizard.profileEditor.icon.video"
+msgid "Video"
+msgstr "Видео"
+
+msgctxt "wizard.profileEditor.mediaMode.audioOnly.description"
+msgid "Music or podcasts"
+msgstr "Музыка или подкасты"
+
+msgctxt "wizard.profileEditor.mediaMode.subtitlesOnly.description"
+msgid "Caption files only"
+msgstr "Только файлы субтитров"
+
+msgctxt "wizard.profileEditor.mediaMode.videoAudio.description"
+msgid "Normal video files"
+msgstr "Обычные видеофайлы"
+
+msgctxt "wizard.profileEditor.mediaMode.videoOnly.description"
+msgid "Silent video only"
+msgstr "Только видео без звука"
+
+msgctxt "wizard.profileEditor.note.autoCaptionsSrt"
+msgid "Auto-captions will be saved as SRT instead of ASS."
+msgstr "Автоматические субтитры будут сохранены в SRT вместо ASS."
+
+msgctxt "wizard.profileEditor.note.noLanguageMatches"
+msgid "No matching languages"
+msgstr "Нет подходящих языков"
+
+msgctxt "wizard.profileEditor.note.noSubtitles"
+msgid "No subtitle files or embedded subtitle tracks will be requested for this profile."
+msgstr "Для этого профиля не будут запрашиваться ни файлы субтитров, ни встроенные дорожки субтитров."
+
+msgctxt "wizard.profileEditor.note.searchLanguages"
+msgid "Search by language name or code"
+msgstr "Поиск по названию или коду языка"
+
+msgctxt "wizard.profileEditor.note.skippedForOutputType"
+msgid "Skipped for this output type."
+msgstr "Пропущено для этого типа вывода."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequired"
+msgid "Choose at least one language."
+msgstr "Выберите хотя бы один язык."
+
+msgctxt "wizard.profileEditor.note.subtitleLanguagesRequiredOrOff"
+msgid "Choose at least one language, or turn subtitle downloads off."
+msgstr "Выберите хотя бы один язык или отключите загрузку субтитров."
+
+msgctxt "wizard.profileEditor.note.subtitlesOnly"
+msgid "This profile queues subtitle files only. Video, audio, SponsorBlock, and media conversion are skipped."
+msgstr "Этот профиль ставит в очередь только файлы субтитров. Видео, аудио, SponsorBlock и конвертация медиа пропускаются."
+
+msgctxt "wizard.profileEditor.panel.advanced.description"
+msgid "Profiles inherit the global destination unless you set a profile override."
+msgstr "Профили наследуют общее место сохранения, если вы не зададите переопределение профиля."
+
+msgctxt "wizard.profileEditor.panel.advanced.title"
+msgid "Advanced options"
+msgstr "Дополнительные параметры"
+
+msgctxt "wizard.profileEditor.panel.downloadType.description"
+msgid "Choose the primary way you want to download."
+msgstr "Выберите основной способ загрузки."
+
+msgctxt "wizard.profileEditor.panel.downloadType.title"
+msgid "Download type"
+msgstr "Тип загрузки"
+
+msgctxt "wizard.profileEditor.panel.identity.description"
+msgid "Name and icon shown in Quick Download, Bulk URLs, and profile lists."
+msgstr "Название и значок, отображаемые в быстрой загрузке, списках ссылок и списках профилей."
+
+msgctxt "wizard.profileEditor.panel.identity.title"
+msgid "Profile identity"
+msgstr "Идентификация профиля"
+
+#. Plural form "few" for ru: used for counts like 2, 3, 4, 22, 23, 24.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_few"
+msgid "{{count}} enabled"
+msgstr "Включено: {{count}}"
+
+#. Plural form "many" for ru: used for counts like 0, 5, 6, 7, 8, 9.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_many"
+msgid "{{count}} enabled"
+msgstr "Включено: {{count}}"
+
+#. Plural form "one" for ru: used for counts like 1, 21, 31, 41, 51, 61.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_one"
+msgid "{{count}} enabled"
+msgstr "Включено: {{count}}"
+
+#. Plural form "other" for ru: used for fractional counts and other values not covered by the other forms.
+msgctxt "wizard.profileEditor.panel.output.enabledCount_other"
+msgid "{{count}} enabled"
+msgstr "Включено: {{count}}"
+
+msgctxt "wizard.profileEditor.panel.output.title"
+msgid "Output options"
+msgstr "Параметры вывода"
+
+msgctxt "wizard.profileEditor.panel.sponsorBlock.title"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.profileEditor.placeholder.folder"
+msgid "Choose a folder for this profile"
+msgstr "Выберите папку для этого профиля"
+
+msgctxt "wizard.profileEditor.skipped"
+msgid "Skipped"
+msgstr "Пропущено"
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "Отмечает спонсорские сегменты как главы (без изменения файла)."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "Без SponsorBlock — видео воспроизводится как загружено."
+
+msgctxt "wizard.profileEditor.sponsorBlockHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "Вырезает спонсорские сегменты из видео с помощью FFmpeg."
+
+msgctxt "wizard.profileEditor.subtitleFormat.ass"
+msgid "ASS"
+msgstr "ASS"
+
+msgctxt "wizard.profileEditor.subtitleFormat.srt"
+msgid "SRT"
+msgstr "SRT"
+
+msgctxt "wizard.profileEditor.subtitleFormat.vtt"
+msgid "VTT"
+msgstr "VTT"
+
+msgctxt "wizard.profileEditor.subtitleSource.autoOnly"
+msgid "Auto-generated only"
+msgstr "Только автоматические"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualAndAuto"
+msgid "Manual and auto"
+msgstr "Ручные и автоматические"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualFirst"
+msgid "Manual first, then auto"
+msgstr "Сначала ручные, затем автоматические"
+
+msgctxt "wizard.profileEditor.subtitleSource.manualOnly"
+msgid "Manual only"
+msgstr "Только ручные"
+
+msgctxt "wizard.profileSwitchRow.helpAria"
+msgid "{{label}} help"
+msgstr "Справка: {{label}}"
+
+msgctxt "wizard.review.areas.extras"
+msgid "extras"
+msgstr "дополнения"
+
+msgctxt "wizard.review.areas.fileName"
+msgid "file name"
+msgstr "имя файла"
+
+msgctxt "wizard.review.areas.format"
+msgid "format"
+msgstr "формат"
+
+msgctxt "wizard.review.areas.saveTo"
+msgid "folder"
+msgstr "папка"
+
+msgctxt "wizard.review.areas.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.areas.subtitles"
+msgid "subtitles"
+msgstr "субтитры"
+
+msgctxt "wizard.review.callout.body"
+msgid "Subtitles, SponsorBlock, extras like the thumbnail, folder and file name used to be separate steps. Click a row to change it."
+msgstr "Субтитры, SponsorBlock, дополнения вроде превью, папка и имя файла раньше были отдельными шагами. Нажмите на строку, чтобы изменить её."
+
+msgctxt "wizard.review.callout.title"
+msgid "All the other settings are on this page now"
+msgstr "Все остальные настройки теперь на этой странице"
+
+msgctxt "wizard.review.changed"
+msgid "Changed from {{profile}}: {{areas}}. Applies to this download only."
+msgstr "Изменено относительно {{profile}}: {{areas}}. Действует только для этой загрузки."
+
+msgctxt "wizard.review.changedFrom"
+msgid "Changed from {{profile}}:"
+msgstr "Изменено относительно {{profile}}:"
+
+msgctxt "wizard.review.changeFormat"
+msgid "Change format"
+msgstr "Изменить формат"
+
+msgctxt "wizard.review.nextTime.action"
+msgid "Save as profile"
+msgstr "Сохранить как профиль"
+
+msgctxt "wizard.review.nextTime.defaultName"
+msgid "{{profile}} (edited)"
+msgstr "{{profile}} (изменён)"
+
+msgctxt "wizard.review.nextTime.title"
+msgid "This download used edited settings. Use them next time?"
+msgstr "Эта загрузка использовала изменённые настройки. Использовать их в следующий раз?"
+
+msgctxt "wizard.review.reset"
+msgid "Undo changes, back to “{{profile}}”"
+msgstr "Отменить изменения и вернуться к «{{profile}}»"
+
+msgctxt "wizard.review.rows.extras"
+msgid "Extras"
+msgstr "Дополнения"
+
+msgctxt "wizard.review.rows.fileName"
+msgid "File name"
+msgstr "Имя файла"
+
+msgctxt "wizard.review.rows.saveTo"
+msgid "Save to"
+msgstr "Папка"
+
+msgctxt "wizard.review.rows.sponsorBlock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.review.rows.subtitles"
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgctxt "wizard.review.rowsHeading"
+msgid "Everything else"
+msgstr "Всё остальное"
+
+msgctxt "wizard.review.save.action"
+msgid "Save profile"
+msgstr "Сохранить профиль"
+
+msgctxt "wizard.review.save.description"
+msgid "Keeps these settings as a profile you can pick next time. Your Quick Download profile stays the same."
+msgstr "Сохраняет эти настройки как профиль, который можно выбрать в следующий раз. Профиль «Быстрая загрузка» остаётся прежним."
+
+msgctxt "wizard.review.save.failed"
+msgid "Couldn't save the profile."
+msgstr "Не удалось сохранить профиль."
+
+msgctxt "wizard.review.save.nameLabel"
+msgid "Profile name"
+msgstr "Название профиля"
+
+msgctxt "wizard.review.save.saved"
+msgid "Saved as profile “{{name}}”"
+msgstr "Сохранено как профиль «{{name}}»"
+
+msgctxt "wizard.review.save.title"
+msgid "Save as profile"
+msgstr "Сохранить как профиль"
+
+msgctxt "wizard.review.saveAsProfile"
+msgid "Save as a new profile"
+msgstr "Сохранить как новый профиль"
+
+msgctxt "wizard.review.update.action"
+msgid "Update profile"
+msgstr "Обновить профиль"
+
+msgctxt "wizard.review.update.builtinNote"
+msgid "This is a built-in profile. You can restore its original settings in the Profiles tab."
+msgstr "Это встроенный профиль. Его исходные настройки можно восстановить на вкладке «Профили»."
+
+msgctxt "wizard.review.update.description"
+msgid "From now on, every download with this profile uses the new settings."
+msgstr "Теперь каждая загрузка с этим профилем будет использовать новые настройки."
+
+msgctxt "wizard.review.update.rows.format"
+msgid "Format"
+msgstr "Формат"
+
+msgctxt "wizard.review.update.title"
+msgid "Update “{{profile}}”?"
+msgstr "Обновить «{{profile}}»?"
+
+msgctxt "wizard.review.update.updated"
+msgid "Updated profile “{{name}}”"
+msgstr "Профиль «{{name}}» обновлён"
+
+msgctxt "wizard.review.updateProfile"
+msgid "Update “{{profile}}” with these changes"
+msgstr "Обновить «{{profile}}» этими изменениями"
+
+msgctxt "wizard.review.value.extrasNone"
+msgid "None"
+msgstr "Нет"
+
+msgctxt "wizard.review.value.sponsorBlockOff"
+msgid "Off"
+msgstr "Выкл"
+
+msgctxt "wizard.review.value.subtitlesOff"
+msgid "Off"
+msgstr "Выкл"
+
+msgctxt "wizard.sponsorblock.cat.filler"
+msgid "Filler"
+msgstr "Наполнитель"
+
+msgctxt "wizard.sponsorblock.cat.intro"
+msgid "Intro"
+msgstr "Интро"
+
+msgctxt "wizard.sponsorblock.cat.music_offtopic"
+msgid "Music off-topic"
+msgstr "Музыка не по теме"
+
+msgctxt "wizard.sponsorblock.cat.outro"
+msgid "Outro"
+msgstr "Аутро"
+
+msgctxt "wizard.sponsorblock.cat.preview"
+msgid "Preview"
+msgstr "Превью"
+
+msgctxt "wizard.sponsorblock.cat.selfpromo"
+msgid "Self-promo"
+msgstr "Самореклама"
+
+msgctxt "wizard.sponsorblock.cat.sponsor"
+msgid "Sponsor"
+msgstr "Спонсор"
+
+msgctxt "wizard.sponsorblock.categoriesHeading"
+msgid "Categories"
+msgstr "Категории"
+
+msgctxt "wizard.sponsorblock.mode.mark"
+msgid "Mark as chapters"
+msgstr "Отметить как главы"
+
+msgctxt "wizard.sponsorblock.mode.off"
+msgid "Off"
+msgstr "Выкл"
+
+msgctxt "wizard.sponsorblock.mode.remove"
+msgid "Remove segments"
+msgstr "Удалить сегменты"
+
+msgctxt "wizard.sponsorblock.modeHeading"
+msgid "Sponsor filtering"
+msgstr "Фильтрация спонсоров"
+
+msgctxt "wizard.sponsorblock.modeHint.mark"
+msgid "Marks sponsor segments as chapters (non-destructive)."
+msgstr "Помечает спонсорские сегменты как главы (не деструктивно)."
+
+msgctxt "wizard.sponsorblock.modeHint.off"
+msgid "No SponsorBlock — video plays as uploaded."
+msgstr "Без SponsorBlock — видео воспроизводится как загружено."
+
+msgctxt "wizard.sponsorblock.modeHint.remove"
+msgid "Cuts sponsor segments from the video using FFmpeg."
+msgstr "Вырезает спонсорские сегменты с помощью FFmpeg."
+
+msgctxt "wizard.steps.confirm"
+msgid "Confirm"
+msgstr "Подтвердить"
+
+msgctxt "wizard.steps.folder"
+msgid "Save"
+msgstr "Сохранить"
+
+msgctxt "wizard.steps.formats"
+msgid "Format"
+msgstr "Формат"
+
+msgctxt "wizard.steps.output"
+msgid "Output"
+msgstr "Вывод"
+
+msgctxt "wizard.steps.playlistItems"
+msgid "Playlist"
+msgstr "Плейлист"
+
+msgctxt "wizard.steps.playlistItemsGeneric"
+msgid "Videos"
+msgstr "Видео"
+
+msgctxt "wizard.steps.playlistPresets"
+msgid "Quality"
+msgstr "Качество"
+
+msgctxt "wizard.steps.playlistProfiles"
+msgid "Profiles"
+msgstr "Профили"
+
+msgctxt "wizard.steps.review"
+msgid "Review"
+msgstr "Просмотр"
+
+msgctxt "wizard.steps.sponsorblock"
+msgid "SponsorBlock"
+msgstr "SponsorBlock"
+
+msgctxt "wizard.steps.subtitles"
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgctxt "wizard.steps.url"
+msgid "URL"
+msgstr "Ссылка"
+
+msgctxt "wizard.subtitles.autoAssNote"
+msgid "Auto-captions will be saved as SRT instead of ASS — for YouTube videos they're cleaned of rolling-cue duplication, which our ASS converter can't replicate yet."
+msgstr "Авто-субтитры будут сохранены как SRT вместо ASS — они всегда очищаются от роллинговых дублей YouTube, а наш ASS-конвертер пока такое не повторяет."
+
+msgctxt "wizard.subtitles.autoBadge"
+msgid "Auto"
+msgstr "Авто"
+
+msgctxt "wizard.subtitles.clearAll"
+msgid "Clear all"
+msgstr "Очистить всё"
+
+msgctxt "wizard.subtitles.embedNote"
+msgid "Embed mode saves output as .mkv so subtitle tracks embed reliably."
+msgstr "Режим встраивания сохраняет файл как .mkv, чтобы дорожки субтитров встраивались надёжно."
+
+msgctxt "wizard.subtitles.format.heading"
+msgid "Format"
+msgstr "Формат"
+
+msgctxt "wizard.subtitles.noLanguages"
+msgid "No subtitles available for this video"
+msgstr "Для этого видео субтитры недоступны"
+
+msgctxt "wizard.subtitles.noMatches"
+msgid "No languages match"
+msgstr "Языки не найдены"
+
+msgctxt "wizard.subtitles.noSelected"
+msgid "No subtitles selected"
+msgstr "Субтитры не выбраны"
+
+msgctxt "wizard.subtitles.removeLanguage"
+msgid "Remove {{name}}"
+msgstr "Удалить {{name}}"
+
+msgctxt "wizard.subtitles.saveMode.embed"
+msgid "Embed into video"
+msgstr "Встроить в видео"
+
+msgctxt "wizard.subtitles.saveMode.heading"
+msgid "Save as"
+msgstr "Сохранить как"
+
+msgctxt "wizard.subtitles.saveMode.sidecar"
+msgid "Next to video"
+msgstr "Рядом с видео"
+
+msgctxt "wizard.subtitles.saveMode.sidecarNoVideo"
+msgid "In the download folder"
+msgstr "В папке загрузок"
+
+msgctxt "wizard.subtitles.saveMode.subfolder"
+msgid "subtitles/ subfolder"
+msgstr "Подпапка subtitles/"
+
+msgctxt "wizard.subtitles.searchPlaceholder"
+msgid "Search languages…"
+msgstr "Поиск языков…"
+
+msgctxt "wizard.subtitles.sectionAuto"
+msgid "Auto-generated"
+msgstr "Автоматические"
+
+msgctxt "wizard.subtitles.sectionManual"
+msgid "Manual"
+msgstr "Ручные"
+
+msgctxt "wizard.tabsNavAria"
+msgid "Download profile navigation"
+msgstr "Навигация по профилям загрузки"
+
+msgctxt "wizard.url.advanced"
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgctxt "wizard.url.autoRemoveCompleted.description"
+msgid "Takes a download off the Downloads list a few seconds after it finishes. The files stay in your folder; failed and cancelled downloads stay in the list."
+msgstr "Убирает загрузку из списка «Загрузки» через несколько секунд после завершения. Файлы остаются в вашей папке; неудачные и отменённые загрузки остаются в списке."
+
+msgctxt "wizard.url.autoRemoveCompleted.label"
+msgid "Remove finished downloads"
+msgstr "Убирать завершённые загрузки"
+
+msgctxt "wizard.url.autoRetry.description"
+msgid "Automatically tries again after a network or server hiccup, waiting longer between each attempt. Downloads blocked by the site are never retried automatically."
+msgstr "Автоматически повторяет попытку после сбоя сети или сервера, увеличивая паузу перед каждой следующей. Загрузки, заблокированные сайтом, автоматически не повторяются."
+
+msgctxt "wizard.url.autoRetry.label"
+msgid "Retry failed downloads"
+msgstr "Повторять неудачные загрузки"
+
+msgctxt "wizard.url.autoRetry.unit"
+msgid "times"
+msgstr "раз"
+
+msgctxt "wizard.url.bulkButton"
+msgid "Bulk URLs"
+msgstr "Массовые URL"
+
+msgctxt "wizard.url.bulkTooltip"
+msgid "Add and queue multiple URLs."
+msgstr "Добавьте несколько URL и поставьте их в очередь."
+
+msgctxt "wizard.url.clearAria"
+msgid "Clear URL"
+msgstr "Очистить URL"
+
+msgctxt "wizard.url.clipboard.autofilledLink"
+msgid "Link added from clipboard"
+msgstr "Ссылка добавлена из буфера обмена"
+
+msgctxt "wizard.url.clipboard.bulkHint"
+msgid "Multiple links copied — use Bulk URLs to add them"
+msgstr "Скопировано несколько ссылок — добавьте их через «Массовые URL»"
+
+msgctxt "wizard.url.clipboard.dialog.cancelButton"
+msgid "Cancel"
+msgstr "Отмена"
+
+msgctxt "wizard.url.clipboard.noLink"
+msgid "No link in the clipboard"
+msgstr "В буфере обмена нет ссылки"
+
+msgctxt "wizard.url.clipboard.readFailed"
+msgid "Couldn't read the clipboard — paste the link into the field instead"
+msgstr "Не удалось прочитать буфер обмена — вставь ссылку в поле"
+
+msgctxt "wizard.url.clipboard.replacedLink"
+msgid "Replaced with copied link"
+msgstr "Заменено скопированной ссылкой"
+
+msgctxt "wizard.url.clipboard.toggle"
+msgid "Watch clipboard"
+msgstr "Следить за буфером обмена"
+
+msgctxt "wizard.url.clipboard.toggleDescription"
+msgid "Auto-fill the URL field when you copy a video link."
+msgstr "Автоматически подставляет ссылку YouTube в поле URL при копировании."
+
+msgctxt "wizard.url.clipboard.undo"
+msgid "Undo"
+msgstr "Отменить"
+
+msgctxt "wizard.url.closeToTray.toggle"
+msgid "Hide to tray on close"
+msgstr "Скрывать в трей при закрытии"
+
+msgctxt "wizard.url.closeToTray.toggleDescription"
+msgid "Continue downloads in the background after closing the window."
+msgstr "Продолжать загрузки в фоне после закрытия окна."
+
+msgctxt "wizard.url.concurrentDownloads.description"
+msgid "How many queued items download at the same time. More at once finishes a long queue sooner, but raises the chance a site limits you."
+msgstr "Сколько элементов очереди загружается одновременно. Больше за раз — длинная очередь закончится быстрее, но выше вероятность ограничений со стороны сайта."
+
+msgctxt "wizard.url.concurrentDownloads.label"
+msgid "Downloads at once"
+msgstr "Загрузок одновременно"
+
+msgctxt "wizard.url.concurrentDownloads.unit"
+msgid "downloads"
+msgstr "загрузок"
+
+msgctxt "wizard.url.concurrentProbes.description"
+msgid "How many links Arroxy fetches details for at the same time, before they download. Fewer is gentler on sites that block busy connections. A link you open in Interactive Download always goes first."
+msgstr "Для скольких ссылок одновременно Arroxy получает сведения до загрузки. Чем меньше, тем бережнее к сайтам, которые блокируют активные подключения. Ссылка, открытая через «Интерактивную загрузку», всегда идёт первой."
+
+msgctxt "wizard.url.concurrentProbes.label"
+msgid "Links checked at once"
+msgstr "Ссылок проверяется одновременно"
+
+msgctxt "wizard.url.concurrentProbes.unit"
+msgid "links"
+msgstr "ссылок"
+
+msgctxt "wizard.url.cookies.banWarning"
+msgid "Sites like YouTube may flag — and sometimes ban — accounts whose cookies are used by download tools like Arroxy. Use a throwaway account when possible."
+msgstr "YouTube и другие сайты могут пометить — и иногда забанить — аккаунты, cookies которых используют инструменты загрузки вроде Arroxy. По возможности используй одноразовый аккаунт."
+
+msgctxt "wizard.url.cookies.browserHelp"
+msgid "Reads cookies directly from the browser. The browser must be closed for Chromium-family browsers."
+msgstr "Читает cookies напрямую из браузера. Браузеры семейства Chromium должны быть закрыты."
+
+msgctxt "wizard.url.cookies.browserLabel"
+msgid "Browser"
+msgstr "Браузер"
+
+msgctxt "wizard.url.cookies.browserPlaceholder"
+msgid "Pick a browser…"
+msgstr "Выбери браузер…"
+
+msgctxt "wizard.url.cookies.choose"
+msgid "Choose…"
+msgstr "Выбрать…"
+
+msgctxt "wizard.url.cookies.clear"
+msgid "Clear"
+msgstr "Сбросить"
+
+msgctxt "wizard.url.cookies.enabledButNoBrowser"
+msgid "Pick a browser to use cookies"
+msgstr "Выбери браузер, чтобы использовать cookies"
+
+msgctxt "wizard.url.cookies.enabledButNoFile"
+msgid "Pick a file to use cookies"
+msgstr "Выбери файл, чтобы использовать cookies"
+
+msgctxt "wizard.url.cookies.exploreDescription"
+msgid "Uses your Explore sign-in only when a download needs it."
+msgstr "Использует твой вход через «Обзор», только когда он нужен для загрузки."
+
+msgctxt "wizard.url.cookies.exploreDisabled"
+msgid "The Explore tab is off, so downloads don't use your Explore sign-in. Turn it on under Explore below."
+msgstr "Вкладка «Обзор» отключена, поэтому загрузки не используют вход через «Обзор». Включи её в разделе «Обзор» ниже."
+
+msgctxt "wizard.url.cookies.extensionChrome"
+msgid "Get cookies.txt LOCALLY (Chrome)"
+msgstr "Получить cookies.txt ЛОКАЛЬНО (Chrome)"
+
+msgctxt "wizard.url.cookies.extensionFirefox"
+msgid "cookies.txt (Firefox)"
+msgstr "cookies.txt (Firefox)"
+
+msgctxt "wizard.url.cookies.fileLabel"
+msgid "Cookies file"
+msgstr "Файл cookies"
+
+msgctxt "wizard.url.cookies.helpLink"
+msgid "How do I export cookies?"
+msgstr "Как экспортировать cookies?"
+
+msgctxt "wizard.url.cookies.openExplore"
+msgid "Open Explore"
+msgstr "Открыть «Обзор»"
+
+msgctxt "wizard.url.cookies.placeholder"
+msgid "No file selected"
+msgstr "Файл не выбран"
+
+msgctxt "wizard.url.cookies.recommended"
+msgid "Recommended"
+msgstr "Рекомендуется"
+
+msgctxt "wizard.url.cookies.risk"
+msgid "Risk: a cookies.txt contains every logged-in session for that browser — keep it private."
+msgstr "Риск: cookies.txt содержит все активные сессии браузера — храни его в секрете."
+
+msgctxt "wizard.url.cookies.sourceBrowser"
+msgid "Browser"
+msgstr "Браузер"
+
+msgctxt "wizard.url.cookies.sourceExplore"
+msgid "Explore sign-in"
+msgstr "Вход через «Обзор»"
+
+msgctxt "wizard.url.cookies.sourceFile"
+msgid "File"
+msgstr "Файл"
+
+msgctxt "wizard.url.cookies.sourceLabel"
+msgid "Cookies source"
+msgstr "Источник cookies"
+
+msgctxt "wizard.url.cookies.sourceOff"
+msgid "Off"
+msgstr "Отключено"
+
+msgctxt "wizard.url.cookies.toggleDescription"
+msgid "Helps with videos your own account can watch, like your private videos."
+msgstr "Помогает с видео, которые может смотреть твой аккаунт, например с приватными."
+
+msgctxt "wizard.url.downloadConnections.description"
+msgid "Speeds up large downloads by fetching several parts of a video at once. Higher values raise the chance a site limits you."
+msgstr "Ускоряет большие загрузки, получая несколько частей видео одновременно. Высокие значения повышают вероятность ограничений со стороны сайта."
+
+msgctxt "wizard.url.downloadConnections.label"
+msgid "Download connections"
+msgstr "Соединения для загрузки"
+
+msgctxt "wizard.url.downloadConnections.unit"
+msgid "connections"
+msgstr "соединений"
+
+msgctxt "wizard.url.downloadList.album"
+msgid "Download album…"
+msgstr "Скачать альбом…"
+
+msgctxt "wizard.url.downloadList.liked"
+msgid "Download liked videos…"
+msgstr "Скачать понравившиеся видео…"
+
+msgctxt "wizard.url.downloadList.mix"
+msgid "Download Mix…"
+msgstr "Скачать Микс…"
+
+msgctxt "wizard.url.downloadList.playlist"
+msgid "Download playlist…"
+msgstr "Скачать плейлист…"
+
+msgctxt "wizard.url.downloadList.uploads"
+msgid "Download uploads…"
+msgstr "Скачать видео канала…"
+
+msgctxt "wizard.url.downloadList.watchLater"
+msgid "Download Watch later…"
+msgstr "Скачать «Смотреть позже»…"
+
+msgctxt "wizard.url.features.always.audioOnly"
+msgid "Audio only"
+msgstr "Только аудио"
+
+msgctxt "wizard.url.features.always.subtitles"
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgctxt "wizard.url.features.anySite.heading"
+msgid "2000+ sites"
+msgstr "2000+ сайтов"
+
+msgctxt "wizard.url.features.anySite.musicPlaylist"
+msgid "Music playlists"
+msgstr "Музыкальные плейлисты"
+
+msgctxt "wizard.url.features.anySite.video"
+msgid "Videos"
+msgstr "Видео"
+
+msgctxt "wizard.url.features.anySite.videoPlaylist"
+msgid "Video playlists"
+msgstr "Видеоплейлисты"
+
+msgctxt "wizard.url.features.heading"
+msgid "What Arroxy can pull"
+msgstr "Что умеет скачивать Arroxy"
+
+msgctxt "wizard.url.features.youtube.channel"
+msgid "Channels"
+msgstr "Каналы"
+
+msgctxt "wizard.url.features.youtube.heading"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "wizard.url.features.youtube.music"
+msgid "Music"
+msgstr "Музыка"
+
+msgctxt "wizard.url.features.youtube.playlist"
+msgid "Playlists"
+msgstr "Плейлисты"
+
+msgctxt "wizard.url.features.youtube.podcast"
+msgid "Podcasts"
+msgstr "Подкасты"
+
+msgctxt "wizard.url.features.youtube.short"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgctxt "wizard.url.features.youtube.video"
+msgid "Videos"
+msgstr "Видео"
+
+msgctxt "wizard.url.fetchFormatsTooltip"
+msgid "Step-by-step wizard. Choose format, quality, and more."
+msgstr "Пошаговый мастер. Выберите формат, качество и другое."
+
+msgctxt "wizard.url.heading"
+msgid "Download from URL"
+msgstr "Скачать по URL"
+
+msgctxt "wizard.url.hotkey.changeShortcut"
+msgid "Change shortcut"
+msgstr "Изменить сочетание"
+
+msgctxt "wizard.url.hotkey.conflict"
+msgid "This shortcut is taken by another app — pick another one."
+msgstr "Это сочетание уже занято другим приложением — выберите другое."
+
+msgctxt "wizard.url.hotkey.globalLabel"
+msgid "Global shortcut"
+msgstr "Глобальное сочетание клавиш"
+
+msgctxt "wizard.url.hotkey.recording"
+msgid "Press keys…"
+msgstr "Нажимайте клавиши…"
+
+msgctxt "wizard.url.hotkey.reset"
+msgid "Reset to default"
+msgstr "Сбросить по умолчанию"
+
+msgctxt "wizard.url.hotkey.sectionDescription"
+msgid "Download whatever link you copy, from any app, without opening Arroxy."
+msgstr "Скачивайте любую скопированную ссылку из любого приложения, не открывая Arroxy."
+
+msgctxt "wizard.url.hotkey.sectionTitle"
+msgid "Global hotkey"
+msgstr "Глобальная горячая клавиша"
+
+msgctxt "wizard.url.hotkey.test"
+msgid "Test"
+msgstr "Проверить"
+
+msgctxt "wizard.url.hotkey.toggle"
+msgid "Enable global hotkey"
+msgstr "Включить горячую клавишу"
+
+msgctxt "wizard.url.hotkey.toggleDescriptionDetail"
+msgid "Copy a video link in any app and press the shortcut: Arroxy queues it with your active profile, without switching windows. A link to a video in a playlist downloads the video."
+msgstr "Скопируй ссылку на видео в любом приложении и нажми это сочетание клавиш: Arroxy добавит её в очередь с активным профилем, не переключая окна. Ссылка на видео из плейлиста скачивает именно это видео."
+
+msgctxt "wizard.url.interactiveDownload"
+msgid "Interactive Download"
+msgstr "Интерактивная загрузка"
+
+msgctxt "wizard.url.interactiveDownloadAsks"
+msgid "Interactive Download…"
+msgstr "Интерактивная загрузка…"
+
+msgctxt "wizard.url.limitRate.activeWarning"
+msgid "Active downloads keep their current limit. Pause + Resume to apply changes."
+msgstr "Активные загрузки сохранят текущий лимит. Пауза + Возобновить применит изменения."
+
+msgctxt "wizard.url.limitRate.custom"
+msgid "Custom…"
+msgstr "Своя…"
+
+msgctxt "wizard.url.limitRate.customPlaceholder"
+msgid "e.g. 750K or 1.5M"
+msgstr "например 750K или 1.5M"
+
+msgctxt "wizard.url.limitRate.description"
+msgid "Cap bandwidth for media downloads. Request pacing below is usually the stronger rate-limit lever."
+msgstr "Ограничивает пропускную способность для загрузки медиа. Интервалы запросов ниже обычно сильнее влияют на лимиты."
+
+msgctxt "wizard.url.limitRate.invalid"
+msgid "Use a number followed by K or M (e.g. 500K, 1.5M)"
+msgstr "Введите число с K или M (например 500K, 1.5M)"
+
+msgctxt "wizard.url.limitRate.label"
+msgid "Download speed limit"
+msgstr "Ограничение скорости загрузки"
+
+msgctxt "wizard.url.limitRate.off"
+msgid "Off"
+msgstr "Выкл."
+
+msgctxt "wizard.url.mascotBusy"
+msgid "Downloading in the background… I can multitask 😎"
+msgstr "Качаю в фоне… могу делать несколько дел сразу 😎"
+
+msgctxt "wizard.url.mascotCollection"
+msgid "Quick queues loaded items with {{profileName}}. Interactive lets you inspect or select items first."
+msgstr "Быстрая загрузка ставит загруженные элементы в очередь с профилем {{profileName}}. Интерактивная загрузка позволяет сначала просмотреть или выбрать элементы."
+
+msgctxt "wizard.url.mascotIdle"
+msgid "Drop a link and let Arroxy pull it ✨"
+msgstr "Кинь ссылку, а Arroxy всё заберёт ✨"
+
+msgctxt "wizard.url.mascotSingle"
+msgid "Quick starts one download with {{profileName}}. Use Interactive for one-off changes."
+msgstr "Быстрая загрузка запускает одну загрузку с профилем {{profileName}}. Для разовых изменений используйте интерактивную загрузку."
+
+msgctxt "wizard.url.mascotVideoInList"
+msgid "This link names a video and the list it’s in: download just the video, or the list."
+msgstr "Эта ссылка указывает на видео и на список, в котором оно лежит: скачай только видео или весь список."
+
+msgctxt "wizard.url.nativeAudioPreference.compatible"
+msgid "Compatible stereo"
+msgstr "Совместимое стерео"
+
+msgctxt "wizard.url.nativeAudioPreference.description"
+msgid "Stereo or surround when a profile picks native audio. A profile can override it."
+msgstr "Стерео или объёмный звук, когда профиль выбирает исходное аудио. Профиль может это изменить."
+
+msgctxt "wizard.url.nativeAudioPreference.label"
+msgid "Native audio preference"
+msgstr "Предпочтение исходного аудио"
+
+msgctxt "wizard.url.nativeAudioPreference.surround"
+msgid "Prefer surround / Dolby"
+msgstr "Предпочитать surround / Dolby"
+
+msgctxt "wizard.url.networkPacing.description"
+msgid "Add small waits during each download so Arroxy does not hit the site too aggressively. Values are in seconds."
+msgstr "Добавляет небольшие паузы во время каждой загрузки, чтобы Arroxy не обращался к сайту слишком агрессивно. Значения в секундах."
+
+msgctxt "wizard.url.networkPacing.fields.maxSleepInterval"
+msgid "Pause before media starts: max"
+msgstr "Пауза перед началом медиа: макс"
+
+msgctxt "wizard.url.networkPacing.fields.sleepInterval"
+msgid "Pause before media starts: min"
+msgstr "Пауза перед началом медиа: мин"
+
+msgctxt "wizard.url.networkPacing.fields.sleepRequests"
+msgid "Wait between metadata checks"
+msgstr "Ожидание между проверками метаданных"
+
+msgctxt "wizard.url.networkPacing.fields.sleepSubtitles"
+msgid "Wait before subtitle files"
+msgstr "Ожидание перед файлами субтитров"
+
+msgctxt "wizard.url.networkPacing.heading"
+msgid "Gentle downloads"
+msgstr "Бережные загрузки"
+
+msgctxt "wizard.url.networkPacing.presetLabel"
+msgid "How cautious should Arroxy be?"
+msgstr "Насколько осторожным должен быть Arroxy?"
+
+msgctxt "wizard.url.networkPacing.presets.balanced"
+msgid "Balanced"
+msgstr "Сбалансировано"
+
+msgctxt "wizard.url.networkPacing.presets.careful"
+msgid "Careful"
+msgstr "Осторожно"
+
+msgctxt "wizard.url.networkPacing.presets.custom"
+msgid "Custom"
+msgstr "Настроить"
+
+msgctxt "wizard.url.networkPacing.presets.off"
+msgid "Off"
+msgstr "Выкл"
+
+msgctxt "wizard.url.networkPacing.summary"
+msgid "Waits: {{requests}} between checks, {{downloads}} before media starts, {{subtitles}} before subtitle files."
+msgstr "Паузы: {{requests}} между проверками, {{downloads}} перед началом медиа, {{subtitles}} перед файлами субтитров."
+
+msgctxt "wizard.url.networkPacing.tooltip"
+msgid "These waits happen inside each download. How many downloads run at the same time is set separately, under Downloads at once."
+msgstr "Эти паузы происходят внутри каждой загрузки. Сколько загрузок идёт одновременно, настраивается отдельно — в настройке «Загрузок одновременно»."
+
+msgctxt "wizard.url.networkPacing.tooltips.balanced"
+msgid "Default. Adds short pauses between requests and before media starts."
+msgstr "По умолчанию. Добавляет короткие паузы между запросами и перед началом медиа."
+
+msgctxt "wizard.url.networkPacing.tooltips.careful"
+msgid "Adds longer pauses for large playlists or networks that frequently hit limits."
+msgstr "Добавляет более длинные паузы для больших плейлистов или сетей, которые часто упираются в лимиты."
+
+msgctxt "wizard.url.networkPacing.tooltips.custom"
+msgid "Tune the advanced per-download controls yourself."
+msgstr "Настройте расширенные параметры каждой загрузки самостоятельно."
+
+msgctxt "wizard.url.networkPacing.tooltips.off"
+msgid "Uses only the small baseline pauses Arroxy keeps for media and subtitles."
+msgstr "Использует только небольшие базовые паузы Arroxy для медиа и субтитров."
+
+msgctxt "wizard.url.networkPacing.units.seconds"
+msgid "sec"
+msgstr "сек"
+
+msgctxt "wizard.url.openedLink.added"
+msgid "Link opened in Arroxy"
+msgstr "Ссылка открыта в Arroxy"
+
+msgctxt "wizard.url.openedLink.replaced"
+msgid "Replaced with the link opened in Arroxy"
+msgstr "Заменено ссылкой, открытой в Arroxy"
+
+msgctxt "wizard.url.pasteLink"
+msgid "Paste link"
+msgstr "Вставить ссылку"
+
+msgctxt "wizard.url.placeholder"
+msgid "https://..."
+msgstr "https://www.youtube.com/watch?v=..."
+
+msgctxt "wizard.url.playlistProbeLimit.current"
+msgid "Current limit: {{count}} items"
+msgstr "Текущий лимит: {{count}} элементов"
+
+msgctxt "wizard.url.playlistProbeLimit.custom"
+msgid "Custom…"
+msgstr "Настроить…"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogCancel"
+msgid "Cancel"
+msgstr "Отмена"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogDescription"
+msgid "Use a whole number from {{min}} to {{max}}."
+msgstr "Введите целое число от {{min}} до {{max}}."
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogSave"
+msgid "Save limit"
+msgstr "Сохранить лимит"
+
+msgctxt "wizard.url.playlistProbeLimit.customDialogTitle"
+msgid "Custom playlist scan limit"
+msgstr "Пользовательский лимит сканирования плейлиста"
+
+msgctxt "wizard.url.playlistProbeLimit.customValue"
+msgid "Custom: {{count}} items"
+msgstr "Настроить: {{count}} элементов"
+
+msgctxt "wizard.url.playlistProbeLimit.description"
+msgid "Maximum entries Arroxy loads when a playlist, channel, or search result is opened."
+msgstr "Максимальное количество записей, которые Arroxy загружает при открытии плейлиста, канала или результатов поиска."
+
+msgctxt "wizard.url.playlistProbeLimit.invalid"
+msgid "Use a whole number from 1 to 5000"
+msgstr "Введите целое число от 1 до 5000"
+
+msgctxt "wizard.url.playlistProbeLimit.label"
+msgid "Playlist items to scan"
+msgstr "Элементов плейлиста для сканирования"
+
+msgctxt "wizard.url.playlistProbeLimit.option"
+msgid "{{count}} items"
+msgstr "{{count}} элементов"
+
+msgctxt "wizard.url.playlistScope.appLimit"
+msgid "Use app limit: {{count}}"
+msgstr "Использовать лимит приложения: {{count}}"
+
+msgctxt "wizard.url.playlistScope.apply"
+msgid "Apply"
+msgstr "Применить"
+
+msgctxt "wizard.url.playlistScope.applyError"
+msgid "Could not apply that playlist scope: {{message}}"
+msgstr "Не удалось применить область плейлиста: {{message}}"
+
+msgctxt "wizard.url.playlistScope.applyReload"
+msgid "Apply and reload"
+msgstr "Применить и перезагрузить"
+
+msgctxt "wizard.url.playlistScope.cancel"
+msgid "Cancel"
+msgstr "Отменить"
+
+msgctxt "wizard.url.playlistScope.change"
+msgid "Change"
+msgstr "Изменить"
+
+msgctxt "wizard.url.playlistScope.dialogDescription"
+msgid "Choose what Arroxy loads for this playlist."
+msgstr "Выбери, что Arroxy загрузит для этого плейлиста."
+
+msgctxt "wizard.url.playlistScope.dialogTitle"
+msgid "Playlist scope"
+msgstr "Область плейлиста"
+
+msgctxt "wizard.url.playlistScope.emptyTitle"
+msgid "No videos in that scope"
+msgstr "В этой области нет видео"
+
+msgctxt "wizard.url.playlistScope.first"
+msgid "First"
+msgstr "Первые"
+
+msgctxt "wizard.url.playlistScope.invalid"
+msgid "Use whole item numbers from 1 to {{max}}, with the start no higher than the end."
+msgstr "Используй целые числа от 1 до {{max}}; начало не должно быть больше конца."
+
+msgctxt "wizard.url.playlistScope.itemsLabel"
+msgid "Items to load"
+msgstr "Элементы для загрузки"
+
+msgctxt "wizard.url.playlistScope.label"
+msgid "Playlist scope"
+msgstr "Область плейлиста"
+
+msgctxt "wizard.url.playlistScope.range"
+msgid "Range"
+msgstr "Диапазон"
+
+msgctxt "wizard.url.playlistScope.reloading"
+msgid "Reloading..."
+msgstr "Перезагрузка..."
+
+msgctxt "wizard.url.playlistScope.reset"
+msgid "Reset"
+msgstr "Сбросить"
+
+msgctxt "wizard.url.playlistScope.summaryAppLimit"
+msgid "Load first items: {{count}}"
+msgstr "Загрузить первые элементы: {{count}}"
+
+msgctxt "wizard.url.playlistScope.summaryFirst"
+msgid "Load first items: {{count}}"
+msgstr "Загрузить первые элементы: {{count}}"
+
+msgctxt "wizard.url.playlistScope.summaryRange"
+msgid "Load items {{from}}-{{to}}"
+msgstr "Загрузить элементы {{from}}-{{to}}"
+
+msgctxt "wizard.url.playlistScope.to"
+msgid "to"
+msgstr "до"
+
+msgctxt "wizard.url.profile.activeLabel"
+msgid "Active profile"
+msgstr "Активный профиль"
+
+msgctxt "wizard.url.profile.badgeBuiltIn"
+msgid "Built-in"
+msgstr "Встроенный"
+
+msgctxt "wizard.url.profile.badgeCustom"
+msgid "Custom"
+msgstr "Пользовательский"
+
+msgctxt "wizard.url.profile.badgeDisabled"
+msgid "Hidden"
+msgstr "Скрыт"
+
+msgctxt "wizard.url.profile.badgeModified"
+msgid "Modified"
+msgstr "Изменён"
+
+msgctxt "wizard.url.profile.builtinName.audio-only"
+msgid "Audio only"
+msgstr "Только аудио"
+
+msgctxt "wizard.url.profile.builtinName.balanced"
+msgid "Balanced 720p"
+msgstr "Сбалансированный 720p"
+
+msgctxt "wizard.url.profile.builtinName.best-1440"
+msgid "QHD 1440p"
+msgstr "QHD 1440p"
+
+msgctxt "wizard.url.profile.builtinName.best-2160"
+msgid "4K UHD 2160p"
+msgstr "4K UHD 2160p"
+
+msgctxt "wizard.url.profile.builtinName.best-quality"
+msgid "Best available"
+msgstr "Лучшее качество"
+
+msgctxt "wizard.url.profile.builtinName.hd-1080"
+msgid "Full HD 1080p"
+msgstr "Full HD 1080p"
+
+msgctxt "wizard.url.profile.builtinName.low-144"
+msgid "Lowest 144p"
+msgstr "Минимальное качество 144p"
+
+msgctxt "wizard.url.profile.builtinName.low-240"
+msgid "Low data 240p"
+msgstr "Экономия трафика 240p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-1080"
+msgid "Smart TV 1080p"
+msgstr "Смарт-ТВ 1080p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-480"
+msgid "Smart TV 480p"
+msgstr "Смарт-ТВ 480p"
+
+msgctxt "wizard.url.profile.builtinName.mp4-720"
+msgid "Smart TV 720p"
+msgstr "Смарт-ТВ 720p"
+
+msgctxt "wizard.url.profile.builtinName.small-file"
+msgid "Small file 480p"
+msgstr "Маленький файл 480p"
+
+msgctxt "wizard.url.profile.builtinName.subtitles-only"
+msgid "Subtitles only"
+msgstr "Только субтитры"
+
+msgctxt "wizard.url.profile.changeGlobalDestination"
+msgid "Change global destination"
+msgstr "Изменить общую папку назначения"
+
+msgctxt "wizard.url.profile.destinationDetail.global"
+msgid "Using global destination"
+msgstr "Используется общая папка назначения"
+
+msgctxt "wizard.url.profile.destinationDetail.globalSubfolder"
+msgid "Using global destination + profile subfolder"
+msgstr "Используется общая папка назначения + подпапка профиля"
+
+msgctxt "wizard.url.profile.destinationDetail.override"
+msgid "Using profile override"
+msgstr "Используется переопределение профиля"
+
+msgctxt "wizard.url.profile.destinationDetail.overrideSubfolder"
+msgid "Using profile override + profile subfolder"
+msgstr "Используется переопределение профиля + подпапка профиля"
+
+msgctxt "wizard.url.profile.destinationEditHint"
+msgid "To change where it saves, edit the profile."
+msgstr "Чтобы изменить место сохранения, отредактируй профиль."
+
+msgctxt "wizard.url.profile.destinationFallback"
+msgid "Destination"
+msgstr "Папка назначения"
+
+msgctxt "wizard.url.profile.edit"
+msgid "Edit"
+msgstr "Изменить"
+
+msgctxt "wizard.url.profile.editActive"
+msgid "Edit active profile"
+msgstr "Изменить активный профиль"
+
+msgctxt "wizard.url.profile.enableHint"
+msgid "Hidden profiles stay here but disappear from every profile picker."
+msgstr "Скрытые профили остаются здесь, но пропадают из всех списков."
+
+msgctxt "wizard.url.profile.enableToggleAria"
+msgid "Show profile in pickers: {{profileName}}"
+msgstr "Показать профиль в списках: {{profileName}}"
+
+msgctxt "wizard.url.profile.lastEnabledHint"
+msgid "Keep at least one profile available."
+msgstr "Оставьте доступным хотя бы один профиль."
+
+msgctxt "wizard.url.profile.manageProfiles"
+msgid "Manage profiles"
+msgstr "Управление профилями"
+
+msgctxt "wizard.url.profile.menuDescription"
+msgid "Change the active profile for Quick Download, Bulk URLs, and playlists."
+msgstr "Измените активный профиль для Quick Download, массовых URL и плейлистов."
+
+msgctxt "wizard.url.profile.menuTitle"
+msgid "Switch profile"
+msgstr "Переключить профиль"
+
+msgctxt "wizard.url.profile.movableProfile"
+msgid "movable profile"
+msgstr "перемещаемый профиль"
+
+msgctxt "wizard.url.profile.moveCancelled"
+msgid "Move cancelled. {{profileName}} stays in position {{position}} of {{count}}."
+msgstr "Перемещение отменено. Профиль «{{profileName}}» остаётся на позиции {{position}} из {{count}}."
+
+msgctxt "wizard.url.profile.moveDropped"
+msgid "Dropped {{profileName}} in position {{position}} of {{count}}."
+msgstr "Профиль «{{profileName}}» отпущен на позиции {{position}} из {{count}}."
+
+msgctxt "wizard.url.profile.moveHandleAria"
+msgid "Move {{profileName}}"
+msgstr "Переместить {{profileName}}"
+
+msgctxt "wizard.url.profile.moveInstructions"
+msgid "To move a profile, press Space or Enter, move it with the arrow keys, then press Space or Enter to drop it. Press Escape to cancel."
+msgstr "Чтобы переместить профиль, нажмите пробел или Enter, переместите его стрелками, затем снова нажмите пробел или Enter, чтобы отпустить его. Для отмены нажмите Escape."
+
+msgctxt "wizard.url.profile.moveOver"
+msgid "{{profileName}} is over position {{position}} of {{count}}."
+msgstr "Профиль «{{profileName}}» находится над позицией {{position}} из {{count}}."
+
+msgctxt "wizard.url.profile.movePickedUp"
+msgid "Picked up {{profileName}}. It is in position {{position}} of {{count}}."
+msgstr "Профиль «{{profileName}}» взят. Он находится на позиции {{position}} из {{count}}."
+
+msgctxt "wizard.url.profile.newProfile"
+msgid "New profile"
+msgstr "Новый профиль"
+
+msgctxt "wizard.url.profile.outputMissing"
+msgid "This profile saves to a folder that isn't set. Choose a folder in the profile, or set it back to the default."
+msgstr "Этот профиль сохраняет в папку, которая не задана. Выбери папку в профиле или верни значение по умолчанию."
+
+msgctxt "wizard.url.profile.panelDescription"
+msgid "Create, select, edit, or remove reusable download setups."
+msgstr "Создавайте, выбирайте, редактируйте или удаляйте переиспользуемые настройки загрузки."
+
+msgctxt "wizard.url.profile.panelTitle"
+msgid "Download Profiles"
+msgstr "Профили загрузки"
+
+msgctxt "wizard.url.profile.remove"
+msgid "Remove"
+msgstr "Удалить"
+
+msgctxt "wizard.url.profile.reorderHint"
+msgid "Drag a profile to move it. Every profile picker follows this order."
+msgstr "Перетащите профиль, чтобы переместить его. Все списки профилей следуют этому порядку."
+
+msgctxt "wizard.url.profile.reset"
+msgid "Reset"
+msgstr "Сбросить"
+
+msgctxt "wizard.url.profile.savesTo"
+msgid "Saves to"
+msgstr "Сохраняется в"
+
+msgctxt "wizard.url.profile.switchAria"
+msgid "Switch download profile: {{profileName}}"
+msgstr "Переключить профиль загрузки: {{profileName}}"
+
+msgctxt "wizard.url.profile.switchTitle"
+msgid "Switch download profile"
+msgstr "Переключить профиль загрузки"
+
+msgctxt "wizard.url.proxy.clear"
+msgid "Clear"
+msgstr "Очистить"
+
+msgctxt "wizard.url.proxy.description"
+msgid "Route traffic through a proxy server."
+msgstr "Направлять трафик через прокси-сервер."
+
+msgctxt "wizard.url.proxy.label"
+msgid "Proxy URL"
+msgstr "Адрес прокси"
+
+msgctxt "wizard.url.proxy.placeholder"
+msgid "http://host:port"
+msgstr "http://host:port"
+
+msgctxt "wizard.url.quickDownload"
+msgid "Quick Download"
+msgstr "Быстрая загрузка"
+
+msgctxt "wizard.url.quickDownloadTooltip"
+msgid "Will download using: {{profileName}}"
+msgstr "Будет скачано с профилем: {{profileName}}"
+
+msgctxt "wizard.url.quickFailed"
+msgid "Couldn't add this one: {{error}}"
+msgstr "Не удалось добавить: {{error}}"
+
+msgctxt "wizard.url.quickPrepareFailed"
+msgid "Queue item could not be prepared"
+msgstr "Не удалось подготовить элемент очереди"
+
+msgctxt "wizard.url.quickPreparing"
+msgid "Preparing"
+msgstr "Подготовка"
+
+msgctxt "wizard.url.quickProbeFailed"
+msgid "Probe failed"
+msgstr "Проверка не удалась"
+
+msgctxt "wizard.url.quickSingleOnly"
+msgid "Paste a video, playlist, channel, or search URL to get started."
+msgstr "Вставьте URL видео, плейлиста, канала или поиска, чтобы начать."
+
+msgctxt "wizard.url.reports.toggle"
+msgid "Send anonymous heartbeat and setup reports"
+msgstr "Отправлять анонимные сигналы активности и отчёты о настройке"
+
+msgctxt "wizard.url.reports.toggleDescription"
+msgid "No tracking. Once a day, an anonymous heartbeat sends the app version, install channel, OS, language, country and roughly how long ago Arroxy was installed, so we can count active and new users. When Arroxy sets up or updates its download engine or media tools, it also reports whether that worked and roughly how long it took. No IDs, URLs, video titles or filenames."
+msgstr "Никакого отслеживания. Раз в день анонимный сигнал передаёт версию приложения, способ установки, ОС, язык, страну и примерно как давно установлен Arroxy, чтобы мы могли посчитать активных и новых пользователей. Когда Arroxy настраивает или обновляет движок загрузки или медиаинструменты, он также сообщает, получилось ли это и примерно сколько времени заняло. Без ID, URL, названий видео и имён файлов."
+
+msgctxt "wizard.url.settings.behaviorDescription"
+msgid "Global behavior that affects profile-driven downloads too."
+msgstr "Глобальное поведение, влияющее также на загрузки, запускаемые профилями."
+
+msgctxt "wizard.url.settings.behaviorHeading"
+msgid "Download behavior"
+msgstr "Поведение загрузки"
+
+msgctxt "wizard.url.settings.inputHeading"
+msgid "Input"
+msgstr "Ввод"
+
+msgctxt "wizard.url.style.aurora.description"
+msgid "Glass panels over a moving sky. Needs graphics acceleration."
+msgstr "Стеклянные панели на фоне движущегося неба. Нужно графическое ускорение."
+
+msgctxt "wizard.url.style.aurora.label"
+msgid "Aurora"
+msgstr "Aurora"
+
+msgctxt "wizard.url.style.minimal.description"
+msgid "Solid, quiet surfaces. Runs light on any computer."
+msgstr "Однотонные спокойные поверхности. Легко работает на любом компьютере."
+
+msgctxt "wizard.url.style.minimal.label"
+msgid "Minimal"
+msgstr "Минимализм"
+
+msgctxt "wizard.url.style.modeDescription"
+msgid "Both styles come in light and dark."
+msgstr "Оба стиля есть в светлом и тёмном варианте."
+
+msgctxt "wizard.url.style.modeLabel"
+msgid "Style"
+msgstr "Стиль"
+
+msgctxt "wizard.url.style.panelDescription"
+msgid "How Arroxy looks. Switch between light and dark in the footer."
+msgstr "Как выглядит Arroxy. Переключайтесь между светлой и тёмной темой внизу окна."
+
+msgctxt "wizard.url.style.panelTitle"
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgctxt "wizard.url.style.unavailableNotice"
+msgid "{{style}} needs graphics acceleration, which isn't available right now, so Arroxy is showing {{fallback}}."
+msgstr "Для {{style}} нужно графическое ускорение, которое сейчас недоступно, поэтому Arroxy показывает {{fallback}}."
+
+msgctxt "wizard.url.tabs.profiles"
+msgid "Profiles"
+msgstr "Профили"
+
+msgctxt "wizard.url.tabs.settings"
+msgid "Settings"
+msgstr "Настройки"
+
+msgctxt "wizard.url.thisVideo"
+msgid "This video"
+msgstr "Это видео"
+
+msgctxt "wizard.url.thisVideoTooltip"
+msgid "Downloads just this video with {{profileName}}"
+msgstr "Скачивает только это видео с профилем «{{profileName}}»"

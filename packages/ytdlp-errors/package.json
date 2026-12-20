@@ -73,7 +73,7 @@
 		"scan-upstream": "node scripts/scan-yt-dlp-source.mjs"
 	},
 	"devDependencies": {
-		"@types/node": "26.6.5",
+		"@types/node": "26.6.12",
 		"typescript": "6.0.3",
 		"vite-plus": "catalog:"
 	},

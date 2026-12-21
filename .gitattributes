@@ -1,28 +1,21 @@
-# Check every text file out as LF on every platform. Several tests and tooling
-# checks compare file contents byte-for-byte (SRT fixtures, the i18n POT, the
-# renderer stylesheet), so a CRLF checkout on Windows fails them for reasons that
-# have nothing to do with the code. Pinning the line ending here beats patching
-# each call site with a .replace(/\r\n/g, '\n') that the next fixture reader
-# would have to remember to repeat.
-* text=auto eol=lf
+* text=auto
 
-# Generated i18n artifacts.
-i18n/app.pot linguist-generated
-i18n/locales/*.po linguist-generated
-src/shared/i18n/locales/*.json linguist-generated
-src/shared/i18n/locales/en.json -linguist-generated
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
 
-# Generated READMEs: readme-src/build.mjs writes every locale's README from
-# readme-src/. The English README.md stays visible, like en.json above.
-docs/readme/*.md linguist-generated
+*.cpp text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
 
-# Lockfile.
-bun.lock linguist-generated
-
-# README screenshots, rebuilt by `bun run screenshots:readme` for every locale
-# at once.
-build/screenshots/** linguist-generated
-
-# README translations. They are prose kept in .mjs modules, so leave them out
-# of the repository's language stats.
-readme-src/locales/*.mjs linguist-documentation
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary

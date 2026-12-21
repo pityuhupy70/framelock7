@@ -27,16 +27,30 @@ jobs:
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Fetch NVIDIA DLSS SDK
-        shell: pwsh
-        run: git clone --depth 1 https://github.com/NVIDIA/DLSS.git .deps/NVIDIA-DLSS
+      # Use checkout actions instead of unchecked native git clone commands.
+      # actions/checkout reports fetch/checkout failures directly to the job.
+      - name: Checkout NVIDIA DLSS SDK
+        uses: actions/checkout@v4
+        with:
+          repository: NVIDIA/DLSS
+          ref: main
+          path: .deps/NVIDIA-DLSS
+          fetch-depth: 1
+          persist-credentials: false
 
-      - name: Fetch TinyEXR
-        shell: pwsh
-        run: git clone --depth 1 --branch release https://github.com/syoyo/tinyexr.git .deps/tinyexr
+      - name: Checkout TinyEXR legacy release
+        uses: actions/checkout@v4
+        with:
+          repository: syoyo/tinyexr
+          ref: release
+          path: .deps/tinyexr
+          fetch-depth: 1
+          persist-credentials: false
 
-      - name: Validate external dependency paths
+      - name: Prepare and validate external dependencies
         shell: pwsh
         run: |
           $ErrorActionPreference = "Stop"
@@ -44,30 +58,48 @@ jobs:
           $ngxRoot = Join-Path $workspace ".deps/NVIDIA-DLSS"
           $tinyExrRoot = Join-Path $workspace ".deps/tinyexr"
 
-          $requiredFiles = @(
-            (Join-Path $ngxRoot "include/nvsdk_ngx.h"),
-            (Join-Path $tinyExrRoot "tinyexr.h"),
-            (Join-Path $tinyExrRoot "deps/miniz/miniz.h"),
-            (Join-Path $tinyExrRoot "deps/miniz/miniz.c")
-          )
-
-          foreach ($file in $requiredFiles) {
-            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
-              Write-Host "Missing required dependency file: $file"
-              Write-Host "NVIDIA DLSS root contents:"
-              if (Test-Path -LiteralPath $ngxRoot) {
-                Get-ChildItem -LiteralPath $ngxRoot -Force | Select-Object -First 30 Name
-              }
-              Write-Host "TinyEXR root contents:"
-              if (Test-Path -LiteralPath $tinyExrRoot) {
-                Get-ChildItem -LiteralPath $tinyExrRoot -Force | Select-Object -First 50 Name
-              }
-              throw "Dependency validation failed."
-            }
+          $ngxHeader = Join-Path $ngxRoot "include/nvsdk_ngx.h"
+          if (-not (Test-Path -LiteralPath $ngxHeader -PathType Leaf)) {
+            Write-Host "NVIDIA DLSS checkout contents:"
+            Get-ChildItem -LiteralPath $ngxRoot -Force | Select-Object -First 80 FullName
+            throw "NVIDIA DLSS SDK header was not found: $ngxHeader"
           }
 
-          Write-Host "NVIDIA DLSS SDK root: $ngxRoot"
-          Write-Host "TinyEXR root: $tinyExrRoot"
+          $tinyHeader = Join-Path $tinyExrRoot "tinyexr.h"
+          if (-not (Test-Path -LiteralPath $tinyHeader -PathType Leaf)) {
+            Write-Host "TinyEXR checkout contents:"
+            Get-ChildItem -LiteralPath $tinyExrRoot -Force | Select-Object -First 100 FullName
+            throw "TinyEXR legacy header was not found: $tinyHeader"
+          }
+
+          # The upstream release branch documents miniz.c/miniz.h as a pair.
+          # Normalize their location to the path expected by this project's CMakeLists.txt.
+          $minizHeader = Get-ChildItem -LiteralPath $tinyExrRoot -Filter "miniz.h" -File -Recurse | Select-Object -First 1
+          if ($null -eq $minizHeader) {
+            throw "TinyEXR checkout contains no miniz.h; refusing to continue with an incomplete dependency."
+          }
+          $minizSource = Get-ChildItem -LiteralPath $minizHeader.Directory.FullName -Filter "miniz.c" -File | Select-Object -First 1
+          if ($null -eq $minizSource) {
+            throw "miniz.c was not found beside $($minizHeader.FullName)."
+          }
+
+          $minizTarget = Join-Path $tinyExrRoot "deps/miniz"
+          New-Item -ItemType Directory -Force -Path $minizTarget | Out-Null
+          Copy-Item -LiteralPath $minizHeader.FullName -Destination (Join-Path $minizTarget "miniz.h") -Force
+          Copy-Item -LiteralPath $minizSource.FullName -Destination (Join-Path $minizTarget "miniz.c") -Force
+
+          $requiredFiles = @(
+            $ngxHeader,
+            $tinyHeader,
+            (Join-Path $minizTarget "miniz.h"),
+            (Join-Path $minizTarget "miniz.c")
+          )
+          foreach ($file in $requiredFiles) {
+            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
+              throw "Dependency validation failed: $file"
+            }
+            Write-Host "Verified: $file"
+          }
 
       - name: Configure source-only CI build
         shell: pwsh
@@ -75,7 +107,6 @@ jobs:
           $ErrorActionPreference = "Stop"
           $ngxRoot = Join-Path $env:GITHUB_WORKSPACE ".deps/NVIDIA-DLSS"
           $tinyExrRoot = Join-Path $env:GITHUB_WORKSPACE ".deps/tinyexr"
-
           cmake -S . -B build -A x64 "-DNGX_SDK_DIR:PATH=$ngxRoot" "-DTINYEXR_DIR:PATH=$tinyExrRoot"
           if ($LASTEXITCODE -ne 0) {
             throw "CMake configuration failed with exit code $LASTEXITCODE"
@@ -83,13 +114,17 @@ jobs:
 
       - name: Build main targets
         shell: pwsh
-        run: >-
-          cmake --build build --config Release --parallel --target
-          crow-cli crow-image-gui crow-runtime-selftest crow-video-gui crow-fg-gui
+        run: |
+          $ErrorActionPreference = "Stop"
+          cmake --build build --config Release --parallel --target crow-cli crow-image-gui crow-runtime-selftest crow-video-gui crow-fg-gui
+          if ($LASTEXITCODE -ne 0) {
+            throw "CMake build failed with exit code $LASTEXITCODE"
+          }
 
       - name: Stage compile-only artifact
         shell: pwsh
         run: |
+          $ErrorActionPreference = "Stop"
           New-Item -ItemType Directory -Force package/tools | Out-Null
           Copy-Item dist/Crow-DLSS-Rendering-Tool.exe package/
           Copy-Item dist/Crow-DLSS-Rendering-Tool-Image.exe package/

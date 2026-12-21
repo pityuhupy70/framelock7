@@ -1,0 +1,9 @@
+Dependency workflow fix 2
+
+- Keeps the Windows 2022 runner.
+- Replaces unchecked git clone commands with actions/checkout for NVIDIA/DLSS and syoyo/tinyexr (release branch).
+- Validates the NVIDIA NGX header and TinyEXR legacy header before CMake.
+- Finds the upstream miniz.c/miniz.h pair and copies it to the deps/miniz layout required by this project's CMakeLists.txt.
+- Adds explicit non-zero exit checks for CMake configure/build.
+
+This patch has not been executed on GitHub Actions in this environment. It fixes the observed dependency-fetch/validation path; later compile or runtime issues may still appear. The current workflow produces a compile-only CI artifact, not the full portable distribution.

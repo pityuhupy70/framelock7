@@ -24,7 +24,7 @@ jobs:
 
   windows-compile:
     name: Windows x64 compile check
-    runs-on: windows-2025
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
 
@@ -36,12 +36,50 @@ jobs:
         shell: pwsh
         run: git clone --depth 1 --branch release https://github.com/syoyo/tinyexr.git .deps/tinyexr
 
+      - name: Validate external dependency paths
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $workspace = $env:GITHUB_WORKSPACE
+          $ngxRoot = Join-Path $workspace ".deps/NVIDIA-DLSS"
+          $tinyExrRoot = Join-Path $workspace ".deps/tinyexr"
+
+          $requiredFiles = @(
+            (Join-Path $ngxRoot "include/nvsdk_ngx.h"),
+            (Join-Path $tinyExrRoot "tinyexr.h"),
+            (Join-Path $tinyExrRoot "deps/miniz/miniz.h"),
+            (Join-Path $tinyExrRoot "deps/miniz/miniz.c")
+          )
+
+          foreach ($file in $requiredFiles) {
+            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
+              Write-Host "Missing required dependency file: $file"
+              Write-Host "NVIDIA DLSS root contents:"
+              if (Test-Path -LiteralPath $ngxRoot) {
+                Get-ChildItem -LiteralPath $ngxRoot -Force | Select-Object -First 30 Name
+              }
+              Write-Host "TinyEXR root contents:"
+              if (Test-Path -LiteralPath $tinyExrRoot) {
+                Get-ChildItem -LiteralPath $tinyExrRoot -Force | Select-Object -First 50 Name
+              }
+              throw "Dependency validation failed."
+            }
+          }
+
+          Write-Host "NVIDIA DLSS SDK root: $ngxRoot"
+          Write-Host "TinyEXR root: $tinyExrRoot"
+
       - name: Configure source-only CI build
         shell: pwsh
-        run: >-
-          cmake -S . -B build -A x64
-          -DNGX_SDK_DIR="$pwd/.deps/NVIDIA-DLSS"
-          -DTINYEXR_DIR="$pwd/.deps/tinyexr"
+        run: |
+          $ErrorActionPreference = "Stop"
+          $ngxRoot = Join-Path $env:GITHUB_WORKSPACE ".deps/NVIDIA-DLSS"
+          $tinyExrRoot = Join-Path $env:GITHUB_WORKSPACE ".deps/tinyexr"
+
+          cmake -S . -B build -A x64 "-DNGX_SDK_DIR:PATH=$ngxRoot" "-DTINYEXR_DIR:PATH=$tinyExrRoot"
+          if ($LASTEXITCODE -ne 0) {
+            throw "CMake configuration failed with exit code $LASTEXITCODE"
+          }
 
       - name: Build main targets
         shell: pwsh

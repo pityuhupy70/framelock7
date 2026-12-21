@@ -85,8 +85,17 @@ jobs:
 
           $minizTarget = Join-Path $tinyExrRoot "deps/miniz"
           New-Item -ItemType Directory -Force -Path $minizTarget | Out-Null
-          Copy-Item -LiteralPath $minizHeader.FullName -Destination (Join-Path $minizTarget "miniz.h") -Force
-          Copy-Item -LiteralPath $minizSource.FullName -Destination (Join-Path $minizTarget "miniz.c") -Force
+          $targetHeader = Join-Path $minizTarget "miniz.h"
+          $targetSource = Join-Path $minizTarget "miniz.c"
+
+          # TinyEXR v1.0.13 may already place miniz files at the exact CMake paths.
+          # Avoid Copy-Item onto itself; only copy when source and destination differ.
+          if ([IO.Path]::GetFullPath($minizHeader.FullName) -ne [IO.Path]::GetFullPath($targetHeader)) {
+            Copy-Item -LiteralPath $minizHeader.FullName -Destination $targetHeader -Force
+          }
+          if ([IO.Path]::GetFullPath($minizSource.FullName) -ne [IO.Path]::GetFullPath($targetSource)) {
+            Copy-Item -LiteralPath $minizSource.FullName -Destination $targetSource -Force
+          }
 
           $requiredFiles = @(
             $ngxHeader,

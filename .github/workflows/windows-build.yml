@@ -41,11 +41,11 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Checkout TinyEXR legacy release
+      - name: Checkout TinyEXR v1.0.13 legacy tag
         uses: actions/checkout@v4
         with:
           repository: syoyo/tinyexr
-          ref: release
+          ref: v1.0.13
           path: .deps/tinyexr
           fetch-depth: 1
           persist-credentials: false
@@ -72,7 +72,7 @@ jobs:
             throw "TinyEXR legacy header was not found: $tinyHeader"
           }
 
-          # The upstream release branch documents miniz.c/miniz.h as a pair.
+          # Pin the stable TinyEXR v1 legacy tag; the moving release branch checked out empty in CI.
           # Normalize their location to the path expected by this project's CMakeLists.txt.
           $minizHeader = Get-ChildItem -LiteralPath $tinyExrRoot -Filter "miniz.h" -File -Recurse | Select-Object -First 1
           if ($null -eq $minizHeader) {
